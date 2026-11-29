@@ -843,12 +843,12 @@
   </div>
 
   <header>
-    <div class="eyebrow">Autonomous Options Desk</div>
+    <div class="eyebrow">Autonomous Options Desk · Paper</div>
     <div class="title-row">
       <img src="logo.svg" width="28" height="28" alt="" class="site-logo">
       <h1>The Options Desk</h1>
     </div>
-    <p class="sub">Short-dated contracts (0-2DTE), every closed ticket on the tape. Entertainment log. Not advice.</p>
+    <p class="sub">Paper trading only: same-day SPY and QQQ contracts, every closed paper ticket on the tape. No real money. Entertainment log. Not advice.</p>
   </header>
 
   <div class="status-pill-wrap">
@@ -1026,7 +1026,7 @@
          so -- weekend-only, so this line means nothing Mon-Fri. -->
     <div class="weekend-note" id="weekend-note"></div>
     Educational and entertainment content only. Not investment advice.<br>
-    Results shown are real but historical and not indicative of future performance.<br>
+    Tickets from 11/30 on are paper trades: simulated fills at quoted option prices, no real orders. Weeks before 10/2 were real-money trades.<br>Results are historical and not indicative of future performance.<br>
     Same-day options are high-risk; most positions are held under 24 hours.<br>
     This is a public log. Nothing here is a recommendation.
 
@@ -1236,7 +1236,7 @@
   // thorough." 20 min keeps the check meaningful for a real stall
   // (Watch's own 9/22 connectivity outage ran ~30-70 min, well past
   // either threshold) without alarming on normal variance.
-  var STALE_AFTER_MIN = 20;
+  var STALE_AFTER_MIN = 30; // 11/29: paper heartbeat is a 10-min GitHub cron, which can run late
   function isFeedStale(generatedAt) {
     if (!generatedAt) return false;
     var d = new Date(generatedAt);
@@ -1316,7 +1316,7 @@
       text.textContent = "STALE — CHECK LOOPS";
     } else if (session.position === "IN TRADE") {
       pill.classList.add("open");
-      text.textContent = "IN TRADE";
+      text.textContent = "IN PAPER TRADE";
     } else if (session.market_state === "WEEKEND") {
       text.textContent = "CLOSED FOR WEEKEND";
     } else if (session.market_state === "CLOSED") {
