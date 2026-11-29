@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:42:26Z",
+  "generated_at": "2026-11-29T02:41:23Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -547,10 +547,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 59203,
-      "chg_pct": -1.01,
+      "last": 59223,
+      "chg_pct": -1.27,
       "history": [
-        67230,
         65384,
         64567,
         62952,
@@ -589,16 +588,16 @@
         59808,
         59955,
         59103,
-        59203
+        59203,
+        59223
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1640.1,
-      "chg_pct": -1.47,
+      "last": 1640.88,
+      "chg_pct": -1.35,
       "history": [
-        1906.78,
         1825.5,
         1776.87,
         1732.99,
@@ -637,16 +636,16 @@
         1658.86,
         1661.71,
         1641.45,
-        1640.1
+        1640.1,
+        1640.88
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 70.18,
-      "chg_pct": -2.42,
+      "last": 70.31,
+      "chg_pct": -1.88,
       "history": [
-        75.64,
         72.51,
         70.23,
         69.19,
@@ -685,7 +684,8 @@
         71.43,
         71.55,
         70.31,
-        70.18
+        70.18,
+        70.31
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1048,10 +1048,10 @@
   "tenor_calendar": "weeklies dark \u00b7 indices + IBIT live",
   "desk_events": {},
   "btc_range": {
-    "last": 59203,
-    "high_24h": 60204,
+    "last": 59217,
+    "high_24h": 60026,
     "low_24h": 58932,
-    "chg_pct": -1.0
+    "chg_pct": -1.27
   },
   "macro": {
     "10Y": 4.94,
