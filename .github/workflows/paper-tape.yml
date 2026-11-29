@@ -6,7 +6,7 @@ name: Paper tape
 #     repo pings this the moment a ticket file changes (ping-desk.yml there)
 #   - a 10-minute heartbeat during market hours (14:00-21:59 UTC, Mon-Fri),
 #     which keeps the session pill and generated_at fresh between pings
-#   - workflow_dispatch, by hand
+#   - workflow_dispatch, by hand, and a push that changes the builder itself
 # Needs secret DESK_TOKEN: a fine-grained token with Contents: read on
 # elCryptoGuap0x/robinhood-agent-private.
 
@@ -16,6 +16,11 @@ on:
   schedule:
     - cron: "*/10 14-21 * * 1-5"
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - scripts/paper_feed.py
+      - .github/workflows/paper-tape.yml
 
 permissions:
   contents: write
