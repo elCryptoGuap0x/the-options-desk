@@ -82,7 +82,9 @@ def build_session(now):
         days_to_mon = (7 - weekday) % 7
         next_open_dt = next_open_at(days_to_mon if days_to_mon else 1)
         next_open = f"{next_open_dt.strftime('%a').upper()} 8:30 CT"
-        desk_arms = f"{next_open_dt.strftime('%a').upper()} 8:20 CT"
+        # 11/29: the live desk is paused (paper only), so there are no
+        # launchd loops arming at 8:20 any more -- don't claim one.
+        desk_arms = None
     elif hhmm < 830:
         market_state = "CLOSED"
         next_open_dt = next_open_at(0)

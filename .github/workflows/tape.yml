@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: tape-refresh
+  group: feed-writer
   cancel-in-progress: false
 
 jobs:
