@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:04:32Z",
+  "generated_at": "2026-11-29T19:11:03Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -547,10 +547,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 58712,
-      "chg_pct": -0.78,
+      "last": 60585,
+      "chg_pct": 2.25,
       "history": [
-        64567,
         62952,
         63854,
         64699,
@@ -589,16 +588,16 @@
         59103,
         59203,
         59223,
-        58712
+        58712,
+        60585
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1623.77,
-      "chg_pct": -1.26,
+      "last": 1670.64,
+      "chg_pct": 1.61,
       "history": [
-        1776.87,
         1732.99,
         1776.6,
         1810.72,
@@ -637,16 +636,16 @@
         1641.45,
         1640.1,
         1640.88,
-        1623.77
+        1623.77,
+        1670.64
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 69.73,
-      "chg_pct": -1.33,
+      "last": 72.53,
+      "chg_pct": 3.04,
       "history": [
-        70.23,
         69.19,
         69.71,
         71.3,
@@ -685,7 +684,8 @@
         70.31,
         70.18,
         70.31,
-        69.73
+        69.73,
+        72.53
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -941,6 +941,20 @@
     },
     {
       "tag": "CRYPTO",
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "summary": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
+      "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "ts": "2026-11-29T18:27:05Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Binance founder CZ blasts \u2018outrageously false\u2019 Netflix FTX show \u2018The Altruists\u2019",
+      "summary": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
+      "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+      "ts": "2026-11-29T12:43:57Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
       "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
       "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
@@ -973,20 +987,6 @@
       "summary": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
       "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
       "ts": "2026-11-28T09:32:51Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
-      "summary": "The prediction market is pitching protection against tariffs, weather and other business risks as courts challenge its ability to offer sports wagers.",
-      "url": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
-      "ts": "2026-11-27T13:19:10Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-      "summary": "Your day-ahead look for Nov. 27, 2026",
-      "url": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
-      "ts": "2026-11-27T12:16:07Z"
     }
   ],
   "calendar": [
@@ -1048,10 +1048,10 @@
   "tenor_calendar": "weeklies dark \u00b7 indices + IBIT live",
   "desk_events": {},
   "btc_range": {
-    "last": 58737,
-    "high_24h": 59607,
-    "low_24h": 58458,
-    "chg_pct": -0.78
+    "last": 60574,
+    "high_24h": 60870,
+    "low_24h": 58319,
+    "chg_pct": 2.2
   },
   "macro": {
     "10Y": 4.94,
