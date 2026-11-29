@@ -6,473 +6,32 @@
     "next_open": "MON 8:30 CT",
     "next_open_iso": "2026-11-30T14:30:00Z",
     "position": "FLAT",
-    "desk_arms": "MON 8:20 CT"
+    "desk_arms": null
   },
   "stats": {
     "record": "0-0",
     "win_rate": "\u2014",
     "trades_this_week": 0,
-    "typical_hold": "0DTE-2DTE",
+    "typical_hold": "0DTE",
     "avg_win": "\u2014",
     "avg_loss": "\u2014",
     "net_per_ticket": "\u2014",
     "hold_typ": "\u2014",
-    "prior_week_record": "1-1",
-    "session_pnl_usd": 6.0,
-    "prior_week_net_usd": -22,
-    "today_record": "0 of 0 today"
+    "prior_week_record": null,
+    "prior_week_net_usd": null,
+    "session_pnl_usd": 0,
+    "today_record": "",
+    "paper": true
   },
   "sparkline_cum_pct": [
-    0.0
+    0
   ],
-  "prior_week_sparkline_cum_pct": [
-    0.0,
-    -26.2,
-    -10.8
-  ],
-  "tickets": [
-    {
-      "day": "Thu 10/1",
-      "sym": "XLE",
-      "dir": "call",
-      "pct": 15.4,
-      "entry_price": "0.39",
-      "exit_price": "0.45",
-      "entry": "8:50a",
-      "exit": "9:36a",
-      "dur": "46 min",
-      "dte": "1DTE",
-      "fuse": {
-        "dots": [
-          "R",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "R",
-          "G",
-          "G",
-          "G",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G"
-        ],
-        "peak_pct": 33.3
-      },
-      "thesis": "Energy broke a quiet morning range and held above it. Bought a next-day call."
-    },
-    {
-      "day": "Mon 9/28",
-      "sym": "SPY",
-      "dir": "put",
-      "pct": -26.2,
-      "entry_price": "1.07",
-      "exit_price": "0.79",
-      "entry": "8:44a",
-      "exit": "8:55a",
-      "dur": "11 min",
-      "dte": "0DTE",
-      "fuse": {
-        "dots": [
-          "G",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R"
-        ],
-        "peak_pct": 0.0
-      }
-    },
-    {
-      "day": "Wed 9/23",
-      "sym": "IWM",
-      "dir": "put",
-      "pct": 19.6,
-      "entry_price": "0.56",
-      "exit_price": "0.67",
-      "entry": "8:46a",
-      "exit": "9:10a",
-      "dur": "24 min",
-      "fuse": {
-        "dots": [
-          "G",
-          "G",
-          "G",
-          "G",
-          "R",
-          "R",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "R",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G"
-        ],
-        "peak_pct": 32.1
-      },
-      "thesis": "Russell broke a quiet morning range and kept falling. Bought a same-day put."
-    },
-    {
-      "day": "Fri 9/18",
-      "sym": "COIN",
-      "dir": "call",
-      "pct": 18.5,
-      "entry_price": "1.35",
-      "exit_price": "1.60",
-      "entry": "11:24a",
-      "exit": "11:36a",
-      "dur": "12 min",
-      "dte": "0DTE",
-      "fuse": {
-        "dots": [
-          "R",
-          "R",
-          "R",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G"
-        ],
-        "peak_pct": 39.26
-      }
-    },
-    {
-      "day": "Fri 9/18",
-      "sym": "AMZN",
-      "dir": "put",
-      "pct": -10.4,
-      "entry_price": "0.77",
-      "exit_price": "0.69",
-      "fuse": {
-        "dots": [
-          "R",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "G",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R"
-        ],
-        "peak_pct": 11.69
-      }
-    },
-    {
-      "day": "Thu 9/17",
-      "sym": "IREN",
-      "dir": "put",
-      "pct": -13.6,
-      "entry_price": "1.03",
-      "exit_price": "0.89",
-      "entry": "12:26p",
-      "exit": "12:39p",
-      "dur": "13 min",
-      "dte": "1DTE",
-      "fuse": {
-        "dots": [
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R"
-        ]
-      }
-    },
-    {
-      "day": "Wed 9/16",
-      "sym": "COIN",
-      "dir": "call",
-      "pct": -16.1,
-      "entry_price": "1.37",
-      "exit_price": "1.15",
-      "dte": "2DTE",
-      "fuse": {
-        "dots": [
-          "R",
-          "R",
-          "R",
-          "R",
-          "R"
-        ]
-      }
-    },
-    {
-      "day": "Wed 9/16",
-      "sym": "COIN",
-      "dir": "call",
-      "pct": -26.3,
-      "entry_price": "1.33",
-      "exit_price": "0.98",
-      "dte": "2DTE",
-      "fuse": {
-        "dots": [
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "G",
-          "G",
-          "G",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R"
-        ]
-      }
-    },
-    {
-      "day": "Wed 9/16",
-      "sym": "SPY",
-      "dir": "call",
-      "pct": -10.7,
-      "entry_price": "1.31",
-      "exit_price": "1.17",
-      "entry": "8:59a",
-      "exit": "9:15a",
-      "dur": "16 min",
-      "dte": "0DTE",
-      "fuse": {
-        "dots": [
-          "G",
-          "G",
-          "G",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R"
-        ]
-      }
-    },
-    {
-      "day": "Tue 9/15",
-      "sym": "IBIT",
-      "dir": "put",
-      "entry": "1:26p",
-      "exit": "1:31p",
-      "dur": "5 min",
-      "dte": "1DTE",
-      "pct": -14.9,
-      "fuse": {
-        "dots": [
-          "R",
-          "R",
-          "R",
-          "R",
-          "R",
-          "R"
-        ]
-      },
-      "entry_price": "0.47",
-      "exit_price": "0.40"
-    }
-  ],
+  "prior_week_sparkline_cum_pct": [],
+  "tickets": [],
   "skip_summary": [],
-  "scan_log": [
-    {
-      "time": "12:26p",
-      "sym": "SPY",
-      "dir": "call",
-      "verdict": "SKIP",
-      "reason": "Tightest base of the day broke higher on volume four times the quietest bar under it, and ran straight to a new session high. Still a skip \u2014 the day had already put in higher highs before this leg started. Late in the sequence, not the start of one."
-    },
-    {
-      "time": "12:26p",
-      "sym": "QQQ",
-      "dir": "call",
-      "verdict": "SKIP",
-      "reason": "Same break, same minute, and the volume expansion was the bigger of the two \u2014 nine times the quietest bar in the base. Same objection, same answer."
-    },
-    {
-      "time": "12:26p",
-      "sym": "USO",
-      "dir": "call",
-      "verdict": "SKIP",
-      "reason": "The crude selloff reversed and the oil fund broke back up on ten times its base volume. Third clean, in-window break this one name has produced today, third pass on it."
-    },
-    {
-      "time": "12:26p",
-      "sym": "NVDA",
-      "verdict": "SKIP",
-      "reason": "Down ~3% on the capex story and sitting a dime under its session high, but it is still moving tick for tick with the index. Nothing of its own to trade."
-    },
-    {
-      "time": "12:11p",
-      "sym": "USO",
-      "dir": "put",
-      "verdict": "SKIP",
-      "reason": "Broke out of a tight five-bar range on 5x volume \u2014 but the day's high and low were already in."
-    },
-    {
-      "time": "12:11p",
-      "sym": "XLE",
-      "verdict": "SKIP",
-      "reason": "Weakest energy read of the session, but the whole pullback is 0.34% \u2014 noise on a $65 ETF."
-    },
-    {
-      "time": "12:11p",
-      "sym": "SPY",
-      "verdict": "SKIP",
-      "reason": "Session high is half an hour old and price has walked away from it. Dead tape, light volume."
-    },
-    {
-      "time": "12:11p",
-      "sym": "QQQ",
-      "verdict": "SKIP",
-      "reason": "Gave back the whole late-morning advance. Volume showed up on the way down, no setup with it."
-    },
-    {
-      "time": "12:11p",
-      "sym": "NVDA",
-      "verdict": "SKIP",
-      "reason": "Down ~3% on the capex story but tracking the index tick for tick \u2014 nothing of its own to trade."
-    },
-    {
-      "time": "12:11p",
-      "sym": "CRWD",
-      "verdict": "SKIP",
-      "reason": "+14.7% and cooling slowly, but the nearest contract expiry is Friday \u2014 too far out."
-    },
-    {
-      "time": "12:11p",
-      "sym": "COIN",
-      "verdict": "SKIP",
-      "reason": "+7% on a pre-open upgrade with bitcoin flat. Nearest expiry Friday, and the book was thin last time out."
-    },
-    {
-      "time": "12:11p",
-      "sym": "MSTR",
-      "verdict": "SKIP",
-      "reason": "+3.8%, best crypto proxy on the board \u2014 no short-dated contract to express it with."
-    },
-    {
-      "time": "12:11p",
-      "sym": "IREN",
-      "verdict": "SKIP",
-      "reason": "Double-upgraded before the open and still red. Real disagreement, no tradable expiry."
-    },
-    {
-      "time": "12:11p",
-      "sym": "AAPL",
-      "verdict": "SKIP",
-      "reason": "The one name with same-week contracts, and it is +0.07% on its own session. Flat all day."
-    }
-  ],
+  "scan_log": [],
   "roast": "",
-  "streak_last8": [
-    "L",
-    "L",
-    "L",
-    "L",
-    "W",
-    "W",
-    "L",
-    "W"
-  ],
+  "streak_last8": [],
   "weeks": [
     {
       "week_label": "W1",
@@ -480,7 +39,7 @@
       "net_usd": -127,
       "avg_hold": "7 min",
       "disasters": 2,
-      "product": "prior system",
+      "product": "live system (ended 10/2)",
       "locked": true,
       "week_start": "2026-09-01"
     },
@@ -490,7 +49,7 @@
       "net_usd": -79,
       "avg_hold": "10 min",
       "disasters": 0,
-      "product": "system update 9/2",
+      "product": "live system (ended 10/2)",
       "locked": true,
       "week_start": "2026-09-02"
     },
@@ -500,7 +59,7 @@
       "net_usd": -52,
       "avg_hold": "43 min",
       "disasters": 1,
-      "product": "current system",
+      "product": "live system (ended 10/2)",
       "locked": true,
       "week_start": "2026-09-08"
     },
@@ -510,7 +69,7 @@
       "net_usd": -75,
       "avg_hold": "12 min",
       "disasters": 0,
-      "product": "current system",
+      "product": "live system (ended 10/2)",
       "locked": true,
       "week_start": "2026-09-14"
     },
@@ -521,7 +80,7 @@
       "net_usd": 11,
       "avg_hold": "24 min",
       "disasters": 0,
-      "product": "current system",
+      "product": "live system (ended 10/2)",
       "locked": true
     },
     {
@@ -531,18 +90,8 @@
       "net_usd": -22,
       "avg_hold": "29 min",
       "disasters": 0,
-      "product": "current system",
+      "product": "live system (ended 10/2)",
       "locked": true
-    },
-    {
-      "week_label": "10/5\u2013",
-      "week_start": "2026-10-05",
-      "record": "0-0",
-      "net_usd": 0,
-      "avg_hold": "\u2014",
-      "disasters": 0,
-      "product": "current system",
-      "locked": false
     }
   ],
   "market_board": {
@@ -991,14 +540,24 @@
   ],
   "calendar": [
     {
-      "what": "CPI",
-      "when": "Wed 8:30 ET",
-      "date": "2026-10-14"
+      "what": "FOMC meeting begins",
+      "when": "Tue 12/8",
+      "date": "2026-12-08"
     },
     {
       "what": "FOMC rate decision",
-      "when": "Wed 2:00 ET",
-      "date": "2026-10-28"
+      "when": "Wed 12/9 ~1:00 CT",
+      "date": "2026-12-09"
+    },
+    {
+      "what": "Government funding deadline",
+      "when": "Fri 12/11",
+      "date": "2026-12-11"
+    },
+    {
+      "what": "Half day, market closes 12:00 CT",
+      "when": "Thu 12/24",
+      "date": "2026-12-24"
     }
   ],
   "skip_summary_ticker_list": {
@@ -1007,45 +566,19 @@
     "interesting": [],
     "no_shape_count": 0
   },
-  "scan_log_public": "0 names on the list \u00b7 0 tickets.",
+  "scan_log_public": "",
   "news_public": "Anthropic's Dario Amodei published an essay arguing the pace of frontier AI development should slow, and OpenAI's Sam Altman and xAI's Elon Musk publicly agreed \u2014 no filing, no rule, just a positioning statement. The tape read it straight through to the money that builds AI: chipmakers and datacenter suppliers sold off overnight in Asia and stayed down through the US session, while the companies that merely use AI traded green. The odd winner was cybersecurity, on the logic that an AI-risk story means more spending on protection, not less \u2014 that group roughly doubled its early gain by midday and was the strongest thing on the board.",
   "board_movers": {
-    "up": [
-      {
-        "sym": "META",
-        "chg_pct": 1.1
-      },
-      {
-        "sym": "IBIT",
-        "chg_pct": 1.01
-      },
-      {
-        "sym": "NVDA",
-        "chg_pct": 0.61
-      }
-    ],
-    "down": [
-      {
-        "sym": "ETH",
-        "chg_pct": -2.18
-      },
-      {
-        "sym": "AAPL",
-        "chg_pct": -1.56
-      },
-      {
-        "sym": "SOL",
-        "chg_pct": -1.54
-      }
-    ]
+    "up": [],
+    "down": []
   },
   "desk_freshness": {
     "watch": "--",
     "crypto": "3:01"
   },
   "desk_board": [],
-  "last_fill_at": "2026-10-01T14:36:54Z",
-  "tenor_calendar": "weeklies dark \u00b7 indices + IBIT live",
+  "last_fill_at": null,
+  "tenor_calendar": "SPY + QQQ same-day contracts \u00b7 paper",
   "desk_events": {},
   "btc_range": {
     "last": 60574,
@@ -1061,9 +594,9 @@
     "asof": "2026-11-28T21:42:26Z"
   },
   "pulse": null,
-  "today_label": "Tue 10/6",
+  "today_label": "Sun 11/29",
   "narrative_line": null,
-  "session_caption": "No fills today. Scanning.",
+  "session_caption": "Paper desk is watching SPY and QQQ. No paper tickets yet today.",
   "delayed_pass_lines": [],
-  "closed_caption": "Tuesday: desk printed no tickets. Week sits 0-0."
+  "closed_caption": "Paper week sits 0-0."
 }
