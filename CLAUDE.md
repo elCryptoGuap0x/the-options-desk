@@ -5,7 +5,8 @@ Static GitHub Pages site (theoptionsdesk.github.io/the-options-desk): `index.htm
 ## Who writes what (don't fight the bots)
 - `feed.json` is written by two GitHub Actions. **Don't hand-edit it**; change the script that writes the field instead.
   - `paper-tape.yml` → `scripts/paper_feed.py`: tickets, stats, weeks, session (market hours), calendar, captions. It is triggered by a ping from the clerk's branch, by a 10-minute market-hours cron, and by any push that changes the script.
-  - `tape.yml` → `scripts/tape_update.py`: crypto board, news, macro, btc_range, and session outside market hours (24/7, every 15 min).
+  - `tape.yml` → `scripts/tape_update.py`: the whole market board (crypto from CoinGecko, stocks from Yahoo) plus `board_asof`, news, macro, btc_range, and session/generated_at outside market hours (24/7, every 15 min). `paper-tape.yml` also runs it before `paper_feed.py`.
+  - `keeper.yml` writes nothing. GitHub's cron barely fires for this repo, so during market hours it dispatches `paper-tape.yml` every 10 minutes, plus once after the close. Any market-hours paper-tape run starts a keeper if none is running.
   - Both use the `feed-writer` concurrency group. Keep it shared so they never race.
 - The clerk's data comes from the private repo `theoptionsdesk/robinhood-agent-private`, branch `claude/jolly-johnson-b9u9wn`, `logs/jj-clerk/` (`option-score.csv`, `option-tickets-DATE.json`, `live_config.py`), read with secret `DESK_TOKEN`. This repo never writes there.
 - `index.html`, `logo.svg`, `tape-notes*.html` and `scripts/` are fair game for design and fixes.
