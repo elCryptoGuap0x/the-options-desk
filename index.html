@@ -2372,9 +2372,16 @@
     var boardFootEl = document.getElementById("board-foot");
     if (boardFootEl) {
       var isOpen = data.session && data.session.market_state === "OPEN";
-      var boardText = isNaN(d.getTime()) ? "Board as of —" :
-        "Board as of " + (isOpen ? "" : d.toLocaleDateString("en-US", { weekday: "short", timeZone: "America/Chicago" }) + " ") +
-        d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "America/Chicago" }) + " CT";
+      // 11/30: prefer the board's own stamp (board_asof, written only
+      // when prices were actually fetched) over generated_at, which the
+      // paper feed bumps every 10 minutes whether or not prices moved.
+      // Day name shown whenever the stamp isn't from today.
+      var bd = data.board_asof ? new Date(data.board_asof) : d;
+      var dayOf = function (x) { return x.toLocaleDateString("en-US", { timeZone: "America/Chicago" }); };
+      var showDay = !isOpen || dayOf(bd) !== dayOf(new Date());
+      var boardText = isNaN(bd.getTime()) ? "Board as of —" :
+        "Board as of " + (showDay ? bd.toLocaleDateString("en-US", { weekday: "short", timeZone: "America/Chicago" }) + " " : "") +
+        bd.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "America/Chicago" }) + " CT";
       boardFootEl.innerHTML = "<span>" + boardText + "</span>";
     }
   }

@@ -20,6 +20,7 @@ on:
     branches: [main]
     paths:
       - scripts/paper_feed.py
+      - scripts/tape_update.py
       - .github/workflows/paper-tape.yml
 
 permissions:
@@ -57,6 +58,9 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           for attempt in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main
+            # Board/news/macro refresh first (the 15-min tape cron is often
+            # delayed); never fails the run -- the paper tape still goes out.
+            python3 scripts/tape_update.py || echo "tape_update failed -- continuing"
             python3 scripts/paper_feed.py --clerk clerk-repo/logs/jj-clerk
             if git diff --quiet feed.json; then echo "No changes -- skipping commit."; exit 0; fi
             git add feed.json
