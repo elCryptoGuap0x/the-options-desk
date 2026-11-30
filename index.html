@@ -1311,9 +1311,15 @@
     var text = document.getElementById("status-text");
     pill.classList.remove("open");
     pill.classList.remove("stale");
-    if (session.market_state === "OPEN" && session.position !== "IN TRADE" && isFeedStale(generatedAt)) {
+    // 11/30: the past-close check comes first -- after 3:00 CT a feed
+    // still saying OPEN is just a session that ended before the next
+    // refresh, not a broken desk. And the stale wording is for viewers
+    // ("delayed"), not the operator ("check loops").
+    if (session.market_state === "OPEN" && isPastOwnClose()) {
+      text.textContent = "FLAT — SESSION OVER";
+    } else if (session.market_state === "OPEN" && session.position !== "IN TRADE" && isFeedStale(generatedAt)) {
       pill.classList.add("stale");
-      text.textContent = "STALE — CHECK LOOPS";
+      text.textContent = "FEED DELAYED";
     } else if (session.position === "IN TRADE") {
       pill.classList.add("open");
       text.textContent = "IN PAPER TRADE";
@@ -1321,8 +1327,6 @@
       text.textContent = "CLOSED FOR WEEKEND";
     } else if (session.market_state === "CLOSED") {
       text.textContent = "MARKET CLOSED";
-    } else if (session.market_state === "OPEN" && isPastOwnClose()) {
-      text.textContent = "FLAT — SESSION OVER";
     } else if (session.market_state === "OPEN") {
       text.textContent = "FLAT — SCANNING";
     } else {
