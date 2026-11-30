@@ -18,9 +18,12 @@ byte-for-byte -- this script runs against a checkout of the PUBLIC repo
 only, has no access to trade-log.md or watch-state.json, and must never
 guess at real trading state.
 
-Refuses to touch feed.json at all if it computes market_state == "OPEN"
--- during real trading hours the private machine's site-build.py is the
-sole authority on the feed and this script must never race it. The
+11/30: the private site-build.py is paused, so this script now also
+refreshes the equity/index board rows (Yahoo) and runs during market
+hours too -- there it leaves session/generated_at to paper_feed.py and
+refreshes board/news/macro/btc_range. It is also run by paper-tape.yml
+on that workflow's 10-minute market-hours heartbeat, because GitHub's
+15-minute cron below is routinely delayed or skipped. The
 workflow's cron fires every 15 min around the clock; this in-script
 guard is what actually enforces the RTH boundary, not the cron schedule
 (GitHub Actions cron has no timezone support, so encoding "5pm CT" into
@@ -423,6 +426,62 @@ def fetch_news(limit=10):
     return out
 
 
+def fetch_equities(symbols):
+    """Added 11/30, real gap: the equity/index rows on the board (SPY,
+    QQQ, AAPL, ...) were only ever written by the private loop's
+    site-build.py. With the live desk paused that loop no longer runs,
+    so those rows sat frozen for weeks while the page stamped them with
+    the paper feed's fresh generated_at. Same Yahoo chart endpoint
+    fetch_macro() already uses from GitHub's runners. Per-symbol
+    try/except; returns whatever subset succeeded.
+    """
+    out = {}
+    for sym in symbols:
+        try:
+            r = requests.get(
+                f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}",
+                params={"interval": "5m", "range": "1d"},
+                headers={"User-Agent": "Mozilla/5.0"},
+                timeout=10,
+            )
+            r.raise_for_status()
+            res = r.json()["chart"]["result"][0]
+            meta = res["meta"]
+            price = meta.get("regularMarketPrice")
+            prev = meta.get("chartPreviousClose") or meta.get("previousClose")
+            if price is None:
+                continue
+            closes = [c for c in ((res.get("indicators") or {}).get("quote") or [{}])[0].get("close") or [] if c is not None]
+            out[sym] = {
+                "last": round(price, 2),
+                "chg_pct": round(100 * (price / prev - 1), 2) if prev else None,
+                "history": [round(c, 2) for c in closes][-HISTORY_CAP:],
+                "time": meta.get("regularMarketTime"),
+            }
+        except Exception as e:
+            print(f"[tape_update] equity fetch failed for {sym}: {e}")
+    return out
+
+
+def refresh_equity_board(market_board, equities):
+    """Overwrites last/chg_pct and replaces history with the session's
+    own 5-minute closes (the sparkline is today's path, not an
+    accumulation across runs). Any other keys on the row are kept."""
+    for sym, vals in equities.items():
+        row = market_board.get(sym) or {}
+        row["last"] = vals["last"]
+        if vals.get("chg_pct") is not None:
+            row["chg_pct"] = vals["chg_pct"]
+        if vals.get("history"):
+            row["history"] = vals["history"]
+        market_board[sym] = row
+    return market_board
+
+
+def equity_symbols(market_board):
+    return [s for s in (market_board or {}) if s not in CRYPTO_IDS]
+
+
 def refresh_crypto_board(market_board, crypto):
     """Appends one real point per symbol rather than overwriting history
     outright, so the sparkline shows real quiet-hours motion instead of
@@ -492,58 +551,48 @@ def main():
     now = now_et()
     session = build_session(now)
 
-    if session["market_state"] == "OPEN":
-        # Real gap found and fixed 9/28: this used to refuse ALL work
-        # during RTH, reasoning "the private loop owns this window" --
-        # true for session/market_board's crypto rows/news, all of which
-        # site-build.py (the private loop) actively manages during RTH.
-        # NOT true for macro (10Y/DXY/WTI/VIX, Yahoo) or btc_range
-        # (CoinGecko): site-build.py has zero code touching either field
-        # (confirmed by grep), so deferring them to "the private loop"
-        # just meant nobody updated them for the entire trading session,
-        # every day -- the macro strip's own asof stamp was frozen at
-        # whatever printed right before the open and stayed there until
-        # close. These two fields have no overlap with anything the
-        # private loop tracks, so there is no race to avoid. Still
-        # leaves session/generated_at/market_board/news fully alone --
-        # only macro and btc_range get a real refresh in this branch.
-        print("[tape_update] market_state=OPEN -- session/crypto-board/news deferred to the private loop; refreshing macro/btc_range only (no overlap, no race).")
-        btc_range = fetch_btc_range()
-        macro = fetch_macro()
-        if dry_run:
-            print(json.dumps({"btc_range": btc_range, "macro": macro}, indent=2))
-            return
-        if btc_range:
-            feed["btc_range"] = btc_range
-        feed["macro"] = merge_macro(feed.get("macro"), macro, feed["generated_at"])
-        FEED_PATH.write_text(json.dumps(feed, indent=2))
-        print("[tape_update] wrote feed.json (OPEN-window partial refresh -- macro/btc_range only)")
-        return
-
+    is_open = session["market_state"] == "OPEN"
     crypto = fetch_crypto()
+    equities = fetch_equities(equity_symbols(feed.get("market_board")))
     news = fetch_news()
     btc_range = fetch_btc_range()
     macro = fetch_macro()
-
-    feed["session"] = session
-    feed["generated_at"] = now.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    if crypto:
-        feed["market_board"] = refresh_crypto_board(feed.get("market_board") or {}, crypto)
-    feed["news"] = merge_news(feed.get("news"), news)
-    if btc_range:
-        feed["btc_range"] = btc_range
-    feed["macro"] = merge_macro(feed.get("macro"), macro, feed["generated_at"])
+    now_iso = now.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     if dry_run:
         print(json.dumps({
-            "session": feed["session"], "crypto": crypto, "news_count": len(news),
-            "btc_range": btc_range, "macro": macro,
+            "session": session, "crypto": crypto, "equities": {k: v["last"] for k, v in equities.items()},
+            "news_count": len(news), "btc_range": btc_range, "macro": macro,
         }, indent=2))
         return
 
+    # 11/30: during market hours session/generated_at belong to
+    # paper_feed.py (it knows whether the paper clerk is IN TRADE).
+    # Everything else -- board, news, macro, btc_range -- is refreshed
+    # here in every state now: the private loop that used to own them
+    # during RTH is paused.
+    if not is_open:
+        feed["session"] = session
+        feed["generated_at"] = now_iso
+    board = feed.get("market_board") or {}
+    if crypto:
+        board = refresh_crypto_board(board, crypto)
+    if equities:
+        board = refresh_equity_board(board, equities)
+    feed["market_board"] = board
+    if crypto or equities:
+        # The board's own freshness stamp, shown as "Board as of" on the
+        # page -- independent of generated_at, which paper_feed.py bumps
+        # every 10 minutes whether or not prices moved.
+        feed["board_asof"] = now_iso
+    feed["news"] = merge_news(feed.get("news"), news)
+    if btc_range:
+        feed["btc_range"] = btc_range
+    feed["macro"] = merge_macro(feed.get("macro"), macro, now_iso)
+
     FEED_PATH.write_text(json.dumps(feed, indent=2))
     print(f"[tape_update] wrote feed.json -- market_state={session['market_state']}, "
-          f"crypto={list(crypto.keys())}, news={len(news)} headlines")
+          f"crypto={list(crypto.keys())}, equities={len(equities)}, news={len(news)} headlines")
 
 
 if __name__ == "__main__":
