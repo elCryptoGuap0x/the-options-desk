@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T01:28:15Z",
+  "generated_at": "2026-11-30T10:31:23Z",
   "session": {
-    "day_label": "SUN",
-    "market_state": "WEEKEND",
-    "next_open": "MON 8:30 CT",
+    "day_label": "MON",
+    "market_state": "CLOSED",
+    "next_open": "TODAY 8:30 CT",
     "next_open_iso": "2026-11-30T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
@@ -96,10 +96,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 60091,
-      "chg_pct": 1.62,
+      "last": 59589,
+      "chg_pct": 2.05,
       "history": [
-        63854,
         64699,
         64901,
         64997,
@@ -138,16 +137,16 @@
         59223,
         58712,
         60585,
-        60091
+        60091,
+        59589
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1658.76,
-      "chg_pct": 1.19,
+      "last": 1661.1,
+      "chg_pct": 3.12,
       "history": [
-        1776.6,
         1810.72,
         1825.08,
         1824.81,
@@ -186,16 +185,16 @@
         1640.88,
         1623.77,
         1670.64,
-        1658.76
+        1658.76,
+        1661.1
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 71.43,
-      "chg_pct": 1.57,
+      "last": 71.53,
+      "chg_pct": 3.18,
       "history": [
-        69.71,
         71.3,
         71.65,
         72.22,
@@ -234,7 +233,8 @@
         70.31,
         69.73,
         72.53,
-        71.43
+        71.43,
+        71.53
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -482,11 +482,25 @@
   },
   "news": [
     {
-      "tag": "OPTIONS",
-      "title": "Call It Wall Street\u2019s Turkey of a Trading Day",
-      "summary": "Whoa! What a ride. We thought the market might repeat last Friday\u2019s selloff but dip buyers eventually stepped in and helped pull stocks off their deep morning lows. Crazy things can happen when traders take days off and it\u2019s one of those da",
-      "url": "https://www.cboe.com/insights/posts/call-it-wall-streets-turkey-of-a-trading-day/",
-      "ts": "2026-11-25T05:00:00Z"
+      "tag": "CRYPTO",
+      "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+      "summary": "Your look at what\u2019s coming in the week starting Nov. 30.",
+      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+      "ts": "2026-11-30T09:59:46Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "summary": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
+      "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+      "ts": "2026-11-30T05:13:26Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
+      "summary": "Bitcoin gave up most of an early climb to $60,500, while one analyst said the daily chart still shows lower highs and pointed to $58,000 as support.",
+      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+      "ts": "2026-11-30T04:15:23Z"
     },
     {
       "tag": "CRYPTO",
@@ -522,20 +536,6 @@
       "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
       "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
       "ts": "2026-11-28T19:06:11Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-      "summary": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
-      "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-      "ts": "2026-11-28T16:01:54Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it.",
-      "summary": "Bybit\u2019s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
-      "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-      "ts": "2026-11-28T14:00:00Z"
     }
   ],
   "calendar": [
@@ -581,17 +581,17 @@
   "tenor_calendar": "SPY + QQQ same-day contracts \u00b7 paper",
   "desk_events": {},
   "btc_range": {
-    "last": 60091,
+    "last": 59585,
     "high_24h": 60870,
-    "low_24h": 58319,
-    "chg_pct": 1.64
+    "low_24h": 58466,
+    "chg_pct": 2.01
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.19,
-    "WTI": 82.93,
-    "VIX": 23.81,
-    "asof": "2026-11-30T01:28:15Z"
+    "DXY": 104.32,
+    "WTI": 83.8,
+    "VIX": 23.52,
+    "asof": "2026-11-30T10:31:23Z"
   },
   "pulse": null,
   "today_label": "Sun 11/29",
