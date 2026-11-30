@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:11:03Z",
+  "generated_at": "2026-11-30T01:28:15Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -96,10 +96,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 60585,
-      "chg_pct": 2.25,
+      "last": 60091,
+      "chg_pct": 1.62,
       "history": [
-        62952,
         63854,
         64699,
         64901,
@@ -138,16 +137,16 @@
         59203,
         59223,
         58712,
-        60585
+        60585,
+        60091
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1670.64,
-      "chg_pct": 1.61,
+      "last": 1658.76,
+      "chg_pct": 1.19,
       "history": [
-        1732.99,
         1776.6,
         1810.72,
         1825.08,
@@ -186,16 +185,16 @@
         1640.1,
         1640.88,
         1623.77,
-        1670.64
+        1670.64,
+        1658.76
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 72.53,
-      "chg_pct": 3.04,
+      "last": 71.43,
+      "chg_pct": 1.57,
       "history": [
-        69.19,
         69.71,
         71.3,
         71.65,
@@ -234,7 +233,8 @@
         70.18,
         70.31,
         69.73,
-        72.53
+        72.53,
+        71.43
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -490,6 +490,20 @@
     },
     {
       "tag": "CRYPTO",
+      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "summary": "Deputy head Paulis I\u013cjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
+      "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+      "ts": "2026-11-29T22:37:00Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Prediction market court moves will take some time: State of Crypto",
+      "summary": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
+      "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+      "ts": "2026-11-29T22:22:44Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
       "summary": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
       "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
@@ -522,20 +536,6 @@
       "summary": "Bybit\u2019s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
       "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
       "ts": "2026-11-28T14:00:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-      "summary": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
-      "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-      "ts": "2026-11-28T13:02:18Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-      "summary": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
-      "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-      "ts": "2026-11-28T09:32:51Z"
     }
   ],
   "calendar": [
@@ -581,17 +581,17 @@
   "tenor_calendar": "SPY + QQQ same-day contracts \u00b7 paper",
   "desk_events": {},
   "btc_range": {
-    "last": 60574,
+    "last": 60091,
     "high_24h": 60870,
     "low_24h": 58319,
-    "chg_pct": 2.2
+    "chg_pct": 1.64
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.03,
-    "WTI": 83.08,
+    "DXY": 104.19,
+    "WTI": 82.93,
     "VIX": 23.81,
-    "asof": "2026-11-28T21:42:26Z"
+    "asof": "2026-11-30T01:28:15Z"
   },
   "pulse": null,
   "today_label": "Sun 11/29",
