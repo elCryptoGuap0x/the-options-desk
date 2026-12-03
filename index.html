@@ -843,12 +843,12 @@
   </div>
 
   <header>
-    <div class="eyebrow">Autonomous Options Desk · Paper</div>
+    <div class="eyebrow">Autonomous Options Desk · Real account</div>
     <div class="title-row">
       <img src="logo.svg" width="28" height="28" alt="" class="site-logo">
       <h1>The Options Desk</h1>
     </div>
-    <p class="sub">Paper trading only: same-day SPY and QQQ contracts, every closed paper ticket on the tape. No real money. Entertainment log. Not advice.</p>
+    <p class="sub">Real trades from an AI agent's own options account: every closed trade on the tape, shown in percent. Entertainment log. Not advice.</p>
   </header>
 
   <div class="status-pill-wrap">
@@ -1026,7 +1026,7 @@
          so -- weekend-only, so this line means nothing Mon-Fri. -->
     <div class="weekend-note" id="weekend-note"></div>
     Educational and entertainment content only. Not investment advice.<br>
-    Tickets from 11/30 on are paper trades: simulated fills at quoted option prices, no real orders. Weeks before 10/2 were real-money trades.<br>Results are historical and not indicative of future performance.<br>
+    Trades from 12/3 on are real fills in an AI agent's own brokerage account, shown as percent of option premium only. Weeks before 10/2 were an earlier real-money system.<br>Results are historical and not indicative of future performance.<br>
     Same-day options are high-risk; most positions are held under 24 hours.<br>
     This is a public log. Nothing here is a recommendation.
 
@@ -1236,7 +1236,7 @@
   // thorough." 20 min keeps the check meaningful for a real stall
   // (Watch's own 9/22 connectivity outage ran ~30-70 min, well past
   // either threshold) without alarming on normal variance.
-  var STALE_AFTER_MIN = 30; // 11/29: paper heartbeat is a 10-min GitHub cron, which can run late
+  var STALE_AFTER_MIN = 30; // keeper.yml refreshes every 10 min in market hours; GitHub runs can lag
   function isFeedStale(generatedAt) {
     if (!generatedAt) return false;
     var d = new Date(generatedAt);
@@ -1322,7 +1322,7 @@
       text.textContent = "FEED DELAYED";
     } else if (session.position === "IN TRADE") {
       pill.classList.add("open");
-      text.textContent = "IN PAPER TRADE";
+      text.textContent = "IN TRADE";
     } else if (session.market_state === "WEEKEND") {
       text.textContent = "CLOSED FOR WEEKEND";
     } else if (session.market_state === "CLOSED") {
@@ -2417,10 +2417,15 @@
     var html = '<div class="weeks-header"><span>Week</span><span>Record</span>' +
       '<span>Net</span><span>Avg hold</span><span>Floors</span></div>';
     weeks.forEach(function (w) {
+      // 12/3: weeks from the agentic account are percent only (no $ by
+      // rule) -- net_pct_avg is the average % per trade that week.
       var hasNet = w.net_usd !== null && w.net_usd !== undefined;
+      var hasPct = w.net_pct_avg !== null && w.net_pct_avg !== undefined;
       var netHtml = hasNet
         ? '<span class="wk-net ' + (w.net_usd >= 0 ? "good" : "bad") + '">' + (w.net_usd >= 0 ? "+$" : "-$") + Math.abs(w.net_usd) + '</span>'
-        : '<span class="wk-pending">pending</span>';
+        : hasPct
+          ? '<span class="wk-net ' + (w.net_pct_avg >= 0 ? "good" : "bad") + '">' + (w.net_pct_avg >= 0 ? "+" : "") + w.net_pct_avg.toFixed(1) + '% avg</span>'
+          : '<span class="wk-pending">—</span>';
       var hasDisasters = w.disasters !== null && w.disasters !== undefined;
       var disastersText = hasDisasters ? (w.disasters + " floor" + (w.disasters === 1 ? "" : "s")) : "—";
       // n added 9/28, real feedback: a lone "1-0" row (one ticket) reads

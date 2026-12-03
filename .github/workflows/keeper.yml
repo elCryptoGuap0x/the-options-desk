@@ -1,19 +1,19 @@
 name: Market-hours keeper
 
 # Added 11/30, real gap: GitHub's cron barely fires for this repo. The
-# 10-minute heartbeat in paper-tape.yml never ran on schedule on its first
+# 10-minute heartbeat in paper-tape.yml (now desk-tape.yml) never ran on schedule on its first
 # trading day, and tape.yml's 15-minute cron ran every 6-9 hours, so the
 # feed froze at 12:21 CT and the page went STALE once the clerk stopped
 # pinging.
 #
 # This job doesn't write feed.json itself (that would hold the feed-writer
-# group for hours and delay the clerk's ticket pings). It stays awake
-# through the session and dispatches paper-tape.yml every 10 minutes, then
+# group for hours and delay the agent's trade pings). It stays awake
+# through the session and dispatches desk-tape.yml every 10 minutes, then
 # once more after the 3:00 CT close so the session flips to CLOSED.
 # A job can only run 6 hours, so near that limit it re-dispatches itself.
 #
 # Started by any of: its own cron (several, since any one may be skipped),
-# a paper-tape.yml run during market hours (every clerk ping), or by hand.
+# a desk-tape.yml run during market hours (every agent ping), or by hand.
 # Its own concurrency group means only one keeper loops at a time.
 
 on:
@@ -37,11 +37,11 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
     steps:
-      - name: Dispatch the paper tape every 10 minutes until the close
+      - name: Dispatch the desk tape every 10 minutes until the close
         run: |
           ct() { TZ=America/Chicago date +"$1"; }
           start=$(date +%s)
-          dispatch() { gh workflow run paper-tape.yml --ref main || echo "dispatch failed -- will retry next tick"; }
+          dispatch() { gh workflow run desk-tape.yml --ref main || echo "dispatch failed -- will retry next tick"; }
           dow=$(ct %u)
           if [ "$dow" -gt 5 ]; then echo "Weekend -- nothing to keep."; exit 0; fi
           while :; do
@@ -53,7 +53,7 @@ jobs:
               dispatch
               exit 0
             else
-              echo "$(ct %H:%M) CT -- dispatching paper tape."
+              echo "$(ct %H:%M) CT -- dispatching desk tape."
               dispatch
             fi
             if [ $(( $(date +%s) - start )) -gt $(( 340 * 60 )) ]; then
