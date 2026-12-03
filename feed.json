@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:04:56Z",
+  "generated_at": "2026-12-03T21:14:57Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -124,10 +124,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 52519,
-      "chg_pct": -11.73,
+      "last": 52061,
+      "chg_pct": -12.41,
       "history": [
-        59589,
         59679,
         59551,
         59562,
@@ -166,16 +165,16 @@
         52404,
         52190,
         52314,
-        52519
+        52519,
+        52061
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1618.42,
-      "chg_pct": -3.07,
+      "last": 1604.32,
+      "chg_pct": -3.76,
       "history": [
-        1665.05,
         1668.38,
         1664.35,
         1664.47,
@@ -214,16 +213,16 @@
         1603.8,
         1605.59,
         1612.74,
-        1618.42
+        1618.42,
+        1604.32
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 68.32,
-      "chg_pct": -5.57,
+      "last": 68.06,
+      "chg_pct": -5.77,
       "history": [
-        72.08,
         72.19,
         71.99,
         72.01,
@@ -262,7 +261,8 @@
         67.42,
         67.58,
         68.04,
-        68.32
+        68.32,
+        68.06
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -403,7 +403,7 @@
         511.2,
         511.36,
         511.42,
-        511.38,
+        511.29,
         511.35,
         511.7,
         511.75
@@ -452,7 +452,7 @@
         276.48,
         276.7,
         276.57,
-        276.52,
+        276.53,
         276.36,
         276.69
       ],
@@ -501,8 +501,8 @@
         18.47,
         18.47,
         18.42,
-        18.43,
-        18.3
+        18.42,
+        18.28
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -1101,10 +1101,10 @@
     },
     {
       "tag": "OPTIONS",
-      "title": "Cboe Unveils New Customer Experience Center at Chicago Trading Floor",
-      "summary": "Overlooking the current trading floor, the space reflects the history of Cboe and the trading floor, with a curated collection of historic photographs, hands-on experiences and educational touchpoints highlighting the evolution of Cboe and ",
-      "url": "https://www.cboe.com/insights/posts/cboe-unveils-new-customer-experience-center-at-chicago-trading-floor/",
-      "ts": "2026-12-03T05:00:00Z"
+      "title": "Nvidia Keeps Wall Street on Edge",
+      "summary": "The Nasdaq Composite struggled to find its footing today with Nvidia leading the retreat following congressional scrutiny over the chipmaker\u2019s business practices and potential national security issues.",
+      "url": "https://www.cboe.com/insights/posts/nvidia-keeps-wall-street-on-edge/",
+      "ts": "2026-12-02T05:00:00Z"
     },
     {
       "tag": "CRYPTO",
@@ -1115,10 +1115,10 @@
     },
     {
       "tag": "OPTIONS",
-      "title": "Nvidia Keeps Wall Street on Edge",
-      "summary": "The Nasdaq Composite struggled to find its footing today with Nvidia leading the retreat following congressional scrutiny over the chipmaker\u2019s business practices and potential national security issues.",
-      "url": "https://www.cboe.com/insights/posts/nvidia-keeps-wall-street-on-edge/",
-      "ts": "2026-12-02T05:00:00Z"
+      "title": "December Gets Off to a Much Better Start",
+      "summary": "Traders were looking for a fresh start in a new month and they got it. All the bruising from November looks to be healing but there\u2019s still plenty of room for recovery.",
+      "url": "https://www.cboe.com/insights/posts/december-gets-off-to-a-much-better-start/",
+      "ts": "2026-12-01T05:00:00Z"
     },
     {
       "tag": "CRYPTO",
@@ -1129,10 +1129,10 @@
     },
     {
       "tag": "OPTIONS",
-      "title": "December Gets Off to a Much Better Start",
-      "summary": "Traders were looking for a fresh start in a new month and they got it. All the bruising from November looks to be healing but there\u2019s still plenty of room for recovery.",
-      "url": "https://www.cboe.com/insights/posts/december-gets-off-to-a-much-better-start/",
-      "ts": "2026-12-01T05:00:00Z"
+      "title": "Good Riddance November! Bring on a Fresh Start",
+      "summary": "The market\u2019s effort to shake off the trading drama that dominated much of November is finally over with all three major indices finishing in positive territory. But don\u2019t overestimate the upward movement of the last few trading sessions as ",
+      "url": "https://www.cboe.com/insights/posts/good-riddance-november-bring-on-a-fresh-start/",
+      "ts": "2026-11-30T05:00:00Z"
     },
     {
       "tag": "CRYPTO",
@@ -1185,17 +1185,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 52522,
+    "last": 52087,
     "high_24h": 59558,
     "low_24h": 50923,
-    "chg_pct": -11.73
+    "chg_pct": -12.41
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.07,
-    "WTI": 84.18,
-    "VIX": 18.6,
-    "asof": "2026-12-03T21:04:56Z"
+    "DXY": 105.06,
+    "WTI": 84.25,
+    "VIX": 18.41,
+    "asof": "2026-12-03T21:14:57Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1203,7 +1203,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 1 trade. Week sits 1-0.",
-  "board_asof": "2026-12-03T21:04:56Z",
+  "board_asof": "2026-12-03T21:14:57Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
