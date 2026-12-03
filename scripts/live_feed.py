@@ -120,7 +120,7 @@ def dte_label(t):
 
 def sentence(sym, side, mins):
     held = f"held {mins} minute{'s' if mins != 1 else ''}" if mins is not None else "closed the same day"
-    return f"Bought a {sym} {side}, {held}. Real fill prices from the agentic account."
+    return f"Bought a {sym} {side}, {held}. Real fills, averaged across the position."
 
 
 def to_ticket(t):

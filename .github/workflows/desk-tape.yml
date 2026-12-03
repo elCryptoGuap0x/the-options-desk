@@ -9,12 +9,11 @@ name: Desk tape
 #   - workflow_dispatch: by hand, and by keeper.yml every 10 minutes in
 #     market hours (GitHub's own cron barely fires for this repo)
 #   - a push that changes the builder itself
-# Where the log lives is set by repository variables (Settings -> Secrets and
-# variables -> Actions -> Variables), so it can move without a code change:
-#   LIVE_LOG_REPO  default elCryptoGuap0x/robinhood-agent-private
-#   LIVE_LOG_REF   default main
-#   LIVE_LOG_PATH  default logs/live-desk/trades.jsonl
-# Needs secret DESK_TOKEN with Contents: read on LIVE_LOG_REPO.
+# The log is data/trades.jsonl in THIS repo by default (written by
+# scripts/rh_orders_to_log.py from the account's Robinhood fills). To read
+# it from another repo instead, set repository variables LIVE_LOG_REPO,
+# LIVE_LOG_REF (default main) and LIVE_LOG_PATH; DESK_TOKEN must be able to
+# read that repo.
 
 on:
   repository_dispatch:
@@ -28,6 +27,7 @@ on:
       - scripts/paper_feed.py
       - scripts/tape_update.py
       - .github/workflows/desk-tape.yml
+      - data/trades.jsonl
 
 permissions:
   contents: write
@@ -40,14 +40,15 @@ concurrency:
 jobs:
   desk:
     env:
-      LOG_REPO: ${{ vars.LIVE_LOG_REPO || 'elCryptoGuap0x/robinhood-agent-private' }}
+      LOG_REPO: ${{ vars.LIVE_LOG_REPO }}
       LOG_REF: ${{ vars.LIVE_LOG_REF || 'main' }}
-      LOG_PATH: ${{ vars.LIVE_LOG_PATH || 'logs/live-desk/trades.jsonl' }}
+      LOG_PATH: ${{ vars.LIVE_LOG_PATH || 'data/trades.jsonl' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check out the agent's trade log (read-only, sparse)
+      - name: Check out the trade log from another repo (only if LIVE_LOG_REPO is set)
         id: log
+        if: vars.LIVE_LOG_REPO != ''
         uses: actions/checkout@v4
         with:
           repository: ${{ env.LOG_REPO }}
@@ -91,7 +92,8 @@ jobs:
             # Board/news/macro refresh first (the 15-min tape cron is often
             # delayed); never fails the run -- the trade tape still goes out.
             python3 scripts/tape_update.py || echo "tape_update failed -- continuing"
-            python3 scripts/live_feed.py --log "log-repo/$LOG_PATH" --calendar-config cal-repo/logs/jj-clerk/live_config.py
+            if [ -n "$LOG_REPO" ]; then LOG_FILE="log-repo/$LOG_PATH"; else LOG_FILE="$LOG_PATH"; fi
+            python3 scripts/live_feed.py --log "$LOG_FILE" --calendar-config cal-repo/logs/jj-clerk/live_config.py
             python3 scripts/desk_tracker.py --state cal-repo/logs/jj-clerk/state || echo "desk_tracker failed -- continuing"
             if git diff --quiet feed.json; then echo "No changes -- skipping commit."; exit 0; fi
             git add feed.json
