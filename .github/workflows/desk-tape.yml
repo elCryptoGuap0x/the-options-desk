@@ -1,0 +1,121 @@
+name: Desk tape
+
+# Puts the agentic account's real trades on the site (scripts/live_feed.py).
+# Replaced paper-tape.yml on 12/3, when the site moved from the paper clerk
+# to the real agentic account.
+# Fires on:
+#   - repository_dispatch "desk-push" (or the old "clerk-push"): the trading
+#     agent's repo pings this when its trade log changes
+#   - workflow_dispatch: by hand, and by keeper.yml every 10 minutes in
+#     market hours (GitHub's own cron barely fires for this repo)
+#   - a push that changes the builder itself
+# The log is data/trades.jsonl in THIS repo by default (written by
+# scripts/rh_orders_to_log.py from the account's Robinhood fills). To read
+# it from another repo instead, set repository variables LIVE_LOG_REPO,
+# LIVE_LOG_REF (default main) and LIVE_LOG_PATH; DESK_TOKEN must be able to
+# read that repo.
+
+on:
+  repository_dispatch:
+    types: [desk-push, clerk-push]
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - scripts/live_feed.py
+      - scripts/desk_tracker.py
+      - scripts/paper_feed.py
+      - scripts/tape_update.py
+      - .github/workflows/desk-tape.yml
+      - data/trades.jsonl
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: feed-writer
+  cancel-in-progress: false
+
+jobs:
+  desk:
+    env:
+      LOG_REPO: ${{ vars.LIVE_LOG_REPO }}
+      LOG_REF: ${{ vars.LIVE_LOG_REF || 'main' }}
+      LOG_PATH: ${{ vars.LIVE_LOG_PATH || 'data/trades.jsonl' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the trade log from another repo (only if LIVE_LOG_REPO is set)
+        id: log
+        if: vars.LIVE_LOG_REPO != ''
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.LOG_REPO }}
+          ref: ${{ env.LOG_REF }}
+          token: ${{ secrets.DESK_TOKEN }}
+          path: log-repo
+          fetch-depth: 1
+          sparse-checkout: ${{ env.LOG_PATH }}
+          sparse-checkout-cone-mode: false
+      - name: Check out the clerk's market tracking and calendar (optional)
+        # The clerk (RH-Agentic-Backup) commits these every 5 minutes. Alert
+        # lines (lines-*.json, alerts-*.json) are deliberately NOT checked out:
+        # they never reach the public page (CLAUDE.md, no strategy).
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          repository: theoptionsdesk/robinhood-agent-private
+          ref: claude/jolly-johnson-b9u9wn
+          token: ${{ secrets.DESK_TOKEN }}
+          path: cal-repo
+          fetch-depth: 1
+          sparse-checkout: |
+            logs/jj-clerk/live_config.py
+            logs/jj-clerk/state/prior-close-*.json
+            logs/jj-clerk/state/board-quotes-*.json
+            logs/jj-clerk/state/simple-*.json
+            logs/jj-clerk/state/leader-bars-*.json
+            logs/jj-clerk/state/levels-*.json
+            logs/jj-clerk/state/oi-*.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Build, commit and push (retries on a race with the tape refresh)
+        run: |
+          git config user.name "desk-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            # Board/news/macro refresh first (the 15-min tape cron is often
+            # delayed); never fails the run -- the trade tape still goes out.
+            python3 scripts/tape_update.py || echo "tape_update failed -- continuing"
+            if [ -n "$LOG_REPO" ]; then LOG_FILE="log-repo/$LOG_PATH"; else LOG_FILE="$LOG_PATH"; fi
+            python3 scripts/live_feed.py --log "$LOG_FILE" --calendar-config cal-repo/logs/jj-clerk/live_config.py
+            python3 scripts/desk_tracker.py --state cal-repo/logs/jj-clerk/state || echo "desk_tracker failed -- continuing"
+            if git diff --quiet feed.json; then echo "No changes -- skipping commit."; exit 0; fi
+            git add feed.json
+            git commit -q -m "Desk tape $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+            if git push -q origin HEAD:main; then exit 0; fi
+            echo "push rejected (attempt $attempt) -- rebuilding on the new main"
+            sleep 5
+          done
+          exit 1
+      - name: Make sure a market-hours keeper is running
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # GitHub's cron is unreliable here, so any desk-tape run during the
+          # session (an agent ping, or the keeper's own dispatch) checks that
+          # keeper.yml is looping, and starts one if not. See keeper.yml.
+          hm=$((10#$(TZ=America/Chicago date +%H%M))); dow=$(TZ=America/Chicago date +%u)
+          if [ "$dow" -gt 5 ] || [ "$hm" -lt 820 ] || [ "$hm" -ge 1500 ]; then echo "Outside market hours."; exit 0; fi
+          busy=0
+          for st in in_progress queued; do
+            n=$(gh api "repos/${{ github.repository }}/actions/workflows/keeper.yml/runs?status=$st" --jq .total_count || echo 0)
+            busy=$((busy + n))
+          done
+          if [ "$busy" -gt 0 ]; then echo "Keeper already running."; else gh workflow run keeper.yml --repo "${{ github.repository }}" --ref main; echo "Started a keeper."; fi
