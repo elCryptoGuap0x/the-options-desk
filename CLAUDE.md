@@ -1,22 +1,25 @@
 # The Options Desk: public site
 
-Static GitHub Pages site (elcryptoguap0x.github.io/the-options-desk): `index.html` renders `feed.json`. Since 2026-11-30 it shows the **paper** trades of the jj-clerk (a separate cloud Claude session that paper-trades SPY/QQQ same-day options). Live real-money trading stopped 10/2. The Weeks rows before then are the closed live record; leave them as they are.
+Static GitHub Pages site (elcryptoguap0x.github.io/the-options-desk): `index.html` renders `feed.json`. Since 2026-12-03 it shows the **real** trades of the agentic account (Robinhood account "MCP"), read from `data/trades.jsonl`. The paper-clerk weeks (11/30–12/2) were dropped. The Weeks rows before 10/2 are the closed record of an earlier real-money system; leave them as they are.
 
 ## Who writes what (don't fight the bots)
 - `feed.json` is written by two GitHub Actions. **Don't hand-edit it**; change the script that writes the field instead.
-  - `paper-tape.yml` → `scripts/paper_feed.py`: tickets, stats, weeks, session (market hours), calendar, captions. It is triggered by a ping from the clerk's branch, by a 10-minute market-hours cron, and by any push that changes the script.
-  - `tape.yml` → `scripts/tape_update.py`: crypto board, news, macro, btc_range, and session outside market hours (24/7, every 15 min).
+  - `desk-tape.yml` → `scripts/live_feed.py`: tickets, stats, weeks, session (market hours), calendar, captions. Triggered by a push that changes `data/trades.jsonl`, by `keeper.yml` every 10 minutes in market hours, and by any push that changes the script. `scripts/paper_feed.py` is no longer run; `live_feed.py` imports helpers from it.
+  - `desk-tape.yml` → `scripts/desk_tracker.py`: `desk_tracker` (the Desk tracker section): the clerk's 11-ticker board with ▲/■/▼ vs VWAP (prior close before the open), SPY/QQQ key levels (premarket and prior-day high/low/close) and 0DTE open interest, from the clerk's `logs/jj-clerk/state/` files on `claude/jolly-johnson-b9u9wn` (the RH-Agentic-Backup session commits them every 5 minutes; its trading is retired as of 12/3). The clerk's and the user's alert lines (`lines-*.json`, `alerts-*.json`) are never checked out or published.
+  - `tape.yml` → `scripts/tape_update.py`: the whole market board (crypto from CoinGecko, stocks from Yahoo) plus `board_asof`, news, macro, btc_range, and session/generated_at outside market hours (24/7, every 15 min). `desk-tape.yml` also runs it before `live_feed.py`.
+  - `keeper.yml` writes nothing. GitHub's cron barely fires for this repo, so during market hours it dispatches `desk-tape.yml` every 10 minutes, plus once after the close. Any market-hours desk-tape run starts a keeper if none is running.
   - Both use the `feed-writer` concurrency group. Keep it shared so they never race.
-- The clerk's data comes from the private repo `elCryptoGuap0x/robinhood-agent-private`, branch `claude/jolly-johnson-b9u9wn`, `logs/jj-clerk/` (`option-score.csv`, `option-tickets-DATE.json`, `live_config.py`), read with secret `DESK_TOKEN`. This repo never writes there.
+- The trade log is `data/trades.jsonl` in this repo (format in the `live_feed.py` docstring: one `open` and one `close` line per trade). It is built from the agentic account's ("MCP") Robinhood fills by `scripts/rh_orders_to_log.py`: a Claude session with the Robinhood connector saves `get_option_orders` JSON for that account and runs it. Fills are paired per contract and averaged; only times and per-share premiums are written (this repo is public): never contract counts, dollars, order ids or account numbers. Trades so far are placed by the user by hand. Setting repo variables `LIVE_LOG_REPO` / `LIVE_LOG_REF` / `LIVE_LOG_PATH` points the site at a log in another repo instead (read with `DESK_TOKEN`).
+- The calendar still comes from the old clerk's `live_config.py` on `claude/jolly-johnson-b9u9wn`. This repo never writes to the private repo.
 - `index.html`, `logo.svg`, `tape-notes*.html` and `scripts/` are fair game for design and fixes.
 
 ## Public-page rules
-- Every ticket and stat is labelled **paper**. Never imply real money after 10/2.
+- Trades are real money. Show **percent only**: never publish quantity, dollar P&L, account value or position size (the September weeks' $ figures are the existing closed record).
 - No strategy on the page: no line tags, rule names, stops, targets or reasons a setup was skipped. Show symbol, call/put, times (CT), premium in and out, %, and one plain-English sentence.
-- Never invent or "fill in" a ticket. A ticket shows only once the clerk has scored it.
+- Never invent or "fill in" a ticket. A ticket shows only once the log has both its open and close fill. Never publish the agent's own notes or reasons.
 - Keep the disclaimers (entertainment, not advice) in the footer.
 - The page must work at phone width (~400px). Most viewers are on phones.
 
 ## Working here
-- Test a feed change locally: `python3 scripts/paper_feed.py --clerk <dir with the clerk files> --feed /tmp/feed.json --dry-run` (needs `pip install requests` for the tape_update import).
+- Test a feed change locally: `python3 scripts/live_feed.py --log <trades.jsonl> --feed <copy of feed.json> --now <ISO time> --dry-run` (needs `pip install requests` for the tape_update import).
 - Push to `main` and Pages redeploys in about a minute. Make big redesigns outside market hours (8:30-3:00 CT, Mon-Fri), and check the live page after a push.
