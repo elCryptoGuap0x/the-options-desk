@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T21:01:00Z",
+  "generated_at": "2026-12-03T13:17:17Z",
   "session": {
-    "day_label": "WED",
+    "day_label": "THU",
     "market_state": "CLOSED",
-    "next_open": "TOMORROW 8:30 CT",
+    "next_open": "TODAY 8:30 CT",
     "next_open_iso": "2026-12-03T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
@@ -106,10 +106,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 59617,
-      "chg_pct": -1.36,
+      "last": 52153,
+      "chg_pct": -12.93,
       "history": [
-        60506,
         60479,
         60536,
         59580,
@@ -148,16 +147,16 @@
         59757,
         59701,
         59674,
-        59617
+        59617,
+        52153
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1672.51,
-      "chg_pct": -0.72,
+      "last": 1526.94,
+      "chg_pct": -9.24,
       "history": [
-        1686.6,
         1685.02,
         1686.87,
         1663.69,
@@ -196,16 +195,16 @@
         1676.47,
         1676.37,
         1674.94,
-        1672.51
+        1672.51,
+        1526.94
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 72.46,
-      "chg_pct": -1.47,
+      "last": 64.0,
+      "chg_pct": -11.35,
       "history": [
-        73.48,
         73.43,
         73.53,
         72.2,
@@ -244,16 +243,16 @@
         72.67,
         72.61,
         72.54,
-        72.46
+        72.46,
+        64.0
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 738.82,
+      "last": 738.86,
       "chg_pct": -0.03,
       "history": [
-        740.77,
         740.5,
         740.54,
         740.62,
@@ -292,7 +291,8 @@
         740.12,
         740.05,
         739.48,
-        738.82
+        738.85,
+        738.86
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -339,17 +339,16 @@
         668.11,
         668.12,
         667.48,
-        666.23,
+        666.24,
         666.26
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 512.58,
-      "chg_pct": 0.67,
+      "last": 512.61,
+      "chg_pct": 0.68,
       "history": [
-        513.48,
         513.37,
         513.37,
         513.34,
@@ -386,16 +385,17 @@
         513.39,
         513.36,
         513.3,
-        513.25,
-        512.89,
-        512.58
+        513.22,
+        512.9,
+        512.58,
+        512.61
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "IWM": {
-      "last": 276.94,
-      "chg_pct": 0.52,
+      "last": 276.97,
+      "chg_pct": 0.53,
       "history": [
         277.29,
         277.28,
@@ -435,17 +435,16 @@
         277.45,
         277.33,
         277.14,
-        276.96,
-        276.94
+        276.93,
+        276.97
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 18.23,
-      "chg_pct": -2.57,
+      "last": 18.24,
+      "chg_pct": -2.51,
       "history": [
-        18.4,
         18.4,
         18.43,
         18.41,
@@ -484,7 +483,8 @@
         18.29,
         18.29,
         18.27,
-        18.3
+        18.23,
+        18.24
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -618,7 +618,7 @@
         152.84,
         152.82,
         152.93,
-        152.66,
+        152.64,
         152.57,
         152.55,
         152.45,
@@ -867,7 +867,7 @@
         84.23,
         84.04,
         84.06,
-        83.96,
+        83.94,
         83.97
       ],
       "status": "ruled out",
@@ -1018,8 +1018,8 @@
       "why": "Not in play."
     },
     "XLE": {
-      "last": 63.62,
-      "chg_pct": 0.84,
+      "last": 63.64,
+      "chg_pct": 0.87,
       "history": [
         63.97,
         63.92,
@@ -1059,14 +1059,28 @@
         63.6,
         63.58,
         63.56,
-        63.62,
-        63.62
+        63.63,
+        63.64
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     }
   },
   "news": [
+    {
+      "tag": "OPTIONS",
+      "title": "Nvidia Keeps Wall Street on Edge",
+      "summary": "The Nasdaq Composite struggled to find its footing today with Nvidia leading the retreat following congressional scrutiny over the chipmaker\u2019s business practices and potential national security issues.",
+      "url": "https://www.cboe.com/insights/posts/nvidia-keeps-wall-street-on-edge/",
+      "ts": "2026-12-02T05:00:00Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "As bitcoin wilts, there\u2019s one crypto-market sector that\u2019s forging ahead",
+      "summary": "Your day-ahead look for Dec. 3, 2026",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+      "ts": "2026-12-03T12:38:49Z"
+    },
     {
       "tag": "OPTIONS",
       "title": "December Gets Off to a Much Better Start",
@@ -1076,10 +1090,10 @@
     },
     {
       "tag": "CRYPTO",
-      "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
-      "summary": "The company is discussing its options with advisers, including whether to raise fresh capital before going public, according to a source.",
-      "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
-      "ts": "2026-12-02T19:48:01Z"
+      "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+      "summary": "Zcash developers say their new quantum-resistant signature system can approve transactions on a hardware wallet in just 24 seconds, compared with nearly 11 minutes for an existing alternative. They aim to bring it to the network within week",
+      "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+      "ts": "2026-12-03T12:10:56Z"
     },
     {
       "tag": "OPTIONS",
@@ -1090,10 +1104,10 @@
     },
     {
       "tag": "CRYPTO",
-      "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
-      "summary": "The U.S. prediction markets have been bracing against a storm of state suits as the firms have been ordered to shutter in several jurisdictions.",
-      "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
-      "ts": "2026-12-02T19:41:58Z"
+      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+      "summary": "Bitcoin (BTC) has slumped 9.8% since midnight UTC to $53,100 after hitting the lowest level since August 2024 as concerns over the cryptography securing crypto grow.",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+      "ts": "2026-12-03T11:48:26Z"
     },
     {
       "tag": "OPTIONS",
@@ -1104,24 +1118,10 @@
     },
     {
       "tag": "CRYPTO",
-      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-      "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target.",
-      "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-      "ts": "2026-12-02T16:54:36Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-      "summary": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three questions allocators ",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
-      "ts": "2026-12-02T16:00:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-      "summary": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%.",
-      "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
-      "ts": "2026-12-02T15:52:58Z"
+      "title": "South Korea delays crypto income tax for fourth time",
+      "summary": "Investors have two more tax-free years and a new rule letting them carry annual net losses forward for three years once the 22% levy takes effect in 2029.",
+      "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
+      "ts": "2026-12-03T11:18:48Z"
     }
   ],
   "calendar": [
@@ -1167,17 +1167,17 @@
   "tenor_calendar": "SPY + QQQ same-day contracts \u00b7 paper",
   "desk_events": {},
   "btc_range": {
-    "last": 59620,
-    "high_24h": 60609,
-    "low_24h": 59210,
-    "chg_pct": -1.32
+    "last": 52153,
+    "high_24h": 60003,
+    "low_24h": 50923,
+    "chg_pct": -12.93
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 104.83,
-    "WTI": 87.17,
-    "VIX": 18.2,
-    "asof": "2026-12-02T21:01:00Z"
+    "DXY": 104.91,
+    "WTI": 85.13,
+    "VIX": 21.57,
+    "asof": "2026-12-03T13:17:17Z"
   },
   "pulse": null,
   "today_label": "Wed 12/2",
@@ -1185,5 +1185,5 @@
   "session_caption": "Paper desk is watching SPY and QQQ. No paper tickets yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Wednesday: 0 paper tickets. Paper week sits 0-0.",
-  "board_asof": "2026-12-02T21:01:00Z"
+  "board_asof": "2026-12-03T13:17:17Z"
 }
