@@ -386,6 +386,47 @@
        looking. 3 columns actually uses the width for density instead. */
     .board-strip { grid-template-columns: repeat(3, 1fr); }
   }
+  /* ---- desk tracker (12/3): the clerk's market + options tracking ---- */
+  .tracker-section { margin: 34px 0 0; }
+  .tracker-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin-bottom: 12px; }
+  .tracker-head .section-title { margin: 0; }
+  .tracker-asof { font-family: var(--mono); font-size: 11px; color: var(--text-faint); }
+  .tracker-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+  .tk-chip { background: var(--surface); border: 1px solid var(--border-soft); border-radius: 8px; padding: 9px 11px; min-width: 0; }
+  .tk-top { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; }
+  .tk-sym { font-family: var(--mono); font-size: 13px; font-weight: 700; letter-spacing: 0.04em; }
+  .tk-state { font-family: var(--mono); font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap; }
+  .tk-state.above { color: var(--good); } .tk-state.below { color: var(--bad); } .tk-state.at { color: var(--gold); }
+  .tk-price { font-family: var(--serif); font-size: 19px; color: var(--text); margin-top: 2px; }
+  .tk-chg { font-family: var(--mono); font-size: 11px; }
+  .tk-chg.good { color: var(--good); } .tk-chg.bad { color: var(--bad); }
+  .tk-ref { font-family: var(--mono); font-size: 10px; color: var(--text-faint); margin-top: 2px; }
+  .c-SPY { color: #6aa8ff; } .c-QQQ { color: #b794f6; } .c-NVDA { color: #56d364; } .c-AAPL { color: #3ddbd9; }
+  .c-MSFT { color: #ff922b; } .c-AMZN { color: #f5c542; } .c-META { color: #ff7ad9; } .c-GOOGL { color: #b5e853; }
+  .c-AVGO { color: #d6a36a; } .c-TSLA { color: #ff8a80; } .c-SMH { color: #a5b8d0; }
+  .tracker-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
+  @media (max-width: 700px) { .tracker-pair { grid-template-columns: 1fr; } }
+  .tracker-card { background: var(--surface); border: 1px solid var(--border-soft); border-radius: 8px; padding: 12px 14px; min-width: 0; }
+  .tracker-card h4 { margin: 0 0 8px; font-family: var(--mono); font-size: 11px; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-dim); }
+  .tracker-card h4 .tk-sym { font-size: 12px; margin-right: 6px; }
+  .lv-row, .oi-row { display: grid; align-items: center; gap: 8px; font-family: var(--mono); font-size: 12px; padding: 4px 0; border-bottom: 1px solid var(--border-soft); }
+  .lv-row:last-child, .oi-row:last-child { border-bottom: 0; }
+  .lv-row { grid-template-columns: 1fr auto auto; }
+  .lv-name { color: var(--text-dim); font-family: var(--sans); font-size: 13px; }
+  .lv-px { color: var(--text); text-align: right; }
+  .lv-dist { color: var(--text-faint); text-align: right; min-width: 54px; }
+  .lv-now { display: grid; grid-template-columns: 1fr auto; font-family: var(--mono); font-size: 12px; padding: 4px 0; border-bottom: 1px solid var(--border-soft); color: var(--gold); }
+  .oi-row { grid-template-columns: 1fr 44px 1fr; }
+  .oi-head { color: var(--text-faint); font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; }
+  .oi-strike { text-align: center; color: var(--text); }
+  .oi-bar { position: relative; height: 18px; display: flex; align-items: center; }
+  .oi-bar.call { justify-content: flex-end; }
+  .oi-bar span { position: relative; z-index: 1; font-size: 11px; color: var(--text-dim); padding: 0 4px; }
+  .oi-bar i { position: absolute; top: 2px; bottom: 2px; border-radius: 3px; }
+  .oi-bar.call i { right: 0; background: var(--good-dim); }
+  .oi-bar.put i { left: 0; background: var(--bad-dim); }
+  .oi-bar.top span { color: var(--text); font-weight: 700; }
+  .tracker-note { font-size: 11px; color: var(--text-faint); margin-top: 8px; }
   .board-chip {
     background: var(--surface); border: 1px solid var(--border-soft); border-radius: 8px;
     padding: 10px 10px 9px; cursor: pointer;
@@ -970,6 +1011,20 @@
 
   </div>
 
+  <!-- Added 12/3: the clerk's market and options tracking (desk_tracker
+       in feed.json, written by scripts/desk_tracker.py). Hidden until
+       that field exists. -->
+  <section class="tracker-section" id="tracker-section" hidden>
+    <div class="tracker-head">
+      <div class="section-title">Desk tracker</div>
+      <div class="tracker-asof" id="tracker-asof"></div>
+    </div>
+    <div class="tracker-grid" id="tracker-grid"></div>
+    <div class="tracker-pair" id="tracker-levels"></div>
+    <div class="tracker-pair" id="tracker-oi"></div>
+    <div class="tracker-note" id="tracker-note"></div>
+  </section>
+
   <section class="desk-section">
     <div class="section-title">On the desk</div>
     <div class="feed" id="scan-log"></div>
@@ -1304,6 +1359,74 @@
       : "Today, looked at and passed on:";
     el.innerHTML = '<div class="pass-lines-title">' + title + '</div>' +
       lines.map(function (l) { return '<div>' + l + '</div>'; }).join("");
+  }
+
+  // Desk tracker, added 12/3. Every value comes from desk_tracker in
+  // feed.json (numbers and a fixed symbol list), never from free text.
+  function renderTracker(t) {
+    var sec = document.getElementById("tracker-section");
+    if (!sec) return;
+    if (!t || !t.tickers || !t.tickers.length) { sec.hidden = true; return; }
+    sec.hidden = false;
+    var esc = function (x) { return String(x).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+    var cls = function (sym) { return /^[A-Z]{1,6}$/.test(sym) ? " c-" + sym : ""; };
+    var num = function (v, d) { return (typeof v === "number") ? v.toFixed(d === undefined ? 2 : d) : "—"; };
+    var refName = t.tickers[0].ref_name === "VWAP" ? "its own VWAP" : "the prior close";
+    var dayNote = "";
+    var today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Chicago" });
+    if (t.date && t.date !== today) {
+      var dd = new Date(t.date + "T12:00:00Z");
+      dayNote = dd.toLocaleDateString("en-US", { weekday: "short", month: "numeric", day: "numeric", timeZone: "UTC" }) + " · ";
+    }
+    document.getElementById("tracker-asof").textContent = t.asof ? dayNote + "as of " + t.asof : "";
+    var arrows = { above: "▲ above", below: "▼ below", at: "■ at" };
+    document.getElementById("tracker-grid").innerHTML = t.tickers.map(function (x) {
+      var chg = typeof x.chg_pct === "number"
+        ? '<span class="tk-chg ' + (x.chg_pct >= 0 ? "good" : "bad") + '">' + (x.chg_pct >= 0 ? "+" : "") + x.chg_pct.toFixed(2) + "%</span>" : "";
+      return '<div class="tk-chip"><div class="tk-top"><span class="tk-sym' + cls(x.sym) + '">' + esc(x.sym) + '</span>' +
+        '<span class="tk-state ' + esc(x.state) + '">' + (arrows[x.state] || "") + '</span></div>' +
+        '<div class="tk-price">' + num(x.price) + '</div>' + chg +
+        '<div class="tk-ref">' + esc(x.ref_name) + " " + num(x.ref) + '</div></div>';
+    }).join("");
+    var prices = {};
+    t.tickers.forEach(function (x) { prices[x.sym] = x.price; });
+    var lvHtml = "";
+    ["SPY", "QQQ"].forEach(function (sym) {
+      var rows = (t.levels || {})[sym];
+      if (!rows || !rows.length) return;
+      var body = "", placed = false, p = prices[sym];
+      rows.forEach(function (r) {
+        if (!placed && typeof p === "number" && p >= r.px) {
+          body += '<div class="lv-now"><span>Now</span><span>' + num(p) + '</span></div>'; placed = true;
+        }
+        var dist = typeof r.dist === "number" ? (r.dist >= 0 ? "+" : "") + r.dist.toFixed(2) : "";
+        body += '<div class="lv-row"><span class="lv-name">' + esc(r.name) + '</span><span class="lv-px">' + num(r.px) + '</span><span class="lv-dist">' + dist + '</span></div>';
+      });
+      if (!placed && typeof p === "number") body += '<div class="lv-now"><span>Now</span><span>' + num(p) + '</span></div>';
+      lvHtml += '<div class="tracker-card"><h4><span class="tk-sym' + cls(sym) + '">' + sym + '</span>Key levels</h4>' + body + '</div>';
+    });
+    document.getElementById("tracker-levels").innerHTML = lvHtml;
+    var oiHtml = "";
+    ["SPY", "QQQ"].forEach(function (sym) {
+      var o = (t.oi || {})[sym];
+      if (!o || !o.rows || !o.rows.length) return;
+      var mx = 1;
+      o.rows.forEach(function (r) { mx = Math.max(mx, r.call || 0, r.put || 0); });
+      var body = '<div class="oi-row oi-head"><span style="text-align:right">Calls</span><span class="oi-strike">Strike</span><span>Puts</span></div>';
+      o.rows.forEach(function (r) {
+        var bar = function (side, v, top) {
+          var w = v ? Math.max(4, Math.round(100 * v / mx)) : 0;
+          return '<div class="oi-bar ' + side + (top ? " top" : "") + '"><i style="width:' + w + '%"></i><span>' + (v ? Number(v).toLocaleString("en-US") : "—") + '</span></div>';
+        };
+        body += '<div class="oi-row">' + bar("call", r.call, r.strike === o.top_call) +
+          '<span class="oi-strike">' + esc(r.strike) + '</span>' + bar("put", r.put, r.strike === o.top_put) + '</div>';
+      });
+      oiHtml += '<div class="tracker-card"><h4><span class="tk-sym' + cls(sym) + '">' + sym + '</span>0DTE open interest</h4>' + body + '</div>';
+    });
+    document.getElementById("tracker-oi").innerHTML = oiHtml;
+    document.getElementById("tracker-note").textContent =
+      "▲ ▼ ■ compare each ticker with " + refName + " (within 0.05% counts as at). % is the change from the prior close." +
+      (t.oi_asof ? " Open interest updates once a day; strikes in steps of 5." : "");
   }
 
   function renderSession(session, generatedAt) {
@@ -2636,6 +2759,7 @@
     renderStats(data.stats, data.session, data.tickets);
     renderSparkline(data.sparkline_cum_pct, data.prior_week_sparkline_cum_pct);
     renderMarketBoard(data.market_board, data.session);
+    renderTracker(data.desk_tracker);
     renderTickets(data);
     renderScanLog(data.scan_log_public, data.session);
     renderDeskBoard(data.desk_board, data.desk_events, data.session, data.tickets);

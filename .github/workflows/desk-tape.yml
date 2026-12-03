@@ -24,6 +24,7 @@ on:
     branches: [main]
     paths:
       - scripts/live_feed.py
+      - scripts/desk_tracker.py
       - scripts/paper_feed.py
       - scripts/tape_update.py
       - .github/workflows/desk-tape.yml
@@ -56,7 +57,10 @@ jobs:
           fetch-depth: 1
           sparse-checkout: ${{ env.LOG_PATH }}
           sparse-checkout-cone-mode: false
-      - name: Check out the calendar config (optional)
+      - name: Check out the clerk's market tracking and calendar (optional)
+        # The clerk (RH-Agentic-Backup) commits these every 5 minutes. Alert
+        # lines (lines-*.json, alerts-*.json) are deliberately NOT checked out:
+        # they never reach the public page (CLAUDE.md, no strategy).
         continue-on-error: true
         uses: actions/checkout@v4
         with:
@@ -65,7 +69,14 @@ jobs:
           token: ${{ secrets.DESK_TOKEN }}
           path: cal-repo
           fetch-depth: 1
-          sparse-checkout: logs/jj-clerk/live_config.py
+          sparse-checkout: |
+            logs/jj-clerk/live_config.py
+            logs/jj-clerk/state/prior-close-*.json
+            logs/jj-clerk/state/board-quotes-*.json
+            logs/jj-clerk/state/simple-*.json
+            logs/jj-clerk/state/leader-bars-*.json
+            logs/jj-clerk/state/levels-*.json
+            logs/jj-clerk/state/oi-*.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
@@ -81,6 +92,7 @@ jobs:
             # delayed); never fails the run -- the trade tape still goes out.
             python3 scripts/tape_update.py || echo "tape_update failed -- continuing"
             python3 scripts/live_feed.py --log "log-repo/$LOG_PATH" --calendar-config cal-repo/logs/jj-clerk/live_config.py
+            python3 scripts/desk_tracker.py --state cal-repo/logs/jj-clerk/state || echo "desk_tracker failed -- continuing"
             if git diff --quiet feed.json; then echo "No changes -- skipping commit."; exit 0; fi
             git add feed.json
             git commit -q -m "Desk tape $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
