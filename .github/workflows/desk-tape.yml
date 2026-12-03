@@ -1,27 +1,32 @@
-name: Paper tape
+name: Desk tape
 
-# Puts the paper clerk's tickets on the site (scripts/paper_feed.py).
-# Fires three ways:
-#   - repository_dispatch "clerk-push": the clerk's branch in the private
-#     repo pings this the moment a ticket file changes (ping-desk.yml there)
-#   - a 10-minute heartbeat during market hours (14:00-21:59 UTC, Mon-Fri),
-#     which keeps the session pill and generated_at fresh between pings
-#   - workflow_dispatch, by hand, and a push that changes the builder itself
-# Needs secret DESK_TOKEN: a fine-grained token with Contents: read on
-# theoptionsdesk/robinhood-agent-private.
+# Puts the agentic account's real trades on the site (scripts/live_feed.py).
+# Replaced paper-tape.yml on 12/3, when the site moved from the paper clerk
+# to the real agentic account.
+# Fires on:
+#   - repository_dispatch "desk-push" (or the old "clerk-push"): the trading
+#     agent's repo pings this when its trade log changes
+#   - workflow_dispatch: by hand, and by keeper.yml every 10 minutes in
+#     market hours (GitHub's own cron barely fires for this repo)
+#   - a push that changes the builder itself
+# Where the log lives is set by repository variables (Settings -> Secrets and
+# variables -> Actions -> Variables), so it can move without a code change:
+#   LIVE_LOG_REPO  default theoptionsdesk/robinhood-agent-private
+#   LIVE_LOG_REF   default main
+#   LIVE_LOG_PATH  default logs/live-desk/trades.jsonl
+# Needs secret DESK_TOKEN with Contents: read on LIVE_LOG_REPO.
 
 on:
   repository_dispatch:
-    types: [clerk-push]
-  schedule:
-    - cron: "*/10 14-21 * * 1-5"
+    types: [desk-push, clerk-push]
   workflow_dispatch: {}
   push:
     branches: [main]
     paths:
+      - scripts/live_feed.py
       - scripts/paper_feed.py
       - scripts/tape_update.py
-      - .github/workflows/paper-tape.yml
+      - .github/workflows/desk-tape.yml
 
 permissions:
   contents: write
@@ -32,22 +37,35 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  paper:
+  desk:
+    env:
+      LOG_REPO: ${{ vars.LIVE_LOG_REPO || 'theoptionsdesk/robinhood-agent-private' }}
+      LOG_REF: ${{ vars.LIVE_LOG_REF || 'main' }}
+      LOG_PATH: ${{ vars.LIVE_LOG_PATH || 'logs/live-desk/trades.jsonl' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check out the clerk's ledger (read-only, sparse)
+      - name: Check out the agent's trade log (read-only, sparse)
+        id: log
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.LOG_REPO }}
+          ref: ${{ env.LOG_REF }}
+          token: ${{ secrets.DESK_TOKEN }}
+          path: log-repo
+          fetch-depth: 1
+          sparse-checkout: ${{ env.LOG_PATH }}
+          sparse-checkout-cone-mode: false
+      - name: Check out the calendar config (optional)
+        continue-on-error: true
         uses: actions/checkout@v4
         with:
           repository: theoptionsdesk/robinhood-agent-private
           ref: claude/jolly-johnson-b9u9wn
           token: ${{ secrets.DESK_TOKEN }}
-          path: clerk-repo
+          path: cal-repo
           fetch-depth: 1
-          sparse-checkout: |
-            logs/jj-clerk/option-score.csv
-            logs/jj-clerk/option-tickets-*.json
-            logs/jj-clerk/live_config.py
+          sparse-checkout: logs/jj-clerk/live_config.py
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
@@ -55,17 +73,17 @@ jobs:
       - run: pip install requests
       - name: Build, commit and push (retries on a race with the tape refresh)
         run: |
-          git config user.name "paper-bot"
+          git config user.name "desk-bot"
           git config user.email "actions@users.noreply.github.com"
           for attempt in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main
             # Board/news/macro refresh first (the 15-min tape cron is often
-            # delayed); never fails the run -- the paper tape still goes out.
+            # delayed); never fails the run -- the trade tape still goes out.
             python3 scripts/tape_update.py || echo "tape_update failed -- continuing"
-            python3 scripts/paper_feed.py --clerk clerk-repo/logs/jj-clerk
+            python3 scripts/live_feed.py --log "log-repo/$LOG_PATH" --calendar-config cal-repo/logs/jj-clerk/live_config.py
             if git diff --quiet feed.json; then echo "No changes -- skipping commit."; exit 0; fi
             git add feed.json
-            git commit -q -m "Paper tape $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+            git commit -q -m "Desk tape $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
             if git push -q origin HEAD:main; then exit 0; fi
             echo "push rejected (attempt $attempt) -- rebuilding on the new main"
             sleep 5
@@ -76,8 +94,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          # GitHub's cron is unreliable here, so any paper-tape run during the
-          # session (a clerk ping, or the keeper's own dispatch) checks that
+          # GitHub's cron is unreliable here, so any desk-tape run during the
+          # session (an agent ping, or the keeper's own dispatch) checks that
           # keeper.yml is looping, and starts one if not. See keeper.yml.
           hm=$((10#$(TZ=America/Chicago date +%H%M))); dow=$(TZ=America/Chicago date +%u)
           if [ "$dow" -gt 5 ] || [ "$hm" -lt 820 ] || [ "$hm" -ge 1500 ]; then echo "Outside market hours."; exit 0; fi
