@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:04:56Z",
+  "generated_at": "2026-12-04T21:14:57Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48596,
-      "chg_pct": -7.17,
+      "last": 48466,
+      "chg_pct": -6.91,
       "history": [
-        51058,
         51155,
         51073,
         50783,
@@ -211,16 +210,16 @@
         48006,
         48233,
         48255,
-        48596
+        48596,
+        48466
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1530.44,
-      "chg_pct": -5.22,
+      "last": 1524.16,
+      "chg_pct": -4.95,
       "history": [
-        1557.88,
         1563.31,
         1558.8,
         1551.94,
@@ -259,16 +258,16 @@
         1528.74,
         1528.35,
         1530.57,
-        1530.44
+        1530.44,
+        1524.16
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.23,
-      "chg_pct": -8.71,
+      "last": 61.67,
+      "chg_pct": -9.3,
       "history": [
-        64.55,
         64.59,
         64.48,
         64.13,
@@ -307,7 +306,8 @@
         61.19,
         61.52,
         61.58,
-        62.23
+        62.23,
+        61.67
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -352,7 +352,7 @@
         727.27,
         727.87,
         727.8,
-        728.38,
+        728.29,
         728.34,
         728.14,
         728.08
@@ -450,7 +450,7 @@
         507.79,
         507.8,
         508.14,
-        508.01,
+        508.0,
         507.58
       ],
       "status": "no setup",
@@ -1132,59 +1132,45 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "ts": "2026-12-04T21:11:46Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $365 billion",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "ts": "2026-12-04T21:08:17Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
+      "summary": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
+      "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+      "ts": "2026-12-04T21:05:59Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Bitcoin faces a race against time to prepare for quantum threat",
       "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
       "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
       "ts": "2026-12-04T20:52:17Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "OpenAI tells employees it must \u2018lean into the pressures\u2019 of being public company",
-      "summary": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
-      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-      "ts": "2026-12-04T20:51:32Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-      "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-      "ts": "2026-12-04T20:45:30Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-      "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
-      "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-      "ts": "2026-12-04T20:44:17Z"
-    },
-    {
       "tag": "OPTIONS",
-      "title": "Index Insights: November 2026",
-      "summary": "U.S. equities fell sharply in November, with tech-led selloff taking the S&P 500\u00ae Index down nearly 9%, followed by a 7% rebound during the final, holiday-shortened week of the month.",
-      "url": "https://www.cboe.com/insights/posts/index-insights-november-2026/",
+      "title": "From the Shadows: Cboe\u2019s RPI and the Advantage of Premium Products in a Non-Displayed World",
+      "summary": "Increased volatility during the first half of 2026 may have been the catalyst for record trading activity, with U.S. equities Average Daily Volume (ADV) peaking at 23.4 billion shares in June 2026.",
+      "url": "https://www.cboe.com/insights/posts/from-the-shadows-cboes-rpi-and-the-advantage-of-premium-products-in-a-non-displayed-world/",
       "ts": "2026-12-03T05:00:00Z"
     },
     {
       "tag": "OPTIONS",
-      "title": "Crypto\u2019s Pain is Cybersecurity\u2019s Gain",
-      "summary": "The market staged a respectable comeback after an early selloff sparked by quantum-encryption fears coupled with jitters ahead of Nvidia Chief Executive Jensen Huang\u2019s Senate hearing.",
-      "url": "https://www.cboe.com/insights/posts/cryptos-pain-is-cybersecuritys-gain/",
-      "ts": "2026-12-03T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Introducing Level Up with LIZ & JNY: Live from the Floor at Cboe",
-      "summary": "Liz Dierking and Jenny Andrews are back where their careers started, the Cboe trading floor in Chicago. Former market makers and 15-year co-hosts of the LIZ & JNY Show at tastylive, Liz and Jenny are beginning a new show, live from the Cboe",
-      "url": "https://www.cboe.com/insights/posts/introducing-level-up-with-liz-jny-live-from-the-floor-at-cboe/",
-      "ts": "2026-12-03T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Cboe Unveils New Customer Experience Center at Chicago Trading Floor",
-      "summary": "Overlooking the current trading floor, the space reflects the history of Cboe and the trading floor, with a curated collection of historic photographs, hands-on experiences and educational touchpoints highlighting the evolution of Cboe and ",
-      "url": "https://www.cboe.com/insights/posts/cboe-unveils-new-customer-experience-center-at-chicago-trading-floor/",
-      "ts": "2026-12-03T05:00:00Z"
+      "title": "Nvidia Keeps Wall Street on Edge",
+      "summary": "The Nasdaq Composite struggled to find its footing today with Nvidia leading the retreat following congressional scrutiny over the chipmaker\u2019s business practices and potential national security issues.",
+      "url": "https://www.cboe.com/insights/posts/nvidia-keeps-wall-street-on-edge/",
+      "ts": "2026-12-02T05:00:00Z"
     }
   ],
   "calendar": [
@@ -1229,17 +1215,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48596,
+    "last": 48417,
     "high_24h": 54244,
     "low_24h": 47626,
-    "chg_pct": -7.21
+    "chg_pct": -6.91
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.9,
-    "WTI": 83.2,
-    "VIX": 21.75,
-    "asof": "2026-12-04T21:04:56Z"
+    "DXY": 104.92,
+    "WTI": 83.21,
+    "VIX": 21.9,
+    "asof": "2026-12-04T21:14:57Z"
   },
   "pulse": null,
   "today_label": "Fri 12/4",
@@ -1247,7 +1233,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-04T21:04:56Z",
+  "board_asof": "2026-12-04T21:14:57Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
