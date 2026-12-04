@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:08:00Z",
+  "generated_at": "2026-12-04T10:23:02Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50435,
-      "chg_pct": -5.92,
+      "last": 50792,
+      "chg_pct": -5.35,
       "history": [
-        51973,
         51843,
         51607,
         51445,
@@ -196,16 +195,16 @@
         50881,
         50857,
         50659,
-        50435
+        50435,
+        50792
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1545.82,
-      "chg_pct": 0.65,
+      "last": 1556.67,
+      "chg_pct": 1.54,
       "history": [
-        1578.34,
         1578.71,
         1577.12,
         1572.61,
@@ -244,16 +243,16 @@
         1544.79,
         1548.16,
         1547.28,
-        1545.82
+        1545.82,
+        1556.67
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 66.68,
-      "chg_pct": 1.44,
+      "last": 67.14,
+      "chg_pct": 2.7,
       "history": [
-        67.16,
         67.2,
         67.35,
         67.12,
@@ -292,7 +291,8 @@
         66.85,
         66.88,
         66.6,
-        66.68
+        66.68,
+        67.14
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1117,6 +1117,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Treasury yields move lower as investors await jobs data",
+      "summary": "Treasury yields were lower on Friday, as investors await crucial jobs data ahead of the Federal Reserve's final interest rate decision of 2026 next week.",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "ts": "2026-12-04T09:51:03Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
       "summary": "London's FTSE 100 has outpaced the Nasdaq-100 as investors look for a defense against market volatility.",
       "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
@@ -1135,13 +1142,6 @@
       "summary": "U.S. soldiers who survived Iranian attacks described poor military defense and chaotic medical response, contrasting with the Army's claim it did all it could.",
       "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
       "ts": "2026-12-04T06:57:20Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
-      "summary": "Max Verstappen told CNBC how he balances data, experience and instinct as Formula 1 teams process ever growing amounts of information.",
-      "url": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
-      "ts": "2026-12-04T06:55:42Z"
     },
     {
       "tag": "OPTIONS",
@@ -1200,17 +1200,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50551,
+    "last": 50559,
     "high_24h": 54919,
     "low_24h": 50091,
-    "chg_pct": -5.8
+    "chg_pct": -5.35
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.22,
-    "WTI": 82.82,
-    "VIX": 21.07,
-    "asof": "2026-12-04T10:08:00Z"
+    "DXY": 105.25,
+    "WTI": 82.75,
+    "VIX": 20.89,
+    "asof": "2026-12-04T10:23:02Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1218,7 +1218,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T10:08:00Z",
+  "board_asof": "2026-12-04T10:23:02Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
