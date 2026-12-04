@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51867,
-      "chg_pct": -0.05,
+      "last": 52407,
+      "chg_pct": 1.49,
       "history": [
-        52519,
         52061,
         51724,
         51724,
@@ -196,16 +195,16 @@
         52035,
         52072,
         51858,
-        51867
+        51867,
+        52407
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1575.47,
-      "chg_pct": 3.37,
+      "last": 1591.37,
+      "chg_pct": 4.25,
       "history": [
-        1618.42,
         1604.32,
         1574.85,
         1574.85,
@@ -244,16 +243,16 @@
         1583.51,
         1582.01,
         1576.44,
-        1575.47
+        1575.47,
+        1591.37
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 65.78,
-      "chg_pct": 3.18,
+      "last": 66.35,
+      "chg_pct": 4.08,
       "history": [
-        68.32,
         68.06,
         67.49,
         67.49,
@@ -292,7 +291,8 @@
         66.5,
         66.22,
         65.7,
-        65.78
+        65.78,
+        66.35
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1117,17 +1117,24 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
+      "summary": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "ts": "2026-12-04T13:35:39Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
       "summary": "Trump said the pair discussed the economy and the labor market.",
       "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "ts": "2026-12-04T13:11:14Z"
+      "ts": "2026-12-04T13:25:44Z"
     },
     {
       "tag": "MARKETS",
       "title": "Why this venture capitalist is betting on a token for U.S. home prices",
       "summary": "MetaProp, a venture capital firm, is backing a startup called USHP which bills itself as \"the first tokenized liquid index product tracking U.S. home prices.\"",
       "url": "https://www.cnbc.com/2026/12/04/why-this-venture-capitalist-is-betting-on-a-token-for-us-home-prices.html",
-      "ts": "2026-12-04T13:01:08Z"
+      "ts": "2026-12-04T13:25:03Z"
     },
     {
       "tag": "MARKETS",
@@ -1135,13 +1142,6 @@
       "summary": "Russia has accused European governments of discussing plans to blockade and potentially annex Kaliningrad.",
       "url": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
       "ts": "2026-12-04T12:50:03Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Jensen Huang\u2019s brutal congressional hearing was just the start for Nvidia. Here\u2019s what comes next",
-      "summary": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
-      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
-      "ts": "2026-12-04T12:26:31Z"
     },
     {
       "tag": "OPTIONS",
@@ -1200,17 +1200,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51788,
+    "last": 52407,
     "high_24h": 54919,
     "low_24h": 50091,
-    "chg_pct": -0.27
+    "chg_pct": 1.49
   },
   "macro": {
-    "10Y": 5.08,
-    "DXY": 105.19,
-    "WTI": 82.41,
-    "VIX": 20.05,
-    "asof": "2026-12-04T13:23:33Z"
+    "10Y": 5.07,
+    "DXY": 105.17,
+    "WTI": 82.36,
+    "VIX": 20.01,
+    "asof": "2026-12-04T13:38:42Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1218,7 +1218,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T13:23:33Z",
+  "board_asof": "2026-12-04T13:38:42Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
