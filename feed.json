@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:03:54Z",
+  "generated_at": "2026-12-04T15:13:50Z",
   "session": {
     "day_label": "FRI",
     "market_state": "OPEN",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51477,
-      "chg_pct": -2.41,
+      "last": 51058,
+      "chg_pct": -3.27,
       "history": [
-        51807,
         51677,
         51822,
         52157,
@@ -196,16 +195,16 @@
         51753,
         51528,
         51147,
-        51477
+        51477,
+        51058
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1564.17,
-      "chg_pct": -0.22,
+      "last": 1557.88,
+      "chg_pct": -1.14,
       "history": [
-        1565.17,
         1551.4,
         1554.12,
         1563.42,
@@ -244,16 +243,16 @@
         1585.22,
         1573.24,
         1559.47,
-        1564.17
+        1564.17,
+        1557.88
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 64.75,
-      "chg_pct": -1.87,
+      "last": 64.55,
+      "chg_pct": -2.63,
       "history": [
-        67.15,
         66.92,
         67.17,
         67.53,
@@ -292,14 +291,15 @@
         65.54,
         65.21,
         64.66,
-        64.75
+        64.75,
+        64.55
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 731.54,
-      "chg_pct": -1.03,
+      "last": 731.21,
+      "chg_pct": -1.08,
       "history": [
         735.74,
         733.88,
@@ -307,15 +307,17 @@
         730.75,
         732.91,
         732.37,
-        732.1,
-        731.54
+        731.44,
+        729.58,
+        731.18,
+        731.21
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "QQQ": {
-      "last": 657.05,
-      "chg_pct": -2.25,
+      "last": 656.09,
+      "chg_pct": -2.39,
       "history": [
         663.37,
         660.45,
@@ -323,63 +325,71 @@
         656.63,
         659.18,
         658.38,
-        657.77,
-        657.05
+        656.69,
+        654.3,
+        656.01,
+        656.09
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 512.0,
+      "last": 511.98,
       "chg_pct": 0.05,
       "history": [
         513.45,
         513.01,
         512.84,
-        511.32,
+        511.1,
         512.37,
         511.92,
-        512.15,
-        512.0
+        511.81,
+        510.9,
+        512.0,
+        511.98
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "IWM": {
-      "last": 276.87,
-      "chg_pct": 0.06,
+      "last": 276.27,
+      "chg_pct": -0.16,
       "history": [
         277.71,
         277.42,
         278.03,
         277.0,
-        277.73,
+        277.74,
         277.42,
-        277.2,
-        276.87
+        277.03,
+        276.23,
+        276.45,
+        276.27
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
       "last": 19.12,
-      "chg_pct": 4.57,
+      "chg_pct": 4.54,
       "history": [
         18.47,
         18.66,
         18.66,
         19.16,
-        18.92,
+        18.93,
         18.97,
-        19.09,
+        19.11,
+        19.4,
+        19.22,
         19.12
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "AAPL": {
-      "last": 348.73,
-      "chg_pct": 0.54,
+      "last": 348.32,
+      "chg_pct": 0.42,
       "history": [
         349.89,
         349.94,
@@ -387,15 +397,17 @@
         348.89,
         348.64,
         348.98,
-        349.35,
-        348.73
+        348.67,
+        347.23,
+        348.23,
+        348.32
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "MSFT": {
-      "last": 457.44,
-      "chg_pct": -2.07,
+      "last": 455.93,
+      "chg_pct": -2.39,
       "history": [
         456.38,
         453.66,
@@ -403,15 +415,17 @@
         454.4,
         456.19,
         456.29,
-        457.71,
-        457.44
+        457.64,
+        455.31,
+        455.82,
+        455.92
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "NVDA": {
-      "last": 138.47,
-      "chg_pct": -8.03,
+      "last": 138.36,
+      "chg_pct": -8.11,
       "history": [
         140.94,
         138.91,
@@ -419,8 +433,10 @@
         138.56,
         139.6,
         139.45,
-        138.45,
-        138.48
+        138.52,
+        137.86,
+        138.31,
+        138.36
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -435,15 +451,17 @@
         255.08,
         256.33,
         254.98,
-        254.82,
+        254.57,
+        253.7,
+        254.5,
         254.62
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "META": {
-      "last": 633.84,
-      "chg_pct": 1.01,
+      "last": 632.87,
+      "chg_pct": 0.85,
       "history": [
         650.85,
         646.01,
@@ -451,15 +469,17 @@
         635.92,
         638.21,
         637.45,
-        635.35,
-        633.84
+        633.64,
+        630.56,
+        632.87,
+        632.87
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "GOOGL": {
-      "last": 287.44,
-      "chg_pct": -1.46,
+      "last": 287.27,
+      "chg_pct": -1.52,
       "history": [
         293.63,
         292.73,
@@ -467,15 +487,17 @@
         288.08,
         289.26,
         288.16,
-        287.36,
-        287.44
+        286.92,
+        285.79,
+        287.05,
+        287.27
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "TSLA": {
-      "last": 410.76,
-      "chg_pct": -3.3,
+      "last": 410.19,
+      "chg_pct": -3.43,
       "history": [
         420.68,
         420.83,
@@ -483,15 +505,17 @@
         413.05,
         414.44,
         413.35,
-        411.14,
-        410.76
+        410.39,
+        410.31,
+        410.93,
+        410.19
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "MSTR": {
-      "last": 67.27,
-      "chg_pct": -5.2,
+      "last": 66.33,
+      "chg_pct": -6.52,
       "history": [
         69.06,
         69.12,
@@ -499,15 +523,17 @@
         67.98,
         68.32,
         68.52,
-        67.4,
-        67.27
+        67.18,
+        66.64,
+        66.57,
+        66.33
       ],
       "status": "ruled out",
       "why": "Not in play."
     },
     "COIN": {
-      "last": 93.91,
-      "chg_pct": -3.56,
+      "last": 93.07,
+      "chg_pct": -4.43,
       "history": [
         96.89,
         95.49,
@@ -515,15 +541,17 @@
         93.86,
         94.53,
         94.86,
-        94.19,
-        93.91
+        93.85,
+        93.06,
+        93.23,
+        93.07
       ],
       "status": "ruled out",
       "why": "Not in play."
     },
     "IBIT": {
-      "last": 29.14,
-      "chg_pct": -1.8,
+      "last": 28.97,
+      "chg_pct": -2.36,
       "history": [
         29.27,
         29.08,
@@ -531,15 +559,17 @@
         28.86,
         29.08,
         29.07,
-        29.18,
-        29.14
+        29.0,
+        28.91,
+        28.96,
+        28.97
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "IREN": {
-      "last": 14.51,
-      "chg_pct": -11.01,
+      "last": 14.3,
+      "chg_pct": -12.24,
       "history": [
         15.08,
         14.84,
@@ -548,14 +578,16 @@
         14.8,
         14.72,
         14.52,
-        14.51
+        14.31,
+        14.38,
+        14.31
       ],
       "status": "ruled out",
       "why": "Not in play."
     },
     "XLE": {
-      "last": 62.53,
-      "chg_pct": -0.47,
+      "last": 62.42,
+      "chg_pct": -0.64,
       "history": [
         62.53,
         62.56,
@@ -563,14 +595,30 @@
         62.66,
         62.76,
         62.57,
-        62.53,
-        62.53
+        62.54,
+        62.34,
+        62.4,
+        62.42
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     }
   },
   "news": [
+    {
+      "tag": "MARKETS",
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "summary": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "ts": "2026-12-04T15:13:17Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+      "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "ts": "2026-12-04T15:10:47Z"
+    },
     {
       "tag": "MARKETS",
       "title": "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan",
@@ -586,46 +634,18 @@
       "ts": "2026-12-04T14:55:02Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
-      "summary": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "ts": "2026-12-04T14:39:57Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
-      "summary": "CNBC is now accepting nominations for its annual Changemakers list of women leading and disrupting in business, from the S&P 500 to sports and philanthropy.",
-      "url": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
-      "ts": "2026-12-04T14:00:32Z"
-    },
-    {
       "tag": "OPTIONS",
-      "title": "Index Insights: November 2026",
-      "summary": "U.S. equities fell sharply in November, with tech-led selloff taking the S&P 500\u00ae Index down nearly 9%, followed by a 7% rebound during the final, holiday-shortened week of the month.",
-      "url": "https://www.cboe.com/insights/posts/index-insights-november-2026/",
+      "title": "From the Shadows: Cboe\u2019s RPI and the Advantage of Premium Products in a Non-Displayed World",
+      "summary": "Increased volatility during the first half of 2026 may have been the catalyst for record trading activity, with U.S. equities Average Daily Volume (ADV) peaking at 23.4 billion shares in June 2026.",
+      "url": "https://www.cboe.com/insights/posts/from-the-shadows-cboes-rpi-and-the-advantage-of-premium-products-in-a-non-displayed-world/",
       "ts": "2026-12-03T05:00:00Z"
     },
     {
       "tag": "OPTIONS",
-      "title": "Crypto\u2019s Pain is Cybersecurity\u2019s Gain",
-      "summary": "The market staged a respectable comeback after an early selloff sparked by quantum-encryption fears coupled with jitters ahead of Nvidia Chief Executive Jensen Huang\u2019s Senate hearing.",
-      "url": "https://www.cboe.com/insights/posts/cryptos-pain-is-cybersecuritys-gain/",
-      "ts": "2026-12-03T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Introducing Level Up with LIZ & JNY: Live from the Floor at Cboe",
-      "summary": "Liz Dierking and Jenny Andrews are back where their careers started, the Cboe trading floor in Chicago. Former market makers and 15-year co-hosts of the LIZ & JNY Show at tastylive, Liz and Jenny are beginning a new show, live from the Cboe",
-      "url": "https://www.cboe.com/insights/posts/introducing-level-up-with-liz-jny-live-from-the-floor-at-cboe/",
-      "ts": "2026-12-03T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Cboe Unveils New Customer Experience Center at Chicago Trading Floor",
-      "summary": "Overlooking the current trading floor, the space reflects the history of Cboe and the trading floor, with a curated collection of historic photographs, hands-on experiences and educational touchpoints highlighting the evolution of Cboe and ",
-      "url": "https://www.cboe.com/insights/posts/cboe-unveils-new-customer-experience-center-at-chicago-trading-floor/",
-      "ts": "2026-12-03T05:00:00Z"
+      "title": "Nvidia Keeps Wall Street on Edge",
+      "summary": "The Nasdaq Composite struggled to find its footing today with Nvidia leading the retreat following congressional scrutiny over the chipmaker\u2019s business practices and potential national security issues.",
+      "url": "https://www.cboe.com/insights/posts/nvidia-keeps-wall-street-on-edge/",
+      "ts": "2026-12-02T05:00:00Z"
     }
   ],
   "calendar": [
@@ -670,17 +690,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51455,
+    "last": 51081,
     "high_24h": 54919,
     "low_24h": 50091,
-    "chg_pct": -2.36
+    "chg_pct": -3.27
   },
   "macro": {
-    "10Y": 5.01,
-    "DXY": 104.86,
-    "WTI": 82.45,
-    "VIX": 20.5,
-    "asof": "2026-12-04T15:03:46Z"
+    "10Y": 5.02,
+    "DXY": 104.82,
+    "WTI": 82.37,
+    "VIX": 20.19,
+    "asof": "2026-12-04T15:13:46Z"
   },
   "pulse": null,
   "today_label": "Fri 12/4",
@@ -688,7 +708,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 0 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T15:03:46Z",
+  "board_asof": "2026-12-04T15:13:46Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
