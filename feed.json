@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:38:20Z",
+  "generated_at": "2026-12-04T11:53:23Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51096,
-      "chg_pct": -2.87,
+      "last": 50980,
+      "chg_pct": -3.42,
       "history": [
-        51447,
         51392,
         52480,
         52296,
@@ -196,16 +195,16 @@
         51250,
         51134,
         51180,
-        51096
+        51096,
+        50980
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1566.04,
-      "chg_pct": 3.11,
+      "last": 1565.06,
+      "chg_pct": 2.61,
       "history": [
-        1569.8,
         1571.65,
         1597.63,
         1599.31,
@@ -244,16 +243,16 @@
         1568.08,
         1563.38,
         1567.02,
-        1566.04
+        1566.04,
+        1565.06
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 67.01,
-      "chg_pct": 4.41,
+      "last": 66.95,
+      "chg_pct": 3.76,
       "history": [
-        66.61,
         66.51,
         67.64,
         67.39,
@@ -292,7 +291,8 @@
         67.13,
         66.79,
         67.03,
-        67.01
+        67.01,
+        66.95
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1120,7 +1120,7 @@
       "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
       "summary": "Russia has accused European governments of discussing plans to blockade and potentially annex Kaliningrad.",
       "url": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
-      "ts": "2026-12-04T11:03:42Z"
+      "ts": "2026-12-04T11:45:30Z"
     },
     {
       "tag": "MARKETS",
@@ -1200,17 +1200,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51096,
+    "last": 50980,
     "high_24h": 54919,
     "low_24h": 50091,
-    "chg_pct": -2.94
+    "chg_pct": -3.42
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.22,
-    "WTI": 82.54,
+    "DXY": 105.18,
+    "WTI": 82.47,
     "VIX": 20.13,
-    "asof": "2026-12-04T11:38:20Z"
+    "asof": "2026-12-04T11:53:23Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1218,7 +1218,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T11:38:20Z",
+  "board_asof": "2026-12-04T11:53:23Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
