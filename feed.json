@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:14:57Z",
+  "generated_at": "2026-12-04T04:52:04Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -124,10 +124,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 52061,
-      "chg_pct": -12.41,
+      "last": 51724,
+      "chg_pct": -11.94,
       "history": [
-        59679,
         59551,
         59562,
         59553,
@@ -166,16 +165,16 @@
         52190,
         52314,
         52519,
-        52061
+        52061,
+        51724
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1604.32,
-      "chg_pct": -3.76,
+      "last": 1574.85,
+      "chg_pct": -4.53,
       "history": [
-        1668.38,
         1664.35,
         1664.47,
         1668.81,
@@ -214,16 +213,16 @@
         1605.59,
         1612.74,
         1618.42,
-        1604.32
+        1604.32,
+        1574.85
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 68.06,
-      "chg_pct": -5.77,
+      "last": 67.49,
+      "chg_pct": -4.52,
       "history": [
-        72.19,
         71.99,
         72.01,
         72.26,
@@ -262,14 +261,15 @@
         67.58,
         68.04,
         68.32,
-        68.06
+        68.06,
+        67.49
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 739.27,
-      "chg_pct": 0.06,
+      "last": 739.18,
+      "chg_pct": 0.04,
       "history": [
         740.48,
         740.06,
@@ -307,10 +307,10 @@
         738.57,
         738.72,
         738.5,
-        738.05,
+        738.04,
         738.27,
-        739.04,
-        739.27
+        739.03,
+        739.18
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -364,7 +364,7 @@
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 511.75,
+      "last": 511.73,
       "chg_pct": -0.17,
       "history": [
         511.32,
@@ -405,17 +405,16 @@
         511.42,
         511.29,
         511.35,
-        511.7,
-        511.75
+        511.64,
+        511.73
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "IWM": {
-      "last": 276.69,
-      "chg_pct": -0.1,
+      "last": 276.71,
+      "chg_pct": -0.09,
       "history": [
-        276.71,
         276.82,
         276.68,
         276.56,
@@ -454,16 +453,16 @@
         276.57,
         276.53,
         276.36,
-        276.69
+        276.65,
+        276.71
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 18.28,
-      "chg_pct": 0.22,
+      "last": 18.29,
+      "chg_pct": 0.27,
       "history": [
-        18.18,
         18.17,
         18.25,
         18.25,
@@ -502,7 +501,8 @@
         18.47,
         18.42,
         18.42,
-        18.28
+        18.28,
+        18.29
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -597,7 +597,7 @@
         466.89,
         465.92,
         466.86,
-        467.07,
+        467.14,
         467.11
       ],
       "status": "watching",
@@ -972,7 +972,7 @@
         28.99,
         28.98,
         29.2,
-        30.16,
+        30.15,
         29.65,
         29.59,
         29.59,
@@ -1036,8 +1036,8 @@
       "why": "Not in play."
     },
     "XLE": {
-      "last": 62.82,
-      "chg_pct": -1.29,
+      "last": 62.83,
+      "chg_pct": -1.27,
       "history": [
         63.18,
         63.18,
@@ -1078,7 +1078,7 @@
         62.85,
         62.87,
         62.82,
-        62.82
+        62.83
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -1086,11 +1086,18 @@
   },
   "news": [
     {
-      "tag": "OPTIONS",
-      "title": "From the Shadows: Cboe\u2019s RPI and the Advantage of Premium Products in a Non-Displayed World",
-      "summary": "Increased volatility during the first half of 2026 may have been the catalyst for record trading activity, with U.S. equities Average Daily Volume (ADV) peaking at 23.4 billion shares in June 2026.",
-      "url": "https://www.cboe.com/insights/posts/from-the-shadows-cboes-rpi-and-the-advantage-of-premium-products-in-a-non-displayed-world/",
-      "ts": "2026-12-03T05:00:00Z"
+      "tag": "CRYPTO",
+      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+      "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-t",
+      "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+      "ts": "2026-12-04T04:16:22Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+      "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+      "ts": "2026-12-03T21:42:27Z"
     },
     {
       "tag": "CRYPTO",
@@ -1098,13 +1105,6 @@
       "summary": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
       "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
       "ts": "2026-12-03T18:27:37Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Nvidia Keeps Wall Street on Edge",
-      "summary": "The Nasdaq Composite struggled to find its footing today with Nvidia leading the retreat following congressional scrutiny over the chipmaker\u2019s business practices and potential national security issues.",
-      "url": "https://www.cboe.com/insights/posts/nvidia-keeps-wall-street-on-edge/",
-      "ts": "2026-12-02T05:00:00Z"
     },
     {
       "tag": "CRYPTO",
@@ -1115,31 +1115,24 @@
     },
     {
       "tag": "OPTIONS",
+      "title": "From the Shadows: Cboe\u2019s RPI and the Advantage of Premium Products in a Non-Displayed World",
+      "summary": "Increased volatility during the first half of 2026 may have been the catalyst for record trading activity, with U.S. equities Average Daily Volume (ADV) peaking at 23.4 billion shares in June 2026.",
+      "url": "https://www.cboe.com/insights/posts/from-the-shadows-cboes-rpi-and-the-advantage-of-premium-products-in-a-non-displayed-world/",
+      "ts": "2026-12-03T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Nvidia Keeps Wall Street on Edge",
+      "summary": "The Nasdaq Composite struggled to find its footing today with Nvidia leading the retreat following congressional scrutiny over the chipmaker\u2019s business practices and potential national security issues.",
+      "url": "https://www.cboe.com/insights/posts/nvidia-keeps-wall-street-on-edge/",
+      "ts": "2026-12-02T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
       "title": "December Gets Off to a Much Better Start",
       "summary": "Traders were looking for a fresh start in a new month and they got it. All the bruising from November looks to be healing but there\u2019s still plenty of room for recovery.",
       "url": "https://www.cboe.com/insights/posts/december-gets-off-to-a-much-better-start/",
       "ts": "2026-12-01T05:00:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-      "summary": "",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
-      "ts": "2026-12-03T16:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Good Riddance November! Bring on a Fresh Start",
-      "summary": "The market\u2019s effort to shake off the trading drama that dominated much of November is finally over with all three major indices finishing in positive territory. But don\u2019t overestimate the upward movement of the last few trading sessions as ",
-      "url": "https://www.cboe.com/insights/posts/good-riddance-november-bring-on-a-fresh-start/",
-      "ts": "2026-11-30T05:00:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
-      "summary": "The Bitcoin security advocate says AI may accelerate cryptographic breakthroughs, but he cautioned against buying into unproven claims.",
-      "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
-      "ts": "2026-12-03T15:26:36Z"
     }
   ],
   "calendar": [
@@ -1171,7 +1164,6 @@
     "no_shape_count": 0
   },
   "scan_log_public": "",
-  "news_public": "Anthropic's Dario Amodei published an essay arguing the pace of frontier AI development should slow, and OpenAI's Sam Altman and xAI's Elon Musk publicly agreed \u2014 no filing, no rule, just a positioning statement. The tape read it straight through to the money that builds AI: chipmakers and datacenter suppliers sold off overnight in Asia and stayed down through the US session, while the companies that merely use AI traded green. The odd winner was cybersecurity, on the logic that an AI-risk story means more spending on protection, not less \u2014 that group roughly doubled its early gain by midday and was the strongest thing on the board.",
   "board_movers": {
     "up": [],
     "down": []
@@ -1185,17 +1177,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 52087,
-    "high_24h": 59558,
+    "last": 51724,
+    "high_24h": 58681,
     "low_24h": 50923,
-    "chg_pct": -12.41
+    "chg_pct": -11.94
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.06,
-    "WTI": 84.25,
-    "VIX": 18.41,
-    "asof": "2026-12-03T21:14:57Z"
+    "DXY": 105.09,
+    "WTI": 83.54,
+    "VIX": 18.46,
+    "asof": "2026-12-04T04:52:04Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1203,7 +1195,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 1 trade. Week sits 1-0.",
-  "board_asof": "2026-12-03T21:14:57Z",
+  "board_asof": "2026-12-04T04:52:04Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
