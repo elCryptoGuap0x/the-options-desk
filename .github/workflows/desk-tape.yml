@@ -103,16 +103,13 @@ jobs:
             sleep 5
           done
           exit 1
-      - name: Make sure a market-hours keeper is running
+      - name: Make sure a keeper is running
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          # GitHub's cron is unreliable here, so any desk-tape run during the
-          # session (an agent ping, or the keeper's own dispatch) checks that
+          # GitHub's cron is unreliable here, so every run checks that
           # keeper.yml is looping, and starts one if not. See keeper.yml.
-          hm=$((10#$(TZ=America/Chicago date +%H%M))); dow=$(TZ=America/Chicago date +%u)
-          if [ "$dow" -gt 5 ] || [ "$hm" -lt 820 ] || [ "$hm" -ge 1500 ]; then echo "Outside market hours."; exit 0; fi
           busy=0
           for st in in_progress queued; do
             n=$(gh api "repos/${{ github.repository }}/actions/workflows/keeper.yml/runs?status=$st" --jq .total_count || echo 0)
