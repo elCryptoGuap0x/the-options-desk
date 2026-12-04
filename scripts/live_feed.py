@@ -18,6 +18,8 @@ One JSON object per line, append-only. Two events per trade, same "id":
 
   time     -- the fill time, ISO 8601 with an offset or Z
   premium  -- the fill price per share (Robinhood's option price), not x100
+  how      -- on a close only, "expired" for an option that expired with no
+              sale (premium 0); only written once the broker confirms it
   Any other keys (qty, order ids, reasons, stops...) are ignored and never
   published.
 
@@ -80,7 +82,10 @@ def read_log(path):
             kind, tid = ev["event"], str(ev["id"])
             t = parse_time(ev["time"])
             prem = fnum(ev.get("premium"))
-            if prem is None or prem <= 0:
+            # An open needs a real positive fill. A close may be 0 only when
+            # it is an expiry the broker confirmed ("how": "expired").
+            expired = kind == "close" and ev.get("how") == "expired"
+            if prem is None or prem < 0 or (prem == 0 and not expired):
                 raise ValueError("premium missing or not positive")
             if kind == "open":
                 side = str(ev["type"]).lower()
@@ -89,7 +94,7 @@ def read_log(path):
                 opens[tid] = {"id": tid, "sym": str(ev["sym"]).upper(), "type": side,
                               "expiry": ev.get("expiry"), "t_in": t, "p_in": prem}
             elif kind == "close":
-                closes[tid] = {"t_out": t, "p_out": prem}
+                closes[tid] = {"t_out": t, "p_out": prem, "expired": expired}
             else:
                 raise ValueError(f"unknown event {kind!r}")
         except (KeyError, ValueError, TypeError, json.JSONDecodeError) as e:
@@ -118,7 +123,9 @@ def dte_label(t):
         return None
 
 
-def sentence(sym, side, mins):
+def sentence(sym, side, mins, expired=False):
+    if expired:
+        return f"Bought a {sym} {side} and held it to expiration; it expired worthless. Real fills, averaged across the position."
     held = f"held {mins} minute{'s' if mins != 1 else ''}" if mins is not None else "closed the same day"
     return f"Bought a {sym} {side}, {held}. Real fills, averaged across the position."
 
@@ -139,7 +146,7 @@ def to_ticket(t):
         "exit": hm12(t["t_out"]),
         "dur": f"{mins} min",
         "dte": dte_label(t) or "",
-        "thesis": sentence(t["sym"], t["type"], mins),
+        "thesis": sentence(t["sym"], t["type"], mins, t.get("expired", False)),
     }
 
 
