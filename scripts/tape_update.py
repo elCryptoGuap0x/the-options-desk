@@ -298,11 +298,12 @@ NEWS_FEEDS = [
     ("CRYPTO", "https://www.coindesk.com/arc/outboundfeeds/rss/", None),
     # Added 12/4 (user: "make sure news is always up to date"): the list had
     # no stock-market source at all, so a days-old Cboe post could lead it.
-    # MarketPulse is MarketWatch's short live market-update feed -- not the
-    # topstories feed dropped earlier for micro-cap noise. Untested from the
-    # dev sandbox (all feeds are blocked there); fetch_news prints a
-    # per-feed count on every run, so a dead or noisy feed shows in the log.
-    ("MARKETS", "https://feeds.content.dowjones.io/public/rss/mw_marketpulse", None),
+    # Probed from GitHub's runners 12/4: CNBC Top News returned 30 items, all
+    # under 24h, newest 6 minutes old (the old "CNBC 403s a script" note above
+    # no longer holds). MarketWatch MarketPulse, tried first, is frozen (newest
+    # item ~17 months old); WSJ's markets feed likewise. fetch_news prints a
+    # per-feed count every run, so a feed going stale shows in the log.
+    ("MARKETS", "https://www.cnbc.com/id/100003114/device/rss/rss.html", None),
 ]
 
 # Age gate, added 9/20 -- the actual fix for "looks stuck," more than
