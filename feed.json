@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:23:27Z",
+  "generated_at": "2026-12-04T12:38:27Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51673,
-      "chg_pct": -0.45,
+      "last": 52035,
+      "chg_pct": 0.49,
       "history": [
-        52296,
         52404,
         52190,
         52314,
@@ -196,16 +195,16 @@
         51096,
         50980,
         51098,
-        51673
+        51673,
+        52035
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1576.28,
-      "chg_pct": 4.24,
+      "last": 1583.51,
+      "chg_pct": 4.99,
       "history": [
-        1599.31,
         1603.8,
         1605.59,
         1612.74,
@@ -244,16 +243,16 @@
         1566.04,
         1565.06,
         1566.12,
-        1576.28
+        1576.28,
+        1583.51
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 66.64,
-      "chg_pct": 5.32,
+      "last": 66.5,
+      "chg_pct": 5.39,
       "history": [
-        67.39,
         67.42,
         67.58,
         68.04,
@@ -292,7 +291,8 @@
         67.01,
         66.95,
         66.66,
-        66.64
+        66.64,
+        66.5
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -337,7 +337,7 @@
         738.57,
         738.72,
         738.5,
-        738.04,
+        738.05,
         738.27,
         739.03,
         739.18
@@ -627,7 +627,7 @@
         466.89,
         465.92,
         466.86,
-        467.14,
+        467.07,
         467.11
       ],
       "status": "watching",
@@ -1002,7 +1002,7 @@
         28.99,
         28.98,
         29.2,
-        30.15,
+        30.16,
         29.65,
         29.59,
         29.59,
@@ -1117,6 +1117,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Jensen Huang\u2019s brutal congressional hearing was just the start for Nvidia. Here\u2019s what comes next",
+      "summary": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+      "ts": "2026-12-04T12:26:31Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Tesla CEO Elon Musk warns of Cybercab risks: \u2018Taxi life is a hard life\u2019",
       "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
       "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
@@ -1128,13 +1135,6 @@
       "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
       "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
       "ts": "2026-12-04T12:04:29Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Jensen Huang\u2019s brutal congressional hearing was just the start for Nvidia. Here\u2019s what comes next",
-      "summary": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
-      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
-      "ts": "2026-12-04T12:01:29Z"
     },
     {
       "tag": "MARKETS",
@@ -1200,17 +1200,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51822,
+    "last": 52026,
     "high_24h": 54919,
     "low_24h": 50091,
-    "chg_pct": -0.43
+    "chg_pct": 0.34
   },
   "macro": {
     "10Y": 5.08,
     "DXY": 105.19,
-    "WTI": 82.21,
-    "VIX": 20.05,
-    "asof": "2026-12-04T12:23:27Z"
+    "WTI": 82.1,
+    "VIX": 20.07,
+    "asof": "2026-12-04T12:38:27Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1218,7 +1218,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T12:23:27Z",
+  "board_asof": "2026-12-04T12:38:27Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
