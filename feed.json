@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:38:27Z",
+  "generated_at": "2026-12-04T12:53:29Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 52035,
-      "chg_pct": 0.49,
+      "last": 52072,
+      "chg_pct": 1.67,
       "history": [
-        52404,
         52190,
         52314,
         52519,
@@ -196,16 +195,16 @@
         50980,
         51098,
         51673,
-        52035
+        52035,
+        52072
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1583.51,
-      "chg_pct": 4.99,
+      "last": 1582.01,
+      "chg_pct": 4.93,
       "history": [
-        1603.8,
         1605.59,
         1612.74,
         1618.42,
@@ -244,16 +243,16 @@
         1565.06,
         1566.12,
         1576.28,
-        1583.51
+        1583.51,
+        1582.01
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 66.5,
-      "chg_pct": 5.39,
+      "last": 66.22,
+      "chg_pct": 4.85,
       "history": [
-        67.42,
         67.58,
         68.04,
         68.32,
@@ -292,7 +291,8 @@
         66.95,
         66.66,
         66.64,
-        66.5
+        66.5,
+        66.22
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -337,7 +337,7 @@
         738.57,
         738.72,
         738.5,
-        738.05,
+        738.04,
         738.27,
         739.03,
         739.18
@@ -627,7 +627,7 @@
         466.89,
         465.92,
         466.86,
-        467.07,
+        467.14,
         467.11
       ],
       "status": "watching",
@@ -1002,7 +1002,7 @@
         28.99,
         28.98,
         29.2,
-        30.16,
+        30.15,
         29.65,
         29.59,
         29.59,
@@ -1117,6 +1117,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+      "summary": "Russia has accused European governments of discussing plans to blockade and potentially annex Kaliningrad.",
+      "url": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+      "ts": "2026-12-04T12:50:03Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Jensen Huang\u2019s brutal congressional hearing was just the start for Nvidia. Here\u2019s what comes next",
       "summary": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
       "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
@@ -1135,13 +1142,6 @@
       "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
       "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
       "ts": "2026-12-04T12:04:29Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "CNBC\u2019s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
-      "summary": "CNBC\u2019s 2026 Formula 1 team valuations rank Ferrari first at $10 billion, with the sport\u2019s 11 teams averaging $5.4 billion.",
-      "url": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
-      "ts": "2026-12-04T11:57:37Z"
     },
     {
       "tag": "OPTIONS",
@@ -1200,17 +1200,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 52026,
+    "last": 52072,
     "high_24h": 54919,
     "low_24h": 50091,
-    "chg_pct": 0.34
+    "chg_pct": 1.71
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.19,
-    "WTI": 82.1,
-    "VIX": 20.07,
-    "asof": "2026-12-04T12:38:27Z"
+    "DXY": 105.16,
+    "WTI": 82.26,
+    "VIX": 20.01,
+    "asof": "2026-12-04T12:53:29Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1218,7 +1218,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T12:38:27Z",
+  "board_asof": "2026-12-04T12:53:29Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
