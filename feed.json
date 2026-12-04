@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:08:31Z",
+  "generated_at": "2026-12-04T13:23:33Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51858,
-      "chg_pct": 0.42,
+      "last": 51867,
+      "chg_pct": -0.05,
       "history": [
-        52314,
         52519,
         52061,
         51724,
@@ -196,16 +195,16 @@
         51673,
         52035,
         52072,
-        51858
+        51858,
+        51867
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1576.44,
-      "chg_pct": 3.56,
+      "last": 1575.47,
+      "chg_pct": 3.37,
       "history": [
-        1612.74,
         1618.42,
         1604.32,
         1574.85,
@@ -244,16 +243,16 @@
         1576.28,
         1583.51,
         1582.01,
-        1576.44
+        1576.44,
+        1575.47
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 65.7,
-      "chg_pct": 3.07,
+      "last": 65.78,
+      "chg_pct": 3.18,
       "history": [
-        68.04,
         68.32,
         68.06,
         67.49,
@@ -292,7 +291,8 @@
         66.64,
         66.5,
         66.22,
-        65.7
+        65.7,
+        65.78
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -337,7 +337,7 @@
         738.57,
         738.72,
         738.5,
-        738.05,
+        738.04,
         738.27,
         739.03,
         739.18
@@ -627,7 +627,7 @@
         466.89,
         465.92,
         466.86,
-        467.07,
+        467.14,
         467.11
       ],
       "status": "watching",
@@ -1002,7 +1002,7 @@
         28.99,
         28.98,
         29.2,
-        30.16,
+        30.15,
         29.65,
         29.59,
         29.59,
@@ -1117,6 +1117,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "summary": "Trump said the pair discussed the economy and the labor market.",
+      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "ts": "2026-12-04T13:11:14Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Why this venture capitalist is betting on a token for U.S. home prices",
       "summary": "MetaProp, a venture capital firm, is backing a startup called USHP which bills itself as \"the first tokenized liquid index product tracking U.S. home prices.\"",
       "url": "https://www.cnbc.com/2026/12/04/why-this-venture-capitalist-is-betting-on-a-token-for-us-home-prices.html",
@@ -1135,13 +1142,6 @@
       "summary": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
       "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
       "ts": "2026-12-04T12:26:31Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Tesla CEO Elon Musk warns of Cybercab risks: \u2018Taxi life is a hard life\u2019",
-      "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
-      "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
-      "ts": "2026-12-04T12:21:01Z"
     },
     {
       "tag": "OPTIONS",
@@ -1200,17 +1200,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51851,
+    "last": 51788,
     "high_24h": 54919,
     "low_24h": 50091,
-    "chg_pct": 0.52
+    "chg_pct": -0.27
   },
   "macro": {
     "10Y": 5.08,
     "DXY": 105.19,
-    "WTI": 82.33,
-    "VIX": 19.9,
-    "asof": "2026-12-04T13:08:31Z"
+    "WTI": 82.41,
+    "VIX": 20.05,
+    "asof": "2026-12-04T13:23:33Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1218,7 +1218,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T13:08:31Z",
+  "board_asof": "2026-12-04T13:23:33Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
