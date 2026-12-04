@@ -1577,6 +1577,10 @@
     document.getElementById("sparkline-prior").setAttribute("points", hasPrior ? linePoints(priorVals, maxV, minV) : "");
 
     var last = vals[vals.length - 1];
+    // 12/4 (user: "make it green"): green when the week is up, red when
+    // down, neutral at exactly flat -- it used to be red always.
+    document.getElementById("sparkline-line").setAttribute("stroke",
+      last > 0 ? "var(--good)" : (last < 0 ? "var(--bad)" : "var(--neutral)"));
     var priorLabel = hasPrior ? ("   ·   last week " + fmtPct(priorVals[priorVals.length - 1]) + " (faint)") : "";
     // Fixed 9/2, real bug: this is summed CONTRACT premium % (a real 0DTE
     // metric -- most positions are sized small, so a deep negative sum

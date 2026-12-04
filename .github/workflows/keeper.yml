@@ -1,25 +1,30 @@
-name: Market-hours keeper
+name: Keeper
 
 # Added 11/30, real gap: GitHub's cron barely fires for this repo. The
-# 10-minute heartbeat in paper-tape.yml (now desk-tape.yml) never ran on schedule on its first
-# trading day, and tape.yml's 15-minute cron ran every 6-9 hours, so the
-# feed froze at 12:21 CT and the page went STALE once the clerk stopped
-# pinging.
+# 10-minute heartbeat in paper-tape.yml (now desk-tape.yml) never ran on
+# schedule on its first trading day, and tape.yml's 15-minute cron ran every
+# 6-9 hours, so the feed froze at 12:21 CT and the page went STALE.
+# 12/4 (user: "make sure news is always up to date"): now around the clock.
 #
-# This job doesn't write feed.json itself (that would hold the feed-writer
-# group for hours and delay the agent's trade pings). It stays awake
-# through the session and dispatches desk-tape.yml every 10 minutes, then
-# once more after the 3:00 CT close so the session flips to CLOSED.
+# This job writes nothing itself (that would hold the feed-writer group for
+# hours). It stays awake and dispatches:
+#   - market hours (Mon-Fri 8:20-3:05 CT): desk-tape.yml every 10 minutes
+#     (trades, tracker, board, news, macro), then once after the close so
+#     the session flips to CLOSED;
+#   - every other hour, weekends included: tape.yml every 15 minutes
+#     (news, board, macro, session).
 # A job can only run 6 hours, so near that limit it re-dispatches itself.
 #
-# Started by any of: its own cron (several, since any one may be skipped),
-# a desk-tape.yml run during market hours (every agent ping), or by hand.
-# Its own concurrency group means only one keeper loops at a time.
+# Started by any of: its own crons (several, since any one may be skipped),
+# any desk-tape.yml or tape.yml run that finds no keeper running, or by hand.
+# Its own concurrency group means only one keeper loops at a time. The repo
+# is public, so the Actions minutes are free.
 
 on:
   schedule:
     - cron: "20,35,50 13 * * 1-5"
     - cron: "5 14-20 * * 1-5"
+    - cron: "41 */3 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -37,29 +42,31 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
     steps:
-      - name: Dispatch the desk tape every 10 minutes until the close
+      - name: Dispatch refreshes until the 6-hour limit, then hand off
         run: |
           ct() { TZ=America/Chicago date +"$1"; }
+          run() { gh workflow run "$1" --ref main || echo "dispatch of $1 failed -- will retry next tick"; }
           start=$(date +%s)
-          dispatch() { gh workflow run desk-tape.yml --ref main || echo "dispatch failed -- will retry next tick"; }
-          dow=$(ct %u)
-          if [ "$dow" -gt 5 ]; then echo "Weekend -- nothing to keep."; exit 0; fi
+          was_market=0
           while :; do
-            hm=$((10#$(ct %H%M)))
-            if [ "$hm" -lt 820 ]; then
-              echo "$(ct %H:%M) CT -- before the open, waiting."
-            elif [ "$hm" -ge 1505 ]; then
-              echo "$(ct %H:%M) CT -- after the close: one last refresh, then done."
-              dispatch
-              exit 0
+            hm=$((10#$(ct %H%M))); dow=$(ct %u)
+            if [ "$dow" -le 5 ] && [ "$hm" -ge 820 ] && [ "$hm" -lt 1505 ]; then
+              echo "$(ct %a\ %H:%M) CT -- market hours: desk tape."
+              run desk-tape.yml; was_market=1; wait_s=600
             else
-              echo "$(ct %H:%M) CT -- dispatching desk tape."
-              dispatch
+              if [ "$was_market" = 1 ]; then
+                echo "$(ct %a\ %H:%M) CT -- just closed: final desk tape."
+                run desk-tape.yml; was_market=0
+              else
+                echo "$(ct %a\ %H:%M) CT -- off hours: tape refresh."
+                run tape.yml
+              fi
+              wait_s=900
             fi
-            if [ $(( $(date +%s) - start )) -gt $(( 340 * 60 )) ]; then
+            if [ $(( $(date +%s) - start + wait_s )) -gt $(( 345 * 60 )) ]; then
               echo "Near the 6-hour job limit -- handing off to a fresh keeper."
               gh workflow run keeper.yml --ref main
               exit 0
             fi
-            sleep 600
+            sleep "$wait_s"
           done
