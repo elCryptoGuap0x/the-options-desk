@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:07:39Z",
+  "generated_at": "2026-12-04T07:22:42Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51173,
-      "chg_pct": -9.35,
+      "last": 51202,
+      "chg_pct": -9.12,
       "history": [
-        52153,
         54293,
         53906,
         53906,
@@ -196,16 +195,16 @@
         51822,
         52157,
         51647,
-        51173
+        51173,
+        51202
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1547.21,
-      "chg_pct": -2.47,
+      "last": 1555.55,
+      "chg_pct": -1.67,
       "history": [
-        1526.94,
         1613.66,
         1607.82,
         1607.82,
@@ -244,16 +243,16 @@
         1554.12,
         1563.42,
         1556.01,
-        1547.21
+        1547.21,
+        1555.55
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 67.45,
-      "chg_pct": 0.68,
+      "last": 67.62,
+      "chg_pct": 1.51,
       "history": [
-        64.0,
         68.66,
         68.23,
         68.23,
@@ -292,7 +291,8 @@
         67.17,
         67.53,
         67.68,
-        67.45
+        67.45,
+        67.62
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1117,6 +1117,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+      "summary": "U.S. soldiers who survived Iranian attacks described poor military defense and chaotic medical response, contrasting with the Army's claim it did all it could.",
+      "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
+      "ts": "2026-12-04T06:57:20Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
+      "summary": "Max Verstappen told CNBC how he balances data, experience and instinct as Formula 1 teams process ever growing amounts of information.",
+      "url": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
+      "ts": "2026-12-04T06:55:42Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
       "summary": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions.",
       "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
@@ -1128,20 +1142,6 @@
       "summary": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
       "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
       "ts": "2026-12-04T06:19:31Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "ts": "2026-12-04T06:03:37Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-      "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
-      "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-      "ts": "2026-12-04T05:17:33Z"
     },
     {
       "tag": "OPTIONS",
@@ -1200,17 +1200,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51164,
+    "last": 51189,
     "high_24h": 56301,
     "low_24h": 50923,
-    "chg_pct": -9.44
+    "chg_pct": -9.12
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.14,
-    "WTI": 83.98,
+    "DXY": 105.17,
+    "WTI": 84.09,
     "VIX": 18.46,
-    "asof": "2026-12-04T07:07:39Z"
+    "asof": "2026-12-04T07:22:42Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1218,7 +1218,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T07:07:39Z",
+  "board_asof": "2026-12-04T07:22:42Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
