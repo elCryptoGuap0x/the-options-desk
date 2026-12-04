@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:52:51Z",
+  "generated_at": "2026-12-04T08:07:55Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50730,
-      "chg_pct": -9.56,
+      "last": 50488,
+      "chg_pct": -10.11,
       "history": [
-        53906,
         53797,
         53406,
         53117,
@@ -196,16 +195,16 @@
         51173,
         51202,
         51433,
-        50730
+        50730,
+        50488
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1541.28,
-      "chg_pct": -2.03,
+      "last": 1543.29,
+      "chg_pct": -2.26,
       "history": [
-        1607.82,
         1611.9,
         1605.43,
         1602.98,
@@ -244,16 +243,16 @@
         1547.21,
         1555.55,
         1558.73,
-        1541.28
+        1541.28,
+        1543.29
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 66.96,
-      "chg_pct": 0.07,
+      "last": 66.72,
+      "chg_pct": -0.27,
       "history": [
-        68.23,
         68.21,
         68.13,
         68.08,
@@ -292,7 +291,8 @@
         67.45,
         67.62,
         67.81,
-        66.96
+        66.96,
+        66.72
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1214,17 +1214,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50883,
-    "high_24h": 56301,
-    "low_24h": 50923,
-    "chg_pct": -9.56
+    "last": 50484,
+    "high_24h": 55864,
+    "low_24h": 50226,
+    "chg_pct": -10.13
   },
   "macro": {
     "10Y": 5.08,
     "DXY": 105.18,
-    "WTI": 83.71,
+    "WTI": 83.58,
     "VIX": 18.46,
-    "asof": "2026-12-04T07:52:51Z"
+    "asof": "2026-12-04T08:07:55Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1232,7 +1232,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T07:52:51Z",
+  "board_asof": "2026-12-04T08:07:55Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
