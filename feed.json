@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:52:59Z",
+  "generated_at": "2026-12-04T10:08:00Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50659,
-      "chg_pct": -4.94,
+      "last": 50435,
+      "chg_pct": -5.92,
       "history": [
-        51985,
         51973,
         51843,
         51607,
@@ -196,16 +195,16 @@
         51045,
         50881,
         50857,
-        50659
+        50659,
+        50435
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1547.28,
-      "chg_pct": 0.98,
+      "last": 1545.82,
+      "chg_pct": 0.65,
       "history": [
-        1582.84,
         1578.34,
         1578.71,
         1577.12,
@@ -244,16 +243,16 @@
         1549.7,
         1544.79,
         1548.16,
-        1547.28
+        1547.28,
+        1545.82
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 66.6,
-      "chg_pct": 2.51,
+      "last": 66.68,
+      "chg_pct": 1.44,
       "history": [
-        67.33,
         67.16,
         67.2,
         67.35,
@@ -292,7 +291,8 @@
         66.97,
         66.85,
         66.88,
-        66.6
+        66.6,
+        66.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1117,17 +1117,17 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
-      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "ts": "2026-12-04T09:32:06Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
       "summary": "London's FTSE 100 has outpaced the Nasdaq-100 as investors look for a defense against market volatility.",
       "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
       "ts": "2026-12-04T09:07:43Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "AI, quantum computing and encryption security explained",
+      "summary": "Cryptography, encryption, post-quantum cryptography \u2014 these are all terms you may have come across. Let's break down what's happened and what it all means.",
+      "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+      "ts": "2026-12-04T07:19:31Z"
     },
     {
       "tag": "MARKETS",
@@ -1200,17 +1200,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50659,
+    "last": 50551,
     "high_24h": 54919,
     "low_24h": 50091,
-    "chg_pct": -4.73
+    "chg_pct": -5.8
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.23,
-    "WTI": 82.92,
-    "VIX": 20.96,
-    "asof": "2026-12-04T09:52:59Z"
+    "DXY": 105.22,
+    "WTI": 82.82,
+    "VIX": 21.07,
+    "asof": "2026-12-04T10:08:00Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1218,7 +1218,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T09:52:59Z",
+  "board_asof": "2026-12-04T10:08:00Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
