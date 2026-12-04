@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:37:50Z",
+  "generated_at": "2026-12-04T06:52:39Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 52157,
-      "chg_pct": -9.16,
+      "last": 51647,
+      "chg_pct": -9.29,
       "history": [
-        59674,
         59617,
         52153,
         54293,
@@ -196,16 +195,16 @@
         51807,
         51677,
         51822,
-        52157
+        52157,
+        51647
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1563.42,
-      "chg_pct": -2.54,
+      "last": 1556.01,
+      "chg_pct": -2.53,
       "history": [
-        1674.94,
         1672.51,
         1526.94,
         1613.66,
@@ -244,16 +243,16 @@
         1565.17,
         1551.4,
         1554.12,
-        1563.42
+        1563.42,
+        1556.01
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 67.53,
-      "chg_pct": -1.12,
+      "last": 67.68,
+      "chg_pct": -0.14,
       "history": [
-        72.54,
         72.46,
         64.0,
         68.66,
@@ -292,7 +291,8 @@
         67.15,
         66.92,
         67.17,
-        67.53
+        67.53,
+        67.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -337,7 +337,7 @@
         738.57,
         738.72,
         738.5,
-        738.04,
+        738.05,
         738.27,
         739.03,
         739.18
@@ -627,7 +627,7 @@
         466.89,
         465.92,
         466.86,
-        467.14,
+        467.07,
         467.11
       ],
       "status": "watching",
@@ -1002,7 +1002,7 @@
         28.99,
         28.98,
         29.2,
-        30.15,
+        30.16,
         29.65,
         29.59,
         29.59,
@@ -1117,17 +1117,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+      "summary": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions.",
+      "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+      "ts": "2026-12-04T06:50:38Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
       "summary": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
       "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
       "ts": "2026-12-04T06:19:31Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Nearly 7 million bitcoin face a quantum threat. Here\u2019s what a cryptography break could mean",
-      "summary": "CoinDesk reported in April that roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys. Here's how a breakthrough in cryptography could put those holdings at risk without anyone stealing a password or acc",
-      "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
-      "ts": "2026-12-04T06:05:43Z"
     },
     {
       "tag": "MARKETS",
@@ -1138,38 +1138,38 @@
     },
     {
       "tag": "MARKETS",
-      "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
-      "summary": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions.",
-      "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
-      "ts": "2026-12-04T05:50:43Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
       "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
       "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
       "ts": "2026-12-04T05:17:33Z"
     },
     {
-      "tag": "CRYPTO",
-      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-      "summary": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography.",
-      "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-      "ts": "2026-12-04T04:53:55Z"
+      "tag": "OPTIONS",
+      "title": "Index Insights: November 2026",
+      "summary": "U.S. equities fell sharply in November, with tech-led selloff taking the S&P 500\u00ae Index down nearly 9%, followed by a 7% rebound during the final, holiday-shortened week of the month.",
+      "url": "https://www.cboe.com/insights/posts/index-insights-november-2026/",
+      "ts": "2026-12-03T05:00:00Z"
     },
     {
-      "tag": "CRYPTO",
-      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-      "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-t",
-      "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-      "ts": "2026-12-04T04:16:22Z"
+      "tag": "OPTIONS",
+      "title": "Crypto\u2019s Pain is Cybersecurity\u2019s Gain",
+      "summary": "The market staged a respectable comeback after an early selloff sparked by quantum-encryption fears coupled with jitters ahead of Nvidia Chief Executive Jensen Huang\u2019s Senate hearing.",
+      "url": "https://www.cboe.com/insights/posts/cryptos-pain-is-cybersecuritys-gain/",
+      "ts": "2026-12-03T05:00:00Z"
     },
     {
-      "tag": "CRYPTO",
-      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-      "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-      "ts": "2026-12-03T21:42:27Z"
+      "tag": "OPTIONS",
+      "title": "Introducing Level Up with LIZ & JNY: Live from the Floor at Cboe",
+      "summary": "Liz Dierking and Jenny Andrews are back where their careers started, the Cboe trading floor in Chicago. Former market makers and 15-year co-hosts of the LIZ & JNY Show at tastylive, Liz and Jenny are beginning a new show, live from the Cboe",
+      "url": "https://www.cboe.com/insights/posts/introducing-level-up-with-liz-jny-live-from-the-floor-at-cboe/",
+      "ts": "2026-12-03T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Cboe Unveils New Customer Experience Center at Chicago Trading Floor",
+      "summary": "Overlooking the current trading floor, the space reflects the history of Cboe and the trading floor, with a curated collection of historic photographs, hands-on experiences and educational touchpoints highlighting the evolution of Cboe and ",
+      "url": "https://www.cboe.com/insights/posts/cboe-unveils-new-customer-experience-center-at-chicago-trading-floor/",
+      "ts": "2026-12-03T05:00:00Z"
     }
   ],
   "calendar": [
@@ -1214,17 +1214,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 52157,
+    "last": 51639,
     "high_24h": 57012,
     "low_24h": 50923,
     "chg_pct": -9.29
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.11,
-    "WTI": 83.85,
+    "DXY": 105.14,
+    "WTI": 84.03,
     "VIX": 18.46,
-    "asof": "2026-12-04T06:37:50Z"
+    "asof": "2026-12-04T06:52:39Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1232,7 +1232,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T06:37:50Z",
+  "board_asof": "2026-12-04T06:52:39Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
