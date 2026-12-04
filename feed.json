@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:45:00Z",
+  "generated_at": "2026-12-04T22:00:11Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48174,
-      "chg_pct": -10.36,
+      "last": 48002,
+      "chg_pct": -10.56,
       "history": [
-        50783,
         50783,
         51056,
         51206,
@@ -211,16 +210,16 @@
         48596,
         48466,
         48075,
-        48174
+        48174,
+        48002
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1508.14,
-      "chg_pct": -7.94,
+      "last": 1498.38,
+      "chg_pct": -8.35,
       "history": [
-        1551.94,
         1551.94,
         1559.05,
         1557.31,
@@ -259,16 +258,16 @@
         1530.44,
         1524.16,
         1510.13,
-        1508.14
+        1508.14,
+        1498.38
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.4,
-      "chg_pct": -11.61,
+      "last": 60.66,
+      "chg_pct": -12.57,
       "history": [
-        64.13,
         64.13,
         64.28,
         64.36,
@@ -307,7 +306,8 @@
         62.23,
         61.67,
         61.22,
-        61.4
+        61.4,
+        60.66
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -528,7 +528,7 @@
         19.08,
         19.04,
         19.07,
-        19.07,
+        19.08,
         19.02,
         18.99,
         19.04,
@@ -828,7 +828,7 @@
         283.88,
         284.32,
         283.66,
-        283.71,
+        283.7,
         284.36,
         284.46,
         284.62,
@@ -1021,7 +1021,7 @@
         27.26,
         27.22,
         26.97,
-        27.41,
+        27.42,
         27.42,
         27.17,
         27.29,
@@ -1132,6 +1132,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nvidia says quarterly earnings filing will be delayed",
+      "summary": "Nvidia said in a filing that it won\u2019t be able to submit its quarterly earnings statement on time with the SEC.",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "ts": "2026-12-04T21:58:16Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "ts": "2026-12-04T21:55:10Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
       "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here\u2019s what fund investors should watch.",
       "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
@@ -1143,20 +1157,6 @@
       "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
       "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
       "ts": "2026-12-04T21:28:07Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Business leaders warn AI boom could be leaving Black Americans behind",
-      "summary": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
-      "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
-      "ts": "2026-12-04T21:24:04Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-      "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
-      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-      "ts": "2026-12-04T21:11:46Z"
     },
     {
       "tag": "OPTIONS",
@@ -1215,17 +1215,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48170,
+    "last": 47962,
     "high_24h": 54244,
     "low_24h": 47626,
-    "chg_pct": -10.41
+    "chg_pct": -10.63
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.94,
-    "WTI": 83.02,
+    "DXY": 104.95,
+    "WTI": 83.01,
     "VIX": 21.67,
-    "asof": "2026-12-04T21:45:00Z"
+    "asof": "2026-12-04T22:00:11Z"
   },
   "pulse": null,
   "today_label": "Fri 12/4",
@@ -1233,7 +1233,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-04T21:45:00Z",
+  "board_asof": "2026-12-04T22:00:11Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
