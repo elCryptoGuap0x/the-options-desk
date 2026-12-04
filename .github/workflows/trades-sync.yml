@@ -1,0 +1,62 @@
+name: Trades sync
+
+# Added 12/4 (user: "sync every hour during market hours"). A scheduled
+# Claude session with the Robinhood connector reads the agentic account's
+# option fills, rebuilds data/trades.jsonl from main with
+# scripts/rh_orders_to_log.py, and force-pushes it to the trades-sync
+# branch (a mailbox: one commit on top of main, nothing else). This job
+# checks that log with scripts/check_trade_log.py -- only the public fields,
+# no rows lost -- and copies it to main, then dispatches desk-tape.yml
+# (a push made with GITHUB_TOKEN doesn't trigger other workflows itself).
+# Only data/trades.jsonl is taken from the branch; nothing else on it
+# ever reaches main.
+
+on:
+  push:
+    branches: [trades-sync]
+    paths:
+      - data/trades.jsonl
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: feed-writer
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check the log and copy it to main
+        run: |
+          git config user.name "desk-bot"
+          git config user.email "desk-bot@users.noreply.github.com"
+          git fetch -q --depth 1 origin trades-sync
+          git show FETCH_HEAD:data/trades.jsonl > "$RUNNER_TEMP/new.jsonl"
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 scripts/check_trade_log.py "$RUNNER_TEMP/new.jsonl" --base data/trades.jsonl || exit 1
+            if cmp -s "$RUNNER_TEMP/new.jsonl" data/trades.jsonl; then
+              echo "Trade log unchanged -- nothing to publish."; exit 0
+            fi
+            cp "$RUNNER_TEMP/new.jsonl" data/trades.jsonl
+            git add data/trades.jsonl
+            git commit -q -m "Sync trades $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+            if git push -q origin HEAD:main; then
+              echo "Published."
+              gh workflow run desk-tape.yml --ref main || echo "desk-tape dispatch failed -- the keeper will pick it up"
+              exit 0
+            fi
+            echo "Push raced another writer -- retrying ($i)"; sleep 5
+          done
+          exit 1
