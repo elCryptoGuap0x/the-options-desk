@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:52:32Z",
+  "generated_at": "2026-12-04T06:07:33Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51807,
-      "chg_pct": -9.29,
+      "last": 51677,
+      "chg_pct": -8.94,
       "history": [
-        59675,
         59757,
         59701,
         59674,
@@ -196,16 +195,16 @@
         51643,
         51592,
         51574,
-        51807
+        51807,
+        51677
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1565.17,
-      "chg_pct": -1.62,
+      "last": 1551.4,
+      "chg_pct": -2.15,
       "history": [
-        1674.49,
         1676.47,
         1676.37,
         1674.94,
@@ -244,16 +243,16 @@
         1573.42,
         1573.68,
         1567.51,
-        1565.17
+        1565.17,
+        1551.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 67.15,
-      "chg_pct": -1.35,
+      "last": 66.92,
+      "chg_pct": -1.43,
       "history": [
-        72.51,
         72.67,
         72.61,
         72.54,
@@ -292,7 +291,8 @@
         67.42,
         67.16,
         67.08,
-        67.15
+        67.15,
+        66.92
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -337,7 +337,7 @@
         738.57,
         738.72,
         738.5,
-        738.05,
+        738.04,
         738.27,
         739.03,
         739.18
@@ -627,7 +627,7 @@
         466.89,
         465.92,
         466.86,
-        467.07,
+        467.14,
         467.11
       ],
       "status": "watching",
@@ -1002,7 +1002,7 @@
         28.99,
         28.98,
         29.2,
-        30.16,
+        30.15,
         29.65,
         29.59,
         29.59,
@@ -1116,11 +1116,25 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Could someone steal your bitcoin without your keys? The math behind the NSA warning",
+      "summary": "CoinDesk reported in April that roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys. Here's how a breakthrough in cryptography could put those holdings at risk without anyone stealing a password or acc",
+      "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+      "ts": "2026-12-04T06:05:43Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
       "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
       "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "ts": "2026-12-04T05:34:09Z"
+      "ts": "2026-12-04T06:03:37Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+      "summary": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions.",
+      "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+      "ts": "2026-12-04T05:50:43Z"
     },
     {
       "tag": "MARKETS",
@@ -1151,25 +1165,11 @@
       "ts": "2026-12-04T04:16:22Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-      "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
-      "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-      "ts": "2026-12-04T03:51:41Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
       "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
       "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
       "ts": "2026-12-03T21:42:27Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
-      "summary": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
-      "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
-      "ts": "2026-12-03T18:27:37Z"
     }
   ],
   "calendar": [
@@ -1214,17 +1214,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51811,
-    "high_24h": 57466,
+    "last": 51652,
+    "high_24h": 57012,
     "low_24h": 50923,
-    "chg_pct": -9.41
+    "chg_pct": -8.94
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.12,
-    "WTI": 83.5,
+    "DXY": 105.1,
+    "WTI": 83.87,
     "VIX": 18.46,
-    "asof": "2026-12-04T05:52:32Z"
+    "asof": "2026-12-04T06:07:33Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1232,7 +1232,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T05:52:32Z",
+  "board_asof": "2026-12-04T06:07:33Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
