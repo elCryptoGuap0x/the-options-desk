@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:14:57Z",
+  "generated_at": "2026-12-04T21:29:59Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48466,
-      "chg_pct": -6.91,
+      "last": 48075,
+      "chg_pct": -10.59,
       "history": [
-        51155,
         51073,
         50783,
         50783,
@@ -211,16 +210,16 @@
         48233,
         48255,
         48596,
-        48466
+        48466,
+        48075
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1524.16,
-      "chg_pct": -4.95,
+      "last": 1510.13,
+      "chg_pct": -7.68,
       "history": [
-        1563.31,
         1558.8,
         1551.94,
         1551.94,
@@ -259,16 +258,16 @@
         1528.35,
         1530.57,
         1530.44,
-        1524.16
+        1524.16,
+        1510.13
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.67,
-      "chg_pct": -9.3,
+      "last": 61.22,
+      "chg_pct": -11.25,
       "history": [
-        64.59,
         64.48,
         64.13,
         64.13,
@@ -307,7 +306,8 @@
         61.52,
         61.58,
         62.23,
-        61.67
+        61.67,
+        61.22
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -354,7 +354,7 @@
         727.8,
         728.29,
         728.34,
-        728.14,
+        728.16,
         728.08
       ],
       "status": "watching",
@@ -409,10 +409,9 @@
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 507.58,
+      "last": 507.56,
       "chg_pct": -0.81,
       "history": [
-        510.09,
         509.86,
         509.77,
         509.34,
@@ -451,7 +450,8 @@
         507.8,
         508.14,
         508.0,
-        507.58
+        507.73,
+        507.56
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -498,17 +498,16 @@
         276.05,
         276.4,
         276.14,
-        275.83,
+        275.84,
         275.83
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 19.59,
-      "chg_pct": 7.11,
+      "last": 19.6,
+      "chg_pct": 7.16,
       "history": [
-        19.34,
         19.33,
         19.29,
         19.38,
@@ -529,7 +528,7 @@
         19.08,
         19.04,
         19.07,
-        19.07,
+        19.08,
         19.02,
         18.99,
         19.04,
@@ -547,7 +546,8 @@
         19.55,
         19.5,
         19.5,
-        19.59
+        19.64,
+        19.6
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -828,7 +828,7 @@
         283.88,
         284.32,
         283.66,
-        283.71,
+        283.7,
         284.36,
         284.46,
         284.62,
@@ -1021,7 +1021,7 @@
         27.26,
         27.22,
         26.97,
-        27.41,
+        27.42,
         27.42,
         27.17,
         27.29,
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Bitcoin faces a race against time to prepare for quantum threat",
+      "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "ts": "2026-12-04T21:28:07Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "10-year Treasury yield slides after unexpected November decline in jobs",
       "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
       "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
@@ -1150,13 +1157,6 @@
       "summary": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
       "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
       "ts": "2026-12-04T21:05:59Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Bitcoin faces a race against time to prepare for quantum threat",
-      "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-      "ts": "2026-12-04T20:52:17Z"
     },
     {
       "tag": "OPTIONS",
@@ -1215,17 +1215,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48417,
+    "last": 48220,
     "high_24h": 54244,
     "low_24h": 47626,
-    "chg_pct": -6.91
+    "chg_pct": -10.47
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.92,
-    "WTI": 83.21,
-    "VIX": 21.9,
-    "asof": "2026-12-04T21:14:57Z"
+    "DXY": 104.94,
+    "WTI": 83.01,
+    "VIX": 21.65,
+    "asof": "2026-12-04T21:29:59Z"
   },
   "pulse": null,
   "today_label": "Fri 12/4",
@@ -1233,7 +1233,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-04T21:14:57Z",
+  "board_asof": "2026-12-04T21:29:59Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
