@@ -39,7 +39,7 @@ import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from desk_tracker import BAND, CT, LEVEL_NAMES, bar_end_ct, hm, load, pick_date
+from desk_tracker import BAND, CT, LEVEL_NAMES, bar_end_ct, hm, load, pick_date, prior_day_inputs
 
 MAIN = ["SPY", "QQQ"]
 LEADERS = ["NVDA", "AAPL", "MSFT", "AMZN", "META", "GOOGL", "AVGO", "TSLA", "SMH"]
@@ -230,6 +230,10 @@ def build(state, d, now=None):
     simple = (load(state, "simple", d) or {}).get("bars") or {}
     leaders_raw = (load(state, "leader-bars", d) or {}).get("bars") or {}
     levels = load(state, "levels", d) or {}
+    if not pc or not levels:
+        pc_prev, lv_prev = prior_day_inputs(state, d)
+        pc = pc or pc_prev
+        levels = levels or lv_prev
 
     def upto(bars):  # only finished bars (matters for --now replays)
         return [b for b in bars if now is None or end_of(b) <= now]
@@ -293,12 +297,7 @@ def main():
     now = datetime.fromisoformat(a.now) if a.now else datetime.now(timezone.utc)
     today = now.astimezone(CT).date()
     # newest day that actually has session bars (premarket-only days have none yet)
-    d = None
-    for cand in sorted((p.name[len("simple-"):-len(".json")] for p in state.glob("simple-*.json")), reverse=True):
-        if cand <= today.isoformat() and (state / f"prior-close-{cand}.json").exists():
-            d = cand
-            break
-    d = d or pick_date(state, today)
+    d = pick_date(state, today)
     out = build(state, d, now.astimezone(timezone.utc)) if d else None
     if not out:
         print("[desk_notes] no session bars yet -- leaving desk_notes as is")
