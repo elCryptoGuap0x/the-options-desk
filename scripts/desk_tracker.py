@@ -56,10 +56,37 @@ def load(state, name, d):
         return None
 
 
+def days_with(state, name):
+    pre = name + "-"
+    return sorted(p.name[len(pre):-len(".json")] for p in state.glob(f"{pre}*.json")
+                  if len(p.name) == len(pre) + len("YYYY-MM-DD.json"))
+
+
 def pick_date(state, today):
-    days = sorted(p.name[len("prior-close-"):-len(".json")] for p in state.glob("prior-close-*.json"))
-    days = [d for d in days if d <= today.isoformat()]
+    # 12/4 fix: the clerk doesn't always write prior-close/levels for a new
+    # day (it didn't on 12/4), so a day with session bars counts too.
+    days = set(days_with(state, "prior-close")) | set(days_with(state, "simple"))
+    days = sorted(d for d in days if d <= today.isoformat())
     return days[-1] if days else None
+
+
+def prior_day_inputs(state, d):
+    """(prior closes, {SPY|QQQ: {PDH, PDL, PDC}}) from the previous day's bars,
+    for days the clerk wrote bars but no prior-close/levels file."""
+    prev = [x for x in days_with(state, "simple") if x < d]
+    if not prev:
+        return {}, {}
+    p = prev[-1]
+    bars = dict((load(state, "leader-bars", p) or {}).get("bars") or {})
+    bars.update((load(state, "simple", p) or {}).get("bars") or {})
+    pc, lv = {}, {}
+    for s, b in bars.items():
+        if not b:
+            continue
+        pc[s] = float(b[-1][4])
+        if s in ("SPY", "QQQ"):
+            lv[s] = {"PDH": max(float(x[2]) for x in b), "PDL": min(float(x[3]) for x in b), "PDC": pc[s]}
+    return pc, lv
 
 
 def vwap(bars):
@@ -87,6 +114,10 @@ def build(state, d):
     leaders = (load(state, "leader-bars", d) or {}).get("bars") or {}
     levels = load(state, "levels", d) or {}
     oi = load(state, "oi", d) or {}
+    if not pc or not levels:
+        pc_prev, lv_prev = prior_day_inputs(state, d)
+        pc = pc or pc_prev
+        levels = levels or lv_prev
 
     tickers, last_bar = [], None
     for s in SYMS:
