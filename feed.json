@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:08:02Z",
+  "generated_at": "2026-12-04T05:22:28Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51643,
-      "chg_pct": -11.83,
+      "last": 51592,
+      "chg_pct": -11.39,
       "history": [
-        59640,
         59644,
         59644,
         59675,
@@ -196,16 +195,16 @@
         51724,
         51724,
         51746,
-        51643
+        51643,
+        51592
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1573.42,
-      "chg_pct": -4.19,
+      "last": 1573.68,
+      "chg_pct": -3.52,
       "history": [
-        1671.85,
         1672.49,
         1672.49,
         1674.49,
@@ -244,16 +243,16 @@
         1574.85,
         1574.85,
         1575.03,
-        1573.42
+        1573.42,
+        1573.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 67.42,
-      "chg_pct": -4.16,
+      "last": 67.16,
+      "chg_pct": -3.76,
       "history": [
-        72.4,
         72.43,
         72.43,
         72.51,
@@ -292,7 +291,8 @@
         67.49,
         67.49,
         67.53,
-        67.42
+        67.42,
+        67.16
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1117,17 +1117,24 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-      "summary": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
-      "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
-      "ts": "2026-12-04T04:57:36Z"
+      "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+      "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
+      "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+      "ts": "2026-12-04T05:17:33Z"
     },
     {
       "tag": "MARKETS",
       "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
       "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
       "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "ts": "2026-12-04T04:54:48Z"
+      "ts": "2026-12-04T05:16:07Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+      "summary": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
+      "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
+      "ts": "2026-12-04T04:57:36Z"
     },
     {
       "tag": "CRYPTO",
@@ -1149,13 +1156,6 @@
       "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
       "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
       "ts": "2026-12-04T03:51:41Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
-      "summary": "Moody's cut Nike's senior unsecured rating to A3 from A2 and kept its outlook negative, citing a prolonged turnaround and pressure in Greater China.",
-      "url": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
-      "ts": "2026-12-04T02:48:30Z"
     },
     {
       "tag": "CRYPTO",
@@ -1214,17 +1214,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51643,
+    "last": 51592,
     "high_24h": 57466,
     "low_24h": 50923,
-    "chg_pct": -11.83
+    "chg_pct": -11.39
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.08,
+    "DXY": 105.09,
     "WTI": 83.56,
     "VIX": 18.46,
-    "asof": "2026-12-04T05:08:02Z"
+    "asof": "2026-12-04T05:22:28Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1232,7 +1232,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T05:08:02Z",
+  "board_asof": "2026-12-04T05:22:28Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
