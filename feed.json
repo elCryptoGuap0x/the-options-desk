@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:07:33Z",
+  "generated_at": "2026-12-04T06:22:35Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51677,
-      "chg_pct": -8.94,
+      "last": 51822,
+      "chg_pct": -8.59,
       "history": [
-        59757,
         59701,
         59674,
         59617,
@@ -196,16 +195,16 @@
         51592,
         51574,
         51807,
-        51677
+        51677,
+        51822
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1551.4,
-      "chg_pct": -2.15,
+      "last": 1554.12,
+      "chg_pct": -2.09,
       "history": [
-        1676.47,
         1676.37,
         1674.94,
         1672.51,
@@ -244,16 +243,16 @@
         1573.68,
         1567.51,
         1565.17,
-        1551.4
+        1551.4,
+        1554.12
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 66.92,
-      "chg_pct": -1.43,
+      "last": 67.17,
+      "chg_pct": -0.68,
       "history": [
-        72.67,
         72.61,
         72.54,
         72.46,
@@ -292,7 +291,8 @@
         67.16,
         67.08,
         67.15,
-        66.92
+        66.92,
+        67.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -337,7 +337,7 @@
         738.57,
         738.72,
         738.5,
-        738.04,
+        738.05,
         738.27,
         739.03,
         739.18
@@ -627,7 +627,7 @@
         466.89,
         465.92,
         466.86,
-        467.14,
+        467.07,
         467.11
       ],
       "status": "watching",
@@ -1002,7 +1002,7 @@
         28.99,
         28.98,
         29.2,
-        30.15,
+        30.16,
         29.65,
         29.59,
         29.59,
@@ -1116,6 +1116,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
+      "summary": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
+      "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
+      "ts": "2026-12-04T06:19:31Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Could someone steal your bitcoin without your keys? The math behind the NSA warning",
       "summary": "CoinDesk reported in April that roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys. Here's how a breakthrough in cryptography could put those holdings at risk without anyone stealing a password or acc",
@@ -1142,13 +1149,6 @@
       "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
       "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
       "ts": "2026-12-04T05:17:33Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-      "summary": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
-      "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
-      "ts": "2026-12-04T04:57:36Z"
     },
     {
       "tag": "CRYPTO",
@@ -1214,17 +1214,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51652,
+    "last": 51810,
     "high_24h": 57012,
     "low_24h": 50923,
-    "chg_pct": -8.94
+    "chg_pct": -8.59
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.1,
-    "WTI": 83.87,
+    "DXY": 105.07,
+    "WTI": 84.09,
     "VIX": 18.46,
-    "asof": "2026-12-04T06:07:33Z"
+    "asof": "2026-12-04T06:22:35Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1232,7 +1232,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T06:07:33Z",
+  "board_asof": "2026-12-04T06:22:35Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
