@@ -6,6 +6,7 @@ Static GitHub Pages site (elcryptoguap0x.github.io/the-options-desk): `index.htm
 - `feed.json` is written by two GitHub Actions. **Don't hand-edit it**; change the script that writes the field instead.
   - `desk-tape.yml` → `scripts/live_feed.py`: tickets, stats, weeks, session (market hours), calendar, captions. Triggered by a push that changes `data/trades.jsonl`, by `keeper.yml` every 10 minutes in market hours, and by any push that changes the script. `scripts/paper_feed.py` is no longer run; `live_feed.py` imports helpers from it.
   - `desk-tape.yml` → `scripts/desk_tracker.py`: `desk_tracker` (the Desk tracker section): the clerk's 11-ticker board with ▲/■/▼ vs VWAP (prior close before the open), SPY/QQQ key levels (premarket and prior-day high/low/close) and 0DTE open interest, from the clerk's `logs/jj-clerk/state/` files on `claude/jolly-johnson-b9u9wn` (the RH-Agentic-Backup session commits them every 5 minutes; its trading is retired as of 12/3). The clerk's and the user's alert lines (`lines-*.json`, `alerts-*.json`) are never checked out or published.
+  - `desk-tape.yml` → `scripts/desk_notes.py`: `desk_notes` (the Desk notes section): a short event timeline computed from the same clerk bars (open, SPY/QQQ key-level breaks held 3 closes or failed once, VWAP side changes, new highs/lows at most hourly, hourly leader breadth, the close). Mechanical, ~10-25 notes a day; never reads alert lines.
   - `tape.yml` → `scripts/tape_update.py`: the whole market board (crypto from CoinGecko, stocks from Yahoo) plus `board_asof`, news (newest first across the Fed, Cboe, CoinDesk and CNBC Top News feeds, at most 4 per feed, age-gated), macro, btc_range, and session/generated_at outside market hours (24/7, every 15 min via the keeper). `desk-tape.yml` also runs it before `live_feed.py`.
   - `keeper.yml` writes nothing. GitHub's cron barely fires for this repo, so it runs around the clock: during market hours it dispatches `desk-tape.yml` every 10 minutes (plus once after the close), and at all other times, weekends included, `tape.yml` every 15 minutes. Any desk-tape or tape run starts a keeper if none is running.
   - Both use the `feed-writer` concurrency group. Keep it shared so they never race.
@@ -16,7 +17,7 @@ Static GitHub Pages site (elcryptoguap0x.github.io/the-options-desk): `index.htm
 ## Public-page rules
 - Trades are real money. Show **percent only**: never publish quantity, dollar P&L, account value or position size (the September weeks' $ figures are the existing closed record).
 - No strategy on the page: no line tags, rule names, stops, targets or reasons a setup was skipped. Show symbol, call/put, times (CT), premium in and out, %, and one plain-English sentence.
-- Never invent or "fill in" a ticket. A ticket shows only once the log has both its open and close fill. Never publish the agent's own notes or reasons.
+- Never invent or "fill in" a ticket. A ticket shows only once the log has both its open and close fill (or a broker-confirmed expiry, `"how": "expired"`, premium 0). Never publish the agent's own notes or reasons.
 - Keep the disclaimers (entertainment, not advice) in the footer.
 - The page must work at phone width (~400px). Most viewers are on phones.
 
