@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:53:19Z",
+  "generated_at": "2026-12-04T11:08:17Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51250,
-      "chg_pct": -3.29,
+      "last": 51134,
+      "chg_pct": -3.48,
       "history": [
-        51445,
         51284,
         51593,
         51447,
@@ -196,16 +195,16 @@
         50435,
         50792,
         51482,
-        51250
+        51250,
+        51134
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1568.08,
-      "chg_pct": 2.8,
+      "last": 1563.38,
+      "chg_pct": 2.81,
       "history": [
-        1572.61,
         1566.79,
         1571.93,
         1569.8,
@@ -244,16 +243,16 @@
         1545.82,
         1556.67,
         1577.02,
-        1568.08
+        1568.08,
+        1563.38
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 67.13,
-      "chg_pct": 3.64,
+      "last": 66.79,
+      "chg_pct": 3.76,
       "history": [
-        67.12,
         66.46,
         66.29,
         66.61,
@@ -292,7 +291,8 @@
         66.68,
         67.14,
         67.68,
-        67.13
+        67.13,
+        66.79
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -337,7 +337,7 @@
         738.57,
         738.72,
         738.5,
-        738.04,
+        738.05,
         738.27,
         739.03,
         739.18
@@ -627,7 +627,7 @@
         466.89,
         465.92,
         466.86,
-        467.14,
+        467.07,
         467.11
       ],
       "status": "watching",
@@ -1002,7 +1002,7 @@
         28.99,
         28.98,
         29.2,
-        30.15,
+        30.16,
         29.65,
         29.59,
         29.59,
@@ -1117,6 +1117,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+      "summary": "Russia has accused European governments of discussing plans to blockade and potentially annex Kaliningrad.",
+      "url": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+      "ts": "2026-12-04T11:03:42Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "CNBC\u2019s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
+      "summary": "CNBC\u2019s 2026 Formula 1 team valuations rank Ferrari first at $10 billion, with the sport\u2019s 11 teams averaging $5.4 billion.",
+      "url": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
+      "ts": "2026-12-04T11:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
       "summary": "London's FTSE 100 has outpaced the Nasdaq-100 as investors look for a defense against market volatility.",
       "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
@@ -1130,46 +1144,18 @@
       "ts": "2026-12-04T07:19:31Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
-      "summary": "U.S. soldiers who survived Iranian attacks described poor military defense and chaotic medical response, contrasting with the Army's claim it did all it could.",
-      "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
-      "ts": "2026-12-04T06:57:20Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
-      "summary": "Max Verstappen told CNBC how he balances data, experience and instinct as Formula 1 teams process ever growing amounts of information.",
-      "url": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
-      "ts": "2026-12-04T06:55:42Z"
-    },
-    {
       "tag": "OPTIONS",
-      "title": "Index Insights: November 2026",
-      "summary": "U.S. equities fell sharply in November, with tech-led selloff taking the S&P 500\u00ae Index down nearly 9%, followed by a 7% rebound during the final, holiday-shortened week of the month.",
-      "url": "https://www.cboe.com/insights/posts/index-insights-november-2026/",
+      "title": "From the Shadows: Cboe\u2019s RPI and the Advantage of Premium Products in a Non-Displayed World",
+      "summary": "Increased volatility during the first half of 2026 may have been the catalyst for record trading activity, with U.S. equities Average Daily Volume (ADV) peaking at 23.4 billion shares in June 2026.",
+      "url": "https://www.cboe.com/insights/posts/from-the-shadows-cboes-rpi-and-the-advantage-of-premium-products-in-a-non-displayed-world/",
       "ts": "2026-12-03T05:00:00Z"
     },
     {
       "tag": "OPTIONS",
-      "title": "Crypto\u2019s Pain is Cybersecurity\u2019s Gain",
-      "summary": "The market staged a respectable comeback after an early selloff sparked by quantum-encryption fears coupled with jitters ahead of Nvidia Chief Executive Jensen Huang\u2019s Senate hearing.",
-      "url": "https://www.cboe.com/insights/posts/cryptos-pain-is-cybersecuritys-gain/",
-      "ts": "2026-12-03T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Introducing Level Up with LIZ & JNY: Live from the Floor at Cboe",
-      "summary": "Liz Dierking and Jenny Andrews are back where their careers started, the Cboe trading floor in Chicago. Former market makers and 15-year co-hosts of the LIZ & JNY Show at tastylive, Liz and Jenny are beginning a new show, live from the Cboe",
-      "url": "https://www.cboe.com/insights/posts/introducing-level-up-with-liz-jny-live-from-the-floor-at-cboe/",
-      "ts": "2026-12-03T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Cboe Unveils New Customer Experience Center at Chicago Trading Floor",
-      "summary": "Overlooking the current trading floor, the space reflects the history of Cboe and the trading floor, with a curated collection of historic photographs, hands-on experiences and educational touchpoints highlighting the evolution of Cboe and ",
-      "url": "https://www.cboe.com/insights/posts/cboe-unveils-new-customer-experience-center-at-chicago-trading-floor/",
-      "ts": "2026-12-03T05:00:00Z"
+      "title": "Nvidia Keeps Wall Street on Edge",
+      "summary": "The Nasdaq Composite struggled to find its footing today with Nvidia leading the retreat following congressional scrutiny over the chipmaker\u2019s business practices and potential national security issues.",
+      "url": "https://www.cboe.com/insights/posts/nvidia-keeps-wall-street-on-edge/",
+      "ts": "2026-12-02T05:00:00Z"
     }
   ],
   "calendar": [
@@ -1214,17 +1200,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51324,
+    "last": 51134,
     "high_24h": 54919,
     "low_24h": 50091,
-    "chg_pct": -3.24
+    "chg_pct": -3.48
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.28,
-    "WTI": 82.56,
-    "VIX": 20.49,
-    "asof": "2026-12-04T10:53:19Z"
+    "DXY": 105.27,
+    "WTI": 82.64,
+    "VIX": 20.5,
+    "asof": "2026-12-04T11:08:17Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1232,7 +1218,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T10:53:19Z",
+  "board_asof": "2026-12-04T11:08:17Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
