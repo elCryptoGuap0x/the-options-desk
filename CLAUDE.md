@@ -16,7 +16,7 @@ Static GitHub Pages site (theoptionsdesk.github.io/the-options-desk): `index.htm
 ## Public-page rules
 - Trades are real money. Show **percent only**: never publish quantity, dollar P&L, account value or position size (the September weeks' $ figures are the existing closed record).
 - No strategy on the page: no line tags, rule names, stops, targets or reasons a setup was skipped. Show symbol, call/put, times (CT), premium in and out, %, and one plain-English sentence.
-- Never invent or "fill in" a ticket. A ticket shows only once the log has both its open and close fill. Never publish the agent's own notes or reasons.
+- Never invent or "fill in" a ticket. A ticket shows only once the log has both its open and close fill (or a broker-confirmed expiry, `"how": "expired"`, premium 0). Never publish the agent's own notes or reasons.
 - Keep the disclaimers (entertainment, not advice) in the footer.
 - The page must work at phone width (~400px). Most viewers are on phones.
 

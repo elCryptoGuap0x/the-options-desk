@@ -26,7 +26,16 @@ dollar amounts, order ids and account numbers are never written.
 Rewrites the whole file from the orders given, merged with what is
 already there (by trade id), so running it twice is harmless.
 
-Usage: python3 scripts/rh_orders_to_log.py ORDERS.json [MORE.json ...] [--log data/trades.jsonl]
+Expirations: an option that expires with no sale has no order, so it can't
+be seen here. Once the broker confirms it (get_option_positions shows
+pending_expiration_quantity, or get_pnl_trade_history shows the close at
+price 0), pass its option_id with --expired; the still-open round trip is
+then closed at premium 0 at that expiry's 4:00 PM ET close, marked
+"how": "expired". Never pass --expired on a guess: an in-the-money option
+is exercised or sold, not expired.
+
+Usage: python3 scripts/rh_orders_to_log.py ORDERS.json [MORE.json ...]
+           [--expired OPTION_ID ...] [--log data/trades.jsonl]
 """
 import argparse
 import json
@@ -77,7 +86,15 @@ def trade_id(opened, oid, n):
     return f"{opened['time'][:10]}-{opened['sym']}-{opened['strike']:g}{opened['type'][0].upper()}-{oid[:8]}-{n}"
 
 
-def round_trips(fs):
+def expiry_close_iso(expiry):
+    """4:00 PM New York time on the expiry date, as UTC ISO (DST-aware)."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    d = datetime.fromisoformat(expiry).replace(hour=16, tzinfo=ZoneInfo("America/New_York"))
+    return d.astimezone(ZoneInfo("UTC")).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def round_trips(fs, expired_ids=frozenset()):
     by_contract = defaultdict(list)
     for f in fs:
         by_contract[f["option_id"]].append(f)
@@ -105,9 +122,20 @@ def round_trips(fs):
                 pos, buys, sells = 0.0, [], []
         if pos > 1e-9 and buys:
             avg_in = sum(b["price"] * b["qty"] for b in buys) / sum(b["qty"] for b in buys)
-            events.append(("open", trade_id(opened, oid, n), opened, avg_in))
+            tid = trade_id(opened, oid, n)
+            events.append(("open", tid, opened, avg_in))
+            if oid in expired_ids:
+                if sells:  # partly sold, rest expired: average the sales with 0 for the remainder
+                    sold = sum(s["qty"] for s in sells)
+                    avg_out = sum(s["price"] * s["qty"] for s in sells) / (sold + pos)
+                else:
+                    avg_out = 0.0
+                events.append(("expire", tid, {"time": expiry_close_iso(opened["expiry"])}, avg_out))
     lines = []
     for kind, tid, f, prem in events:
+        if kind == "expire":
+            lines.append({"event": "close", "id": tid, "time": f["time"], "premium": round(prem, 4), "how": "expired"})
+            continue
         rec = {"event": kind, "id": tid, "time": iso_z(f["time"]), "premium": round(prem, 4)}
         if kind == "open":
             rec = {"event": "open", "id": tid, "sym": f["sym"], "type": f["type"],
@@ -120,10 +148,11 @@ def round_trips(fs):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("orders", nargs="+")
+    ap.add_argument("--expired", nargs="*", default=[], help="option_ids the broker confirms expired worthless")
     ap.add_argument("--log", default=str(Path(__file__).resolve().parent.parent / "data" / "trades.jsonl"))
     a = ap.parse_args()
 
-    new = round_trips(list(fills(load_orders(a.orders))))
+    new = round_trips(list(fills(load_orders(a.orders))), set(a.expired))
     log = Path(a.log)
     merged = {}
     if log.exists():
