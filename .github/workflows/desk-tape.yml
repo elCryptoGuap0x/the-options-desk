@@ -25,6 +25,7 @@ on:
       - scripts/live_feed.py
       - scripts/desk_tracker.py
       - scripts/desk_notes.py
+      - scripts/clerk_fill.py
       - scripts/paper_feed.py
       - scripts/tape_update.py
       - .github/workflows/desk-tape.yml
@@ -95,6 +96,7 @@ jobs:
             python3 scripts/tape_update.py || echo "tape_update failed -- continuing"
             if [ -n "$LOG_REPO" ]; then LOG_FILE="log-repo/$LOG_PATH"; else LOG_FILE="$LOG_PATH"; fi
             python3 scripts/live_feed.py --log "$LOG_FILE" --calendar-config cal-repo/logs/jj-clerk/live_config.py
+            python3 scripts/clerk_fill.py --state cal-repo/logs/jj-clerk/state || echo "clerk_fill failed -- continuing"
             python3 scripts/desk_tracker.py --state cal-repo/logs/jj-clerk/state || echo "desk_tracker failed -- continuing"
             python3 scripts/desk_notes.py --state cal-repo/logs/jj-clerk/state || echo "desk_notes failed -- continuing"
             if git diff --quiet feed.json; then echo "No changes -- skipping commit."; exit 0; fi
