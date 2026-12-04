@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:53:29Z",
+  "generated_at": "2026-12-04T13:08:31Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 52072,
-      "chg_pct": 1.67,
+      "last": 51858,
+      "chg_pct": 0.42,
       "history": [
-        52190,
         52314,
         52519,
         52061,
@@ -196,16 +195,16 @@
         51098,
         51673,
         52035,
-        52072
+        52072,
+        51858
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1582.01,
-      "chg_pct": 4.93,
+      "last": 1576.44,
+      "chg_pct": 3.56,
       "history": [
-        1605.59,
         1612.74,
         1618.42,
         1604.32,
@@ -244,16 +243,16 @@
         1566.12,
         1576.28,
         1583.51,
-        1582.01
+        1582.01,
+        1576.44
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 66.22,
-      "chg_pct": 4.85,
+      "last": 65.7,
+      "chg_pct": 3.07,
       "history": [
-        67.58,
         68.04,
         68.32,
         68.06,
@@ -292,7 +291,8 @@
         66.66,
         66.64,
         66.5,
-        66.22
+        66.22,
+        65.7
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -337,7 +337,7 @@
         738.57,
         738.72,
         738.5,
-        738.04,
+        738.05,
         738.27,
         739.03,
         739.18
@@ -627,7 +627,7 @@
         466.89,
         465.92,
         466.86,
-        467.14,
+        467.07,
         467.11
       ],
       "status": "watching",
@@ -1002,7 +1002,7 @@
         28.99,
         28.98,
         29.2,
-        30.15,
+        30.16,
         29.65,
         29.59,
         29.59,
@@ -1117,6 +1117,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Why this venture capitalist is betting on a token for U.S. home prices",
+      "summary": "MetaProp, a venture capital firm, is backing a startup called USHP which bills itself as \"the first tokenized liquid index product tracking U.S. home prices.\"",
+      "url": "https://www.cnbc.com/2026/12/04/why-this-venture-capitalist-is-betting-on-a-token-for-us-home-prices.html",
+      "ts": "2026-12-04T13:01:08Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
       "summary": "Russia has accused European governments of discussing plans to blockade and potentially annex Kaliningrad.",
       "url": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
@@ -1135,13 +1142,6 @@
       "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
       "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
       "ts": "2026-12-04T12:21:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-      "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "ts": "2026-12-04T12:04:29Z"
     },
     {
       "tag": "OPTIONS",
@@ -1200,17 +1200,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 52072,
+    "last": 51851,
     "high_24h": 54919,
     "low_24h": 50091,
-    "chg_pct": 1.71
+    "chg_pct": 0.52
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.16,
-    "WTI": 82.26,
-    "VIX": 20.01,
-    "asof": "2026-12-04T12:53:29Z"
+    "DXY": 105.19,
+    "WTI": 82.33,
+    "VIX": 19.9,
+    "asof": "2026-12-04T13:08:31Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1218,7 +1218,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T12:53:29Z",
+  "board_asof": "2026-12-04T13:08:31Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
