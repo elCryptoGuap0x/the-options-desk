@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:00:19Z",
+  "generated_at": "2026-12-04T23:15:18Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45937,
-      "chg_pct": -14.4,
+      "last": 44309,
+      "chg_pct": -17.21,
       "history": [
-        51153,
         51280,
         51129,
         50819,
@@ -211,16 +210,16 @@
         48330,
         48064,
         47408,
-        45937
+        45937,
+        44309
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1400.78,
-      "chg_pct": -14.13,
+      "last": 1396.17,
+      "chg_pct": -14.14,
       "history": [
-        1556.44,
         1560.82,
         1560.63,
         1557.77,
@@ -259,16 +258,16 @@
         1505.39,
         1496.13,
         1480.34,
-        1400.78
+        1400.78,
+        1396.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.42,
-      "chg_pct": -19.12,
+      "last": 55.17,
+      "chg_pct": -20.42,
       "history": [
-        64.18,
         64.52,
         64.43,
         64.27,
@@ -307,7 +306,8 @@
         60.83,
         60.5,
         60.25,
-        56.42
+        56.42,
+        55.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+      "summary": "Nvidia said in a filing that it won\u2019t be able to submit its quarterly earnings statement on time with the SEC.",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "ts": "2026-12-04T23:04:12Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
       "summary": "Vanguard is developing target-date investments with private assets alongside Blackstone, raising questions about fees, performance and liquidity.",
       "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
@@ -1143,13 +1150,6 @@
       "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
       "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
       "ts": "2026-12-04T22:49:55Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-      "summary": "Nvidia said in a filing that it won\u2019t be able to submit its quarterly earnings statement on time with the SEC.",
-      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-      "ts": "2026-12-04T22:48:54Z"
     },
     {
       "tag": "MARKETS",
@@ -1229,10 +1229,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45802,
-    "high_24h": 53679,
-    "low_24h": 47626,
-    "chg_pct": -14.65
+    "last": 44309,
+    "high_24h": 53521,
+    "low_24h": 45341,
+    "chg_pct": -17.48
   },
   "macro": {
     "10Y": 5.02,
@@ -1247,7 +1247,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-04T23:00:19Z",
+  "board_asof": "2026-12-04T23:15:18Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
