@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:07:57Z",
+  "generated_at": "2026-12-04T09:22:58Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51045,
-      "chg_pct": -8.22,
+      "last": 50881,
+      "chg_pct": -8.4,
       "history": [
-        52172,
         51569,
         51862,
         51985,
@@ -196,16 +195,16 @@
         50372,
         51472,
         50557,
-        51045
+        51045,
+        50881
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1549.7,
-      "chg_pct": -0.56,
+      "last": 1544.79,
+      "chg_pct": -0.97,
       "history": [
-        1588.22,
         1569.2,
         1577.25,
         1582.84,
@@ -244,16 +243,16 @@
         1540.0,
         1560.2,
         1539.99,
-        1549.7
+        1549.7,
+        1544.79
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 66.97,
-      "chg_pct": 0.72,
+      "last": 66.85,
+      "chg_pct": 0.78,
       "history": [
-        67.26,
         66.39,
         66.73,
         67.33,
@@ -292,7 +291,8 @@
         66.45,
         67.22,
         66.45,
-        66.97
+        66.97,
+        66.85
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1117,6 +1117,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+      "summary": "London's FTSE 100 has outpaced the Nasdaq-100 as investors look for a defense against market volatility.",
+      "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+      "ts": "2026-12-04T09:07:43Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
       "summary": "U.S. soldiers who survived Iranian attacks described poor military defense and chaotic medical response, contrasting with the Army's claim it did all it could.",
       "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
@@ -1135,13 +1142,6 @@
       "summary": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions.",
       "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
       "ts": "2026-12-04T06:50:38Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
-      "summary": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
-      "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
-      "ts": "2026-12-04T06:19:31Z"
     },
     {
       "tag": "OPTIONS",
@@ -1214,17 +1214,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51109,
+    "last": 50856,
     "high_24h": 54919,
     "low_24h": 50091,
-    "chg_pct": -8.16
+    "chg_pct": -8.4
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.23,
-    "WTI": 83.12,
-    "VIX": 21.37,
-    "asof": "2026-12-04T09:07:57Z"
+    "DXY": 105.19,
+    "WTI": 82.95,
+    "VIX": 21.13,
+    "asof": "2026-12-04T09:22:58Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1232,7 +1232,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T09:07:57Z",
+  "board_asof": "2026-12-04T09:22:58Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
