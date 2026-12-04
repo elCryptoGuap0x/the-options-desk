@@ -295,7 +295,7 @@
      and Top Up/Down duplicated the ribbon/board (both already sort by
      |%|). Plain text, no card chrome -- the point is reading it in five
      seconds, not another widget. */
-  .desk-facts-line { font-family: var(--mono); font-size: 12.5px; color: var(--text-dim); line-height: 1.7; }
+  .desk-facts-line { font-family: var(--mono); font-size: 12.5px; color: var(--text-dim); line-height: 1.7; grid-column: 1 / -1; }
   .desk-facts-line .good { color: var(--good); font-weight: 700; }
   .desk-facts-line .bad { color: var(--bad); font-weight: 700; }
   /* Added 9/23, real feedback: "12 names, 6 tickets" is dead air for a
@@ -386,6 +386,19 @@
        looking. 3 columns actually uses the width for density instead. */
     .board-strip { grid-template-columns: repeat(3, 1fr); }
   }
+  /* ---- desk notes (12/4): event-driven session timeline ---- */
+  .notes { display: flex; flex-direction: column; }
+  .note-row { display: grid; grid-template-columns: 62px 10px 1fr; gap: 0 8px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid var(--border-soft); }
+  .note-row:last-child { border-bottom: 0; }
+  .note-t { font-family: var(--mono); font-size: 11px; color: var(--text-faint); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .note-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--text-faint); align-self: start; margin-top: 6px; }
+  .note-dot.good { background: var(--good); } .note-dot.bad { background: var(--bad); } .note-dot.neutral { background: var(--gold); }
+  .note-text { font-size: 13.5px; color: var(--text-dim); line-height: 1.45; min-width: 0; }
+  .note-text b { font-family: var(--mono); font-size: 12.5px; letter-spacing: 0.03em; }
+  .note-row.big .note-text { color: var(--text); }
+  .notes-more { align-self: flex-start; margin-top: 6px; background: none; border: 1px solid var(--border-soft); border-radius: 6px; color: var(--text-faint); font-family: var(--mono); font-size: 11px; padding: 6px 10px; cursor: pointer; }
+  .notes-more:hover { color: var(--text); border-color: var(--gold-dim); }
+  .notes-empty { font-family: var(--mono); font-size: 12px; color: var(--text-faint); padding: 6px 0; }
   /* ---- desk tracker (12/3): the clerk's market + options tracking ---- */
   .tracker-section { margin: 34px 0 0; }
   .tracker-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin-bottom: 12px; }
@@ -1025,9 +1038,16 @@
     <div class="tracker-note" id="tracker-note"></div>
   </section>
 
+  <!-- 12/4: "On the desk" became Desk notes -- a short, event-driven
+       timeline of the session (desk_notes in feed.json, written by
+       scripts/desk_notes.py from the clerk's 5-minute bars). The old
+       scan-log line ("Quiet cycle") is gone. -->
   <section class="desk-section">
-    <div class="section-title">On the desk</div>
-    <div class="feed" id="scan-log"></div>
+    <div class="tracker-head">
+      <div class="section-title">Desk notes</div>
+      <div class="tracker-asof" id="notes-asof"></div>
+    </div>
+    <div class="notes" id="desk-notes"></div>
     <div class="desk-board" id="desk-board"></div>
     <div class="pass-lines" id="pass-lines"></div>
     <div class="desk-freshness" id="desk-freshness"></div>
@@ -1363,6 +1383,43 @@
 
   // Desk tracker, added 12/3. Every value comes from desk_tracker in
   // feed.json (numbers and a fixed symbol list), never from free text.
+  // Desk notes (12/4): newest first, the last 8 shown until "Show all".
+  var _notesOpen = false;
+  function renderDeskNotes(n, session) {
+    var el = document.getElementById("desk-notes");
+    var asof = document.getElementById("notes-asof");
+    if (!el) return;
+    var esc = function (x) { return String(x).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+    var today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Chicago" });
+    var open = session && session.market_state === "OPEN";
+    if (!n || !n.notes || !n.notes.length || (open && n.date !== today)) {
+      if (asof) asof.textContent = "";
+      el.innerHTML = '<div class="notes-empty">' + (open ? "First notes after the opening bar." : "Notes start at the 8:30 CT open.") + '</div>';
+      return;
+    }
+    var label = "";
+    if (n.date !== today) {
+      var dd = new Date(n.date + "T12:00:00Z");
+      label = "Last session · " + dd.toLocaleDateString("en-US", { weekday: "short", month: "numeric", day: "numeric", timeZone: "UTC" });
+    } else {
+      label = "Today · as of " + (n.asof || "");
+    }
+    if (asof) asof.textContent = label;
+    var rows = n.notes.slice().reverse();
+    var shown = _notesOpen ? rows : rows.slice(0, 8);
+    el.innerHTML = shown.map(function (x) {
+      var text = esc(x.text);
+      if (x.sym && /^[A-Z]{1,6}$/.test(x.sym)) text = text.replace(new RegExp("^" + x.sym + "\\b"), '<b class="c-' + x.sym + '">' + x.sym + '</b>');
+      text = text.replace(/^(Open|Close|Leaders):/, "<b>$1:</b>");
+      var big = (x.kind === "open" || x.kind === "close") ? " big" : "";
+      var t = String(x.t || "").replace(" CT", "");
+      return '<div class="note-row' + big + '"><span class="note-t">' + esc(t) + '</span>' +
+        '<span class="note-dot ' + esc(x.tone || "") + '"></span><span class="note-text">' + text + '</span></div>';
+    }).join("") + (rows.length > 8 ?
+      '<button class="notes-more" onclick="toggleNotes()">' + (_notesOpen ? "Show latest 8" : "Show all " + rows.length) + '</button>' : "");
+  }
+  window.toggleNotes = function () { _notesOpen = !_notesOpen; if (window._lastFeed) renderDeskNotes(window._lastFeed.desk_notes, window._lastFeed.session); };
+
   function renderTracker(t) {
     var sec = document.getElementById("tracker-section");
     if (!sec) return;
@@ -2765,7 +2822,8 @@
     renderMarketBoard(data.market_board, data.session);
     renderTracker(data.desk_tracker);
     renderTickets(data);
-    renderScanLog(data.scan_log_public, data.session);
+    window._lastFeed = data;
+    renderDeskNotes(data.desk_notes, data.session);
     renderDeskBoard(data.desk_board, data.desk_events, data.session, data.tickets);
     renderDeskFreshness(data.desk_freshness, data.session, data.generated_at);
     renderMacro(data.macro, data.btc_range);
