@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:22:28Z",
+  "generated_at": "2026-12-04T05:37:32Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51592,
-      "chg_pct": -11.39,
+      "last": 51574,
+      "chg_pct": -10.43,
       "history": [
-        59644,
         59644,
         59675,
         59757,
@@ -196,16 +195,16 @@
         51724,
         51746,
         51643,
-        51592
+        51592,
+        51574
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1573.68,
-      "chg_pct": -3.52,
+      "last": 1567.51,
+      "chg_pct": -3.0,
       "history": [
-        1672.49,
         1672.49,
         1674.49,
         1676.47,
@@ -244,16 +243,16 @@
         1574.85,
         1575.03,
         1573.42,
-        1573.68
+        1573.68,
+        1567.51
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 67.16,
-      "chg_pct": -3.76,
+      "last": 67.08,
+      "chg_pct": -2.56,
       "history": [
-        72.43,
         72.43,
         72.51,
         72.67,
@@ -292,7 +291,8 @@
         67.49,
         67.53,
         67.42,
-        67.16
+        67.16,
+        67.08
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1117,17 +1117,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "ts": "2026-12-04T05:34:09Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
       "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
       "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
       "ts": "2026-12-04T05:17:33Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
-      "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "ts": "2026-12-04T05:16:07Z"
     },
     {
       "tag": "MARKETS",
@@ -1214,17 +1214,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51592,
+    "last": 51574,
     "high_24h": 57466,
     "low_24h": 50923,
-    "chg_pct": -11.39
+    "chg_pct": -10.51
   },
   "macro": {
     "10Y": 5.08,
     "DXY": 105.09,
-    "WTI": 83.56,
+    "WTI": 83.49,
     "VIX": 18.46,
-    "asof": "2026-12-04T05:22:28Z"
+    "asof": "2026-12-04T05:37:32Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1232,7 +1232,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T05:22:28Z",
+  "board_asof": "2026-12-04T05:37:32Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
