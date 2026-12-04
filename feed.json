@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T13:23:33Z",
+  "generated_at": "2026-12-04T14:23:46Z",
   "session": {
     "day_label": "FRI",
-    "market_state": "CLOSED",
-    "next_open": "TODAY 8:30 CT",
-    "next_open_iso": "2026-12-04T14:30:00Z",
+    "market_state": "OPEN",
+    "next_open": "MON 8:30 CT",
+    "next_open_iso": "2026-12-07T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
   },
@@ -20,7 +20,7 @@
     "prior_week_record": null,
     "prior_week_net_usd": null,
     "session_pnl_usd": null,
-    "today_record": "1-2 today",
+    "today_record": "",
     "paper": false
   },
   "sparkline_cum_pct": [
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 52141,
-      "chg_pct": -1.69,
+      "last": 51815,
+      "chg_pct": -1.88,
       "history": [
-        51724,
         51746,
         51643,
         51592,
@@ -196,16 +195,16 @@
         51867,
         52407,
         52268,
-        52141
+        52141,
+        51815
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1584.64,
-      "chg_pct": 1.41,
+      "last": 1583.15,
+      "chg_pct": 1.17,
       "history": [
-        1574.85,
         1575.03,
         1573.42,
         1573.68,
@@ -244,16 +243,16 @@
         1575.47,
         1591.37,
         1585.55,
-        1584.64
+        1584.64,
+        1583.15
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 65.87,
-      "chg_pct": -0.42,
+      "last": 65.63,
+      "chg_pct": -0.83,
       "history": [
-        67.49,
         67.53,
         67.42,
         67.16,
@@ -292,7 +291,8 @@
         65.78,
         66.35,
         66.01,
-        65.87
+        65.87,
+        65.63
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1117,31 +1117,31 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-      "ts": "2026-12-04T14:04:15Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+      "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
       "summary": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
       "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "ts": "2026-12-04T14:01:23Z"
+      "ts": "2026-12-04T14:22:36Z"
     },
     {
       "tag": "MARKETS",
-      "title": "The cyber industry\u2019s 'open secret': AI attacks are overwhelming the firms meant to stop them",
-      "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic\u2019s research has added urgency to post-quantum migration",
-      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-      "ts": "2026-12-04T13:58:13Z"
+      "title": "Our top 10 things to watch in the stock market Friday",
+      "summary": "The November jobs report came in shockingly weak.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html",
+      "ts": "2026-12-04T14:20:33Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-      "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "ts": "2026-12-04T13:45:39Z"
+      "title": "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
+      "summary": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
+      "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+      "ts": "2026-12-04T14:13:32Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
+      "summary": "CNBC is now accepting nominations for its annual Changemakers list of women leading and disrupting in business, from the S&P 500 to sports and philanthropy.",
+      "url": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
+      "ts": "2026-12-04T14:00:32Z"
     },
     {
       "tag": "OPTIONS",
@@ -1200,25 +1200,25 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 52141,
+    "last": 51734,
     "high_24h": 54919,
     "low_24h": 50091,
-    "chg_pct": -1.69
+    "chg_pct": -1.88
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 104.88,
-    "WTI": 82.72,
-    "VIX": 19.07,
-    "asof": "2026-12-04T14:08:36Z"
+    "DXY": 104.86,
+    "WTI": 82.31,
+    "VIX": 19.41,
+    "asof": "2026-12-04T14:23:41Z"
   },
   "pulse": null,
-  "today_label": "Thu 12/3",
+  "today_label": "Fri 12/4",
   "narrative_line": null,
-  "session_caption": "Agentic account: 3 trades closed today.",
+  "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
-  "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T14:08:36Z",
+  "closed_caption": "Friday: 0 trades. Week sits 1-2.",
+  "board_asof": "2026-12-04T14:23:41Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
