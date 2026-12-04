@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: feed-writer
@@ -33,3 +34,16 @@ jobs:
           else
             echo "No changes -- skipping commit."
           fi
+      - name: Make sure a keeper is running
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # GitHub's cron is unreliable here, so every run checks that
+          # keeper.yml is looping, and starts one if not. See keeper.yml.
+          busy=0
+          for st in in_progress queued; do
+            n=$(gh api "repos/${{ github.repository }}/actions/workflows/keeper.yml/runs?status=$st" --jq .total_count || echo 0)
+            busy=$((busy + n))
+          done
+          if [ "$busy" -gt 0 ]; then echo "Keeper already running."; else gh workflow run keeper.yml --repo "${{ github.repository }}" --ref main; echo "Started a keeper."; fi

@@ -296,6 +296,13 @@ NEWS_FEEDS = [
     ("FED", "https://www.federalreserve.gov/feeds/press_monetary.xml", None),
     ("OPTIONS", "https://www.cboe.com/insights/rss/", None),
     ("CRYPTO", "https://www.coindesk.com/arc/outboundfeeds/rss/", None),
+    # Added 12/4 (user: "make sure news is always up to date"): the list had
+    # no stock-market source at all, so a days-old Cboe post could lead it.
+    # MarketPulse is MarketWatch's short live market-update feed -- not the
+    # topstories feed dropped earlier for micro-cap noise. Untested from the
+    # dev sandbox (all feeds are blocked there); fetch_news prints a
+    # per-feed count on every run, so a dead or noisy feed shows in the log.
+    ("MARKETS", "https://feeds.content.dowjones.io/public/rss/mw_marketpulse", None),
 ]
 
 # Age gate, added 9/20 -- the actual fix for "looks stuck," more than
@@ -305,7 +312,7 @@ NEWS_FEEDS = [
 # source they came from. 5 days -- long enough that a quiet weekend
 # (Fed/SEC both go dark Sat-Sun) doesn't get emptied out, short enough
 # that nothing from last month ever shows up as "current."
-NEWS_MAX_AGE = timedelta(days=5)
+NEWS_MAX_AGE = timedelta(days=3)  # 12/4: was 5; the list is now newest-first, so stale items mostly sink anyway
 # Tighter override for FED specifically, added 9/20 same evening, real
 # catch: a bare "Federal Reserve issues FOMC statement" from Wednesday
 # was still sitting on the page Sunday night -- 4 days old, inside the
@@ -313,7 +320,10 @@ NEWS_MAX_AGE = timedelta(days=5)
 # within a day or two, unlike a slower-moving options-commentary or
 # crypto-regulatory story. Only FED gets the shorter window; the
 # general 5-day gate is unchanged for MARKETS/CRYPTO/OPTIONS.
-NEWS_MAX_AGE_BY_TAG = {"FED": timedelta(days=3)}
+NEWS_MAX_AGE_BY_TAG = {"FED": timedelta(days=3), "MARKETS": timedelta(days=1)}
+# 12/4: at most this many headlines from one feed, so a busy feed (CoinDesk
+# posts dozens a day) can't crowd the others out of NEWS_LIMIT.
+NEWS_PER_FEED = 4
 
 
 def _clean_field(raw):
@@ -400,30 +410,32 @@ def _fetch_one_feed(tag, feed_url, category_filter):
 
 def fetch_news(limit=10):
     """Real headlines from NEWS_FEEDS, verbatim -- no rewriting, no
-    summarizing, no model call. Every item requires a real `url` (the
-    feed's own <link>) -- an item with no link is dropped outright
-    rather than shipped as a dead-end card.
+    summarizing, no model call. Every item needs a real `url` and a
+    parseable date inside its age gate (see _fetch_one_feed).
 
-    Interleaved round-robin across feeds (first item from each feed,
-    then second from each, ...) rather than a global sort by `ts` --
-    real bug found while testing: mw_realtimeheadlines's own <pubDate>
-    is stale/wrong (dated 2024-2025 on genuinely current headlines), so
-    a strict newest-first sort let that one broken field silently crowd
-    the Fed's real, current releases out of the list entirely. `ts` is
-    still stored per item for display -- just not trusted as a
-    cross-feed ordering key. Returns [] only if every feed fails.
+    12/4: newest first across all feeds, at most NEWS_PER_FEED per feed.
+    (It used to interleave feeds round-robin because MarketWatch's old
+    realtime feed carried wrong dates; that feed is long gone and the age
+    gate drops undated or stale items, so the real timestamps can be
+    trusted for ordering now.) Prints a per-feed count every run. Returns
+    [] only if every feed fails.
     """
-    per_feed = [_fetch_one_feed(tag, url, cat) for tag, url, cat in NEWS_FEEDS]
     seen_urls = set()
-    out = []
-    for item in itertools.chain.from_iterable(itertools.zip_longest(*per_feed)):
-        if item is None or item["url"] in seen_urls:
-            continue
-        seen_urls.add(item["url"])
-        out.append(item)
-        if len(out) >= limit:
-            break
-    return out
+    pool = []
+    for tag, url, cat in NEWS_FEEDS:
+        items = sorted(_fetch_one_feed(tag, url, cat), key=lambda i: i["ts"], reverse=True)
+        kept = []
+        for item in items:
+            if item["url"] in seen_urls:
+                continue
+            seen_urls.add(item["url"])
+            kept.append(item)
+            if len(kept) >= NEWS_PER_FEED:
+                break
+        print(f"[tape_update] news {tag}: {len(items)} fresh, {len(kept)} kept")
+        pool.extend(kept)
+    pool.sort(key=lambda i: i["ts"], reverse=True)
+    return pool[:limit]
 
 
 def fetch_equities(symbols):
@@ -510,34 +522,14 @@ NEWS_LIMIT = 8
 
 
 def merge_news(existing_news, fresh_rss):
-    """Added 9/18, real user ask ("can it also use the ones I pasted on
-    scout report?"): site-build.py's own build_mechanical_news() already
-    parses the user's real pasted morning-scout brief into news cards,
-    zero Claude, every cycle -- and neither that nor its Claude-authored
-    fallback (site-copy.py) ever carries a real per-item `url` (both are
-    synthesized from a pasted brief, not sourced from one article each).
-    That's a reliable, structural signal: any existing item with no
-    `url` is today's real curated content and is kept untouched, in
-    place, on every run. Fresh RSS (always has a real url) fills the
-    remaining slots up to NEWS_LIMIT, deduped against every url already
-    present. Curated content this script has no access to (it runs from
-    a checkout of the public repo alone) never gets silently discarded
-    by an off-hours refresh again.
-    """
-    # Fixed same-day, real bug caught by running this twice in a row
-    # before shipping: an earlier draft deduped fresh_rss against every
-    # url already sitting in existing_news -- including RSS items THIS
-    # SCRIPT wrote last run. Since a live feed's top items are often
-    # unchanged a few minutes later, that treated "still the current
-    # headline" as "already seen" and silently zeroed out the RSS
-    # portion on the very next run. The RSS slice is a fresh snapshot
-    # every run, not something accumulated across runs -- it should
-    # never be deduped against its own prior output, only within a
-    # single fetch (fetch_news already handles that).
-    existing_news = existing_news or []
-    curated = [n for n in existing_news if not n.get("url")]
-    remaining = max(0, NEWS_LIMIT - len(curated))
-    return curated + fresh_rss[:remaining]
+    """12/4: the fresh fetch replaces the list outright (newest first).
+    The old rule kept url-less "curated" items forever; the private loop
+    that wrote those is paused, so nothing curated arrives any more. If
+    every feed failed this run, the previous list is kept rather than
+    blanking the section."""
+    if not fresh_rss:
+        return existing_news or []
+    return fresh_rss[:NEWS_LIMIT]
 
 
 def main():
@@ -586,6 +578,7 @@ def main():
         # every 10 minutes whether or not prices moved.
         feed["board_asof"] = now_iso
     feed["news"] = merge_news(feed.get("news"), news)
+    feed.pop("news_public", None)  # 12/4: stale one-liner from the paused private loop; not shown anywhere
     if btc_range:
         feed["btc_range"] = btc_range
     feed["macro"] = merge_macro(feed.get("macro"), macro, now_iso)
