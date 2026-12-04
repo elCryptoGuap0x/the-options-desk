@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:52:53Z",
+  "generated_at": "2026-12-04T09:07:57Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -154,10 +154,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50557,
-      "chg_pct": -9.75,
+      "last": 51045,
+      "chg_pct": -8.22,
       "history": [
-        52709,
         52172,
         51569,
         51862,
@@ -196,16 +195,16 @@
         50330,
         50372,
         51472,
-        50557
+        50557,
+        51045
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1539.99,
-      "chg_pct": -1.93,
+      "last": 1549.7,
+      "chg_pct": -0.56,
       "history": [
-        1595.79,
         1588.22,
         1569.2,
         1577.25,
@@ -244,16 +243,16 @@
         1539.18,
         1540.0,
         1560.2,
-        1539.99
+        1539.99,
+        1549.7
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 66.45,
-      "chg_pct": -0.91,
+      "last": 66.97,
+      "chg_pct": 0.72,
       "history": [
-        67.73,
         67.26,
         66.39,
         66.73,
@@ -292,7 +291,8 @@
         66.48,
         66.45,
         67.22,
-        66.45
+        66.45,
+        66.97
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1145,17 +1145,31 @@
     },
     {
       "tag": "OPTIONS",
-      "title": "From the Shadows: Cboe\u2019s RPI and the Advantage of Premium Products in a Non-Displayed World",
-      "summary": "Increased volatility during the first half of 2026 may have been the catalyst for record trading activity, with U.S. equities Average Daily Volume (ADV) peaking at 23.4 billion shares in June 2026.",
-      "url": "https://www.cboe.com/insights/posts/from-the-shadows-cboes-rpi-and-the-advantage-of-premium-products-in-a-non-displayed-world/",
+      "title": "Index Insights: November 2026",
+      "summary": "U.S. equities fell sharply in November, with tech-led selloff taking the S&P 500\u00ae Index down nearly 9%, followed by a 7% rebound during the final, holiday-shortened week of the month.",
+      "url": "https://www.cboe.com/insights/posts/index-insights-november-2026/",
       "ts": "2026-12-03T05:00:00Z"
     },
     {
       "tag": "OPTIONS",
-      "title": "Nvidia Keeps Wall Street on Edge",
-      "summary": "The Nasdaq Composite struggled to find its footing today with Nvidia leading the retreat following congressional scrutiny over the chipmaker\u2019s business practices and potential national security issues.",
-      "url": "https://www.cboe.com/insights/posts/nvidia-keeps-wall-street-on-edge/",
-      "ts": "2026-12-02T05:00:00Z"
+      "title": "Crypto\u2019s Pain is Cybersecurity\u2019s Gain",
+      "summary": "The market staged a respectable comeback after an early selloff sparked by quantum-encryption fears coupled with jitters ahead of Nvidia Chief Executive Jensen Huang\u2019s Senate hearing.",
+      "url": "https://www.cboe.com/insights/posts/cryptos-pain-is-cybersecuritys-gain/",
+      "ts": "2026-12-03T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Introducing Level Up with LIZ & JNY: Live from the Floor at Cboe",
+      "summary": "Liz Dierking and Jenny Andrews are back where their careers started, the Cboe trading floor in Chicago. Former market makers and 15-year co-hosts of the LIZ & JNY Show at tastylive, Liz and Jenny are beginning a new show, live from the Cboe",
+      "url": "https://www.cboe.com/insights/posts/introducing-level-up-with-liz-jny-live-from-the-floor-at-cboe/",
+      "ts": "2026-12-03T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Cboe Unveils New Customer Experience Center at Chicago Trading Floor",
+      "summary": "Overlooking the current trading floor, the space reflects the history of Cboe and the trading floor, with a curated collection of historic photographs, hands-on experiences and educational touchpoints highlighting the evolution of Cboe and ",
+      "url": "https://www.cboe.com/insights/posts/cboe-unveils-new-customer-experience-center-at-chicago-trading-floor/",
+      "ts": "2026-12-03T05:00:00Z"
     }
   ],
   "calendar": [
@@ -1200,17 +1214,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50605,
-    "high_24h": 55864,
-    "low_24h": 50226,
-    "chg_pct": -9.75
+    "last": 51109,
+    "high_24h": 54919,
+    "low_24h": 50091,
+    "chg_pct": -8.16
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.14,
-    "WTI": 83.23,
-    "VIX": 21.28,
-    "asof": "2026-12-04T08:52:53Z"
+    "DXY": 105.23,
+    "WTI": 83.12,
+    "VIX": 21.37,
+    "asof": "2026-12-04T09:07:57Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
@@ -1218,7 +1232,7 @@
   "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
-  "board_asof": "2026-12-04T08:52:53Z",
+  "board_asof": "2026-12-04T09:07:57Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
