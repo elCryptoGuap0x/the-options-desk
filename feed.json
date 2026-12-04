@@ -1,34 +1,49 @@
 {
-  "generated_at": "2026-12-04T04:55:15Z",
+  "generated_at": "2026-12-04T05:08:02Z",
   "session": {
-    "day_label": "THU",
+    "day_label": "FRI",
     "market_state": "CLOSED",
-    "next_open": "TOMORROW 8:30 CT",
+    "next_open": "TODAY 8:30 CT",
     "next_open_iso": "2026-12-04T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
   },
   "stats": {
-    "record": "1-0",
-    "win_rate": "100.0%",
-    "trades_this_week": 1,
+    "record": "1-2",
+    "win_rate": "33.3%",
+    "trades_this_week": 3,
     "typical_hold": "0DTE",
     "avg_win": "+80.7%",
-    "avg_loss": "\u2014",
-    "net_per_ticket": "+80.7%",
-    "hold_typ": "38 min",
+    "avg_loss": "-98.3%",
+    "net_per_ticket": "-38.7%",
+    "hold_typ": "275 min",
     "prior_week_record": null,
     "prior_week_net_usd": null,
     "session_pnl_usd": null,
-    "today_record": "1-0 today",
+    "today_record": "1-2 today",
     "paper": false
   },
   "sparkline_cum_pct": [
     0,
-    80.7
+    -100.0,
+    -19.3,
+    -116.0
   ],
   "prior_week_sparkline_cum_pct": [],
   "tickets": [
+    {
+      "day": "Thu 12/3",
+      "sym": "QQQ",
+      "dir": "put",
+      "pct": -96.7,
+      "entry_price": "0.30",
+      "exit_price": "0.01",
+      "entry": "10:09a",
+      "exit": "2:45p",
+      "dur": "275 min",
+      "dte": "0DTE",
+      "thesis": "Bought a QQQ put, held 275 minutes. Real fills, averaged across the position."
+    },
     {
       "day": "Thu 12/3",
       "sym": "QQQ",
@@ -41,13 +56,28 @@
       "dur": "38 min",
       "dte": "0DTE",
       "thesis": "Bought a QQQ call, held 38 minutes. Real fills, averaged across the position."
+    },
+    {
+      "day": "Thu 12/3",
+      "sym": "QQQ",
+      "dir": "put",
+      "pct": -100.0,
+      "entry_price": "0.24",
+      "exit_price": "0.00",
+      "entry": "8:30a",
+      "exit": "3:00p",
+      "dur": "389 min",
+      "dte": "0DTE",
+      "thesis": "Bought a QQQ put and held it to expiration; it expired worthless. Real fills, averaged across the position."
     }
   ],
   "skip_summary": [],
   "scan_log": [],
   "roast": "",
   "streak_last8": [
-    "W"
+    "L",
+    "W",
+    "L"
   ],
   "weeks": [
     {
@@ -113,21 +143,20 @@
     {
       "week_label": "11/30\u2013",
       "week_start": "2026-11-30",
-      "record": "1-0",
+      "record": "1-2",
       "net_usd": null,
-      "net_pct_avg": 80.7,
-      "avg_hold": "38 min",
-      "disasters": 0,
+      "net_pct_avg": -38.7,
+      "avg_hold": "234 min",
+      "disasters": 2,
       "product": "agentic account",
       "locked": false
     }
   ],
   "market_board": {
     "BTC": {
-      "last": 51746,
-      "chg_pct": -11.85,
+      "last": 51643,
+      "chg_pct": -11.83,
       "history": [
-        59553,
         59640,
         59644,
         59644,
@@ -166,16 +195,16 @@
         52061,
         51724,
         51724,
-        51746
+        51746,
+        51643
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1575.03,
-      "chg_pct": -4.43,
+      "last": 1573.42,
+      "chg_pct": -4.19,
       "history": [
-        1668.81,
         1671.85,
         1672.49,
         1672.49,
@@ -214,16 +243,16 @@
         1604.32,
         1574.85,
         1574.85,
-        1575.03
+        1575.03,
+        1573.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 67.53,
-      "chg_pct": -4.49,
+      "last": 67.42,
+      "chg_pct": -4.16,
       "history": [
-        72.26,
         72.4,
         72.43,
         72.43,
@@ -262,7 +291,8 @@
         68.06,
         67.49,
         67.49,
-        67.53
+        67.53,
+        67.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1087,6 +1117,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+      "summary": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
+      "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
+      "ts": "2026-12-04T04:57:36Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
       "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
       "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
@@ -1119,13 +1156,6 @@
       "summary": "Moody's cut Nike's senior unsecured rating to A3 from A2 and kept its outlook negative, citing a prolonged turnaround and pressure in Greater China.",
       "url": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
       "ts": "2026-12-04T02:48:30Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-      "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
-      "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-      "ts": "2026-12-04T02:13:48Z"
     },
     {
       "tag": "CRYPTO",
@@ -1180,29 +1210,29 @@
     "crypto": "3:01"
   },
   "desk_board": [],
-  "last_fill_at": "2026-12-03T15:58:23Z",
+  "last_fill_at": "2026-12-03T20:45:05Z",
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51739,
-    "high_24h": 58681,
+    "last": 51643,
+    "high_24h": 57466,
     "low_24h": 50923,
-    "chg_pct": -11.8
+    "chg_pct": -11.83
   },
   "macro": {
     "10Y": 5.08,
-    "DXY": 105.09,
-    "WTI": 83.55,
+    "DXY": 105.08,
+    "WTI": 83.56,
     "VIX": 18.46,
-    "asof": "2026-12-04T04:52:26Z"
+    "asof": "2026-12-04T05:08:02Z"
   },
   "pulse": null,
   "today_label": "Thu 12/3",
   "narrative_line": null,
-  "session_caption": "Agentic account: 1 trade closed today.",
+  "session_caption": "Agentic account: 3 trades closed today.",
   "delayed_pass_lines": [],
-  "closed_caption": "Thursday: 1 trade. Week sits 1-0.",
-  "board_asof": "2026-12-04T04:55:15Z",
+  "closed_caption": "Thursday: 3 trades. Week sits 1-2.",
+  "board_asof": "2026-12-04T05:08:02Z",
   "desk_tracker": {
     "date": "2026-12-03",
     "asof": "3:00 PM CT (5-minute bars)",
@@ -1427,5 +1457,195 @@
       }
     },
     "oi_asof": "12/02 close (OI as last updated; strikes sampled: multiples of 5)"
+  },
+  "desk_notes": {
+    "date": "2026-12-03",
+    "asof": "3:00 PM CT",
+    "notes": [
+      {
+        "t": "8:30 AM CT",
+        "iso": "2026-12-03T14:30:00Z",
+        "sym": "",
+        "kind": "open",
+        "tone": "bad",
+        "text": "Open: SPY 733.10 (-0.78%), QQQ 663.53 (-0.41%) vs yesterday's close."
+      },
+      {
+        "t": "8:50 AM CT",
+        "iso": "2026-12-03T14:50:00Z",
+        "sym": "QQQ",
+        "kind": "level",
+        "tone": "neutral",
+        "text": "QQQ poked over the premarket high (666.96) but closed back under it."
+      },
+      {
+        "t": "8:50 AM CT",
+        "iso": "2026-12-03T14:50:00Z",
+        "sym": "QQQ",
+        "kind": "level",
+        "tone": "neutral",
+        "text": "QQQ poked over yesterday's close (666.26) but closed back under it."
+      },
+      {
+        "t": "9:05 AM CT",
+        "iso": "2026-12-03T15:05:00Z",
+        "sym": "QQQ",
+        "kind": "level",
+        "tone": "good",
+        "text": "QQQ broke above the premarket high (666.96) and yesterday's close (666.26) and held them for three 5-minute closes."
+      },
+      {
+        "t": "9:20 AM CT",
+        "iso": "2026-12-03T15:20:00Z",
+        "sym": "QQQ",
+        "kind": "high",
+        "tone": "good",
+        "text": "QQQ made a new high of the day at 669.70."
+      },
+      {
+        "t": "9:20 AM CT",
+        "iso": "2026-12-03T15:20:00Z",
+        "sym": "SPY",
+        "kind": "high",
+        "tone": "good",
+        "text": "SPY made a new high of the day at 736.45."
+      },
+      {
+        "t": "9:40 AM CT",
+        "iso": "2026-12-03T15:40:00Z",
+        "sym": "QQQ",
+        "kind": "level",
+        "tone": "neutral",
+        "text": "QQQ poked over yesterday's high (669.61) but closed back under it."
+      },
+      {
+        "t": "9:40 AM CT",
+        "iso": "2026-12-03T15:40:00Z",
+        "sym": "SPY",
+        "kind": "level",
+        "tone": "neutral",
+        "text": "SPY poked over yesterday's low (736.75) but closed back under it."
+      },
+      {
+        "t": "10:00 AM CT",
+        "iso": "2026-12-03T16:00:00Z",
+        "sym": "",
+        "kind": "breadth",
+        "tone": "good",
+        "text": "Leaders: 7 of 9 above their VWAP. Strongest SMH +2.92%, weakest MSFT -2.03% on the day."
+      },
+      {
+        "t": "10:05 AM CT",
+        "iso": "2026-12-03T16:05:00Z",
+        "sym": "QQQ",
+        "kind": "level",
+        "tone": "good",
+        "text": "QQQ broke above yesterday's high (669.61) and held it for three 5-minute closes."
+      },
+      {
+        "t": "10:10 AM CT",
+        "iso": "2026-12-03T16:10:00Z",
+        "sym": "SPY",
+        "kind": "level",
+        "tone": "good",
+        "text": "SPY broke above yesterday's low (736.75) and held it for three 5-minute closes."
+      },
+      {
+        "t": "10:15 AM CT",
+        "iso": "2026-12-03T16:15:00Z",
+        "sym": "SPY",
+        "kind": "level",
+        "tone": "neutral",
+        "text": "SPY poked over yesterday's close (738.86) but closed back under it."
+      },
+      {
+        "t": "10:15 AM CT",
+        "iso": "2026-12-03T16:15:00Z",
+        "sym": "SPY",
+        "kind": "level",
+        "tone": "good",
+        "text": "SPY broke above the premarket high (737.28) and held it for three 5-minute closes."
+      },
+      {
+        "t": "10:50 AM CT",
+        "iso": "2026-12-03T16:50:00Z",
+        "sym": "SPY",
+        "kind": "high",
+        "tone": "good",
+        "text": "SPY made a new high of the day at 739.73."
+      },
+      {
+        "t": "10:55 AM CT",
+        "iso": "2026-12-03T16:55:00Z",
+        "sym": "SPY",
+        "kind": "level",
+        "tone": "good",
+        "text": "SPY broke above yesterday's close (738.86) and held it for three 5-minute closes."
+      },
+      {
+        "t": "11:00 AM CT",
+        "iso": "2026-12-03T17:00:00Z",
+        "sym": "",
+        "kind": "breadth",
+        "tone": "good",
+        "text": "Leaders: 8 of 9 above their VWAP. Strongest SMH +3.33%, weakest META -2.21% on the day."
+      },
+      {
+        "t": "11:50 AM CT",
+        "iso": "2026-12-03T17:50:00Z",
+        "sym": "QQQ",
+        "kind": "high",
+        "tone": "good",
+        "text": "QQQ made a new high of the day at 675.05."
+      },
+      {
+        "t": "11:50 AM CT",
+        "iso": "2026-12-03T17:50:00Z",
+        "sym": "SPY",
+        "kind": "high",
+        "tone": "good",
+        "text": "SPY made a new high of the day at 740.48."
+      },
+      {
+        "t": "12:00 PM CT",
+        "iso": "2026-12-03T18:00:00Z",
+        "sym": "",
+        "kind": "breadth",
+        "tone": "good",
+        "text": "Leaders: 7 of 9 above their VWAP. Strongest SMH +3.22%, weakest META -2.47% on the day."
+      },
+      {
+        "t": "12:30 PM CT",
+        "iso": "2026-12-03T18:30:00Z",
+        "sym": "SPY",
+        "kind": "level",
+        "tone": "bad",
+        "text": "SPY lost yesterday's close (738.86) and stayed below it for three 5-minute closes."
+      },
+      {
+        "t": "1:00 PM CT",
+        "iso": "2026-12-03T19:00:00Z",
+        "sym": "",
+        "kind": "breadth",
+        "tone": "bad",
+        "text": "Leaders: 3 of 9 above their VWAP. Strongest SMH +2.05%, weakest META -2.58% on the day."
+      },
+      {
+        "t": "2:00 PM CT",
+        "iso": "2026-12-03T20:00:00Z",
+        "sym": "",
+        "kind": "breadth",
+        "tone": "bad",
+        "text": "Leaders: 2 of 9 above their VWAP. Strongest SMH +2.04%, weakest META -2.65% on the day."
+      },
+      {
+        "t": "3:00 PM CT",
+        "iso": "2026-12-03T21:00:00Z",
+        "sym": "",
+        "kind": "close",
+        "tone": "good",
+        "text": "Close: SPY 739.08 (+0.03%), QQQ 672.11 (+0.88%). 3 of 9 leaders finished green."
+      }
+    ]
   }
 }
