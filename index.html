@@ -1,17 +1,17 @@
 <title>The Options Desk</title>
 <link rel="icon" type="image/svg+xml" href="logo.svg">
-<meta name="description" content="Autonomous options desk. Short-dated contracts (0-2DTE), every closed ticket on the tape. Entertainment log. Not advice.">
+<meta name="description" content="Live 0DTE tracker for SPY and QQQ: VWAP, key levels, 0DTE open interest and session notes, plus real trades shown in percent only. Entertainment only. Not advice.">
 <!-- Added 9/14 -- was zero og:/twitter: tags, so a pasted link had no
      real preview. No og:image: there's no image asset in this repo to
      point at, and a broken/fabricated image link is worse than none. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Options Desk">
 <meta property="og:title" content="The Options Desk">
-<meta property="og:description" content="Autonomous options desk. Short-dated contracts (0-2DTE), every closed ticket on the tape. Entertainment log. Not advice.">
+<meta property="og:description" content="Live 0DTE tracker for SPY and QQQ: VWAP, key levels, 0DTE open interest and session notes, plus real trades shown in percent only. Entertainment only. Not advice.">
 <meta property="og:url" content="https://theoptionsdesk.github.io/the-options-desk/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="The Options Desk">
-<meta name="twitter:description" content="Autonomous options desk. Short-dated contracts (0-2DTE), every closed ticket on the tape. Entertainment log. Not advice.">
+<meta name="twitter:description" content="Live 0DTE tracker for SPY and QQQ: VWAP, key levels, 0DTE open interest and session notes, plus real trades shown in percent only. Entertainment only. Not advice.">
 <style>
   :root {
     --bg: #11161a;
@@ -143,7 +143,9 @@
     line-height: 1.6;
   }
 
-  .status-pill-wrap { display: flex; justify-content: center; margin: 22px 0 8px; }
+  .status-pill-wrap { display: flex; justify-content: center; margin: 16px 0 6px; }
+  .trades-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin: 40px 0 14px; padding-top: 22px; border-top: 1px solid var(--border-soft); }
+  .trades-head .section-title { margin: 0; }
   /* Added 9/21 -- the heartbeat line under the badge: "scanning" is a
      status word, this is proof. Empty string collapses to nothing (no
      stray gap) whenever renderPulse has nothing real to show yet. */
@@ -173,16 +175,16 @@
     align-items: center;
     gap: 10px;
     font-family: var(--mono);
-    font-size: 15px;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.08em;
-    padding: 10px 22px;
+    padding: 6px 15px;
     border-radius: 30px;
     background: var(--surface-2);
     border: 1px solid var(--border);
     color: var(--neutral);
   }
-  .status-pill .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--neutral); }
+  .status-pill .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--neutral); }
   .status-pill.open { color: var(--good); border-color: var(--good-dim); }
   .status-pill.open .dot { background: var(--good); box-shadow: 0 0 6px var(--good); }
   .status-pill.stale { color: var(--bad); border-color: var(--bad-dim); }
@@ -897,12 +899,12 @@
   </div>
 
   <header>
-    <div class="eyebrow">Autonomous Options Desk · Real account</div>
+    <div class="eyebrow">Live 0DTE tracker · SPY &amp; QQQ · Real trades in % only</div>
     <div class="title-row">
       <img src="logo.svg" width="28" height="28" alt="" class="site-logo">
       <h1>The Options Desk</h1>
     </div>
-    <p class="sub">Real trades from the desk's own options account: every closed trade on the tape, shown in percent. Entertainment log. Not advice.</p>
+    <p class="sub">SPY and QQQ through the session: VWAP, key levels, 0DTE open interest and notes as things happen. Below that, every real trade from the desk's account, shown in percent. Entertainment only. Not advice.</p>
   </header>
 
   <div class="status-pill-wrap">
@@ -912,6 +914,38 @@
   <div class="narrative-line" id="narrative-line"></div>
   <div class="session-caption" id="session-caption"></div>
 
+  <!-- Added 12/3: the clerk's market and options tracking (desk_tracker
+       in feed.json, written by scripts/desk_tracker.py). Hidden until
+       that field exists. -->
+  <section class="tracker-section" id="tracker-section" hidden>
+    <div class="tracker-head">
+      <div class="section-title">Desk tracker</div>
+      <div class="tracker-asof" id="tracker-asof"></div>
+    </div>
+    <div class="tracker-grid" id="tracker-grid"></div>
+    <div class="tracker-pair" id="tracker-levels"></div>
+    <div class="tracker-pair" id="tracker-oi"></div>
+    <div class="tracker-note" id="tracker-note"></div>
+  </section>
+
+  <!-- 12/4: "On the desk" became Desk notes -- a short, event-driven
+       timeline of the session (desk_notes in feed.json, written by
+       scripts/desk_notes.py from the clerk's 5-minute bars). The old
+       scan-log line ("Quiet cycle") is gone. -->
+  <section class="desk-section">
+    <div class="tracker-head">
+      <div class="section-title">Desk notes</div>
+      <div class="tracker-asof" id="notes-asof"></div>
+    </div>
+    <div class="notes" id="desk-notes"></div>
+    <div class="desk-freshness" id="desk-freshness"></div>
+  </section>
+
+  <!-- 12/4 reorder: the tracker and notes lead (they update all day);
+       the real-trade record follows under its own heading. -->
+  <div class="trades-head"><div class="section-title">Real trades</div><div class="tracker-asof">percent of premium only</div></div>
+  <div class="desk-board" id="desk-board"></div>
+  <div class="pass-lines" id="pass-lines"></div>
   <div class="fill-clock" id="fill-clock"></div>
 
   <div class="hero-stats">
@@ -1024,35 +1058,6 @@
 
   </div>
 
-  <!-- Added 12/3: the clerk's market and options tracking (desk_tracker
-       in feed.json, written by scripts/desk_tracker.py). Hidden until
-       that field exists. -->
-  <section class="tracker-section" id="tracker-section" hidden>
-    <div class="tracker-head">
-      <div class="section-title">Desk tracker</div>
-      <div class="tracker-asof" id="tracker-asof"></div>
-    </div>
-    <div class="tracker-grid" id="tracker-grid"></div>
-    <div class="tracker-pair" id="tracker-levels"></div>
-    <div class="tracker-pair" id="tracker-oi"></div>
-    <div class="tracker-note" id="tracker-note"></div>
-  </section>
-
-  <!-- 12/4: "On the desk" became Desk notes -- a short, event-driven
-       timeline of the session (desk_notes in feed.json, written by
-       scripts/desk_notes.py from the clerk's 5-minute bars). The old
-       scan-log line ("Quiet cycle") is gone. -->
-  <section class="desk-section">
-    <div class="tracker-head">
-      <div class="section-title">Desk notes</div>
-      <div class="tracker-asof" id="notes-asof"></div>
-    </div>
-    <div class="notes" id="desk-notes"></div>
-    <div class="desk-board" id="desk-board"></div>
-    <div class="pass-lines" id="pass-lines"></div>
-    <div class="desk-freshness" id="desk-freshness"></div>
-  </section>
-
   <!-- Added 9/18: real, free numbers below the fold instead of a third
        copy of the tape -- 10Y/DXY/WTI/VIX last print (Yahoo) and BTC's
        real 24h range (CoinGecko), both already fetched by the 24/7
@@ -1101,7 +1106,7 @@
          so -- weekend-only, so this line means nothing Mon-Fri. -->
     <div class="weekend-note" id="weekend-note"></div>
     Educational and entertainment content only. Not investment advice.<br>
-    Trades from 12/3 on are real fills in the desk's own brokerage account, shown as percent of option premium only (average fill price when a position was built or sold in pieces). Weeks before 10/2 were an earlier real-money system.<br>Results are historical and not indicative of future performance.<br>
+    Trades from 12/3 on are real fills in the desk's brokerage account, placed by hand, shown as percent of option premium only (average fill price when a position was built or sold in pieces). Weeks before 10/2 were an earlier real-money system.<br>Results are historical and not indicative of future performance.<br>
     Same-day options are high-risk; most positions are held under 24 hours.<br>
     This is a public log. Nothing here is a recommendation.
 
