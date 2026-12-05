@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:00:26Z",
+  "generated_at": "2026-12-05T00:15:25Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45340,
-      "chg_pct": -14.39,
+      "last": 44651,
+      "chg_pct": -15.17,
       "history": [
-        50646,
         50611,
         50511,
         50620,
@@ -211,16 +210,16 @@
         44997,
         45603,
         45155,
-        45340
+        45340,
+        44651
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1412.84,
-      "chg_pct": -12.49,
+      "last": 1401.41,
+      "chg_pct": -12.89,
       "history": [
-        1552.94,
         1553.06,
         1548.76,
         1551.07,
@@ -259,16 +258,16 @@
         1409.87,
         1422.19,
         1414.31,
-        1412.84
+        1412.84,
+        1401.41
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.74,
-      "chg_pct": -16.07,
+      "last": 56.51,
+      "chg_pct": -17.87,
       "history": [
-        64.21,
         64.28,
         64.21,
         64.45,
@@ -307,7 +306,8 @@
         57.08,
         57.52,
         57.42,
-        57.74
+        57.74,
+        56.51
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1229,10 +1229,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45340,
+    "last": 44651,
     "high_24h": 53521,
-    "low_24h": 45341,
-    "chg_pct": -14.39
+    "low_24h": 42615,
+    "chg_pct": -15.14
   },
   "macro": {
     "10Y": 5.02,
@@ -1247,7 +1247,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-05T00:00:26Z",
+  "board_asof": "2026-12-05T00:15:25Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
