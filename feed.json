@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:47:30Z",
+  "generated_at": "2026-12-05T17:02:34Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 42801,
-      "chg_pct": -15.45,
+      "last": 43296,
+      "chg_pct": -14.56,
       "history": [
-        44816,
         44985,
         44838,
         44802,
@@ -211,16 +210,16 @@
         42367,
         42386,
         42423,
-        42801
+        42801,
+        43296
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1295.1,
-      "chg_pct": -16.54,
+      "last": 1312.25,
+      "chg_pct": -15.61,
       "history": [
-        1402.31,
         1407.33,
         1409.48,
         1408.69,
@@ -259,16 +258,16 @@
         1290.34,
         1285.79,
         1285.96,
-        1295.1
+        1295.1,
+        1312.25
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 54.92,
-      "chg_pct": -14.53,
+      "last": 55.65,
+      "chg_pct": -13.47,
       "history": [
-        57.68,
         57.81,
         57.65,
         57.73,
@@ -307,7 +306,8 @@
         54.04,
         54.28,
         54.21,
-        54.92
+        54.92,
+        55.65
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -528,7 +528,7 @@
         19.08,
         19.04,
         19.07,
-        19.07,
+        19.08,
         19.02,
         18.99,
         19.04,
@@ -828,7 +828,7 @@
         283.88,
         284.32,
         283.66,
-        283.71,
+        283.7,
         284.36,
         284.46,
         284.62,
@@ -1021,7 +1021,7 @@
         27.26,
         27.22,
         26.97,
-        27.41,
+        27.42,
         27.42,
         27.17,
         27.29,
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "ts": "2026-12-05T16:58:33Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
       "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
       "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
@@ -1150,13 +1157,6 @@
       "summary": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
       "url": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
       "ts": "2026-12-05T15:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "How new student loan limits could upend a growing healthcare profession",
-      "summary": "A provision in the One Big Beautiful Bill Act limits graduate student borrowing, a policy some say will deter students from pursuing careers in healthcare.",
-      "url": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html",
-      "ts": "2026-12-05T14:30:01Z"
     },
     {
       "tag": "OPTIONS",
@@ -1229,10 +1229,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 42831,
-    "high_24h": 50727,
+    "last": 43339,
+    "high_24h": 50140,
     "low_24h": 41034,
-    "chg_pct": -15.32
+    "chg_pct": -14.56
   },
   "macro": {
     "10Y": 5.02,
@@ -1247,7 +1247,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-05T16:47:30Z",
+  "board_asof": "2026-12-05T17:02:34Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
