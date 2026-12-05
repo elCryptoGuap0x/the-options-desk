@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:32:47Z",
+  "generated_at": "2026-12-05T19:47:52Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43191,
-      "chg_pct": -12.43,
+      "last": 42935,
+      "chg_pct": -12.52,
       "history": [
-        44315,
         44700,
         44112,
         44477,
@@ -211,16 +210,16 @@
         43411,
         43522,
         43383,
-        43191
+        43191,
+        42935
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1313.59,
-      "chg_pct": -15.42,
+      "last": 1305.8,
+      "chg_pct": -15.72,
       "history": [
-        1390.46,
         1407.84,
         1399.32,
         1407.91,
@@ -259,16 +258,16 @@
         1322.41,
         1328.84,
         1327.61,
-        1313.59
+        1313.59,
+        1305.8
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.63,
-      "chg_pct": -11.33,
+      "last": 55.67,
+      "chg_pct": -11.14,
       "history": [
-        56.85,
         57.18,
         56.8,
         57.09,
@@ -307,7 +306,8 @@
         55.99,
         56.11,
         55.98,
-        55.63
+        55.63,
+        55.67
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -528,7 +528,7 @@
         19.08,
         19.04,
         19.07,
-        19.07,
+        19.08,
         19.02,
         18.99,
         19.04,
@@ -828,7 +828,7 @@
         283.88,
         284.32,
         283.66,
-        283.71,
+        283.7,
         284.36,
         284.46,
         284.62,
@@ -1021,7 +1021,7 @@
         27.26,
         27.22,
         26.97,
-        27.41,
+        27.42,
         27.42,
         27.17,
         27.29,
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+      "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+      "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+      "ts": "2026-12-05T19:45:10Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
       "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
       "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
@@ -1150,13 +1157,6 @@
       "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
       "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
       "ts": "2026-12-05T15:23:35Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump names Michael Waltz as White House press secretary",
-      "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
-      "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-      "ts": "2026-12-05T15:01:02Z"
     },
     {
       "tag": "OPTIONS",
@@ -1229,10 +1229,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43190,
+    "last": 42935,
     "high_24h": 48819,
     "low_24h": 41034,
-    "chg_pct": -12.43
+    "chg_pct": -12.61
   },
   "macro": {
     "10Y": 5.02,
@@ -1247,7 +1247,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-05T19:32:47Z",
+  "board_asof": "2026-12-05T19:47:52Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
