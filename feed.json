@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:30:28Z",
+  "generated_at": "2026-12-05T00:45:27Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45119,
-      "chg_pct": -15.29,
+      "last": 44558,
+      "chg_pct": -15.99,
       "history": [
-        50511,
         50620,
         50631,
         50502,
@@ -211,16 +210,16 @@
         45155,
         45340,
         44651,
-        45119
+        45119,
+        44558
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1415.49,
-      "chg_pct": -12.71,
+      "last": 1404.17,
+      "chg_pct": -13.17,
       "history": [
-        1548.76,
         1551.07,
         1553.23,
         1551.37,
@@ -259,16 +258,16 @@
         1414.31,
         1412.84,
         1401.41,
-        1415.49
+        1415.49,
+        1404.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.02,
-      "chg_pct": -17.7,
+      "last": 56.47,
+      "chg_pct": -18.62,
       "history": [
-        64.21,
         64.45,
         64.59,
         64.39,
@@ -307,7 +306,8 @@
         57.42,
         57.74,
         56.51,
-        57.02
+        57.02,
+        56.47
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1229,10 +1229,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45177,
+    "last": 44558,
     "high_24h": 53521,
     "low_24h": 42615,
-    "chg_pct": -15.29
+    "chg_pct": -16.03
   },
   "macro": {
     "10Y": 5.02,
@@ -1247,7 +1247,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-05T00:30:28Z",
+  "board_asof": "2026-12-05T00:45:27Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
