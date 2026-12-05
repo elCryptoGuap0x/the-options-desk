@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:16:19Z",
+  "generated_at": "2026-12-05T08:31:19Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44839,
-      "chg_pct": -11.17,
+      "last": 44842,
+      "chg_pct": -10.57,
       "history": [
-        47408,
         45937,
         44309,
         44997,
@@ -211,16 +210,16 @@
         44985,
         44838,
         44802,
-        44839
+        44839,
+        44842
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1405.54,
-      "chg_pct": -8.85,
+      "last": 1404.38,
+      "chg_pct": -8.48,
       "history": [
-        1480.34,
         1400.78,
         1396.17,
         1409.87,
@@ -259,16 +258,16 @@
         1407.33,
         1409.48,
         1408.69,
-        1405.54
+        1405.54,
+        1404.38
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.51,
-      "chg_pct": -13.76,
+      "last": 57.43,
+      "chg_pct": -13.1,
       "history": [
-        60.25,
         56.42,
         55.17,
         57.08,
@@ -307,7 +306,8 @@
         57.81,
         57.65,
         57.73,
-        57.51
+        57.51,
+        57.43
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump names Michael Waltz as White House press secretary",
+      "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+      "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+      "ts": "2026-12-05T06:23:33Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles",
       "summary": "China\u2019s vast carbon emissions and its enormous push into green technology paint a complex picture.",
       "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
@@ -1150,13 +1157,6 @@
       "summary": "Vanguard is developing target-date investments with private assets alongside Blackstone, raising questions about fees, performance and liquidity.",
       "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
       "ts": "2026-12-04T23:34:48Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-      "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
-      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-      "ts": "2026-12-04T22:49:55Z"
     },
     {
       "tag": "OPTIONS",
@@ -1229,17 +1229,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44843,
+    "last": 44842,
     "high_24h": 52504,
     "low_24h": 42615,
-    "chg_pct": -11.32
+    "chg_pct": -10.55
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.9,
+    "DXY": 104.94,
     "WTI": 83.15,
     "VIX": 21.67,
-    "asof": "2026-12-05T08:16:19Z"
+    "asof": "2026-12-05T08:31:19Z"
   },
   "pulse": null,
   "today_label": "Fri 12/4",
@@ -1247,7 +1247,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-05T08:16:19Z",
+  "board_asof": "2026-12-05T08:31:19Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
