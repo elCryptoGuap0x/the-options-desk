@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:47:37Z",
+  "generated_at": "2026-12-05T18:02:40Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44628,
-      "chg_pct": -11.34,
+      "last": 44360,
+      "chg_pct": -10.77,
       "history": [
-        44839,
         44842,
         45157,
         45133,
@@ -211,16 +210,16 @@
         43296,
         43095,
         44271,
-        44628
+        44628,
+        44360
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1365.24,
-      "chg_pct": -11.9,
+      "last": 1355.43,
+      "chg_pct": -11.84,
       "history": [
-        1405.54,
         1404.38,
         1410.89,
         1408.3,
@@ -259,16 +258,16 @@
         1312.25,
         1309.33,
         1352.73,
-        1365.24
+        1365.24,
+        1355.43
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.01,
-      "chg_pct": -11.08,
+      "last": 56.89,
+      "chg_pct": -10.23,
       "history": [
-        57.51,
         57.43,
         57.78,
         57.6,
@@ -307,7 +306,8 @@
         55.65,
         55.28,
         56.76,
-        57.01
+        57.01,
+        56.89
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -528,7 +528,7 @@
         19.08,
         19.04,
         19.07,
-        19.08,
+        19.07,
         19.02,
         18.99,
         19.04,
@@ -828,7 +828,7 @@
         283.88,
         284.32,
         283.66,
-        283.7,
+        283.71,
         284.36,
         284.46,
         284.62,
@@ -1021,7 +1021,7 @@
         27.26,
         27.22,
         26.97,
-        27.42,
+        27.41,
         27.42,
         27.17,
         27.29,
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+      "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
+      "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+      "ts": "2026-12-05T17:47:58Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
       "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
       "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
@@ -1152,13 +1159,6 @@
       "ts": "2026-12-05T15:01:02Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "I told my cousin he had 'over $250' in unclaimed funds\u2014it was nearly $30,000. Now my passion is reuniting people with their missing money",
-      "summary": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
-      "url": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
-      "ts": "2026-12-05T15:00:01Z"
-    },
-    {
       "tag": "OPTIONS",
       "title": "Market Metrics That Matter: Cboe FX November Volume Highlights",
       "summary": "In November 2026, Cboe FX Spot ADV reached $63.1 billion, a 27.2% increase from $49.6 billion in November 2025.",
@@ -1167,10 +1167,10 @@
     },
     {
       "tag": "OPTIONS",
-      "title": "Index Insights: November 2026",
-      "summary": "U.S. equities fell sharply in November, with tech-led selloff taking the S&P 500\u00ae Index down nearly 9%, followed by a 7% rebound during the final, holiday-shortened week of the month.",
-      "url": "https://www.cboe.com/insights/posts/index-insights-november-2026/",
-      "ts": "2026-12-03T05:00:00Z"
+      "title": "Market Gets a One-Two Punch",
+      "summary": "The market got hit hard with a double whammy today, and even some potential relief on the interest rate front couldn't cushion the blow. Reports that OpenAI is falling short of its revenue targets had the market stumbling toward the ropes, ",
+      "url": "https://www.cboe.com/insights/posts/market-gets-a-one-two-punch/",
+      "ts": "2026-12-04T05:00:00Z"
     },
     {
       "tag": "OPTIONS",
@@ -1181,9 +1181,9 @@
     },
     {
       "tag": "OPTIONS",
-      "title": "Introducing Level Up with LIZ & JNY: Live from the Floor at Cboe",
-      "summary": "Liz Dierking and Jenny Andrews are back where their careers started, the Cboe trading floor in Chicago. Former market makers and 15-year co-hosts of the LIZ & JNY Show at tastylive, Liz and Jenny are beginning a new show, live from the Cboe",
-      "url": "https://www.cboe.com/insights/posts/introducing-level-up-with-liz-jny-live-from-the-floor-at-cboe/",
+      "title": "Crypto\u2019s Pain is Cybersecurity\u2019s Gain",
+      "summary": "The market staged a respectable comeback after an early selloff sparked by quantum-encryption fears coupled with jitters ahead of Nvidia Chief Executive Jensen Huang\u2019s Senate hearing.",
+      "url": "https://www.cboe.com/insights/posts/cryptos-pain-is-cybersecuritys-gain/",
       "ts": "2026-12-03T05:00:00Z"
     }
   ],
@@ -1229,10 +1229,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44691,
-    "high_24h": 50140,
+    "last": 44359,
+    "high_24h": 49594,
     "low_24h": 41034,
-    "chg_pct": -11.34
+    "chg_pct": -10.6
   },
   "macro": {
     "10Y": 5.02,
@@ -1247,7 +1247,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-05T17:47:37Z",
+  "board_asof": "2026-12-05T18:02:40Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
