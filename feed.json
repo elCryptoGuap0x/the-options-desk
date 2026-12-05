@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:32:30Z",
+  "generated_at": "2026-12-05T16:33:04Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 42386,
-      "chg_pct": -16.74,
+      "last": 42423,
+      "chg_pct": -16.42,
       "history": [
-        44618,
         44913,
         44816,
         44985,
@@ -211,16 +210,16 @@
         42727,
         42212,
         42367,
-        42386
+        42386,
+        42423
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1285.79,
+      "last": 1285.96,
       "chg_pct": -17.51,
       "history": [
-        1403.39,
         1406.13,
         1402.31,
         1407.33,
@@ -259,16 +258,16 @@
         1302.41,
         1285.92,
         1290.34,
-        1285.79
+        1285.79,
+        1285.96
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 54.28,
-      "chg_pct": -15.56,
+      "last": 54.21,
+      "chg_pct": -15.61,
       "history": [
-        57.49,
         57.59,
         57.68,
         57.81,
@@ -307,7 +306,8 @@
         54.92,
         54.07,
         54.04,
-        54.28
+        54.28,
+        54.21
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1229,10 +1229,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 42380,
+    "last": 42424,
     "high_24h": 50727,
     "low_24h": 41034,
-    "chg_pct": -16.74
+    "chg_pct": -16.42
   },
   "macro": {
     "10Y": 5.02,
@@ -1247,7 +1247,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-05T16:32:30Z",
+  "board_asof": "2026-12-05T16:33:04Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
