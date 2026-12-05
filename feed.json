@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:18:07Z",
+  "generated_at": "2026-12-05T21:33:10Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43321,
-      "chg_pct": -10.28,
+      "last": 43588,
+      "chg_pct": -9.21,
       "history": [
-        43820,
         43293,
         42732,
         42063,
@@ -211,16 +210,16 @@
         43247,
         43101,
         43179,
-        43321
+        43321,
+        43588
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1328.42,
-      "chg_pct": -12.68,
+      "last": 1336.31,
+      "chg_pct": -11.23,
       "history": [
-        1399.49,
         1375.03,
         1357.55,
         1330.94,
@@ -259,16 +258,16 @@
         1318.08,
         1314.21,
         1318.71,
-        1328.42
+        1328.42,
+        1336.31
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.61,
-      "chg_pct": -7.85,
+      "last": 56.9,
+      "chg_pct": -7.05,
       "history": [
-        56.82,
         56.35,
         55.86,
         55.13,
@@ -307,7 +306,8 @@
         56.5,
         56.13,
         56.48,
-        56.61
+        56.61,
+        56.9
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1132,17 +1132,17 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-      "summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
-      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
-      "ts": "2026-12-05T21:09:01Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
       "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
       "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-      "ts": "2026-12-05T19:53:50Z"
+      "ts": "2026-12-05T21:28:07Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "ts": "2026-12-05T21:18:36Z"
     },
     {
       "tag": "MARKETS",
@@ -1229,10 +1229,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43321,
+    "last": 43588,
     "high_24h": 48563,
     "low_24h": 41034,
-    "chg_pct": -10.28
+    "chg_pct": -9.03
   },
   "macro": {
     "10Y": 5.02,
@@ -1247,7 +1247,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-05T21:18:07Z",
+  "board_asof": "2026-12-05T21:33:10Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
