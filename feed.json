@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:18:51Z",
+  "generated_at": "2026-12-06T03:33:46Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44175,
-      "chg_pct": 0.62,
+      "last": 44434,
+      "chg_pct": 0.23,
       "history": [
-        44271,
         44628,
         44360,
         44324,
@@ -211,16 +210,16 @@
         43666,
         43757,
         43630,
-        44175
+        44175,
+        44434
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1386.89,
-      "chg_pct": 0.44,
+      "last": 1400.19,
+      "chg_pct": 0.62,
       "history": [
-        1352.73,
         1365.24,
         1355.43,
         1346.82,
@@ -259,16 +258,16 @@
         1364.4,
         1366.84,
         1367.33,
-        1386.89
+        1386.89,
+        1400.19
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.15,
-      "chg_pct": 4.98,
+      "last": 59.51,
+      "chg_pct": 4.72,
       "history": [
-        56.76,
         57.01,
         56.89,
         56.93,
@@ -307,7 +306,8 @@
         59.3,
         59.46,
         58.91,
-        59.15
+        59.15,
+        59.51
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1229,10 +1229,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44184,
+    "last": 44484,
     "high_24h": 45275,
     "low_24h": 41034,
-    "chg_pct": 0.65
+    "chg_pct": 0.09
   },
   "macro": {
     "10Y": 5.02,
@@ -1247,7 +1247,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-06T03:18:51Z",
+  "board_asof": "2026-12-06T03:33:46Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
