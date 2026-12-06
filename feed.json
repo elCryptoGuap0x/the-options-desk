@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:06:09Z",
+  "generated_at": "2026-12-06T20:21:04Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46682,
-      "chg_pct": 7.86,
+      "last": 46570,
+      "chg_pct": 7.42,
       "history": [
-        44838,
         44796,
         44775,
         45117,
@@ -211,16 +210,16 @@
         46039,
         46072,
         46345,
-        46682
+        46682,
+        46570
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1450.73,
-      "chg_pct": 10.34,
+      "last": 1449.33,
+      "chg_pct": 9.94,
       "history": [
-        1411.64,
         1411.88,
         1408.81,
         1415.92,
@@ -259,16 +258,16 @@
         1441.33,
         1436.98,
         1442.31,
-        1450.73
+        1450.73,
+        1449.33
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.02,
-      "chg_pct": 10.17,
+      "last": 62.04,
+      "chg_pct": 9.75,
       "history": [
-        59.66,
         59.93,
         59.68,
         60.02,
@@ -307,7 +306,8 @@
         61.54,
         61.75,
         61.67,
-        62.02
+        62.02,
+        62.04
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+      "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+      "ts": "2026-12-06T20:12:30Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
       "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
       "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
@@ -1150,13 +1157,6 @@
       "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
       "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
       "ts": "2026-12-06T15:06:45Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "I\u2019ve worked with over 200 families\u2014to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
-      "summary": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
-      "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
-      "ts": "2026-12-06T14:59:59Z"
     },
     {
       "tag": "OPTIONS",
@@ -1215,10 +1215,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46682,
+    "last": 46570,
     "high_24h": 47139,
     "low_24h": 42530,
-    "chg_pct": 7.71
+    "chg_pct": 7.42
   },
   "macro": {
     "10Y": 5.02,
@@ -1233,7 +1233,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-06T20:06:09Z",
+  "board_asof": "2026-12-06T20:21:04Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
