@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:05:13Z",
+  "generated_at": "2026-12-06T14:20:20Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45965,
-      "chg_pct": 8.21,
+      "last": 45954,
+      "chg_pct": 6.1,
       "history": [
-        44285,
         44079,
         43942,
         43816,
@@ -211,16 +210,16 @@
         46568,
         46629,
         45820,
-        45965
+        45965,
+        45954
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1417.33,
-      "chg_pct": 9.19,
+      "last": 1423.44,
+      "chg_pct": 7.68,
       "history": [
-        1397.08,
         1391.28,
         1387.77,
         1383.27,
@@ -259,16 +258,16 @@
         1429.66,
         1430.73,
         1411.81,
-        1417.33
+        1417.33,
+        1423.44
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.76,
-      "chg_pct": 9.93,
+      "last": 60.77,
+      "chg_pct": 8.07,
       "history": [
-        58.95,
         58.74,
         58.6,
         58.57,
@@ -307,7 +306,8 @@
         61.28,
         61.1,
         60.27,
-        60.76
+        60.76,
+        60.77
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "ts": "2026-12-06T14:19:33Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "I've studied over 200 kids: 6 ways parents accidentally make school way more stressful\u2014what to do instead",
       "summary": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
       "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
@@ -1150,13 +1157,6 @@
       "summary": "After a health scare, Charity Herndon decided to chase her lifelong dream of opening a bookstore \u2014 and Jane Austen gave her the courage to do it.",
       "url": "https://www.cnbc.com/make-it/2026/12/06/jane-austen-bookstore-charity-herndon.html",
       "ts": "2026-12-06T13:15:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-      "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
-      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-      "ts": "2026-12-06T10:24:14Z"
     },
     {
       "tag": "OPTIONS",
@@ -1215,10 +1215,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45927,
+    "last": 45954,
     "high_24h": 47139,
     "low_24h": 42069,
-    "chg_pct": 8.13
+    "chg_pct": 6.1
   },
   "macro": {
     "10Y": 5.02,
@@ -1233,7 +1233,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-06T14:05:13Z",
+  "board_asof": "2026-12-06T14:20:20Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
