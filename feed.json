@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:19:42Z",
+  "generated_at": "2026-12-06T10:34:42Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44838,
-      "chg_pct": 0.32,
+      "last": 44796,
+      "chg_pct": 5.91,
       "history": [
-        43269,
         43205,
         43155,
         43328,
@@ -211,16 +210,16 @@
         44049,
         44242,
         44649,
-        44838
+        44838,
+        44796
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1411.64,
-      "chg_pct": 0.06,
+      "last": 1411.88,
+      "chg_pct": 2.83,
       "history": [
-        1338.87,
         1336.3,
         1333.6,
         1341.02,
@@ -259,16 +258,16 @@
         1395.57,
         1399.45,
         1411.67,
-        1411.64
+        1411.64,
+        1411.88
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.66,
-      "chg_pct": 4.37,
+      "last": 59.93,
+      "chg_pct": 7.77,
       "history": [
-        57.23,
         57.33,
         57.36,
         57.77,
@@ -307,7 +306,8 @@
         58.93,
         59.08,
         59.42,
-        59.66
+        59.66,
+        59.93
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "ts": "2026-12-06T10:24:14Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
       "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers\u2019 hands, even when operations keep running.",
       "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
@@ -1150,13 +1157,6 @@
       "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
       "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
       "ts": "2026-12-05T21:33:46Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-      "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
-      "ts": "2026-12-05T19:16:29Z"
     },
     {
       "tag": "OPTIONS",
@@ -1208,10 +1208,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44774,
+    "last": 44784,
     "high_24h": 44867,
     "low_24h": 41034,
-    "chg_pct": 0.23
+    "chg_pct": 5.91
   },
   "macro": {
     "10Y": 5.02,
@@ -1226,7 +1226,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-06T10:19:42Z",
+  "board_asof": "2026-12-06T10:34:42Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
