@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:50:11Z",
+  "generated_at": "2026-12-06T14:05:13Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45820,
-      "chg_pct": 8.87,
+      "last": 45965,
+      "chg_pct": 8.21,
       "history": [
-        44180,
         44285,
         44079,
         43942,
@@ -211,16 +210,16 @@
         46475,
         46568,
         46629,
-        45820
+        45820,
+        45965
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1411.81,
-      "chg_pct": 9.36,
+      "last": 1417.33,
+      "chg_pct": 9.19,
       "history": [
-        1393.11,
         1397.08,
         1391.28,
         1387.77,
@@ -259,16 +258,16 @@
         1433.13,
         1429.66,
         1430.73,
-        1411.81
+        1411.81,
+        1417.33
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.27,
-      "chg_pct": 10.24,
+      "last": 60.76,
+      "chg_pct": 9.93,
       "history": [
-        58.99,
         58.95,
         58.74,
         58.6,
@@ -307,7 +306,8 @@
         61.59,
         61.28,
         61.1,
-        60.27
+        60.27,
+        60.76
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1132,6 +1132,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "I've studied over 200 kids: 6 ways parents accidentally make school way more stressful\u2014what to do instead",
+      "summary": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
+      "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
+      "ts": "2026-12-06T13:53:01Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
+      "summary": "Opportunity Zone rules change Jan. 1, 2027, adding a five-year deferral, a new map and a larger basis increase for qualifying rural funds.",
+      "url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
+      "ts": "2026-12-06T13:50:35Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer\u2014now her events draw thousands of readers",
       "summary": "After a health scare, Charity Herndon decided to chase her lifelong dream of opening a bookstore \u2014 and Jane Austen gave her the courage to do it.",
       "url": "https://www.cnbc.com/make-it/2026/12/06/jane-austen-bookstore-charity-herndon.html",
@@ -1145,24 +1159,17 @@
       "ts": "2026-12-06T10:24:14Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-      "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers\u2019 hands, even when operations keep running.",
-      "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
-      "ts": "2026-12-06T06:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-      "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
-      "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-      "ts": "2026-12-05T21:33:46Z"
-    },
-    {
       "tag": "OPTIONS",
       "title": "Market Metrics That Matter: Cboe FX November Volume Highlights",
       "summary": "In November 2026, Cboe FX Spot ADV reached $63.1 billion, a 27.2% increase from $49.6 billion in November 2025.",
       "url": "https://www.cboe.com/insights/posts/market-metrics-that-matter-cboe-fx-november-volume-highlights/",
+      "ts": "2026-12-04T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Market Gets a One-Two Punch",
+      "summary": "The market got hit hard with a double whammy today, and even some potential relief on the interest rate front couldn't cushion the blow. Reports that OpenAI is falling short of its revenue targets had the market stumbling toward the ropes, ",
+      "url": "https://www.cboe.com/insights/posts/market-gets-a-one-two-punch/",
       "ts": "2026-12-04T05:00:00Z"
     }
   ],
@@ -1208,10 +1215,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45910,
+    "last": 45927,
     "high_24h": 47139,
     "low_24h": 42069,
-    "chg_pct": 8.89
+    "chg_pct": 8.13
   },
   "macro": {
     "10Y": 5.02,
@@ -1226,7 +1233,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-06T13:50:11Z",
+  "board_asof": "2026-12-06T14:05:13Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
