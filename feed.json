@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:19:07Z",
+  "generated_at": "2026-12-06T06:34:08Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43927,
-      "chg_pct": -1.86,
+      "last": 43952,
+      "chg_pct": -1.6,
       "history": [
-        43247,
         43101,
         43179,
         43321,
@@ -211,16 +210,16 @@
         43979,
         43907,
         43931,
-        43927
+        43927,
+        43952
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1389.48,
-      "chg_pct": -1.28,
+      "last": 1393.84,
+      "chg_pct": -0.83,
       "history": [
-        1318.08,
         1314.21,
         1318.71,
         1328.42,
@@ -259,16 +258,16 @@
         1387.37,
         1386.49,
         1388.15,
-        1389.48
+        1389.48,
+        1393.84
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.67,
-      "chg_pct": 1.57,
+      "last": 58.71,
+      "chg_pct": 1.98,
       "history": [
-        56.5,
         56.13,
         56.48,
         56.61,
@@ -307,7 +306,8 @@
         58.93,
         58.67,
         58.76,
-        58.67
+        58.67,
+        58.71
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1218,7 +1218,7 @@
     "last": 43952,
     "high_24h": 45275,
     "low_24h": 41034,
-    "chg_pct": -1.86
+    "chg_pct": -1.64
   },
   "macro": {
     "10Y": 5.02,
@@ -1233,7 +1233,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-06T06:19:07Z",
+  "board_asof": "2026-12-06T06:34:08Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
