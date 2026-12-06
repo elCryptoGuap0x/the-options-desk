@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:49:40Z",
+  "generated_at": "2026-12-06T10:04:39Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44242,
-      "chg_pct": -0.48,
+      "last": 44649,
+      "chg_pct": 0.21,
       "history": [
-        43083,
         43262,
         43269,
         43205,
@@ -211,16 +210,16 @@
         43793,
         43994,
         44049,
-        44242
+        44242,
+        44649
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1399.45,
-      "chg_pct": 0.53,
+      "last": 1411.67,
+      "chg_pct": 1.14,
       "history": [
-        1328.85,
         1337.21,
         1338.87,
         1336.3,
@@ -259,16 +258,16 @@
         1393.64,
         1396.19,
         1395.57,
-        1399.45
+        1399.45,
+        1411.67
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.08,
-      "chg_pct": 3.65,
+      "last": 59.42,
+      "chg_pct": 4.53,
       "history": [
-        56.51,
         56.92,
         57.23,
         57.33,
@@ -307,7 +306,8 @@
         58.82,
         59.12,
         58.93,
-        59.08
+        59.08,
+        59.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1164,6 +1164,13 @@
       "summary": "In November 2026, Cboe FX Spot ADV reached $63.1 billion, a 27.2% increase from $49.6 billion in November 2025.",
       "url": "https://www.cboe.com/insights/posts/market-metrics-that-matter-cboe-fx-november-volume-highlights/",
       "ts": "2026-12-04T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Market Gets a One-Two Punch",
+      "summary": "The market got hit hard with a double whammy today, and even some potential relief on the interest rate front couldn't cushion the blow. Reports that OpenAI is falling short of its revenue targets had the market stumbling toward the ropes, ",
+      "url": "https://www.cboe.com/insights/posts/market-gets-a-one-two-punch/",
+      "ts": "2026-12-04T05:00:00Z"
     }
   ],
   "calendar": [
@@ -1208,10 +1215,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44237,
+    "last": 44685,
     "high_24h": 44867,
     "low_24h": 41034,
-    "chg_pct": -0.47
+    "chg_pct": 0.21
   },
   "macro": {
     "10Y": 5.02,
@@ -1226,7 +1233,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-06T09:49:40Z",
+  "board_asof": "2026-12-06T10:04:39Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
