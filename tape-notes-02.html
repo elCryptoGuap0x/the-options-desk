@@ -58,6 +58,7 @@
     .walk b{color:var(--bad)}
     .walk b.limit{color:var(--muted);font-weight:400;text-decoration:line-through;text-decoration-color:var(--dim);}
   </style>
+  <link rel="stylesheet" href="tape-notes-charts.css" />
 </head>
 <body>
 <div class="wrap">
@@ -103,6 +104,7 @@
   </div>
   <div class="viz-caption" style="margin-top:20px;">−$20 / −12.5% before the stock moves an inch</div>
   <div class="hurdle">spread ÷ ask = hurdle rate</div>
+  <!--chart:tax--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Lost to the spread on a round trip</span><span class="ex-tag">Example · invented quotes</span></div><svg viewBox="0 0 360 150" role="img" aria-label="Bar chart: a penny-wide spread costs 1.4%, a 20-cent spread 12.5%, a 5-cent spread on a 10-cent option 50%."><text x="172.0" y="139" text-anchor="middle" class="ax">0%</text><text x="224.7" y="139" text-anchor="middle" class="ax">20%</text><text x="277.3" y="139" text-anchor="middle" class="ax">40%</text><text x="330.0" y="139" text-anchor="middle" class="ax">60%</text><line x1="172.0" x2="172.0" y1="8" y2="124" stroke="#24303c"/><line x1="224.7" x2="224.7" y1="8" y2="124" stroke="#24303c"/><line x1="277.3" x2="277.3" y1="8" y2="124" stroke="#24303c"/><line x1="330.0" x2="330.0" y1="8" y2="124" stroke="#24303c"/><rect x="172.0" y="17.7" width="3.7" height="21.3" rx="2" fill="#c4912a"><title>Index, penny-wide: 1.40 / 1.42: 1.4% lost to the spread</title></rect><text x="166" y="32.3" text-anchor="end" class="lb" fill="#d5dde6">Index, penny-wide: 1.40 / 1.42</text><text x="180.7" y="32.3" class="ax">1.4%</text><rect x="172.0" y="56.3" width="32.9" height="21.3" rx="2" fill="#c4912a"><title>Wider: 1.40 / 1.60: 12.5% lost to the spread</title></rect><text x="166" y="71.0" text-anchor="end" class="lb" fill="#d5dde6">Wider: 1.40 / 1.60</text><text x="209.9" y="71.0" class="ax">12.5%</text><rect x="172.0" y="95.0" width="131.7" height="21.3" rx="2" fill="#c4912a"><title>Thin cheap strike: 0.05 / 0.10: 50.0% lost to the spread</title></rect><text x="166" y="109.6" text-anchor="end" class="lb" fill="#d5dde6">Thin cheap strike: 0.05 / 0.10</text><text x="308.7" y="109.6" class="ax">50.0%</text></svg><figcaption>Buy at the ask, sell straight back at the bid, nothing else changes: this is the loss, as a percent of what you paid. The contract has to gain that much before you are even.</figcaption></figure><!--/chart-->
   <p>Need +15% on the contract just to get to even? Skip. Need +30%? That is not a trade. That is a donation with a chart. Penny-wide on a liquid index is a different product than a wide single-name 0DTE.</p>
   <div class="box"><b>Yield:</b> if the idea cannot clear the hurdle fast, it is not an idea for this tenor.</div>
 </article>
@@ -217,5 +219,6 @@ st.addEventListener("touchstart",e=>{x0=e.changedTouches[0].screenX},{passive:tr
 st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].screenX-x0;if(dx<-40)show(i+1);if(dx>40)show(i-1);x0=null});
 show(0);
 </script>
+<script src="tape-notes-charts.js"></script>
 </body>
 </html>
