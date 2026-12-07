@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:47:26Z",
+  "generated_at": "2026-12-07T09:02:24Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48413,
-      "chg_pct": 10.14,
+      "last": 48515,
+      "chg_pct": 10.76,
       "history": [
-        46396,
         46505,
         46543,
         46487,
@@ -211,16 +210,16 @@
         47868,
         48120,
         48344,
-        48413
+        48413,
+        48515
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1501.74,
-      "chg_pct": 7.45,
+      "last": 1503.05,
+      "chg_pct": 7.88,
       "history": [
-        1428.64,
         1431.45,
         1432.96,
         1436.1,
@@ -259,16 +258,16 @@
         1489.42,
         1496.05,
         1506.44,
-        1501.74
+        1501.74,
+        1503.05
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.72,
-      "chg_pct": 6.25,
+      "last": 62.62,
+      "chg_pct": 6.42,
       "history": [
-        61.07,
         61.27,
         61.08,
         61.18,
@@ -307,7 +306,8 @@
         61.68,
         62.21,
         62.65,
-        62.72
+        62.72,
+        62.62
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -528,7 +528,7 @@
         19.08,
         19.04,
         19.07,
-        19.08,
+        19.07,
         19.02,
         18.99,
         19.04,
@@ -828,7 +828,7 @@
         283.88,
         284.32,
         283.66,
-        283.7,
+        283.71,
         284.36,
         284.46,
         284.62,
@@ -1021,7 +1021,7 @@
         27.26,
         27.22,
         26.97,
-        27.42,
+        27.41,
         27.42,
         27.17,
         27.29,
@@ -1201,17 +1201,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48405,
+    "last": 48567,
     "high_24h": 48387,
-    "low_24h": 43678,
-    "chg_pct": 10.18
+    "low_24h": 44566,
+    "chg_pct": 10.56
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.75,
-    "WTI": 84.65,
-    "VIX": 22.18,
-    "asof": "2026-12-07T08:47:26Z"
+    "DXY": 104.71,
+    "WTI": 84.74,
+    "VIX": 21.97,
+    "asof": "2026-12-07T09:02:24Z"
   },
   "pulse": null,
   "today_label": "Sun 12/6",
@@ -1219,7 +1219,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Week sits 2-2.",
-  "board_asof": "2026-12-07T08:47:26Z",
+  "board_asof": "2026-12-07T09:02:24Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
