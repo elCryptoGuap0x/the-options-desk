@@ -4,90 +4,65 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Tape Notes</title>
-  <meta name="description" content="Short-dated options, in English. A free reading list from The Options Desk." />
+  <link rel="stylesheet" href="tape-notes.css" />
   <style>
-    :root {
-      --bg: #0c1014; --panel: #141a21; --line: #24303c;
-      --ink: #e8edf2; --muted: #8b9aab; --dim: #5e6d7c; --gold: #c9b37a;
-    }
-    * { box-sizing: border-box; }
-    html, body { margin: 0; background: var(--bg); color: var(--ink);
-      font-family: "Iowan Old Style", Palatino, Georgia, serif; }
-    .wrap { max-width: 440px; margin: 0 auto; min-height: 100vh; padding: 0 16px 40px; }
-    header.top { padding: 14px 2px 8px; display: flex; justify-content: space-between;
-      font-family: ui-sans-serif, system-ui, sans-serif; font-size: 10px; letter-spacing: .16em;
-      text-transform: uppercase; color: var(--dim); }
-    .intro { padding: 10px 2px 18px; }
-    .kicker { font-family: ui-sans-serif, system-ui, sans-serif; font-size: 10px;
-      letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin: 0 0 8px; }
-    h1 { font-weight: 500; font-size: 24px; line-height: 1.2; margin: 0 0 10px; }
-    p { font-size: 15px; line-height: 1.45; color: #d5dde6; margin: 0 0 9px; }
-    p.fine { font-size: 12px; color: var(--muted); line-height: 1.45; }
-    .list { display: flex; flex-direction: column; gap: 10px; }
-    a.issue, div.issue { display: block; background: var(--panel); border: 1px solid var(--line);
-      border-radius: 14px; padding: 16px 18px; text-decoration: none; color: inherit; }
-    a.issue { transition: border-color .15s ease; }
-    a.issue:hover, a.issue:focus-visible { border-color: var(--gold); }
-    .issue-head { display: flex; align-items: center; justify-content: space-between;
-      font-family: ui-sans-serif, system-ui, sans-serif; font-size: 10px; letter-spacing: .1em;
-      text-transform: uppercase; color: var(--dim); margin: 0 0 8px; }
-    .issue-tag-free { color: var(--gold); }
-    .issue-title { font-weight: 500; font-size: 17px; line-height: 1.25; margin: 0 0 4px; }
-    .issue-body { font-family: ui-sans-serif, system-ui, sans-serif; font-size: 12.5px; color: var(--muted); }
-    .footer { padding: 20px 2px 0; font-family: ui-sans-serif, system-ui, sans-serif;
-      font-size: 12px; color: var(--dim); text-align: center; }
-    .footer a { color: var(--muted); }
+    .intro{padding:6px 18px 4px} .intro h1{margin-bottom:8px}
+    .list{padding:8px 16px;display:flex;flex-direction:column;gap:10px}
+    a.issue{display:block;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+    a.issue:hover{border-color:var(--gold)}
+    .issue-head{display:flex;justify-content:space-between;font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:5px}
+    .issue-head .start{color:var(--gold)}
+    .issue-title{font-size:18px;margin-bottom:4px}
+    .issue-body{font-family:ui-sans-serif,system-ui,sans-serif;font-size:12.5px;line-height:1.45;color:var(--muted)}
+    .footer{padding:14px 18px 28px;font-family:ui-sans-serif,system-ui,sans-serif;font-size:12px;line-height:1.5;color:var(--dim)}
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header class="top"><span>The Options Desk</span><span>Tape Notes</span></header>
-
+    <header class="top"><a href="index.html" style="color:inherit;text-decoration:none">The Options Desk</a><span>Tape Notes</span></header>
     <div class="intro">
       <p class="kicker">Learn</p>
-      <h1>0DTE options, from the ground up.</h1>
-      <p>Education only. What options are, how same-day contracts behave, what trading them costs, and what the numbers on this site mean. No setups, no signals, nothing to copy.</p>
+      <h1>Options and 0DTE, from the ground up.</h1>
+      <p>Education only, in reading order. Start with Issue 01 if you've never traded an option. Every issue has charts; no setups, signals or trade ideas.</p>
     </div>
-
     <div class="list">
-      <a class="issue" href="tape-notes.html" target="_blank" rel="noopener">
-        <div class="issue-head"><span>Issue 00</span><span class="issue-tag-free">Free · 11 pages</span></div>
-        <div class="issue-title">0DTE, start here.</div>
-        <div class="issue-body">What zero days to expiry means, moneyness, what happens at the bell, delta and gamma, theta, implied volatility, and buyer vs. seller risk.</div>
+      <a class="issue" href="tape-notes-01.html">
+        <div class="issue-head"><span>Issue 01</span><span class="start">Start here</span></div>
+        <div class="issue-title">What you bought</div>
+        <div class="issue-body">Start here. What an option is: calls and puts, the strike, expiry, the premium, why one contract means 100 shares, opening and closing a trade, and the most you can lose.</div>
       </a>
-
-      <a class="issue" href="tape-notes-01.html" target="_blank" rel="noopener">
-        <div class="issue-head"><span>Issue 01</span><span class="issue-tag-free">Free · 7 pages</span></div>
-        <div class="issue-title">What you bought.</div>
-        <div class="issue-body">Premium, call vs. put, underlying vs. contract, expiry — the instrument itself, before any timing or exits.</div>
+      <a class="issue" href="tape-notes-02.html">
+        <div class="issue-head"><span>Issue 02</span><span>10 pages</span></div>
+        <div class="issue-title">The 0DTE clock</div>
+        <div class="issue-body">What changes when the option expires today: intrinsic and extrinsic value, what happens at the bell, delta and gamma, time decay, implied volatility, and buyer vs. seller risk.</div>
       </a>
-
-      <a class="issue" href="tape-notes-02.html" target="_blank" rel="noopener">
-        <div class="issue-head"><span>Issue 02</span><span class="issue-tag-free">Free · 10 pages</span></div>
-        <div class="issue-title">The fill is a tax.</div>
-        <div class="issue-body">Last vs. mid vs. bid vs. ask, the round-trip tax, size on the book, stale limits — liquidity as a filter, not a ticker list.</div>
+      <a class="issue" href="tape-notes-03.html">
+        <div class="issue-head"><span>Issue 03</span><span>7 pages</span></div>
+        <div class="issue-title">The fill is a tax</div>
+        <div class="issue-body">Bid, ask, mid and last; why the spread is a cost you pay going in and again going out; what “size” on a quote means; limit vs. market orders.</div>
       </a>
-
-      <a class="issue" href="tape-notes-03.html" target="_blank" rel="noopener">
-        <div class="issue-head"><span>Issue 03</span><span class="issue-tag-free">Free · 9 pages</span></div>
-        <div class="issue-title">Two clocks.</div>
-        <div class="issue-body">The stock can do exactly what you expected and the contract can still lose. Why, in depth, with a worked example.</div>
+      <a class="issue" href="tape-notes-04.html">
+        <div class="issue-head"><span>Issue 04</span><span>6 pages</span></div>
+        <div class="issue-title">Two clocks</div>
+        <div class="issue-body">Why the stock can move the way you expected and the option can still lose: size, speed and path, with a worked example.</div>
       </a>
-
-      <a class="issue" href="tape-notes-04.html" target="_blank" rel="noopener">
-        <div class="issue-head"><span>Issue 04</span><span class="issue-tag-free">Free · 7 pages</span></div>
-        <div class="issue-title">Reading a loser.</div>
-        <div class="issue-body">Name the clock that killed it, clean vs. sloppy, why one hero ticket doesn't average out the rest of the week.</div>
+      <a class="issue" href="tape-notes-05.html">
+        <div class="issue-head"><span>Issue 05</span><span>6 pages</span></div>
+        <div class="issue-title">Reading a loser</div>
+        <div class="issue-body">How to tell what actually caused a losing trade: the stock went the other way, time ran out, the spread, or the timing of the entry.</div>
       </a>
-
-      <a class="issue" href="tape-notes-05.html" target="_blank" rel="noopener">
-        <div class="issue-head"><span>Issue 05</span><span class="issue-tag-free">Free · 8 pages</span></div>
-        <div class="issue-title">The levels on this site.</div>
-        <div class="issue-body">VWAP, prior-day and premarket levels, what "held" and "poked" mean in Desk notes, open interest and breadth.</div>
+      <a class="issue" href="tape-notes-06.html">
+        <div class="issue-head"><span>Issue 06</span><span>8 pages</span></div>
+        <div class="issue-title">The levels on this site</div>
+        <div class="issue-body">VWAP, prior-day and premarket highs and lows, what “held” and “poked” mean in Desk notes, open interest, and breadth.</div>
+      </a>
+      <a class="issue" href="tape-notes-07.html">
+        <div class="issue-head"><span>Issue 07</span><span>8 pages</span></div>
+        <div class="issue-title">Who wins and who loses</div>
+        <div class="issue-body">The honest odds: why option buyers tend to overpay, how costs weigh on short-lived contracts, what research on retail 0DTE trading found, and what 0DTE does offer.</div>
       </a>
     </div>
-
-    <div class="footer">Free. A new issue every month; next up, Issue 06: reading an options chain. If it helped, the tip jar is on the main page. Not advice.</div>
+    <div class="footer">Free. A new issue every month; next up: Issue 08, reading an options chain. Not advice.</div>
   </div>
 </body>
 </html>

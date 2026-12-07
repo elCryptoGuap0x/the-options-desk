@@ -14,7 +14,7 @@ Hover tooltips come from tape-notes-charts.js, which each page loads.
 Numbers: the option-price charts are a textbook Black-Scholes model
 (no rates or dividends, 15% implied volatility unless stated, an invented
 underlying at 600), labelled "Model" on the chart itself -- they show the
-shape of the mechanics, not any real contract. The Issue 05 charts use real
+shape of the mechanics, not any real contract. The Issue 06 charts use real
 SPY 5-minute bars, levels and open interest from the clerk's saved files
 (public market data), labelled with their date.
 
@@ -23,7 +23,8 @@ surface #141a21, dark): blue #4a8be0, gold #c4912a, violet #a070dc, used in
 that order. Profit/loss shading is the page's good/bad, always with a text
 label.
 
-Usage: python3 scripts/tape_notes_charts.py [--state DIR]   (DIR = clerk state, for Issue 05)
+Usage: python3 scripts/tape_notes_charts.py [--state DIR]   (DIR = clerk state, for Issue 06)
+Run scripts/build_tape_notes.py first: it writes the pages with empty markers.
 """
 import argparse
 import json
@@ -439,6 +440,66 @@ def chart_round_trip_life():
     return figure("The life of a same-day trade", svg, "Every 0DTE trade passes through these five steps, in this order.", tag="Infographic")
 
 
+def chart_multiplier():
+    cells = [("$2.00", "premium on the screen", "per share"), ("× 100", "shares per contract", "standard contract"),
+             ("= $200", "cost of one contract", "plus fees"), ("× 3", "contracts", "= $600 at risk")]
+    w, h = W, 176
+    parts = []
+    cw = (w - 12) / 2
+    for i, (big, a, b) in enumerate(cells):
+        x = 4 + (i % 2) * (cw + 4)
+        y = 4 + (i // 2) * 86
+        stroke = C2 if i == 2 else LINE
+        parts.append(f'<rect x="{x:.1f}" y="{y}" width="{cw:.1f}" height="80" rx="8" fill="#1a222b" stroke="{stroke}" stroke-width="{2 if i == 2 else 1}"/>')
+        parts.append(f'<text x="{x + cw / 2:.1f}" y="{y + 34}" text-anchor="middle" fill="{INK}" style="font-family:Georgia,serif;font-size:24px">{esc(big)}</text>')
+        parts.append(f'<text x="{x + cw / 2:.1f}" y="{y + 54}" text-anchor="middle" class="lb" fill="{INK}">{esc(a)}</text>')
+        parts.append(f'<text x="{x + cw / 2:.1f}" y="{y + 69}" text-anchor="middle" class="ax">{esc(b)}</text>')
+    svg = f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="A $2.00 premium times 100 shares is $200 per contract; three contracts put $600 at risk.">' + "".join(parts) + "</svg>"
+    return figure("Reading an option price", svg, "Quotes are per share. One contract is 100 shares, so multiply by 100 for the real cost, and by the number of contracts for the most a buyer can lose.", tag="Infographic")
+
+
+def chart_vrp():
+    S, h, priced, real = 600, 5, 0.15, 0.12
+    Ks = [600, 602, 604, 606, 608, 610]
+    p = Plot(0, len(Ks), 0, 100, h=200, pad=dict(l=38, b=44))
+    p.grid_y([0, 25, 50, 75, 100], lambda v: f"{v:g}¢")
+    bw = (p.X(1) - p.X(0)) * 0.62
+    for i, K in enumerate(Ks):
+        paid, worth = bs(S, K, h, priced), bs(S, K, h, real)
+        v = 100 * worth / paid
+        cx = p.X(i + 0.5)
+        p.add(f'<rect x="{cx - bw / 2:.1f}" y="{p.Y(v):.1f}" width="{bw:.1f}" height="{p.Y(0) - p.Y(v):.1f}" rx="3" fill="{C1}"><title>{K} call: pay ${paid:.2f}, model value ${worth:.2f} ({v:.0f}¢ per $1)</title></rect>')
+        p.add(f'<text x="{cx:.1f}" y="{p.Y(v) - 5:.1f}" text-anchor="middle" class="ax">{v:.0f}¢</text>')
+        p.add(f'<text x="{cx:.1f}" y="{p.h - p.p["b"] + 14}" text-anchor="middle" class="lb" fill="{INK}">{K}</text>')
+        p.add(f'<text x="{cx:.1f}" y="{p.h - p.p["b"] + 28}" text-anchor="middle" class="ax">${paid:.2f}</text>')
+    yy = p.Y(100)
+    p.add(f'<line x1="{p.p["l"]}" x2="{p.w - p.p["r"]}" y1="{yy:.1f}" y2="{yy:.1f}" stroke="{C2}" stroke-dasharray="4,3"/>')
+    p.add(f'<text x="{p.w - p.p["r"]}" y="{yy - 4:.1f}" text-anchor="end" class="ax">fair: 100¢ per $1</text>')
+    return figure("Average value per $1 paid, if moves come in smaller than priced", p.svg("Model: when realized volatility is 12% but options are priced at 15%, each $1 paid for a call is worth less than $1 on average, and far less for out-of-the-money strikes."),
+                  "Calls at 10:00 CT with SPY at 600 (price under each strike). Assumes options are priced for 15% volatility but the actual moves are like 12%, a gap of the size the volatility risk premium has often been. On average, $1 of at-the-money calls is worth about 80¢; $1 of far out-of-the-money calls much less.",
+                  tag="Model · illustrative")
+
+
+def chart_spreadshare():
+    S, h, spread = 600, 5, 0.02
+    Ks = [600, 602, 604, 606, 608, 610]
+    p = Plot(0, len(Ks), 0, 60, h=200, pad=dict(l=34, b=44))
+    p.grid_y([0, 20, 40, 60], lambda v: f"{v:g}%")
+    bw = (p.X(1) - p.X(0)) * 0.62
+    for i, K in enumerate(Ks):
+        mid = bs(S, K, h)
+        ask = mid + spread / 2
+        v = 100 * spread / ask
+        cx = p.X(i + 0.5)
+        p.add(f'<rect x="{cx - bw / 2:.1f}" y="{p.Y(v):.1f}" width="{bw:.1f}" height="{p.Y(0) - p.Y(v):.1f}" rx="3" fill="{C2}"><title>{K} call around ${mid:.2f}: a 2-cent spread is {v:.1f}% of the price</title></rect>')
+        p.add(f'<text x="{cx:.1f}" y="{p.Y(v) - 5:.1f}" text-anchor="middle" class="ax">{v:.0f}%</text>')
+        p.add(f'<text x="{cx:.1f}" y="{p.h - p.p["b"] + 14}" text-anchor="middle" class="lb" fill="{INK}">{K}</text>')
+        p.add(f'<text x="{cx:.1f}" y="{p.h - p.p["b"] + 28}" text-anchor="middle" class="ax">${mid:.2f}</text>')
+    return figure("A 2-cent spread, as a share of the price", p.svg("The same 2-cent spread is about 1% of an at-the-money call's price and about 40% of a 4-cent far out-of-the-money call."),
+                  "Same SPY calls as the chart above, each with a 2-cent bid/ask spread. Paying it once in and once out costs the cheapest strike a large part of its price before anything else happens.",
+                  tag="Model · invented spread")
+
+
 # ---------------------------------------------------------------- inject
 def inject(path, charts):
     s = path.read_text()
@@ -464,26 +525,27 @@ def main():
     short_c = chart_payoff(call=True, short=True, small=True)
     two, _ = chart_two_clocks()
 
-    inject(ROOT / "tape-notes.html", {
-        "life": chart_round_trip_life(),
+    inject(ROOT / "tape-notes-01.html", {
+        "callput": chart_payoff_pair(call, put, "Bought for $2.00 a share each, held to expiration. The call pays when SPY finishes above 602, the put below 598. In between, both lose some or all of the $2.00.", "Call vs put at expiration"),
+        "multiplier": chart_multiplier(),
         "moneyness": chart_moneyness(),
+    })
+    inject(ROOT / "tape-notes-02.html", {
+        "life": chart_round_trip_life(),
         "split": chart_value_split(),
         "payoff": chart_payoff(call=True)[0],
         "delta": chart_delta(),
         "decay": chart_decay(),
         "iv": chart_iv(),
         "otm": chart_otm(),
-        "buysell": chart_payoff_pair(long_c, short_c, "Same contract, opposite sides. The buyer's loss stops at the $2.00 paid; the seller's keeps growing as SPY rises.", "Buyer vs seller of the 600 call"),
+        "buysell": chart_payoff_pair(long_c, short_c, "Same contract, opposite sides. The buyer's loss stops at the $2.00 paid; the writer's keeps growing as SPY rises.", "Buyer vs writer of the 600 call"),
     })
-    inject(ROOT / "tape-notes-01.html", {
-        "callput": chart_payoff_pair(call, put, "Bought for $2.00 each, held to 3:00. The call pays when SPY finishes above 602, the put below 598. Anywhere in between, both lose some or all of the $2.00.", "Call vs put at expiry"),
-    })
-    inject(ROOT / "tape-notes-02.html", {"tax": chart_spread_tax()})
-    inject(ROOT / "tape-notes-03.html", {"twoclocks": two})
+    inject(ROOT / "tape-notes-03.html", {"tax": chart_spread_tax()})
+    inject(ROOT / "tape-notes-04.html", {"twoclocks": two})
+    inject(ROOT / "tape-notes-07.html", {"vrp": chart_vrp(), "spreadshare": chart_spreadshare()})
     if a.state:
         st = Path(a.state)
-        inject(ROOT / "tape-notes-05.html", {"spyday": chart_spy_day(st, a.day), "oi": chart_oi(st, a.oi_day)})
-
+        inject(ROOT / "tape-notes-06.html", {"spyday": chart_spy_day(st, a.day), "oi": chart_oi(st, a.oi_day)})
 
 if __name__ == "__main__":
     main()
