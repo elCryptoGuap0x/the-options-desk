@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chapter 11 · Sizing and losing streaks · Dumb Traders Exist</title>
+  <link rel="stylesheet" href="tape-notes.css" />
+  <link rel="stylesheet" href="tape-notes-charts.css" />
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a href="book.html#contents" style="color:inherit;text-decoration:none">Dumb Traders Exist</a><span>Chapter 11 of 15 · Free</span></header>
+<div class="stage">
+
+<article class="page on">
+  <p class="kicker">Tape Notes · 11</p>
+  <h1>Sizing and losing streaks</h1>
+  <p>Same-day options lose often. How much each loss takes out of the account, the <span class="term">position size</span>, decides whether an ordinary losing streak is a bad week or the end of the account.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
+</article>
+
+<article class="page">
+  <p class="kicker">01 · Streaks are normal</p>
+  <h2>Long runs of losers happen</h2>
+  <!--chart:streak--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Chance of at least one losing streak in 100 trades</span><span class="ex-tag">Math</span></div><svg viewBox="0 0 360 190" role="img" aria-label="With a 40% win rate, a streak of 5 losers happens in about 98% of 100-trade runs, 8 in about half, 10 in about one in five."><line x1="38" x2="346" y1="156.0" y2="156.0" stroke="#24303c" stroke-width="1"/><text x="33" y="159.5" text-anchor="end" class="ax">0%</text><line x1="38" x2="346" y1="120.5" y2="120.5" stroke="#24303c" stroke-width="1"/><text x="33" y="124.0" text-anchor="end" class="ax">25%</text><line x1="38" x2="346" y1="85.0" y2="85.0" stroke="#24303c" stroke-width="1"/><text x="33" y="88.5" text-anchor="end" class="ax">50%</text><line x1="38" x2="346" y1="49.5" y2="49.5" stroke="#24303c" stroke-width="1"/><text x="33" y="53.0" text-anchor="end" class="ax">75%</text><line x1="38" x2="346" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="33" y="17.5" text-anchor="end" class="ax">100%</text><rect x="45.3" y="14.0" width="23.9" height="142.0" rx="3" fill="#4a8be0"><title>3+ losers in a row: 100.0%</title></rect><text x="57.2" y="9.0" text-anchor="middle" class="ax">100%</text><text x="57.2" y="170" text-anchor="middle" class="lb" fill="#d5dde6">3</text><rect x="83.8" y="14.1" width="23.9" height="141.9" rx="3" fill="#4a8be0"><title>4+ losers in a row: 99.9%</title></rect><text x="95.8" y="9.1" text-anchor="middle" class="ax">100%</text><text x="95.8" y="170" text-anchor="middle" class="lb" fill="#d5dde6">4</text><rect x="122.3" y="17.4" width="23.9" height="138.6" rx="3" fill="#4a8be0"><title>5+ losers in a row: 97.6%</title></rect><text x="134.2" y="12.4" text-anchor="middle" class="ax">98%</text><text x="134.2" y="170" text-anchor="middle" class="lb" fill="#d5dde6">5</text><rect x="160.8" y="32.1" width="23.9" height="123.9" rx="3" fill="#4a8be0"><title>6+ losers in a row: 87.3%</title></rect><text x="172.8" y="27.1" text-anchor="middle" class="ax">87%</text><text x="172.8" y="170" text-anchor="middle" class="lb" fill="#d5dde6">6</text><rect x="199.3" y="58.1" width="23.9" height="97.9" rx="3" fill="#4a8be0"><title>7+ losers in a row: 68.9%</title></rect><text x="211.2" y="53.1" text-anchor="middle" class="ax">69%</text><text x="211.2" y="170" text-anchor="middle" class="lb" fill="#d5dde6">7</text><rect x="237.8" y="86.5" width="23.9" height="69.5" rx="3" fill="#4a8be0"><title>8+ losers in a row: 49.0%</title></rect><text x="249.8" y="81.5" text-anchor="middle" class="ax">49%</text><text x="249.8" y="170" text-anchor="middle" class="lb" fill="#d5dde6">8</text><rect x="276.3" y="110.0" width="23.9" height="46.0" rx="3" fill="#4a8be0"><title>9+ losers in a row: 32.4%</title></rect><text x="288.2" y="105.0" text-anchor="middle" class="ax">32%</text><text x="288.2" y="170" text-anchor="middle" class="lb" fill="#d5dde6">9</text><rect x="314.8" y="126.9" width="23.9" height="29.1" rx="3" fill="#4a8be0"><title>10+ losers in a row: 20.5%</title></rect><text x="326.8" y="121.9" text-anchor="middle" class="ax">20%</text><text x="326.8" y="170" text-anchor="middle" class="lb" fill="#d5dde6">10</text><text x="192" y="186" text-anchor="middle" class="ax">losers in a row (or more)</text></svg><figcaption>Each trade independently wins 4 times in 10. Calculated exactly, not simulated. Streaks this long need no change in skill or luck, only enough trades.</figcaption></figure><!--/chart-->
+  <p>Even if 4 trades in 10 win, a run of 5 losers in a row is close to certain somewhere in 100 trades, and a run of 8 happens about half the time. Streaks come from chance alone; they don't need anything to be wrong.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">02 · Losses compound</p>
+  <h2>Getting back to even is harder</h2>
+  <!--chart:recover--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Gain needed to get back to even</span><span class="ex-tag">Arithmetic</span></div><svg viewBox="0 0 360 180" role="img" aria-label="Down 10% needs +11%; down 25% needs +33%; down 50% needs +100%; down 75% needs +300%; down 90% needs +900%."><line x1="64.0" x2="64.0" y1="6" y2="156" stroke="#24303c"/><text x="64.0" y="171" text-anchor="middle" class="ax">+0%</text><line x1="128.0" x2="128.0" y1="6" y2="156" stroke="#24303c"/><text x="128.0" y="171" text-anchor="middle" class="ax">+250%</text><line x1="192.0" x2="192.0" y1="6" y2="156" stroke="#24303c"/><text x="192.0" y="171" text-anchor="middle" class="ax">+500%</text><line x1="256.0" x2="256.0" y1="6" y2="156" stroke="#24303c"/><text x="256.0" y="171" text-anchor="middle" class="ax">+750%</text><line x1="320.0" x2="320.0" y1="6" y2="156" stroke="#24303c"/><text x="320.0" y="171" text-anchor="middle" class="ax">+1000%</text><rect x="64.0" y="12.0" width="2.8" height="18.0" rx="3" fill="#c4912a"><title>down 10%: needs +11%</title></rect><text x="56" y="25.0" text-anchor="end" class="lb" fill="#d5dde6">down 10%</text><text x="72.8" y="25.0" text-anchor="start" class="lb" fill="#d5dde6">+11%</text><rect x="64.0" y="42.0" width="8.5" height="18.0" rx="3" fill="#c4912a"><title>down 25%: needs +33%</title></rect><text x="56" y="55.0" text-anchor="end" class="lb" fill="#d5dde6">down 25%</text><text x="78.5" y="55.0" text-anchor="start" class="lb" fill="#d5dde6">+33%</text><rect x="64.0" y="72.0" width="25.6" height="18.0" rx="3" fill="#c4912a"><title>down 50%: needs +100%</title></rect><text x="56" y="85.0" text-anchor="end" class="lb" fill="#d5dde6">down 50%</text><text x="95.6" y="85.0" text-anchor="start" class="lb" fill="#d5dde6">+100%</text><rect x="64.0" y="102.0" width="76.8" height="18.0" rx="3" fill="#c4912a"><title>down 75%: needs +300%</title></rect><text x="56" y="115.0" text-anchor="end" class="lb" fill="#d5dde6">down 75%</text><text x="146.8" y="115.0" text-anchor="start" class="lb" fill="#d5dde6">+300%</text><rect x="64.0" y="132.0" width="230.4" height="18.0" rx="3" fill="#c4912a"><title>down 90%: needs +900%</title></rect><text x="56" y="145.0" text-anchor="end" class="lb" fill="#d5dde6">down 90%</text><text x="300.4" y="145.0" text-anchor="start" class="lb" fill="#d5dde6">+900%</text></svg><figcaption>The gain needed is measured on what's left, so it grows much faster than the loss.</figcaption></figure><!--/chart-->
+  <p>A 50% <span class="term">drawdown</span> needs a 100% gain to recover. The deeper the loss, the faster the climb back steepens.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">03 · Same streak, different sizes</p>
+  <h2>Six losers in a row</h2>
+  <p>Suppose every trade can lose its whole premium, and six in a row do. What's left depends only on the share of the account spent on each trade:</p>
+  <div class="lv">
+    <div><span>2% per trade</span><span>88.6% left</span></div>
+    <div><span>10% per trade</span><span>53.1% left</span></div>
+    <div><span>25% per trade</span><span>17.8% left</span></div>
+  </div>
+  <p>The trades are identical in each row. Only the size changed.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">04 · Why this site shows percent</p>
+  <h2>Percent of premium, not of the account</h2>
+  <p>A +34% trade on this site means the option's price rose 34% from entry to exit. It says nothing about how large the position was compared with the account, which the site deliberately doesn't publish.</p>
+  <a class="next" href="tape-notes-12.html">Next: Chapter 12 · Keeping a journal →</a>
+</article>
+
+<article class="page">
+  <p class="kicker">Glossary · Chapter 11</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Position size</dt><dd>How much of the account a trade puts at risk.</dd>
+    <dt>Losing streak</dt><dd>Losers in a row.</dd>
+    <dt>Drawdown</dt><dd>A fall from the account's high point.</dd>
+  </dl>
+</article>
+
+</div>
+<nav class="bar">
+  <button id="prev" type="button" aria-label="Previous page">&larr;</button>
+  <div class="dots" id="dots"></div>
+  <span class="pg" id="pg">1 / 6</span>
+  <button id="next" type="button" aria-label="Next page">&rarr;</button>
+</nav>
+</div>
+<script>
+const pages=[...document.querySelectorAll("article.page")];
+const dots=document.getElementById("dots"),pg=document.getElementById("pg"),prev=document.getElementById("prev"),next=document.getElementById("next");
+let i=0; pages.forEach(()=>dots.appendChild(document.createElement("i")));
+function show(n){i=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,k)=>p.classList.toggle("on",k===i));[...dots.children].forEach((d,k)=>d.classList.toggle("on",k===i));pg.textContent=(i+1)+" / "+pages.length;prev.disabled=i===0;next.disabled=i===pages.length-1;window.scrollTo(0,0);}
+prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();show(i+1)}if(e.key==="ArrowLeft")show(i-1)});
+let x0=null,y0=null;const st=document.querySelector(".stage");
+st.addEventListener("touchstart",e=>{if(e.target.closest("svg"))return;x0=e.changedTouches[0].screenX;y0=e.changedTouches[0].screenY},{passive:true});
+st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].screenX-x0,dy=e.changedTouches[0].screenY-y0;if(Math.abs(dx)>Math.abs(dy)){if(dx<-40)show(i+1);if(dx>40)show(i-1)}x0=null});
+show(0);
+</script>
+<script src="tape-notes-charts.js"></script>
+</body>
+</html>

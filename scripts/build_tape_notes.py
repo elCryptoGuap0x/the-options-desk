@@ -25,6 +25,7 @@ run both scripts, update tape-notes-plan.md.
 Usage: python3 scripts/build_tape_notes.py && python3 scripts/tape_notes_charts.py --state DIR
 """
 import html
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -292,6 +293,208 @@ pages=[
 
 
 # --------------------------------------------------------------------------
+# 12/7 (user: "7 chapters only?"): the book grew to 15 chapters. The seven
+# chapters above keep their text; they were written as Issues 01-07, so they
+# are renumbered here into book order (their "Issue NN" cross-references with
+# them). New chapters below are written with their final numbers.
+OLD_TO_NEW = {1: 1, 2: 2, 3: 3, 4: 5, 5: 10, 6: 13, 7: 15}
+_REF = re.compile(r"(Issue|Tape Notes ·) 0([1-7])\b")
+for _it in ISSUES:
+    _it["n"] = OLD_TO_NEW[_it["n"]]
+    _it["pages"] = [_REF.sub(lambda m: f"{m.group(1)} {OLD_TO_NEW[int(m.group(2))]:02d}",
+                             re.sub(r'\s*<a class="next"[^>]*>.*?</a>', "", pg, flags=re.S)) for pg in _it["pages"]]
+
+
+def MOCK(*rows):
+    return '  <div class="mock-ticket">\n' + "\n".join(
+        f'    <div class="mt-row"><span class="mt-lab">{a}</span><span class="mt-val">{b}</span></div>' for a, b in rows) + "\n  </div>"
+
+
+# ---------------------------------------------------------------- 04 (new)
+ISSUES.append(dict(n=4, title="Reading an options chain", blurb="The menu every broker shows: strikes, expirations, bid and ask, volume vs. open interest, and the greeks columns.",
+pages=[
+ page("Tape Notes · 04", "Reading an options chain",
+  P(f"An {T('options chain')} is the menu: every strike and expiration for one stock or fund, with prices. It looks like a wall of numbers. This chapter goes through it one column at a time."),
+  box(NOT_ADVICE, "Job"), h1=True),
+ page("01 · The layout", "Strikes down the middle", C("chain"),
+  P("Each row is a strike. Calls are on one side and puts on the other; many phone apps show one side at a time with a toggle. In-the-money strikes are often shaded, so the boundary between shaded and unshaded is roughly where the stock is trading.")),
+ page("02 · Expirations", "The row of dates across the top",
+  P("Above the strikes is a list of expiration dates. SPY and QQQ have one every weekday; the nearest is today's, the same-day (0DTE) contracts.",
+    "The same strike costs more the further away its expiration, because it carries more time value (Chapter 2). In the book's model, with SPY at 600:"),
+  LV(("600 call, expires today", "$2.26 at the open"), ("600 call, expires tomorrow", "$3.20"), ("600 call, expires in a week", "$5.06")),
+  P("Notice the price doesn't double when the time doubles. Time value grows with the square root of the time left, so the last hours are the cheapest and fastest to disappear.")),
+ page("03 · Price columns", "Bid, ask, last and change",
+  P(f"Bid, ask and last work as in Chapter 3. The {T('change')} column compares the last price with the previous session's close.",
+    "For a contract that expires today, a big negative change can simply be a night's time decay: yesterday the same contract had a day and a half to live. It isn't necessarily news.")),
+ page("04 · Volume and open interest", "Today's trading vs. what's still open",
+  LV(("<b>Volume</b>", "contracts traded so far today"), ("<b>Open interest</b>", "contracts still open as of last night's count")),
+  P("On same-day contracts, volume is often many times the open interest, because most of today's trades open and close within the session and are never counted overnight.",
+    "Neither number says who bought and who sold. A strike with heavy volume had a lot of trading, in both directions."),
+  box("busy doesn't mean bullish or bearish. Every contract traded has a buyer and a seller.")),
+ page("05 · The greeks columns", "Model estimates, not quotes",
+  LV(("<b>IV</b>", "implied volatility: the move the price assumes (Chapter 2)"), ("<b>Delta</b>", "about how much the option moves per $1 in the stock"),
+     ("<b>Gamma</b>", "how fast delta changes"), ("<b>Theta</b>", "value lost per day if nothing else changes"), (f"<b>{T('Vega')}</b>", "value change per 1-point change in IV")),
+  P("These are calculated by the broker's model from the option's price, so two apps can show slightly different numbers for the same contract. Theta is quoted per day, which is awkward for a contract with a few hours left: it all happens today.")),
+ glossary(4, [("Options chain", "The table of every strike and expiration with prices."), ("Change", "Last price vs. the previous session's close."),
+  ("Volume", "Contracts traded today."), ("Open interest", "Contracts still open, counted overnight."),
+  ("Vega", "How much an option's value changes when implied volatility moves 1 point.")]),
+]))
+
+# ---------------------------------------------------------------- 06 (new)
+ISSUES.append(dict(n=6, title="The expected move", blurb="The forecast hidden in option prices: the straddle, how often the market beats it, VIX and VIX1D, and implied vs. realized volatility.",
+pages=[
+ page("Tape Notes · 06", "The expected move",
+  P("Option prices contain a forecast: how far the market thinks the stock will move before expiration. You can read that forecast straight off the chain."),
+  box(NOT_ADVICE, "Job"), h1=True),
+ page("01 · The straddle", "One call plus one put, same strike",
+  P(f"Owning both the at-the-money call and the at-the-money put is a {T('straddle')}. One of the two will finish with some value whichever way the stock goes, so the straddle's price is roughly the market's estimate of the size of the move, in either direction: the {T('expected move')}."),
+  C("em")),
+ page("02 · How often it's beaten", "About 4 days in 10, in the model",
+  P("Under the standard model, the straddle's price is about 0.8 of a typical (one standard deviation) move. That means the stock finishes beyond the straddle's breakevens roughly 42% of the time, and inside them roughly 58%.",
+    "Real markets have more quiet days and more wild days than the model, so actual frequencies differ, but the idea holds: the expected move is a middle estimate, not a limit.")),
+ page("03 · VIX and VIX1D", "Volatility as an index", C("vix"),
+  P(f"The {T('VIX')} is Cboe's index of the implied volatility of S&P 500 options over the next 30 days, as an annual percent. Dividing by about 16 (the square root of 252 trading days) turns it into a rough one-day move. {T('VIX1D')} does the same for just the next trading day, which is closer to what same-day options are pricing.")),
+ page("04 · Implied vs. realized", "The forecast and what happened",
+  P(f"{T('Realized volatility')} is how much the stock actually moved. When realized comes in below implied, option buyers lose on average and writers gain; when it comes in above, the reverse.",
+    "Which one has usually been bigger is the subject of Chapter 15.")),
+ page("05 · The move already spent", "Less time, smaller expected move",
+  P("By midday part of the day's range has already happened. The straddle then prices only the move from now to the close, and that shrinks with the square root of the time left: with half the session left, the expected move is about 70% of the full-day figure, not 50%."),
+  box("a big morning doesn't make the afternoon's expected move bigger by itself; implied volatility would have to rise for that.")),
+ glossary(6, [("Straddle", "An at-the-money call and put on the same strike and expiration."), ("Expected move", "The size of move the straddle's price implies."),
+  ("VIX", "Cboe's 30-day implied volatility index for the S&P 500."), ("VIX1D", "Cboe's one-day version of the VIX."),
+  ("Realized volatility", "How much the price actually moved.")]),
+]))
+
+# ---------------------------------------------------------------- 07 (new)
+ISSUES.append(dict(n=7, title="Event days", blurb="CPI, jobs and the Fed: why scheduled news raises same-day premium, and what happens to it the moment the news is out.",
+pages=[
+ page("Tape Notes · 07", "Event days",
+  P("A few scheduled releases can move the whole market within a minute. Option prices know the calendar, and same-day options feel it most."),
+  box(NOT_ADVICE, "Job"), h1=True),
+ page("01 · The big three", "Scheduled releases (times in CT)",
+  LV(("<b>CPI</b> (inflation)", "7:30, monthly, before the open"), ("<b>Jobs report</b>", "7:30, usually the first Friday"), (f"<b>{T('FOMC')}</b> (Fed rate decision)", "1:00, then a press conference at 1:30, eight times a year")),
+  P("The site's Calendar card lists the next ones. Earnings from the very largest companies can move QQQ in a similar way, after the close.")),
+ page("02 · Before and after", "Premium builds in, then drops out", C("event"),
+  P(f"On a Fed day, the decision lands during the session. Until 1:00 CT, same-day options carry the extra uncertainty; at 1:00 it's resolved and that part of the price disappears at once, whichever way the market moves. That sudden drop is {T('IV crush')}.")),
+ page("03 · Morning releases", "When the news comes before the open",
+  P("CPI and the jobs report come out an hour before the 8:30 open, so the first reaction happens in premarket trading. By the open the surprise is mostly in the price already; same-day options are pricing the rest of the day, not the release itself.")),
+ page("04 · Priced, not free", "Bigger moves, bigger prices",
+  P("Event days often move more than ordinary days, but the options are priced for that. A large move on a Fed day can still leave a straddle buyer behind if the move was smaller than what was priced, and a quiet reaction can be a windfall for the writer."),
+  box("the question is never only “will it move?” but “will it move more than it costs?”")),
+ glossary(7, [("CPI", "Consumer Price Index, the monthly inflation report."), ("FOMC", "The Fed committee that sets interest rates."),
+  ("IV crush", "The fall in implied volatility once an awaited event is over.")]),
+]))
+
+# ---------------------------------------------------------------- 08 (new)
+ISSUES.append(dict(n=8, title="Spreads", blurb="Two options at once: how a vertical spread fixes both the most you can lose and the most you can make, and the writer's version.",
+pages=[
+ page("Tape Notes · 08", "Spreads",
+  P(f"A {T('spread')} combines two or more options in one trade, one bought and one sold. It changes the shape of the outcome: the most it can lose and the most it can make are both fixed in advance."),
+  box(NOT_ADVICE, "Job"), h1=True),
+ page("01 · A call debit spread", "Buy one strike, sell a higher one", C("vertical"),
+  P(f"Buy the 600 call and sell the 602 call, same expiration: a {T('vertical spread')}. The call sold pays for part of the call bought, so it costs less. At expiration the spread is worth between $0 and $2.00, the distance between the strikes (its {T('width')}), so the most it can make is the width minus what it cost.")),
+ page("02 · The trade-offs", "What changes compared with one call",
+  UL("<b>Cheaper:</b> the sold call offsets part of the cost.", "<b>Capped:</b> above the upper strike, gains stop.",
+     "<b>Slower decay:</b> the sold call loses time value too, which partly offsets the bought call's decay.",
+     "<b>Two spreads to cross:</b> each leg has its own bid and ask, going in and coming out (Chapter 3).")),
+ page("03 · Credit spreads", "The writer's version, with a fence",
+  P(f"Reverse it: sell the 600 call and buy the 602 call. You collect a {T('credit')} up front. The most you can lose is the width minus the credit, instead of the open-ended loss of a lone written call (Chapter 2).",
+    "Brokers usually require a higher options approval level for spreads than for buying single options.")),
+ page("04 · At the bell", "When the close lands between the strikes",
+  P("If the stock finishes between the two strikes, one leg is in the money and the other isn't. For SPY options that can mean shares being bought or sold through exercise or assignment (Chapter 9). Many brokers close or handle such positions near expiration, and the rules vary by broker.")),
+ glossary(8, [("Spread", "Two or more options traded together. (Not the same as the bid/ask spread.)"), ("Vertical spread", "Same expiration, different strikes, one bought and one sold."),
+  ("Width", "The distance between the two strikes."), ("Debit / credit", "Paid to open / received to open."), ("Leg", "One option within a multi-option trade.")]),
+]))
+
+# ---------------------------------------------------------------- 09 (new)
+ISSUES.append(dict(n=9, title="Exercise, assignment and settlement", blurb="What happens to an option still open at the end of its last day: SPY's shares vs. SPX's cash, automatic exercise, and pin risk after the bell.",
+pages=[
+ page("Tape Notes · 09", "Exercise, assignment and settlement",
+  P("Most same-day options are closed before the bell. This chapter is about the ones that aren't: what an open option turns into at the end of its last day."),
+  box(NOT_ADVICE, "Job"), h1=True),
+ page("01 · Exercise and assignment", "Using the right, and being on the other side",
+  P(f"To {T('exercise')} is to use the right: a call holder buys 100 shares at the strike; a put holder sells 100 shares at the strike. The writer on the other side is {T('assigned')} and has to deliver.",
+    "At expiration, options in the money by $0.01 or more are exercised automatically by the clearinghouse (the OCC) unless the holder says otherwise.")),
+ page("02 · SPY vs. SPX", "Same index, different contracts",
+  LV(("<b>SPY, QQQ</b>", "ETF options: settle in shares"), ("", "American-style: can be exercised any day"), ("<b>SPX</b>", "index options: settle in cash"),
+     ("", "European-style: only at expiration"), ("", "about 10× the size of SPY"), ("<b>XSP</b>", "a mini SPX, one-tenth the size")),
+  P("In the US, index options like SPX are taxed differently from ETF options like SPY. A tax professional can explain how that applies to a particular situation.")),
+ page("03 · What one contract turns into", "Shares or cash", C("settle"),
+  P("A small option can turn into a very large stock position. One SPY call that finishes in the money becomes an order to buy 100 shares, which costs far more than the option did.")),
+ page("04 · Pin risk", "When the close lands near a strike",
+  P(f"SPY options stop trading at the 3:00 CT close, but holders can still choose to exercise until about 4:30 CT, and SPY keeps trading after hours. A writer whose short option closed just out of the money can still be assigned if the stock moves after the bell. That uncertainty is {T('pin risk')}.")),
+ page("05 · Brokers step in", "Closing positions for you",
+  P("If an account couldn't pay for the shares an exercise would create, many brokers close the position themselves near expiration, sometimes at a poor price. Each broker publishes its own expiration rules.")),
+ glossary(9, [("Exercise", "Using an option's right to buy or sell the shares."), ("Assignment", "Being required to deliver on an option you wrote."),
+  ("American / European", "Exercisable any day / only at expiration."), ("Cash settlement", "Paid in cash instead of shares."),
+  ("Pin risk", "Not knowing whether an option near its strike will be exercised.")]),
+]))
+
+# ---------------------------------------------------------------- 11 (new)
+ISSUES.append(dict(n=11, title="Sizing and losing streaks", blurb="Why the amount risked per trade matters more than any single result: how long losing streaks get, and how losses compound.",
+pages=[
+ page("Tape Notes · 11", "Sizing and losing streaks",
+  P(f"Same-day options lose often. How much each loss takes out of the account, the {T('position size')}, decides whether an ordinary losing streak is a bad week or the end of the account."),
+  box(NOT_ADVICE, "Job"), h1=True),
+ page("01 · Streaks are normal", "Long runs of losers happen", C("streak"),
+  P("Even if 4 trades in 10 win, a run of 5 losers in a row is close to certain somewhere in 100 trades, and a run of 8 happens about half the time. Streaks come from chance alone; they don't need anything to be wrong.")),
+ page("02 · Losses compound", "Getting back to even is harder", C("recover"),
+  P(f"A 50% {T('drawdown')} needs a 100% gain to recover. The deeper the loss, the faster the climb back steepens.")),
+ page("03 · Same streak, different sizes", "Six losers in a row",
+  P("Suppose every trade can lose its whole premium, and six in a row do. What's left depends only on the share of the account spent on each trade:"),
+  LV(("2% per trade", "88.6% left"), ("10% per trade", "53.1% left"), ("25% per trade", "17.8% left")),
+  P("The trades are identical in each row. Only the size changed.")),
+ page("04 · Why this site shows percent", "Percent of premium, not of the account",
+  P("A +34% trade on this site means the option's price rose 34% from entry to exit. It says nothing about how large the position was compared with the account, which the site deliberately doesn't publish.")),
+ glossary(11, [("Position size", "How much of the account a trade puts at risk."), ("Losing streak", "Losers in a row."),
+  ("Drawdown", "A fall from the account's high point.")]),
+]))
+
+# ---------------------------------------------------------------- 12 (new)
+ISSUES.append(dict(n=12, title="Keeping a journal", blurb="Turning a pile of trades into something you can learn from: what to record, writing the plan first, and tagging causes.",
+pages=[
+ page("Tape Notes · 12", "Keeping a journal",
+  P(f"A trade {T('journal')} turns a pile of fills into something you can learn from. It's the tool behind Chapter 10."),
+  box(NOT_ADVICE, "Job"), h1=True),
+ page("01 · One entry", "What a single record can hold",
+  '  <span class="ex-tag">Example · invented</span>',
+  MOCK(("Date, time", "Tue 10:05 CT"), ("Contract", "SPY 600 call, 0DTE"), ("Bid / ask at entry", "1.40 / 1.42"), ("Filled / exited", "1.42 / 1.10"),
+       ("Result", "−22.5%"), ("Written before", "what I expected, and what would show it was wrong"), ("Main cause", "two clocks: right way, too slow")),
+  P("Prices and times can come straight from the broker's history. The two text lines can only come from you.")),
+ page("02 · Write it before", "The plan comes first",
+  P("The most useful line is the one written before the order: what you expect and what would show you're wrong. Written afterwards, memory quietly edits it to fit the result.")),
+ page("03 · Tag the cause", "What costs the most", C("journal"),
+  P(f"Each losing trade gets one {T('cause tag')} from Chapter 10. After a few dozen trades the tallies show which kind of loss happens most and which costs the most, which are often different.")),
+ page("04 · Reading it honestly", "Process alongside result",
+  P("Count how often the written plan was followed, not only how often it won. A plan followed and lost is a different entry from a plan ignored and won (Chapter 10, process vs. result).")),
+ glossary(12, [("Journal", "A record of each trade, the plan before it and what happened."), ("Cause tag", "A label for the main reason a trade lost.")]),
+]))
+
+# ---------------------------------------------------------------- 14 (new)
+ISSUES.append(dict(n=14, title="Dealer hedging and gamma", blurb="What market makers do with the options they sell, why their hedging can push or calm a move, and the limits of “gamma exposure” numbers.",
+pages=[
+ page("Tape Notes · 14", "Dealer hedging and gamma",
+  P("You'll hear that “dealer gamma” moves the market. This chapter explains the idea, and why the numbers quoted for it are estimates."),
+  box(NOT_ADVICE, "Job"), h1=True),
+ page("01 · The other side", "Market makers",
+  P(f"Most option trades are filled by {T('market makers')}, often called dealers. They earn the bid/ask spread and don't want a bet on direction, so they {T('hedge')}: a dealer short one call with a delta of 0.50 holds about 50 shares against it.")),
+ page("02 · Hedges change with price", "Pushing or leaning", C("hedge"),
+  P("Delta changes as the stock moves (gamma, Chapter 2), so the hedge has to be adjusted. A dealer who is short options buys as the price rises and sells as it falls, which adds to the move. A dealer who is long options does the opposite, which leans against it.")),
+ page("03 · “Gamma exposure”", "Estimates built on a guess",
+  P(f"Some sites publish {T('gamma exposure')} (GEX) figures by adding up gamma across strikes using open interest. But open interest doesn't say who is long and who is short (Chapter 13), so these figures have to assume it. Different assumptions give different answers.")),
+ page("04 · The limits", "One flow among many",
+  UL("Dealers also hedge with futures and other options, not just shares.", "Hedging is one source of buying and selling among many.",
+     "Much same-day volume is opened and closed by the same traders within hours.", "Studies disagree about how much these flows move the index."),
+  box("a useful idea for understanding how prices can behave, not a map of where they'll go.")),
+ glossary(14, [("Market maker", "A firm that quotes bids and asks and fills orders."), ("Hedge", "A position held to offset another position's risk."),
+  ("Gamma exposure (GEX)", "An estimate of how much dealer hedges change as price moves.")]),
+]))
+
+ISSUES.sort(key=lambda it: it["n"])
+assert [it["n"] for it in ISSUES] == list(range(1, len(ISSUES) + 1))
+
+
+# --------------------------------------------------------------------------
 NAV = """<nav class="bar">
   <button id="prev" type="button" aria-label="Previous page">&larr;</button>
   <div class="dots" id="dots"></div>
@@ -333,12 +536,19 @@ def head(title):
 def build_issue(it):
     n = it["n"]
     pages = it["pages"]
-    body = (f'<body>\n<div class="wrap">\n<header class="top"><a href="tape-notes-index.html" style="color:inherit;text-decoration:none">'
-            f'Tape Notes</a><span>Issue {n:02d} of {len(ISSUES):02d} · Free</span></header>\n<div class="stage">\n\n')
+    body = (f'<body>\n<div class="wrap">\n<header class="top"><a href="book.html#contents" style="color:inherit;text-decoration:none">'
+            f'Dumb Traders Exist</a><span>Chapter {n} of {len(ISSUES)} · Free</span></header>\n<div class="stage">\n\n')
+    nxt = next((x for x in ISSUES if x["n"] == n + 1), None)
+    link = (f'  <a class="next" href="tape-notes-{n + 1:02d}.html">Next: Chapter {n + 1} · {html.escape(nxt["title"])} →</a>\n' if nxt
+            else '  <a class="next" href="book.html#contents">All chapters →</a>\n')
+    last = max(k for k, pg in enumerate(pages) if 'class="glossary"' not in pg)
+    pages = [pg[:pg.rindex("</article>")] + link + "</article>" if k == last else pg for k, pg in enumerate(pages)]
+    pages = [re.sub(r"Issue (\d\d)", lambda m: f"Chapter {int(m.group(1))}", pg).replace("this issue", "this chapter")
+             .replace("This issue", "This chapter").replace("first issue", "first chapter") for pg in pages]
     for k, pg in enumerate(pages):
         body += (pg.replace('<article class="page">', '<article class="page on">', 1) if k == 0 else pg) + "\n\n"
     body += "</div>\n"
-    return head(f"Tape Notes · Issue {n:02d} · {it['title']}") + body + NAV.format(n=len(pages))
+    return head(f"Chapter {n} · {it['title']} · Dumb Traders Exist") + body + NAV.format(n=len(pages))
 
 
 INDEX = """<!DOCTYPE html>

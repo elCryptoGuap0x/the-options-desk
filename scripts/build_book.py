@@ -36,6 +36,9 @@ EDITION = "First edition · December 2026"
 TIPS = [("SOL", "CMxhzYabaGiuDjx7pv99Y5pucxtSn9HKnmSVqfnkH2Pj"),
         ("ETH", "0xfD6b122cFfF907870F250617f881FCB231509b7E"),
         ("Cash App", "$elCryptoGuap0")]
+PARTS = [("Part 1 · The basics", [1, 2, 3, 4]), ("Part 2 · Price and time", [5, 6, 7]),
+         ("Part 3 · Structures and the bell", [8, 9]), ("Part 4 · Your own trades", [10, 11, 12]),
+         ("Part 5 · The market and the odds", [13, 14, 15])]
 SITE = "https://theoptionsdesk.github.io/the-options-desk/"
 
 ART = re.compile(r'<article class="page(?: on)?">.*?</article>', re.S)
@@ -49,8 +52,8 @@ def chapter_pages(it):
     for p in pages:
         p = p.replace('<article class="page on">', '<article class="page">')
         p = re.sub(r'\s*<a class="next"[^>]*>.*?</a>', "", p, flags=re.S)
-        p = re.sub(r'kicker">Tape Notes · 0(\d)', r'kicker">Chapter \1 · Start', p)
-        p = re.sub(r"Issue 0(\d)", r"Chapter \1", p)
+        p = re.sub(r'kicker">Tape Notes · (\d\d)', lambda m: f'kicker">Chapter {int(m.group(1))} · Start', p)
+        p = re.sub(r"Issue (\d\d)", lambda m: f"Chapter {int(m.group(1))}", p)
         p = re.sub(r"\b([Tt])his issue\b", r"\1his chapter", p)
         p = p.replace("first issue", "first chapter").replace("Terms from this issue", "Terms from this chapter")
         p = p.replace('<article class="page">', f'<article class="page" data-ch="{n}">', 1)
@@ -89,16 +92,20 @@ def front():
   <div class="box"><b>Free:</b> the whole book, on the site and as a PDF. If it helped, tips keep it going. They're on the last page.</div>
   <p class="fine">Entertainment and education only. Not financial advice. Options can lose 100% of what you pay, and same-day options can do it in minutes.</p>
 </article>"""
-    toc_rows = "\n".join(
-        f'    <a href="#ch{it["n"]}" data-go="ch{it["n"]}"><span>{it["n"]:02d}</span><b>{html.escape(it["title"])}</b></a>' for it in ISSUES)
+    by_n = {it["n"]: it for it in ISSUES}
+    toc_rows = []
+    for part, ns in PARTS:
+        toc_rows.append(f'    <div class="part">{html.escape(part)}</div>')
+        toc_rows += [f'    <a href="#ch{n}" data-go="ch{n}"><span>{n:02d}</span><b>{html.escape(by_n[n]["title"])}</b></a>' for n in ns]
+    toc_rows = "\n".join(toc_rows)
     toc = f"""<article class="page" data-ch="0" id="contents">
   <p class="kicker">Contents</p>
   <h2>{len(ISSUES)} chapters</h2>
   <nav class="toc">
 {toc_rows}
+    <div class="part">After</div>
     <a href="#end" data-go="end"><span>··</span><b>The end, tips and the PDF</b></a>
   </nav>
-  <p class="fine">More chapters are coming: reading an options chain, the expected move, sizing and losing streaks, spreads, settlement, event days. The PDF updates with them.</p>
 </article>"""
     return [cover, foreword, toc]
 
@@ -129,9 +136,11 @@ STYLE = """
 .ch-num{font-size:84px;line-height:1;color:#24303c;margin:4px 0 14px}
 .ch-blurb{color:var(--muted)}
 nav.toc{display:flex;flex-direction:column;margin:6px 0 14px}
-nav.toc a{display:flex;gap:12px;align-items:baseline;padding:11px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+nav.toc a{display:flex;gap:12px;align-items:baseline;padding:6px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
 nav.toc a span{font-family:ui-sans-serif,system-ui,sans-serif;font-size:11px;color:var(--gold);min-width:20px}
-nav.toc a b{font-weight:500;font-size:16px}
+nav.toc a b{font-weight:500;font-size:15px}
+nav.toc .part{font-family:ui-sans-serif,system-ui,sans-serif;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:12px 0 2px}
+nav.toc .part:first-child{margin-top:0}
 nav.toc a:hover b{color:var(--gold)}
 .tips{border:1px solid var(--line);border-radius:10px;padding:4px 11px;margin:8px 0 12px;font-family:ui-sans-serif,system-ui,sans-serif}
 .tip{display:flex;flex-direction:column;gap:2px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer}
@@ -144,7 +153,9 @@ a.dl:hover{background:rgba(201,179,122,.08)}
 p.fine a{color:var(--muted)}
 .prog{flex:1;height:4px;background:#2a3542;border-radius:2px;overflow:hidden}
 .prog i{display:block;height:100%;background:var(--gold);width:0}
-header.top a{color:inherit;text-decoration:none}
+header.top a{color:inherit;text-decoration:none;white-space:nowrap}
+header.top{gap:14px}
+#where{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .toplinks{display:flex;gap:14px}
 @media print{
   @page{margin:0}

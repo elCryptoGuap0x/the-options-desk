@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chapter 10 · Reading a loser · Dumb Traders Exist</title>
+  <link rel="stylesheet" href="tape-notes.css" />
+  <link rel="stylesheet" href="tape-notes-charts.css" />
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a href="book.html#contents" style="color:inherit;text-decoration:none">Dumb Traders Exist</a><span>Chapter 10 of 15 · Free</span></header>
+<div class="stage">
+
+<article class="page on">
+  <p class="kicker">Tape Notes · 10</p>
+  <h1>Reading a loser</h1>
+  <p>Most same-day option trades lose. Looking back at one is more useful when you can name what caused it than when you just call it bad luck.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
+</article>
+
+<article class="page">
+  <p class="kicker">01 · Four common causes</p>
+  <h2>What usually sinks a same-day option</h2>
+  <div class="lv">
+    <div><span><b>Wrong direction</b></span><span>the stock went the other way</span></div>
+    <div><span><b>Two clocks</b></span><span>the stock went your way, too little or too slowly (Chapter 5)</span></div>
+    <div><span><b>The spread</b></span><span>the round-trip cost was most of the move (Chapter 3)</span></div>
+    <div><span><b>Late</b></span><span>the move had mostly happened before the order filled</span></div>
+  </div>
+  <p>Often more than one applies. Naming the main one is still more informative than “it lost.”</p>
+</article>
+
+<article class="page">
+  <p class="kicker">02 · The first minutes</p>
+  <h2>What the start of a trade can show</h2>
+  <p>A contract that never trades above its entry price at all often points to timing: the move was largely over when the order filled.</p>
+  <p>A contract that goes up first and then falls back points somewhere else: the move happened but didn't last, or the contract wasn't sold while it was up.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">03 · Process vs. result</p>
+  <h2>A loss and a mistake are different things</h2>
+  <p>A trade can follow a sensible plan and still lose: same-day options lose most of the time. A trade can also ignore every plan and win. Judging by the result alone rewards the second and punishes the first.</p>
+  <p>Over many trades, the record of what was done shows more than any single result.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">04 · Small samples</p>
+  <h2>One trade proves very little</h2>
+  <p>With few trades, one big winner or loser dominates the average. Results over a handful of trades say almost nothing about whether an approach works; the <span class="term">sample size</span> is too small.</p>
+  <p>This site's own record is shown in percent for the same reason: it's a log, not proof of anything.</p>
+  <a class="next" href="tape-notes-11.html">Next: Chapter 11 · Sizing and losing streaks →</a>
+</article>
+
+<article class="page">
+  <p class="kicker">Glossary · Chapter 10</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Sample size</dt><dd>How many results you're judging from. Small samples mislead.</dd>
+  </dl>
+</article>
+
+</div>
+<nav class="bar">
+  <button id="prev" type="button" aria-label="Previous page">&larr;</button>
+  <div class="dots" id="dots"></div>
+  <span class="pg" id="pg">1 / 6</span>
+  <button id="next" type="button" aria-label="Next page">&rarr;</button>
+</nav>
+</div>
+<script>
+const pages=[...document.querySelectorAll("article.page")];
+const dots=document.getElementById("dots"),pg=document.getElementById("pg"),prev=document.getElementById("prev"),next=document.getElementById("next");
+let i=0; pages.forEach(()=>dots.appendChild(document.createElement("i")));
+function show(n){i=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,k)=>p.classList.toggle("on",k===i));[...dots.children].forEach((d,k)=>d.classList.toggle("on",k===i));pg.textContent=(i+1)+" / "+pages.length;prev.disabled=i===0;next.disabled=i===pages.length-1;window.scrollTo(0,0);}
+prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();show(i+1)}if(e.key==="ArrowLeft")show(i-1)});
+let x0=null,y0=null;const st=document.querySelector(".stage");
+st.addEventListener("touchstart",e=>{if(e.target.closest("svg"))return;x0=e.changedTouches[0].screenX;y0=e.changedTouches[0].screenY},{passive:true});
+st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].screenX-x0,dy=e.changedTouches[0].screenY-y0;if(Math.abs(dx)>Math.abs(dy)){if(dx<-40)show(i+1);if(dx>40)show(i-1)}x0=null});
+show(0);
+</script>
+<script src="tape-notes-charts.js"></script>
+</body>
+</html>

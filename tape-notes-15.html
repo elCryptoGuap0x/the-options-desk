@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chapter 15 · Who wins and who loses · Dumb Traders Exist</title>
+  <link rel="stylesheet" href="tape-notes.css" />
+  <link rel="stylesheet" href="tape-notes-charts.css" />
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a href="book.html#contents" style="color:inherit;text-decoration:none">Dumb Traders Exist</a><span>Chapter 15 of 15 · Free</span></header>
+<div class="stage">
+
+<article class="page on">
+  <p class="kicker">Tape Notes · 15</p>
+  <h1>Who wins and who loses</h1>
+  <p>Every option trade has two sides. This chapter looks at the odds on each side of a same-day option, with the evidence, so you can judge the game before you play it.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
+</article>
+
+<article class="page">
+  <p class="kicker">01 · Two sides</p>
+  <h2>One side's gain is the other's loss</h2>
+  <p>Before costs, an option trade is zero-sum: what the buyer makes, the writer loses, and the reverse. After costs (spreads and fees) the two sides together lose money, and that money goes to market makers and brokers.</p>
+  <p>So the question isn't whether 0DTE can pay: some trades pay a lot. It's which side tends to come out ahead over many trades.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">02 · Buyers tend to overpay</p>
+  <h2>The volatility risk premium</h2>
+  <p>Implied volatility, the move priced into options, has historically tended to be larger than the move that actually happened. That gap is called the <span class="term">volatility risk premium</span>: on average, buyers pay a little more for options than they turn out to be worth, and writers collect it for taking on the risk.</p>
+  <!--chart:vrp--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Average value per $1 paid, if moves come in smaller than priced</span><span class="ex-tag">Model · illustrative</span></div><svg viewBox="0 0 360 200" role="img" aria-label="Model: when realized volatility is 12% but options are priced at 15%, each $1 paid for a call is worth less than $1 on average, and far less for out-of-the-money strikes."><line x1="38" x2="346" y1="156.0" y2="156.0" stroke="#24303c" stroke-width="1"/><text x="33" y="159.5" text-anchor="end" class="ax">0¢</text><line x1="38" x2="346" y1="120.5" y2="120.5" stroke="#24303c" stroke-width="1"/><text x="33" y="124.0" text-anchor="end" class="ax">25¢</text><line x1="38" x2="346" y1="85.0" y2="85.0" stroke="#24303c" stroke-width="1"/><text x="33" y="88.5" text-anchor="end" class="ax">50¢</text><line x1="38" x2="346" y1="49.5" y2="49.5" stroke="#24303c" stroke-width="1"/><text x="33" y="53.0" text-anchor="end" class="ax">75¢</text><line x1="38" x2="346" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="33" y="17.5" text-anchor="end" class="ax">100¢</text><rect x="47.8" y="42.4" width="31.8" height="113.6" rx="3" fill="#4a8be0"><title>600 call: pay $1.98, model value $1.59 (80¢ per $1)</title></rect><text x="63.7" y="37.4" text-anchor="middle" class="ax">80¢</text><text x="63.7" y="170" text-anchor="middle" class="lb" fill="#d5dde6">600</text><text x="63.7" y="184" text-anchor="middle" class="ax">$1.98</text><rect x="99.1" y="58.6" width="31.8" height="97.4" rx="3" fill="#4a8be0"><title>602 call: pay $1.15, model value $0.79 (69¢ per $1)</title></rect><text x="115.0" y="53.6" text-anchor="middle" class="ax">69¢</text><text x="115.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">602</text><text x="115.0" y="184" text-anchor="middle" class="ax">$1.15</text><rect x="150.4" y="77.3" width="31.8" height="78.7" rx="3" fill="#4a8be0"><title>604 call: pay $0.60, model value $0.33 (55¢ per $1)</title></rect><text x="166.3" y="72.3" text-anchor="middle" class="ax">55¢</text><text x="166.3" y="170" text-anchor="middle" class="lb" fill="#d5dde6">604</text><text x="166.3" y="184" text-anchor="middle" class="ax">$0.60</text><rect x="201.8" y="96.7" width="31.8" height="59.3" rx="3" fill="#4a8be0"><title>606 call: pay $0.28, model value $0.12 (42¢ per $1)</title></rect><text x="217.7" y="91.7" text-anchor="middle" class="ax">42¢</text><text x="217.7" y="170" text-anchor="middle" class="lb" fill="#d5dde6">606</text><text x="217.7" y="184" text-anchor="middle" class="ax">$0.28</text><rect x="253.1" y="114.4" width="31.8" height="41.6" rx="3" fill="#4a8be0"><title>608 call: pay $0.12, model value $0.03 (29¢ per $1)</title></rect><text x="269.0" y="109.4" text-anchor="middle" class="ax">29¢</text><text x="269.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">608</text><text x="269.0" y="184" text-anchor="middle" class="ax">$0.12</text><rect x="304.4" y="129.0" width="31.8" height="27.0" rx="3" fill="#4a8be0"><title>610 call: pay $0.04, model value $0.01 (19¢ per $1)</title></rect><text x="320.3" y="124.0" text-anchor="middle" class="ax">19¢</text><text x="320.3" y="170" text-anchor="middle" class="lb" fill="#d5dde6">610</text><text x="320.3" y="184" text-anchor="middle" class="ax">$0.04</text><line x1="38" x2="346" y1="14.0" y2="14.0" stroke="#c4912a" stroke-dasharray="4,3"/><text x="346" y="10.0" text-anchor="end" class="ax">fair: 100¢ per $1</text></svg><figcaption>Calls at 10:00 CT with SPY at 600 (price under each strike). Assumes options are priced for 15% volatility but the actual moves are like 12%, a gap of the size the volatility risk premium has often been. On average, $1 of at-the-money calls is worth about 80¢; $1 of far out-of-the-money calls much less.</figcaption></figure><!--/chart-->
+  <div class="box"><b>Yield:</b> this is an average over many trades. Any single trade can go either way, and writers occasionally take very large losses.</div>
+</article>
+
+<article class="page">
+  <p class="kicker">03 · Costs weigh most on cheap contracts</p>
+  <h2>The same spread, a bigger share</h2>
+  <!--chart:spreadshare--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">A 2-cent spread, as a share of the price</span><span class="ex-tag">Model · invented spread</span></div><svg viewBox="0 0 360 200" role="img" aria-label="The same 2-cent spread is about 1% of an at-the-money call's price and about 40% of a 4-cent far out-of-the-money call."><line x1="34" x2="346" y1="156.0" y2="156.0" stroke="#24303c" stroke-width="1"/><text x="29" y="159.5" text-anchor="end" class="ax">0%</text><line x1="34" x2="346" y1="108.7" y2="108.7" stroke="#24303c" stroke-width="1"/><text x="29" y="112.2" text-anchor="end" class="ax">20%</text><line x1="34" x2="346" y1="61.3" y2="61.3" stroke="#24303c" stroke-width="1"/><text x="29" y="64.8" text-anchor="end" class="ax">40%</text><line x1="34" x2="346" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="29" y="17.5" text-anchor="end" class="ax">60%</text><rect x="43.9" y="153.6" width="32.2" height="2.4" rx="3" fill="#c4912a"><title>600 call around $1.98: a 2-cent spread is 1.0% of the price</title></rect><text x="60.0" y="148.6" text-anchor="middle" class="ax">1%</text><text x="60.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">600</text><text x="60.0" y="184" text-anchor="middle" class="ax">$1.98</text><rect x="95.9" y="151.9" width="32.2" height="4.1" rx="3" fill="#c4912a"><title>602 call around $1.15: a 2-cent spread is 1.7% of the price</title></rect><text x="112.0" y="146.9" text-anchor="middle" class="ax">2%</text><text x="112.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">602</text><text x="112.0" y="184" text-anchor="middle" class="ax">$1.15</text><rect x="147.9" y="148.2" width="32.2" height="7.8" rx="3" fill="#c4912a"><title>604 call around $0.60: a 2-cent spread is 3.3% of the price</title></rect><text x="164.0" y="143.2" text-anchor="middle" class="ax">3%</text><text x="164.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">604</text><text x="164.0" y="184" text-anchor="middle" class="ax">$0.60</text><rect x="199.9" y="139.7" width="32.2" height="16.3" rx="3" fill="#c4912a"><title>606 call around $0.28: a 2-cent spread is 6.9% of the price</title></rect><text x="216.0" y="134.7" text-anchor="middle" class="ax">7%</text><text x="216.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">606</text><text x="216.0" y="184" text-anchor="middle" class="ax">$0.28</text><rect x="251.9" y="118.7" width="32.2" height="37.3" rx="3" fill="#c4912a"><title>608 call around $0.12: a 2-cent spread is 15.8% of the price</title></rect><text x="268.0" y="113.7" text-anchor="middle" class="ax">16%</text><text x="268.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">608</text><text x="268.0" y="184" text-anchor="middle" class="ax">$0.12</text><rect x="303.9" y="67.0" width="32.2" height="89.0" rx="3" fill="#c4912a"><title>610 call around $0.04: a 2-cent spread is 37.6% of the price</title></rect><text x="320.0" y="62.0" text-anchor="middle" class="ax">38%</text><text x="320.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">610</text><text x="320.0" y="184" text-anchor="middle" class="ax">$0.04</text></svg><figcaption>Same SPY calls as the chart above, each with a 2-cent bid/ask spread. Paying it once in and once out costs the cheapest strike a large part of its price before anything else happens.</figcaption></figure><!--/chart-->
+  <p>A spread of a couple of cents is tiny on a $2 contract and enormous on a $0.04 one. The cheapest same-day contracts carry the heaviest costs relative to their price.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">04 · What research found</p>
+  <h2>Retail traders and 0DTE</h2>
+  <p>Academic studies of retail 0DTE trading have found that retail traders as a group lose money on these contracts, with much of the loss coming from trading costs such as spreads rather than from picking the wrong direction.</p>
+  <p>Results like these describe groups of traders, not any one person, but they're the best evidence available on how the game goes on average.</p>
+  <p class="src">For example: Beckmeyer, Branger &amp; Gayda, “Retail Traders Love 0DTE Options… But Should They?” (2023 working paper).</p>
+</article>
+
+<article class="page">
+  <p class="kicker">05 · What 0DTE does offer</p>
+  <h2>Why people trade it anyway</h2>
+  <ul>
+    <li><b>Defined risk when buying:</b> the most you can lose is known before you start.</li>
+    <li><b>Small amounts:</b> a contract can cost a few dollars.</li>
+    <li><b>Nothing overnight:</b> positions are closed or expired by the end of the day.</li>
+    <li><b>Fast feedback:</b> every idea is resolved within hours, which makes it a quick way to learn how options behave.</li>
+  </ul>
+  <p>Those are real features. None of them changes the average odds in pages 02–04.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">06 · Reading this site with that in mind</p>
+  <h2>What the trade log is, and isn't</h2>
+  <p>The trades on this site are real and shown as percent of premium. They're a public log of one account, not a track record that proves anything, and not something to copy. Chapter 10 explains why a handful of trades can't settle whether an approach works.</p>
+  <p>Back to the start: Chapter 1, What you bought.</p>
+  <a class="next" href="book.html#contents">All chapters →</a>
+</article>
+
+<article class="page">
+  <p class="kicker">Glossary · Chapter 15</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Zero-sum</dt><dd>One side's gain equals the other side's loss, before costs.</dd>
+    <dt>Volatility risk premium</dt><dd>The tendency for implied volatility to exceed the volatility that actually follows.</dd>
+  </dl>
+</article>
+
+</div>
+<nav class="bar">
+  <button id="prev" type="button" aria-label="Previous page">&larr;</button>
+  <div class="dots" id="dots"></div>
+  <span class="pg" id="pg">1 / 8</span>
+  <button id="next" type="button" aria-label="Next page">&rarr;</button>
+</nav>
+</div>
+<script>
+const pages=[...document.querySelectorAll("article.page")];
+const dots=document.getElementById("dots"),pg=document.getElementById("pg"),prev=document.getElementById("prev"),next=document.getElementById("next");
+let i=0; pages.forEach(()=>dots.appendChild(document.createElement("i")));
+function show(n){i=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,k)=>p.classList.toggle("on",k===i));[...dots.children].forEach((d,k)=>d.classList.toggle("on",k===i));pg.textContent=(i+1)+" / "+pages.length;prev.disabled=i===0;next.disabled=i===pages.length-1;window.scrollTo(0,0);}
+prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();show(i+1)}if(e.key==="ArrowLeft")show(i-1)});
+let x0=null,y0=null;const st=document.querySelector(".stage");
+st.addEventListener("touchstart",e=>{if(e.target.closest("svg"))return;x0=e.changedTouches[0].screenX;y0=e.changedTouches[0].screenY},{passive:true});
+st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].screenX-x0,dy=e.changedTouches[0].screenY-y0;if(Math.abs(dx)>Math.abs(dy)){if(dx<-40)show(i+1);if(dx>40)show(i-1)}x0=null});
+show(0);
+</script>
+<script src="tape-notes-charts.js"></script>
+</body>
+</html>

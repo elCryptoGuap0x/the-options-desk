@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chapter 9 · Exercise, assignment and settlement · Dumb Traders Exist</title>
+  <link rel="stylesheet" href="tape-notes.css" />
+  <link rel="stylesheet" href="tape-notes-charts.css" />
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a href="book.html#contents" style="color:inherit;text-decoration:none">Dumb Traders Exist</a><span>Chapter 9 of 15 · Free</span></header>
+<div class="stage">
+
+<article class="page on">
+  <p class="kicker">Tape Notes · 09</p>
+  <h1>Exercise, assignment and settlement</h1>
+  <p>Most same-day options are closed before the bell. This chapter is about the ones that aren't: what an open option turns into at the end of its last day.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
+</article>
+
+<article class="page">
+  <p class="kicker">01 · Exercise and assignment</p>
+  <h2>Using the right, and being on the other side</h2>
+  <p>To <span class="term">exercise</span> is to use the right: a call holder buys 100 shares at the strike; a put holder sells 100 shares at the strike. The writer on the other side is <span class="term">assigned</span> and has to deliver.</p>
+  <p>At expiration, options in the money by $0.01 or more are exercised automatically by the clearinghouse (the OCC) unless the holder says otherwise.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">02 · SPY vs. SPX</p>
+  <h2>Same index, different contracts</h2>
+  <div class="lv">
+    <div><span><b>SPY, QQQ</b></span><span>ETF options: settle in shares</span></div>
+    <div><span></span><span>American-style: can be exercised any day</span></div>
+    <div><span><b>SPX</b></span><span>index options: settle in cash</span></div>
+    <div><span></span><span>European-style: only at expiration</span></div>
+    <div><span></span><span>about 10× the size of SPY</span></div>
+    <div><span><b>XSP</b></span><span>a mini SPX, one-tenth the size</span></div>
+  </div>
+  <p>In the US, index options like SPX are taxed differently from ETF options like SPY. A tax professional can explain how that applies to a particular situation.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">03 · What one contract turns into</p>
+  <h2>Shares or cash</h2>
+  <!--chart:settle--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">What one in-the-money contract becomes</span><span class="ex-tag">Infographic</span></div><svg viewBox="0 0 360 188" role="img" aria-label="An in-the-money SPY 600 call at expiration becomes 100 shares costing $60,000; an in-the-money SPX 6000 call pays $3,000 in cash."><rect x="4" y="4" width="352" height="84" rx="8" fill="#1a222b" stroke="#24303c"/><rect x="4" y="4" width="4" height="84" rx="2" fill="#4a8be0"/><text x="18" y="26" class="lb" fill="#d5dde6" style="font-weight:600">SPY 600 call</text><text x="346" y="26" text-anchor="end" class="ax">SPY closes 603</text><text x="18" y="50" class="lb" fill="#d5dde6">you buy 100 shares at $600</text><text x="18" y="72" fill="#d5dde6" style="font-family:Georgia,serif;font-size:18px">= $60,000 of SPY</text><rect x="4" y="96" width="352" height="84" rx="8" fill="#1a222b" stroke="#24303c"/><rect x="4" y="96" width="4" height="84" rx="2" fill="#c4912a"/><text x="18" y="118" class="lb" fill="#d5dde6" style="font-weight:600">SPX 6000 call</text><text x="346" y="118" text-anchor="end" class="ax">SPX closes 6030</text><text x="18" y="142" class="lb" fill="#d5dde6">you receive (6030 − 6000) × $100</text><text x="18" y="164" fill="#d5dde6" style="font-family:Georgia,serif;font-size:18px">= $3,000 in cash</text></svg><figcaption>SPY options settle in shares, so the account needs the full cost of 100 shares (or the broker closes the position first). SPX options settle in cash: only the in-the-money amount changes hands.</figcaption></figure><!--/chart-->
+  <p>A small option can turn into a very large stock position. One SPY call that finishes in the money becomes an order to buy 100 shares, which costs far more than the option did.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">04 · Pin risk</p>
+  <h2>When the close lands near a strike</h2>
+  <p>SPY options stop trading at the 3:00 CT close, but holders can still choose to exercise until about 4:30 CT, and SPY keeps trading after hours. A writer whose short option closed just out of the money can still be assigned if the stock moves after the bell. That uncertainty is <span class="term">pin risk</span>.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">05 · Brokers step in</p>
+  <h2>Closing positions for you</h2>
+  <p>If an account couldn't pay for the shares an exercise would create, many brokers close the position themselves near expiration, sometimes at a poor price. Each broker publishes its own expiration rules.</p>
+  <a class="next" href="tape-notes-10.html">Next: Chapter 10 · Reading a loser →</a>
+</article>
+
+<article class="page">
+  <p class="kicker">Glossary · Chapter 9</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Exercise</dt><dd>Using an option's right to buy or sell the shares.</dd>
+    <dt>Assignment</dt><dd>Being required to deliver on an option you wrote.</dd>
+    <dt>American / European</dt><dd>Exercisable any day / only at expiration.</dd>
+    <dt>Cash settlement</dt><dd>Paid in cash instead of shares.</dd>
+    <dt>Pin risk</dt><dd>Not knowing whether an option near its strike will be exercised.</dd>
+  </dl>
+</article>
+
+</div>
+<nav class="bar">
+  <button id="prev" type="button" aria-label="Previous page">&larr;</button>
+  <div class="dots" id="dots"></div>
+  <span class="pg" id="pg">1 / 7</span>
+  <button id="next" type="button" aria-label="Next page">&rarr;</button>
+</nav>
+</div>
+<script>
+const pages=[...document.querySelectorAll("article.page")];
+const dots=document.getElementById("dots"),pg=document.getElementById("pg"),prev=document.getElementById("prev"),next=document.getElementById("next");
+let i=0; pages.forEach(()=>dots.appendChild(document.createElement("i")));
+function show(n){i=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,k)=>p.classList.toggle("on",k===i));[...dots.children].forEach((d,k)=>d.classList.toggle("on",k===i));pg.textContent=(i+1)+" / "+pages.length;prev.disabled=i===0;next.disabled=i===pages.length-1;window.scrollTo(0,0);}
+prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();show(i+1)}if(e.key==="ArrowLeft")show(i-1)});
+let x0=null,y0=null;const st=document.querySelector(".stage");
+st.addEventListener("touchstart",e=>{if(e.target.closest("svg"))return;x0=e.changedTouches[0].screenX;y0=e.changedTouches[0].screenY},{passive:true});
+st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].screenX-x0,dy=e.changedTouches[0].screenY-y0;if(Math.abs(dx)>Math.abs(dy)){if(dx<-40)show(i+1);if(dx>40)show(i-1)}x0=null});
+show(0);
+</script>
+<script src="tape-notes-charts.js"></script>
+</body>
+</html>

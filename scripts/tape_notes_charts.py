@@ -23,7 +23,7 @@ surface #141a21, dark): blue #4a8be0, gold #c4912a, violet #a070dc, used in
 that order. Profit/loss shading is the page's good/bad, always with a text
 label.
 
-Usage: python3 scripts/tape_notes_charts.py [--state DIR]   (DIR = clerk state, for Issue 06)
+Usage: python3 scripts/tape_notes_charts.py [--state DIR]   (DIR = clerk state, for the chapter on this site's levels)
 Run scripts/build_tape_notes.py first: it writes the pages with empty markers.
 """
 import argparse
@@ -283,8 +283,8 @@ def chart_delta():
 
 def chart_iv():
     rows = [("Quiet day, 12% IV", bs(600, 600, 6.5, 0.12)), ("Event morning, 25% IV", bs(600, 600, 6.5, 0.25)),
-            ("Right after the news, 14% IV", bs(600, 600, 5, 0.14))]
-    p = Plot(0, 4, 0, 3, h=150, pad=dict(l=150, b=26, t=8))
+            ("After the news, 14% IV", bs(600, 600, 5, 0.14))]
+    p = Plot(0, 4, 0, 3, h=150, pad=dict(l=140, r=40, b=26, t=8))
     p.ticks_x([(0, "$0"), (1, "$1"), (2, "$2"), (3, "$3"), (4, "$4")])
     for v in range(5):
         p.add(f'<line x1="{p.X(v):.1f}" x2="{p.X(v):.1f}" y1="{p.p["t"]}" y2="{p.h - p.p["b"]}" stroke="{LINE}"/>')
@@ -500,6 +500,257 @@ def chart_spreadshare():
                   tag="Model · invented spread")
 
 
+
+# ---------------------------------------------------------------- 12/7: book chapters 4, 6-9, 11, 12, 14
+def chart_chain():
+    S, h = 600, 6.5
+    Ks = [597, 598, 599, 600, 601, 602, 603]
+    cols = [26, 74, 118, 180, 242, 290, 334]   # call bid, ask, Δ | strike | put bid, ask, Δ
+    rh, top, w = 22, 40, W
+    hgt = top + rh * len(Ks) + 8
+    parts = [f'<text x="{(cols[0] + cols[2]) / 2:.0f}" y="12" text-anchor="middle" class="lb" fill="{C1}">CALLS</text>',
+             f'<text x="{(cols[4] + cols[6]) / 2:.0f}" y="12" text-anchor="middle" class="lb" fill="{C2}">PUTS</text>']
+    for x, lab in zip(cols, ["Bid", "Ask", "Delta", "Strike", "Bid", "Ask", "Delta"]):
+        parts.append(f'<text x="{x}" y="30" text-anchor="middle" class="ax">{lab}</text>')
+    for i, K in enumerate(Ks):
+        y = top + i * rh
+        if K < S:
+            parts.append(f'<rect x="2" y="{y}" width="{cols[3] - 22}" height="{rh - 2}" rx="3" fill="{C1}" fill-opacity="0.12"/>')
+        if K > S:
+            parts.append(f'<rect x="{cols[3] + 20}" y="{y}" width="{w - cols[3] - 22}" height="{rh - 2}" rx="3" fill="{C2}" fill-opacity="0.12"/>')
+        if K == S:
+            parts.append(f'<rect x="2" y="{y}" width="{w - 4}" height="{rh - 2}" rx="3" fill="none" stroke="{MUTED}" stroke-dasharray="3,3"/>')
+        c, pt = bs(S, K, h), bs(S, K, h, call=False)
+        dc = delta(S, K, h)
+        vals = [max(c - 0.01, 0.01), c + 0.01, dc, K, max(pt - 0.01, 0.01), pt + 0.01, dc - 1]
+        for j, (x, v) in enumerate(zip(cols, vals)):
+            txt = f"{v:g}" if j == 3 else (f"{v:.2f}" if j in (2, 6) else f"{v:.2f}")
+            fill = INK if j == 3 else MUTED if j in (2, 6) else INK
+            weight = ' style="font-weight:600"' if j == 3 else ""
+            parts.append(f'<text x="{x}" y="{y + 14}" text-anchor="middle" class="lb" fill="{fill}"{weight}>{txt}</text>')
+    svg = (f'<svg viewBox="0 0 {w} {hgt}" role="img" aria-label="A model options chain for SPY at 600: strikes 597 to 603 down the middle, call bid, ask and delta on the left, put bid, ask and delta on the right. In-the-money strikes are shaded.">'
+           + "".join(parts) + "</svg>")
+    return figure("A same-day SPY chain at the open", svg,
+                  "SPY at 600 (dashed row). Shaded: in the money (calls below 600, puts above). Prices from the book's model with an invented 2-cent spread; a real chain adds volume, open interest and more columns.",
+                  tag="Model · invented quotes")
+
+
+def chart_em():
+    S, sd = 600, 6.05          # one-day standard deviation in $, about VIX 16
+    strad = 0.798 * sd
+    lo, hi = S - strad, S + strad
+    xs = [588 + i * 0.1 for i in range(241)]
+    pdf = lambda x: npdf((x - S) / sd) / sd
+    pts = [(x, pdf(x) * 100) for x in xs]
+    top = max(y for _, y in pts) * 1.15
+    p = Plot(588, 612, 0, top, h=190, pad=dict(l=14, b=30))
+    p.ticks_x([(590, "590"), (lo, f"{lo:.1f}"), (600, "600"), (hi, f"{hi:.1f}"), (610, "610")])
+    p.area([pt for pt in pts if pt[0] <= lo], 0, BAD, 0.30)
+    p.area([pt for pt in pts if pt[0] >= hi], 0, BAD, 0.30)
+    p.area([pt for pt in pts if lo <= pt[0] <= hi], 0, C1, 0.14)
+    p.line(pts, C1)
+    p.baseline(0)
+    for x in (lo, hi):
+        p.add(f'<line x1="{p.X(x):.1f}" x2="{p.X(x):.1f}" y1="{p.Y(0):.1f}" y2="{p.Y(top * 0.86):.1f}" stroke="{C2}" stroke-dasharray="4,3"/>')
+    p.label(600, top * 0.40, "inside: 58%", anchor="middle")
+    p.label(590.5, top * 0.62, "beyond", anchor="middle", color=MUTED)
+    p.label(590.5, top * 0.62, "21%", anchor="middle", dy=13)
+    p.label(609.5, top * 0.62, "beyond", anchor="middle", color=MUTED)
+    p.label(609.5, top * 0.62, "21%", anchor="middle", dy=13)
+    p.label(600, top * 0.93, f"straddle ${strad:.2f}: breakevens {lo:.1f} / {hi:.1f}", anchor="middle", color=C2)
+    return figure("Where SPY might close, and the straddle's breakevens",
+                  p.svg("Bell curve of SPY's close around 600. The 600 straddle costs about $4.83; SPY finishes beyond its breakevens about 42% of the time in the model."),
+                  "Model: SPY at 600 at the open, implied volatility 16% (a typical one-day move of about 1%). The at-the-money straddle costs about $4.83, roughly 0.8 of that typical move.")
+
+
+def chart_vix():
+    rows = [(12, None), (16, None), (20, None), (30, None), (40, None)]
+    p = Plot(0, 2.6, 0, len(rows), h=170, pad=dict(l=56, r=86, t=6, b=24))
+    bh = (p.Y(0) - p.Y(1)) * 0.6
+    for v in (0, 1, 2):
+        x = p.X(v)
+        p.add(f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{p.p["t"]}" y2="{p.h - p.p["b"]}" stroke="{LINE}"/>')
+        p.add(f'<text x="{x:.1f}" y="{p.h - p.p["b"] + 15}" text-anchor="middle" class="ax">{v}%</text>')
+    for i, (vix, _) in enumerate(rows):
+        m = vix / sqrt(252)
+        yc = p.Y(len(rows) - i - 0.5)
+        p.add(f'<rect x="{p.X(0):.1f}" y="{yc - bh / 2:.1f}" width="{p.X(m) - p.X(0):.1f}" height="{bh:.1f}" rx="3" fill="{C1}"><title>VIX {vix}: about {m:.2f}% a day</title></rect>')
+        p.add(f'<text x="{p.p["l"] - 8}" y="{yc + 4:.1f}" text-anchor="end" class="lb" fill="{INK}">VIX {vix}</text>')
+        p.add(f'<text x="{p.X(m) + 6:.1f}" y="{yc + 4:.1f}" class="ax">±{m:.2f}% · ${6 * m:.0f}</text>')
+    return figure("VIX level and the typical one-day move it implies",
+                  p.svg("VIX 12 implies about 0.76% a day, VIX 16 about 1%, VIX 20 about 1.26%, VIX 30 about 1.9%, VIX 40 about 2.5%."),
+                  "VIX ÷ √252 (about 16) gives a typical one-day move as a percent; the dollar figure is for SPY at 600. About two days in three would fall inside it if moves followed the usual bell curve.",
+                  tag="Arithmetic")
+
+
+def chart_event():
+    S, iv, ev = 600, 0.15, 0.005    # event: an extra 0.5% one-off move at 1:00 CT
+    xs = [i / 20 for i in range(0, 131)]
+    strad = lambda var: 0.798 * S * sqrt(var)
+    base = lambda x: iv ** 2 * (6.5 - x) / YEAR_HOURS
+    norm = [(x, strad(base(x))) for x in xs]
+    fed = [(x, strad(base(x) + (ev ** 2 if x < 4.5 else 0))) for x in xs]
+    p = Plot(0, 6.5, 0, 6)
+    p.grid_y([0, 2, 4, 6], lambda v: f"${v:g}")
+    p.ticks_x([(0, "8:30"), (1.5, "10:00"), (3.5, "12:00"), (4.5, "1:00"), (6.5, "3:00")])
+    p.add(f'<line x1="{p.X(4.5):.1f}" x2="{p.X(4.5):.1f}" y1="{p.Y(6):.1f}" y2="{p.Y(0):.1f}" stroke="{MUTED}" stroke-dasharray="3,3"/>')
+    p.label(4.55, 5.6, "Fed decision", color=MUTED)
+    p.line(norm, C1)
+    p.line([pt for pt in fed if pt[0] < 4.5], C2)
+    p.line([pt for pt in fed if pt[0] >= 4.5], C2)
+    a, b = fed[89], fed[90]
+    p.add(f'<line x1="{p.X(4.5):.1f}" x2="{p.X(4.5):.1f}" y1="{p.Y(a[1]):.1f}" y2="{p.Y(b[1]):.1f}" stroke="{C2}" stroke-width="2" stroke-dasharray="2,2"/>')
+    p.label(4.45, (a[1] + b[1]) / 2, f"−${a[1] - b[1]:.2f} at once", anchor="end", dy=4)
+    hover = hv(p, xs[0], xs[::2][-1], {"x": [ct_label(x) for x in xs[::2]], "series": [
+        {"name": "Fed day", "color": C2, "fmt": "$", "v": [round(y, 2) for _, y in fed[::2]]},
+        {"name": "ordinary day", "color": C1, "fmt": "$", "v": [round(y, 2) for _, y in norm[::2]]}]})
+    return figure("600 straddle through the day, SPY pinned at 600",
+                  p.svg("On a model Fed day the straddle costs more all morning, then drops by about a dollar at 1:00 when the decision is out, even though SPY didn't move."),
+                  "Model: 15% implied volatility on both days; the Fed day adds an expected 0.5% one-off move at 1:00 CT. The stock never moves, so every change is time and the event leaving the price.",
+                  hover=hover, legend=[("Fed day", C2), ("ordinary day", C1)])
+
+
+def chart_vertical():
+    c600, c602 = bs(600, 600, 6.5), bs(600, 602, 6.5)
+    debit = round(c600 - c602, 2)
+    prem = round(c600, 2)
+    xs = [594 + i * 0.1 for i in range(121)]
+    single = [(s, max(s - 600, 0) - prem) for s in xs]
+    vert = [(s, min(max(s - 600, 0), 2) - debit) for s in xs]
+    p = Plot(594, 606, -3, 4, h=200, pad=dict(l=32))
+    p.grid_y([-3, -2, -1, 0, 1, 2, 3, 4], lambda v: f"{v:+g}" if v else "0")
+    p.ticks_x([(594, "594"), (600, "600"), (602, "602"), (606, "606")])
+    p.baseline(0)
+    p.line(single, C1)
+    p.line(vert, C2)
+    p.label(605.8, single[-1][1], "600 call", anchor="end", dy=-7)
+    p.label(601.9, 2 - debit, f"spread max +${2 - debit:.2f}", anchor="end", dy=-7)
+    p.label(594.2, -prem, f"call: max −${prem:.2f}", dy=15)
+    p.label(594.2, -debit, f"spread: max −${debit:.2f}", dy=-7)
+    hover = hv(p, xs[0], xs[::2][-1], {"x": [f"{s:.1f}" for s in xs[::2]], "xname": "SPY at 3:00", "series": [
+        {"name": "600 call", "color": C1, "fmt": "$+", "v": [round(y, 2) for _, y in single[::2]]},
+        {"name": "600/602 spread", "color": C2, "fmt": "$+", "v": [round(y, 2) for _, y in vert[::2]]}]})
+    return figure("One call vs. a call spread, at expiration",
+                  p.svg(f"The 600 call costs ${prem:.2f} and has open-ended gains; the 600/602 spread costs ${debit:.2f}, can lose at most that and make at most ${2 - debit:.2f}."),
+                  f"Per share, bought at the open from the book's model: the 600 call for ${prem:.2f}; the spread (buy 600, sell 602) for ${debit:.2f}. The spread loses less below 600 and stops gaining above 602.",
+                  tag="Model · at expiry", hover=hover, legend=[("600 call", C1), ("600/602 spread", C2)])
+
+
+def chart_settle():
+    rows = [("SPY 600 call", "SPY closes 603", "you buy 100 shares at $600", "= $60,000 of SPY"),
+            ("SPX 6000 call", "SPX closes 6030", "you receive (6030 − 6000) × $100", "= $3,000 in cash")]
+    parts, y = [], 4
+    for i, (a, b, c, d) in enumerate(rows):
+        col = C1 if i == 0 else C2
+        parts.append(f'<rect x="4" y="{y}" width="{W - 8}" height="84" rx="8" fill="#1a222b" stroke="{LINE}"/>')
+        parts.append(f'<rect x="4" y="{y}" width="4" height="84" rx="2" fill="{col}"/>')
+        parts.append(f'<text x="18" y="{y + 22}" class="lb" fill="{INK}" style="font-weight:600">{esc(a)}</text>')
+        parts.append(f'<text x="{W - 14}" y="{y + 22}" text-anchor="end" class="ax">{esc(b)}</text>')
+        parts.append(f'<text x="18" y="{y + 46}" class="lb" fill="{INK}">{esc(c)}</text>')
+        parts.append(f'<text x="18" y="{y + 68}" fill="{INK}" style="font-family:Georgia,serif;font-size:18px">{esc(d)}</text>')
+        y += 92
+    svg = f'<svg viewBox="0 0 {W} {y}" role="img" aria-label="An in-the-money SPY 600 call at expiration becomes 100 shares costing $60,000; an in-the-money SPX 6000 call pays $3,000 in cash.">' + "".join(parts) + "</svg>"
+    return figure("What one in-the-money contract becomes", svg,
+                  "SPY options settle in shares, so the account needs the full cost of 100 shares (or the broker closes the position first). SPX options settle in cash: only the in-the-money amount changes hands.",
+                  tag="Infographic")
+
+
+def streak_prob(n, q, k):
+    dp, hit = [1.0] + [0.0] * (k - 1), 0.0
+    for _ in range(n):
+        nd = [0.0] * k
+        for r, pv in enumerate(dp):
+            nd[0] += pv * (1 - q)
+            if r + 1 >= k:
+                hit += pv * q
+            else:
+                nd[r + 1] += pv * q
+        dp = nd
+    return hit
+
+
+def chart_streak():
+    ks = list(range(3, 11))
+    p = Plot(0, len(ks), 0, 100, h=190, pad=dict(l=38, b=34))
+    p.grid_y([0, 25, 50, 75, 100], lambda v: f"{v:g}%")
+    bw = (p.X(1) - p.X(0)) * 0.62
+    for i, k in enumerate(ks):
+        v = 100 * streak_prob(100, 0.6, k)
+        cx = p.X(i + 0.5)
+        p.add(f'<rect x="{cx - bw / 2:.1f}" y="{p.Y(v):.1f}" width="{bw:.1f}" height="{p.Y(0) - p.Y(v):.1f}" rx="3" fill="{C1}"><title>{k}+ losers in a row: {v:.1f}%</title></rect>')
+        p.add(f'<text x="{cx:.1f}" y="{p.Y(v) - 5:.1f}" text-anchor="middle" class="ax">{v:.0f}%</text>')
+        p.add(f'<text x="{cx:.1f}" y="{p.h - p.p["b"] + 14}" text-anchor="middle" class="lb" fill="{INK}">{k}</text>')
+    p.add(f'<text x="{(p.p["l"] + p.w - p.p["r"]) / 2:.0f}" y="{p.h - 4}" text-anchor="middle" class="ax">losers in a row (or more)</text>')
+    return figure("Chance of at least one losing streak in 100 trades",
+                  p.svg("With a 40% win rate, a streak of 5 losers happens in about 98% of 100-trade runs, 8 in about half, 10 in about one in five."),
+                  "Each trade independently wins 4 times in 10. Calculated exactly, not simulated. Streaks this long need no change in skill or luck, only enough trades.",
+                  tag="Math")
+
+
+def chart_recover():
+    losses = [10, 25, 50, 75, 90]
+    p = Plot(0, 1000, 0, len(losses), h=180, pad=dict(l=64, r=40, t=6, b=24))
+    bh = (p.Y(0) - p.Y(1)) * 0.6
+    for v in (0, 250, 500, 750, 1000):
+        x = p.X(v)
+        p.add(f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{p.p["t"]}" y2="{p.h - p.p["b"]}" stroke="{LINE}"/>')
+        p.add(f'<text x="{x:.1f}" y="{p.h - p.p["b"] + 15}" text-anchor="middle" class="ax">+{v}%</text>')
+    for i, L in enumerate(losses):
+        need = 100 * (1 / (1 - L / 100) - 1)
+        yc = p.Y(len(losses) - i - 0.5)
+        p.add(f'<rect x="{p.X(0):.1f}" y="{yc - bh / 2:.1f}" width="{max(p.X(need) - p.X(0), 2):.1f}" height="{bh:.1f}" rx="3" fill="{C2}"><title>down {L}%: needs +{need:.0f}%</title></rect>')
+        p.add(f'<text x="{p.p["l"] - 8}" y="{yc + 4:.1f}" text-anchor="end" class="lb" fill="{INK}">down {L}%</text>')
+        tx = p.X(need) + 6
+        anchor = "start"
+        if tx > p.w - 40:
+            tx, anchor = p.X(need) - 6, "end"
+        p.add(f'<text x="{tx:.1f}" y="{yc + 4:.1f}" text-anchor="{anchor}" class="lb" fill="{INK if anchor == "start" else "#141a21"}">+{need:.0f}%</text>')
+    return figure("Gain needed to get back to even",
+                  p.svg("Down 10% needs +11%; down 25% needs +33%; down 50% needs +100%; down 75% needs +300%; down 90% needs +900%."),
+                  "The gain needed is measured on what's left, so it grows much faster than the loss.", tag="Arithmetic")
+
+
+def chart_journal():
+    rows = [("Two clocks", 9, -31), ("Wrong direction", 6, -48), ("Late entry", 4, -27), ("The spread", 3, -12)]
+    p = Plot(0, 10, 0, len(rows), h=170, pad=dict(l=104, r=60, t=6, b=24))
+    bh = (p.Y(0) - p.Y(1)) * 0.6
+    for v in (0, 5, 10):
+        x = p.X(v)
+        p.add(f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{p.p["t"]}" y2="{p.h - p.p["b"]}" stroke="{LINE}"/>')
+        p.add(f'<text x="{x:.1f}" y="{p.h - p.p["b"] + 15}" text-anchor="middle" class="ax">{v}</text>')
+    for i, (name, n, avg) in enumerate(rows):
+        yc = p.Y(len(rows) - i - 0.5)
+        p.add(f'<rect x="{p.X(0):.1f}" y="{yc - bh / 2:.1f}" width="{p.X(n) - p.X(0):.1f}" height="{bh:.1f}" rx="3" fill="{C3}"><title>{name}: {n} losers, average {avg}%</title></rect>')
+        p.add(f'<text x="{p.p["l"] - 8}" y="{yc + 4:.1f}" text-anchor="end" class="lb" fill="{INK}">{name}</text>')
+        p.add(f'<text x="{p.X(n) + 6:.1f}" y="{yc + 4:.1f}" class="ax">{n} · avg {avg}%</text>')
+    return figure("Losers by cause, from an invented journal",
+                  p.svg("Invented example: 22 losing trades tagged two clocks 9, wrong direction 6, late entry 4, the spread 3; wrong direction cost the most per trade."),
+                  "Invented numbers for illustration. Here the most common cause (two clocks) isn't the most expensive one (wrong direction, −48% on average).",
+                  tag="Example · invented")
+
+
+def chart_hedge():
+    h = 3.0   # noon: three hours left
+    xs = [597 + i * 0.1 for i in range(61)]
+    short = [(s, 100 * (delta(s, 600, h) - delta(600, 600, h))) for s in xs]
+    long_ = [(s, -y) for s, y in short]
+    p = Plot(597, 603, -50, 50, h=200, pad=dict(l=36))
+    p.grid_y([-50, -25, 0, 25, 50], lambda v: f"{v:+g}" if v else "0")
+    p.ticks_x([(597, "597"), (600, "600"), (603, "603")])
+    p.baseline(0)
+    p.line(short, C2)
+    p.line(long_, C1)
+    p.label(602.9, short[-1][1], "short options: buys", anchor="end", dy=16)
+    p.label(602.9, long_[-1][1], "long options: sells", anchor="end", dy=-8)
+    hover = hv(p, xs[0], xs[::2][-1], {"x": [f"{s:.1f}" for s in xs[::2]], "xname": "SPY", "series": [
+        {"name": "short-option hedger", "color": C2, "fmt": "", "v": [round(y, 1) for _, y in short[::2]]},
+        {"name": "long-option hedger", "color": C1, "fmt": "", "v": [round(y, 1) for _, y in long_[::2]]}]})
+    return figure("Shares a hedger trades per 600 call as SPY moves",
+                  p.svg("A dealer short one 600 call buys about 28 shares as SPY rises from 600 to 603 at noon, and sells as it falls; a dealer long the call does the opposite."),
+                  "Model at noon, 3 hours left, 15% implied volatility, starting hedged at SPY 600. Shares bought (+) or sold (−) to stay hedged, per contract. Same-day options need the biggest adjustments.",
+                  hover=hover, legend=[("dealer short the call", C2), ("dealer long the call", C1)])
+
+
 # ---------------------------------------------------------------- inject
 def inject(path, charts):
     s = path.read_text()
@@ -525,12 +776,10 @@ def main():
     short_c = chart_payoff(call=True, short=True, small=True)
     two, _ = chart_two_clocks()
 
-    inject(ROOT / "tape-notes-01.html", {
+    charts = {
         "callput": chart_payoff_pair(call, put, "Bought for $2.00 a share each, held to expiration. The call pays when SPY finishes above 602, the put below 598. In between, both lose some or all of the $2.00.", "Call vs put at expiration"),
         "multiplier": chart_multiplier(),
         "moneyness": chart_moneyness(),
-    })
-    inject(ROOT / "tape-notes-02.html", {
         "life": chart_round_trip_life(),
         "split": chart_value_split(),
         "payoff": chart_payoff(call=True)[0],
@@ -539,13 +788,35 @@ def main():
         "iv": chart_iv(),
         "otm": chart_otm(),
         "buysell": chart_payoff_pair(long_c, short_c, "Same contract, opposite sides. The buyer's loss stops at the $2.00 paid; the writer's keeps growing as SPY rises.", "Buyer vs writer of the 600 call"),
-    })
-    inject(ROOT / "tape-notes-03.html", {"tax": chart_spread_tax()})
-    inject(ROOT / "tape-notes-04.html", {"twoclocks": two})
-    inject(ROOT / "tape-notes-07.html", {"vrp": chart_vrp(), "spreadshare": chart_spreadshare()})
+        "tax": chart_spread_tax(),
+        "chain": chart_chain(),
+        "twoclocks": two,
+        "em": chart_em(),
+        "vix": chart_vix(),
+        "event": chart_event(),
+        "vertical": chart_vertical(),
+        "settle": chart_settle(),
+        "streak": chart_streak(),
+        "recover": chart_recover(),
+        "journal": chart_journal(),
+        "hedge": chart_hedge(),
+        "vrp": chart_vrp(),
+        "spreadshare": chart_spreadshare(),
+    }
     if a.state:
         st = Path(a.state)
-        inject(ROOT / "tape-notes-06.html", {"spyday": chart_spy_day(st, a.day), "oi": chart_oi(st, a.oi_day)})
+        charts["spyday"] = chart_spy_day(st, a.day)
+        charts["oi"] = chart_oi(st, a.oi_day)
+    # 12/7: each chart goes wherever its marker is, so renumbering chapters can't break this
+    used = set()
+    for path in sorted(ROOT.glob("tape-notes-[0-9][0-9].html")):
+        names = [n for n in re.findall(r"<!--chart:([a-z]+)-->", path.read_text()) if n in charts]
+        if names:
+            inject(path, {n: charts[n] for n in names})
+            used.update(names)
+    missing = set(charts) - used
+    if missing:
+        raise SystemExit(f"charts with no marker anywhere: {sorted(missing)}")
 
 if __name__ == "__main__":
     main()

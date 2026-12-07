@@ -19,9 +19,11 @@
 .ch-num{font-size:84px;line-height:1;color:#24303c;margin:4px 0 14px}
 .ch-blurb{color:var(--muted)}
 nav.toc{display:flex;flex-direction:column;margin:6px 0 14px}
-nav.toc a{display:flex;gap:12px;align-items:baseline;padding:11px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+nav.toc a{display:flex;gap:12px;align-items:baseline;padding:6px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
 nav.toc a span{font-family:ui-sans-serif,system-ui,sans-serif;font-size:11px;color:var(--gold);min-width:20px}
-nav.toc a b{font-weight:500;font-size:16px}
+nav.toc a b{font-weight:500;font-size:15px}
+nav.toc .part{font-family:ui-sans-serif,system-ui,sans-serif;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:12px 0 2px}
+nav.toc .part:first-child{margin-top:0}
 nav.toc a:hover b{color:var(--gold)}
 .tips{border:1px solid var(--line);border-radius:10px;padding:4px 11px;margin:8px 0 12px;font-family:ui-sans-serif,system-ui,sans-serif}
 .tip{display:flex;flex-direction:column;gap:2px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer}
@@ -34,7 +36,9 @@ a.dl:hover{background:rgba(201,179,122,.08)}
 p.fine a{color:var(--muted)}
 .prog{flex:1;height:4px;background:#2a3542;border-radius:2px;overflow:hidden}
 .prog i{display:block;height:100%;background:var(--gold);width:0}
-header.top a{color:inherit;text-decoration:none}
+header.top a{color:inherit;text-decoration:none;white-space:nowrap}
+header.top{gap:14px}
+#where{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .toplinks{display:flex;gap:14px}
 @media print{
   @page{margin:0}
@@ -63,7 +67,7 @@ header.top a{color:inherit;text-decoration:none}
     <text x="290" y="10" fill="#5e6d7c" font-size="9" text-anchor="end" font-family="system-ui,sans-serif">3:00 PM</text>
   </svg>
   <p class="sub">Same-day options, explained for the rest of us</p>
-  <p class="fine">First edition · December 2026 · 7 chapters · free forever</p>
+  <p class="fine">First edition · December 2026 · 15 chapters · free forever</p>
 </article>
 
 <article class="page" data-ch="0">
@@ -78,18 +82,31 @@ header.top a{color:inherit;text-decoration:none}
 
 <article class="page" data-ch="0" id="contents">
   <p class="kicker">Contents</p>
-  <h2>7 chapters</h2>
+  <h2>15 chapters</h2>
   <nav class="toc">
+    <div class="part">Part 1 · The basics</div>
     <a href="#ch1" data-go="ch1"><span>01</span><b>What you bought</b></a>
     <a href="#ch2" data-go="ch2"><span>02</span><b>The 0DTE clock</b></a>
     <a href="#ch3" data-go="ch3"><span>03</span><b>The fill is a tax</b></a>
-    <a href="#ch4" data-go="ch4"><span>04</span><b>Two clocks</b></a>
-    <a href="#ch5" data-go="ch5"><span>05</span><b>Reading a loser</b></a>
-    <a href="#ch6" data-go="ch6"><span>06</span><b>The levels on this site</b></a>
-    <a href="#ch7" data-go="ch7"><span>07</span><b>Who wins and who loses</b></a>
+    <a href="#ch4" data-go="ch4"><span>04</span><b>Reading an options chain</b></a>
+    <div class="part">Part 2 · Price and time</div>
+    <a href="#ch5" data-go="ch5"><span>05</span><b>Two clocks</b></a>
+    <a href="#ch6" data-go="ch6"><span>06</span><b>The expected move</b></a>
+    <a href="#ch7" data-go="ch7"><span>07</span><b>Event days</b></a>
+    <div class="part">Part 3 · Structures and the bell</div>
+    <a href="#ch8" data-go="ch8"><span>08</span><b>Spreads</b></a>
+    <a href="#ch9" data-go="ch9"><span>09</span><b>Exercise, assignment and settlement</b></a>
+    <div class="part">Part 4 · Your own trades</div>
+    <a href="#ch10" data-go="ch10"><span>10</span><b>Reading a loser</b></a>
+    <a href="#ch11" data-go="ch11"><span>11</span><b>Sizing and losing streaks</b></a>
+    <a href="#ch12" data-go="ch12"><span>12</span><b>Keeping a journal</b></a>
+    <div class="part">Part 5 · The market and the odds</div>
+    <a href="#ch13" data-go="ch13"><span>13</span><b>The levels on this site</b></a>
+    <a href="#ch14" data-go="ch14"><span>14</span><b>Dealer hedging and gamma</b></a>
+    <a href="#ch15" data-go="ch15"><span>15</span><b>Who wins and who loses</b></a>
+    <div class="part">After</div>
     <a href="#end" data-go="end"><span>··</span><b>The end, tips and the PDF</b></a>
   </nav>
-  <p class="fine">More chapters are coming: reading an options chain, the expected move, sizing and losing streaks, spreads, settlement, event days. The PDF updates with them.</p>
 </article>
 
 <article class="page opener" data-ch="1" id="ch1">
@@ -251,7 +268,7 @@ header.top a{color:inherit;text-decoration:none}
   <p class="kicker">06 · Implied volatility</p>
   <h2>The price of uncertainty</h2>
   <p><span class="term">Implied volatility</span> (IV) is how big a move the market is pricing in. Before scheduled news (a Fed decision, inflation data) it rises, and options get more expensive. Once the news is out it usually drops: the <span class="term">IV crush</span>.</p>
-  <!--chart:iv--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">The same 600 call, priced on three different mornings</span><span class="ex-tag">Model · illustrative</span></div><svg viewBox="0 0 360 150" role="img" aria-label="Bar chart of an at-the-money call's premium at 12%, 25% and 14% implied volatility."><text x="150.0" y="139" text-anchor="middle" class="ax">$0</text><text x="199.0" y="139" text-anchor="middle" class="ax">$1</text><text x="248.0" y="139" text-anchor="middle" class="ax">$2</text><text x="297.0" y="139" text-anchor="middle" class="ax">$3</text><text x="346.0" y="139" text-anchor="middle" class="ax">$4</text><line x1="150.0" x2="150.0" y1="8" y2="124" stroke="#24303c"/><line x1="199.0" x2="199.0" y1="8" y2="124" stroke="#24303c"/><line x1="248.0" x2="248.0" y1="8" y2="124" stroke="#24303c"/><line x1="297.0" x2="297.0" y1="8" y2="124" stroke="#24303c"/><line x1="346.0" x2="346.0" y1="8" y2="124" stroke="#24303c"/><rect x="150.0" y="17.7" width="88.7" height="21.3" rx="2" fill="#c4912a"><title>Quiet day, 12% IV: $1.81</title></rect><text x="144" y="32.3" text-anchor="end" class="lb" fill="#d5dde6">Quiet day, 12% IV</text><text x="243.7" y="32.3" class="ax">$1.81</text><rect x="150.0" y="56.3" width="184.7" height="21.3" rx="2" fill="#c4912a"><title>Event morning, 25% IV: $3.77</title></rect><text x="144" y="71.0" text-anchor="end" class="lb" fill="#d5dde6">Event morning, 25% IV</text><text x="339.7" y="71.0" class="ax">$3.77</text><rect x="150.0" y="95.0" width="90.7" height="21.3" rx="2" fill="#c4912a"><title>Right after the news, 14% IV: $1.85</title></rect><text x="144" y="109.6" text-anchor="end" class="lb" fill="#d5dde6">Right after the news, 14% IV</text><text x="245.7" y="109.6" class="ax">$1.85</text></svg><figcaption>SPY at 600 each time. On an event morning the same contract costs about twice as much. Once the news is out (here 10:00 CT, volatility back to 14%), the price can drop sharply even if SPY hasn't moved: the IV crush.</figcaption></figure><!--/chart-->
+  <!--chart:iv--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">The same 600 call, priced on three different mornings</span><span class="ex-tag">Model · illustrative</span></div><svg viewBox="0 0 360 150" role="img" aria-label="Bar chart of an at-the-money call's premium at 12%, 25% and 14% implied volatility."><text x="140.0" y="139" text-anchor="middle" class="ax">$0</text><text x="185.0" y="139" text-anchor="middle" class="ax">$1</text><text x="230.0" y="139" text-anchor="middle" class="ax">$2</text><text x="275.0" y="139" text-anchor="middle" class="ax">$3</text><text x="320.0" y="139" text-anchor="middle" class="ax">$4</text><line x1="140.0" x2="140.0" y1="8" y2="124" stroke="#24303c"/><line x1="185.0" x2="185.0" y1="8" y2="124" stroke="#24303c"/><line x1="230.0" x2="230.0" y1="8" y2="124" stroke="#24303c"/><line x1="275.0" x2="275.0" y1="8" y2="124" stroke="#24303c"/><line x1="320.0" x2="320.0" y1="8" y2="124" stroke="#24303c"/><rect x="140.0" y="17.7" width="81.4" height="21.3" rx="2" fill="#c4912a"><title>Quiet day, 12% IV: $1.81</title></rect><text x="134" y="32.3" text-anchor="end" class="lb" fill="#d5dde6">Quiet day, 12% IV</text><text x="226.4" y="32.3" class="ax">$1.81</text><rect x="140.0" y="56.3" width="169.6" height="21.3" rx="2" fill="#c4912a"><title>Event morning, 25% IV: $3.77</title></rect><text x="134" y="71.0" text-anchor="end" class="lb" fill="#d5dde6">Event morning, 25% IV</text><text x="314.6" y="71.0" class="ax">$3.77</text><rect x="140.0" y="95.0" width="83.3" height="21.3" rx="2" fill="#c4912a"><title>After the news, 14% IV: $1.85</title></rect><text x="134" y="109.6" text-anchor="end" class="lb" fill="#d5dde6">After the news, 14% IV</text><text x="228.3" y="109.6" class="ax">$1.85</text></svg><figcaption>SPY at 600 each time. On an event morning the same contract costs about twice as much. Once the news is out (here 10:00 CT, volatility back to 14%), the price can drop sharply even if SPY hasn't moved: the IV crush.</figcaption></figure><!--/chart-->
 </article>
 
 <article class="page" data-ch="2">
@@ -359,25 +376,103 @@ header.top a{color:inherit;text-decoration:none}
 <article class="page opener" data-ch="4" id="ch4">
   <p class="kicker">Chapter 4</p>
   <div class="ch-num">04</div>
-  <h1>Two clocks</h1>
-  <p class="ch-blurb">Why the stock can move the way you expected and the option can still lose: size, speed and path, with a worked example.</p>
+  <h1>Reading an options chain</h1>
+  <p class="ch-blurb">The menu every broker shows: strikes, expirations, bid and ask, volume vs. open interest, and the greeks columns.</p>
 </article>
 
 <article class="page" data-ch="4">
   <p class="kicker">Chapter 4 · Start</p>
+  <h1>Reading an options chain</h1>
+  <p>An <span class="term">options chain</span> is the menu: every strike and expiration for one stock or fund, with prices. It looks like a wall of numbers. This chapter goes through it one column at a time.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
+</article>
+
+<article class="page" data-ch="4">
+  <p class="kicker">01 · The layout</p>
+  <h2>Strikes down the middle</h2>
+  <!--chart:chain--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">A same-day SPY chain at the open</span><span class="ex-tag">Model · invented quotes</span></div><svg viewBox="0 0 360 202" role="img" aria-label="A model options chain for SPY at 600: strikes 597 to 603 down the middle, call bid, ask and delta on the left, put bid, ask and delta on the right. In-the-money strikes are shaded."><text x="72" y="12" text-anchor="middle" class="lb" fill="#4a8be0">CALLS</text><text x="288" y="12" text-anchor="middle" class="lb" fill="#c4912a">PUTS</text><text x="26" y="30" text-anchor="middle" class="ax">Bid</text><text x="74" y="30" text-anchor="middle" class="ax">Ask</text><text x="118" y="30" text-anchor="middle" class="ax">Delta</text><text x="180" y="30" text-anchor="middle" class="ax">Strike</text><text x="242" y="30" text-anchor="middle" class="ax">Bid</text><text x="290" y="30" text-anchor="middle" class="ax">Ask</text><text x="334" y="30" text-anchor="middle" class="ax">Delta</text><rect x="2" y="40" width="158" height="20" rx="3" fill="#4a8be0" fill-opacity="0.12"/><text x="26" y="54" text-anchor="middle" class="lb" fill="#d5dde6">4.06</text><text x="74" y="54" text-anchor="middle" class="lb" fill="#d5dde6">4.08</text><text x="118" y="54" text-anchor="middle" class="lb" fill="#8b9aab">0.70</text><text x="180" y="54" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">597</text><text x="242" y="54" text-anchor="middle" class="lb" fill="#d5dde6">1.06</text><text x="290" y="54" text-anchor="middle" class="lb" fill="#d5dde6">1.08</text><text x="334" y="54" text-anchor="middle" class="lb" fill="#8b9aab">-0.30</text><rect x="2" y="62" width="158" height="20" rx="3" fill="#4a8be0" fill-opacity="0.12"/><text x="26" y="76" text-anchor="middle" class="lb" fill="#d5dde6">3.39</text><text x="74" y="76" text-anchor="middle" class="lb" fill="#d5dde6">3.41</text><text x="118" y="76" text-anchor="middle" class="lb" fill="#8b9aab">0.64</text><text x="180" y="76" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">598</text><text x="242" y="76" text-anchor="middle" class="lb" fill="#d5dde6">1.39</text><text x="290" y="76" text-anchor="middle" class="lb" fill="#d5dde6">1.41</text><text x="334" y="76" text-anchor="middle" class="lb" fill="#8b9aab">-0.36</text><rect x="2" y="84" width="158" height="20" rx="3" fill="#4a8be0" fill-opacity="0.12"/><text x="26" y="98" text-anchor="middle" class="lb" fill="#d5dde6">2.79</text><text x="74" y="98" text-anchor="middle" class="lb" fill="#d5dde6">2.81</text><text x="118" y="98" text-anchor="middle" class="lb" fill="#8b9aab">0.57</text><text x="180" y="98" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">599</text><text x="242" y="98" text-anchor="middle" class="lb" fill="#d5dde6">1.79</text><text x="290" y="98" text-anchor="middle" class="lb" fill="#d5dde6">1.81</text><text x="334" y="98" text-anchor="middle" class="lb" fill="#8b9aab">-0.43</text><rect x="2" y="106" width="356" height="20" rx="3" fill="none" stroke="#8b9aab" stroke-dasharray="3,3"/><text x="26" y="120" text-anchor="middle" class="lb" fill="#d5dde6">2.25</text><text x="74" y="120" text-anchor="middle" class="lb" fill="#d5dde6">2.27</text><text x="118" y="120" text-anchor="middle" class="lb" fill="#8b9aab">0.50</text><text x="180" y="120" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">600</text><text x="242" y="120" text-anchor="middle" class="lb" fill="#d5dde6">2.25</text><text x="290" y="120" text-anchor="middle" class="lb" fill="#d5dde6">2.27</text><text x="334" y="120" text-anchor="middle" class="lb" fill="#8b9aab">-0.50</text><rect x="200" y="128" width="158" height="20" rx="3" fill="#c4912a" fill-opacity="0.12"/><text x="26" y="142" text-anchor="middle" class="lb" fill="#d5dde6">1.79</text><text x="74" y="142" text-anchor="middle" class="lb" fill="#d5dde6">1.81</text><text x="118" y="142" text-anchor="middle" class="lb" fill="#8b9aab">0.43</text><text x="180" y="142" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">601</text><text x="242" y="142" text-anchor="middle" class="lb" fill="#d5dde6">2.79</text><text x="290" y="142" text-anchor="middle" class="lb" fill="#d5dde6">2.81</text><text x="334" y="142" text-anchor="middle" class="lb" fill="#8b9aab">-0.57</text><rect x="200" y="150" width="158" height="20" rx="3" fill="#c4912a" fill-opacity="0.12"/><text x="26" y="164" text-anchor="middle" class="lb" fill="#d5dde6">1.39</text><text x="74" y="164" text-anchor="middle" class="lb" fill="#d5dde6">1.41</text><text x="118" y="164" text-anchor="middle" class="lb" fill="#8b9aab">0.36</text><text x="180" y="164" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">602</text><text x="242" y="164" text-anchor="middle" class="lb" fill="#d5dde6">3.39</text><text x="290" y="164" text-anchor="middle" class="lb" fill="#d5dde6">3.41</text><text x="334" y="164" text-anchor="middle" class="lb" fill="#8b9aab">-0.64</text><rect x="200" y="172" width="158" height="20" rx="3" fill="#c4912a" fill-opacity="0.12"/><text x="26" y="186" text-anchor="middle" class="lb" fill="#d5dde6">1.07</text><text x="74" y="186" text-anchor="middle" class="lb" fill="#d5dde6">1.09</text><text x="118" y="186" text-anchor="middle" class="lb" fill="#8b9aab">0.30</text><text x="180" y="186" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">603</text><text x="242" y="186" text-anchor="middle" class="lb" fill="#d5dde6">4.07</text><text x="290" y="186" text-anchor="middle" class="lb" fill="#d5dde6">4.09</text><text x="334" y="186" text-anchor="middle" class="lb" fill="#8b9aab">-0.70</text></svg><figcaption>SPY at 600 (dashed row). Shaded: in the money (calls below 600, puts above). Prices from the book's model with an invented 2-cent spread; a real chain adds volume, open interest and more columns.</figcaption></figure><!--/chart-->
+  <p>Each row is a strike. Calls are on one side and puts on the other; many phone apps show one side at a time with a toggle. In-the-money strikes are often shaded, so the boundary between shaded and unshaded is roughly where the stock is trading.</p>
+</article>
+
+<article class="page" data-ch="4">
+  <p class="kicker">02 · Expirations</p>
+  <h2>The row of dates across the top</h2>
+  <p>Above the strikes is a list of expiration dates. SPY and QQQ have one every weekday; the nearest is today's, the same-day (0DTE) contracts.</p>
+  <p>The same strike costs more the further away its expiration, because it carries more time value (Chapter 2). In the book's model, with SPY at 600:</p>
+  <div class="lv">
+    <div><span>600 call, expires today</span><span>$2.26 at the open</span></div>
+    <div><span>600 call, expires tomorrow</span><span>$3.20</span></div>
+    <div><span>600 call, expires in a week</span><span>$5.06</span></div>
+  </div>
+  <p>Notice the price doesn't double when the time doubles. Time value grows with the square root of the time left, so the last hours are the cheapest and fastest to disappear.</p>
+</article>
+
+<article class="page" data-ch="4">
+  <p class="kicker">03 · Price columns</p>
+  <h2>Bid, ask, last and change</h2>
+  <p>Bid, ask and last work as in Chapter 3. The <span class="term">change</span> column compares the last price with the previous session's close.</p>
+  <p>For a contract that expires today, a big negative change can simply be a night's time decay: yesterday the same contract had a day and a half to live. It isn't necessarily news.</p>
+</article>
+
+<article class="page" data-ch="4">
+  <p class="kicker">04 · Volume and open interest</p>
+  <h2>Today's trading vs. what's still open</h2>
+  <div class="lv">
+    <div><span><b>Volume</b></span><span>contracts traded so far today</span></div>
+    <div><span><b>Open interest</b></span><span>contracts still open as of last night's count</span></div>
+  </div>
+  <p>On same-day contracts, volume is often many times the open interest, because most of today's trades open and close within the session and are never counted overnight.</p>
+  <p>Neither number says who bought and who sold. A strike with heavy volume had a lot of trading, in both directions.</p>
+  <div class="box"><b>Yield:</b> busy doesn't mean bullish or bearish. Every contract traded has a buyer and a seller.</div>
+</article>
+
+<article class="page" data-ch="4">
+  <p class="kicker">05 · The greeks columns</p>
+  <h2>Model estimates, not quotes</h2>
+  <div class="lv">
+    <div><span><b>IV</b></span><span>implied volatility: the move the price assumes (Chapter 2)</span></div>
+    <div><span><b>Delta</b></span><span>about how much the option moves per $1 in the stock</span></div>
+    <div><span><b>Gamma</b></span><span>how fast delta changes</span></div>
+    <div><span><b>Theta</b></span><span>value lost per day if nothing else changes</span></div>
+    <div><span><b><span class="term">Vega</span></b></span><span>value change per 1-point change in IV</span></div>
+  </div>
+  <p>These are calculated by the broker's model from the option's price, so two apps can show slightly different numbers for the same contract. Theta is quoted per day, which is awkward for a contract with a few hours left: it all happens today.</p>
+</article>
+
+<article class="page" data-ch="4">
+  <p class="kicker">Glossary · Chapter 4</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Options chain</dt><dd>The table of every strike and expiration with prices.</dd>
+    <dt>Change</dt><dd>Last price vs. the previous session's close.</dd>
+    <dt>Volume</dt><dd>Contracts traded today.</dd>
+    <dt>Open interest</dt><dd>Contracts still open, counted overnight.</dd>
+    <dt>Vega</dt><dd>How much an option's value changes when implied volatility moves 1 point.</dd>
+  </dl>
+</article>
+
+<article class="page opener" data-ch="5" id="ch5">
+  <p class="kicker">Chapter 5</p>
+  <div class="ch-num">05</div>
+  <h1>Two clocks</h1>
+  <p class="ch-blurb">Why the stock can move the way you expected and the option can still lose: size, speed and path, with a worked example.</p>
+</article>
+
+<article class="page" data-ch="5">
+  <p class="kicker">Chapter 5 · Start</p>
   <h1>Two clocks</h1>
   <p>The stock runs on one clock: price. The option runs on two: price and time. They usually agree. This chapter is about when they don't.</p>
   <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
 </article>
 
-<article class="page" data-ch="4">
+<article class="page" data-ch="5">
   <p class="kicker">01 · The worked example</p>
   <h2>Right direction, losing contract</h2>
   <!--chart:twoclocks--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Right direction, losing contract</span><span class="ex-tag">Model · illustrative</span></div><div class="tn-legend"><span><i style="background:#4a8be0"></i>SPY, % change</span><span><i style="background:#c4912a"></i>603 call, % change</span></div><svg viewBox="0 0 360 210" role="img" aria-label="SPY grinds up about a third of a percent while a 603 call loses more than half its value."><line x1="40" x2="346" y1="180.0" y2="180.0" stroke="#24303c" stroke-width="1"/><text x="35" y="183.5" text-anchor="end" class="ax">-60%</text><line x1="40" x2="346" y1="132.6" y2="132.6" stroke="#24303c" stroke-width="1"/><text x="35" y="136.1" text-anchor="end" class="ax">-40%</text><line x1="40" x2="346" y1="85.1" y2="85.1" stroke="#24303c" stroke-width="1"/><text x="35" y="88.6" text-anchor="end" class="ax">-20%</text><line x1="40" x2="346" y1="37.7" y2="37.7" stroke="#24303c" stroke-width="1"/><text x="35" y="41.2" text-anchor="end" class="ax">0%</text><line x1="40" x2="346" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="35" y="17.5" text-anchor="end" class="ax">+10%</text><text x="40.0" y="195" text-anchor="middle" class="ax">8:30</text><text x="123.5" y="195" text-anchor="middle" class="ax">10:00</text><text x="234.7" y="195" text-anchor="middle" class="ax">12:00</text><text x="346.0" y="195" text-anchor="middle" class="ax">2:00</text><line x1="40" x2="346" y1="37.7" y2="37.7" stroke="#8b9aab" stroke-width="1"/><path d="M40.0,37.7 L45.6,37.7 L51.1,37.7 L56.7,37.7 L62.3,37.7 L67.8,37.6 L73.4,37.6 L78.9,37.6 L84.5,37.6 L90.1,37.6 L95.6,37.6 L101.2,37.6 L106.8,37.5 L112.3,37.5 L117.9,37.5 L123.5,37.5 L129.0,37.5 L134.6,37.5 L140.1,37.5 L145.7,37.4 L151.3,37.4 L156.8,37.4 L162.4,37.4 L168.0,37.4 L173.5,37.4 L179.1,37.3 L184.7,37.3 L190.2,37.3 L195.8,37.3 L201.3,37.3 L206.9,37.3 L212.5,37.3 L218.0,37.2 L223.6,37.2 L229.2,37.2 L234.7,37.2 L240.3,37.2 L245.9,37.2 L251.4,37.2 L257.0,37.1 L262.5,37.1 L268.1,37.1 L273.7,37.1 L279.2,37.1 L284.8,37.1 L290.4,37.1 L295.9,37.0 L301.5,37.0 L307.1,37.0 L312.6,37.0 L318.2,37.0 L323.7,37.0 L329.3,37.0 L334.9,36.9 L340.4,36.9 L346.0,36.9" fill="none" stroke="#4a8be0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M40.0,37.7 L45.6,38.6 L51.1,39.6 L56.7,40.5 L62.3,41.5 L67.8,42.5 L73.4,43.6 L78.9,44.6 L84.5,45.7 L90.1,46.8 L95.6,48.0 L101.2,49.2 L106.8,50.4 L112.3,51.6 L117.9,52.9 L123.5,54.2 L129.0,55.6 L134.6,57.0 L140.1,58.4 L145.7,59.9 L151.3,61.4 L156.8,63.0 L162.4,64.6 L168.0,66.2 L173.5,67.9 L179.1,69.7 L184.7,71.5 L190.2,73.4 L195.8,75.3 L201.3,77.3 L206.9,79.3 L212.5,81.4 L218.0,83.6 L223.6,85.8 L229.2,88.2 L234.7,90.6 L240.3,93.1 L245.9,95.6 L251.4,98.3 L257.0,101.1 L262.5,104.0 L268.1,107.0 L273.7,110.1 L279.2,113.3 L284.8,116.7 L290.4,120.2 L295.9,123.9 L301.5,127.8 L307.1,131.8 L312.6,136.0 L318.2,140.5 L323.7,145.2 L329.3,150.2 L334.9,155.5 L340.4,161.1 L346.0,167.1" fill="none" stroke="#c4912a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="340.4" y="28.9" text-anchor="end" class="lb" fill="#d5dde6">SPY +0.34%</text><text x="340.4" y="183.1" text-anchor="end" class="lb" fill="#d5dde6">603 call -55%</text></svg><script type="application/json" class="tn-data">{"x": ["8:30", "8:42", "8:54", "9:06", "9:18", "9:30", "9:42", "9:54", "10:06", "10:18", "10:30", "10:42", "10:54", "11:06", "11:18", "11:30", "11:42", "11:54", "12:06", "12:18", "12:30", "12:42", "12:54", "1:06", "1:18", "1:30", "1:42", "1:54"], "series": [{"name": "SPY", "color": "#4a8be0", "fmt": "%", "v": [0.0, 0.01, 0.02, 0.04, 0.05, 0.06, 0.07, 0.09, 0.1, 0.11, 0.12, 0.14, 0.15, 0.16, 0.17, 0.18, 0.2, 0.21, 0.22, 0.23, 0.25, 0.26, 0.27, 0.28, 0.3, 0.31, 0.32, 0.33]}, {"name": "603 call", "color": "#c4912a", "fmt": "%", "v": [0.0, -0.8, -1.6, -2.5, -3.4, -4.3, -5.3, -6.4, -7.5, -8.7, -10.0, -11.3, -12.7, -14.2, -15.8, -17.5, -19.3, -21.3, -23.3, -25.6, -27.9, -30.5, -33.3, -36.3, -39.7, -43.3, -47.4, -52.0]}], "px": [40.0, 340.4], "py": [14, 180]}</script><figcaption>SPY climbs steadily from 600.00 to 602.03 by 2:00 CT. The 603 call, bought at $1.08 at the open, is worth $0.49: the move was real, but too small and too slow for the time it had.</figcaption></figure><!--/chart-->
   <p>SPY rose all session with no pullback. The call still lost more than half its value, because the move was too small to reach the strike and too slow to beat the time decay.</p>
 </article>
 
-<article class="page" data-ch="4">
+<article class="page" data-ch="5">
   <p class="kicker">02 · Three things between the clocks</p>
   <h2>Size, speed and path</h2>
   <ul>
@@ -388,21 +483,21 @@ header.top a{color:inherit;text-decoration:none}
   <div class="box"><b>Yield:</b> being right about direction is necessary, never sufficient.</div>
 </article>
 
-<article class="page" data-ch="4">
+<article class="page" data-ch="5">
   <p class="kicker">03 · Flat is not neutral</p>
   <h2>Time costs money every minute</h2>
   <p>If the stock goes nowhere, a same-day option buyer loses value anyway: Chapter 2's decay chart shows an at-the-money call losing most of its value by 2:00 with the stock pinned in place.</p>
   <p>For the writer on the other side of that contract, the same flat afternoon is a gain.</p>
 </article>
 
-<article class="page" data-ch="4">
+<article class="page" data-ch="5">
   <p class="kicker">04 · Small move, big swing</p>
   <h2>Option prices move more than the stock</h2>
   <p>Because of gamma (Chapter 2), a 0.2% wiggle in SPY can move a same-day option 20% or more. That swing isn't always a change in the bigger picture; it can just be <span class="term">quote noise</span> on a contract with little time left.</p>
 </article>
 
-<article class="page" data-ch="4">
-  <p class="kicker">Glossary · Chapter 4</p>
+<article class="page" data-ch="5">
+  <p class="kicker">Glossary · Chapter 5</p>
   <h2>Terms from this chapter</h2>
   <dl class="glossary">
     <dt>Quote noise</dt><dd>An option's price moving a lot while the stock barely moves.</dd>
@@ -410,76 +505,429 @@ header.top a{color:inherit;text-decoration:none}
   </dl>
 </article>
 
-<article class="page opener" data-ch="5" id="ch5">
-  <p class="kicker">Chapter 5</p>
-  <div class="ch-num">05</div>
+<article class="page opener" data-ch="6" id="ch6">
+  <p class="kicker">Chapter 6</p>
+  <div class="ch-num">06</div>
+  <h1>The expected move</h1>
+  <p class="ch-blurb">The forecast hidden in option prices: the straddle, how often the market beats it, VIX and VIX1D, and implied vs. realized volatility.</p>
+</article>
+
+<article class="page" data-ch="6">
+  <p class="kicker">Chapter 6 · Start</p>
+  <h1>The expected move</h1>
+  <p>Option prices contain a forecast: how far the market thinks the stock will move before expiration. You can read that forecast straight off the chain.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
+</article>
+
+<article class="page" data-ch="6">
+  <p class="kicker">01 · The straddle</p>
+  <h2>One call plus one put, same strike</h2>
+  <p>Owning both the at-the-money call and the at-the-money put is a <span class="term">straddle</span>. One of the two will finish with some value whichever way the stock goes, so the straddle's price is roughly the market's estimate of the size of the move, in either direction: the <span class="term">expected move</span>.</p>
+  <!--chart:em--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Where SPY might close, and the straddle's breakevens</span><span class="ex-tag">Model · illustrative</span></div><svg viewBox="0 0 360 190" role="img" aria-label="Bell curve of SPY's close around 600. The 600 straddle costs about $4.83; SPY finishes beyond its breakevens about 42% of the time in the model."><text x="41.7" y="175" text-anchor="middle" class="ax">590</text><text x="113.2" y="175" text-anchor="middle" class="ax">595.2</text><text x="180.0" y="175" text-anchor="middle" class="ax">600</text><text x="246.8" y="175" text-anchor="middle" class="ax">604.8</text><text x="318.3" y="175" text-anchor="middle" class="ax">610</text><path d="M14.0,160.0 L14.0,142.2 L15.4,141.7 L16.8,141.1 L18.1,140.4 L19.5,139.8 L20.9,139.2 L22.3,138.5 L23.7,137.8 L25.1,137.1 L26.4,136.4 L27.8,135.7 L29.2,135.0 L30.6,134.2 L32.0,133.4 L33.4,132.6 L34.8,131.8 L36.1,131.0 L37.5,130.2 L38.9,129.4 L40.3,128.5 L41.7,127.6 L43.1,126.7 L44.4,125.8 L45.8,124.9 L47.2,123.9 L48.6,123.0 L50.0,122.0 L51.4,121.0 L52.7,120.0 L54.1,119.0 L55.5,118.0 L56.9,117.0 L58.3,115.9 L59.6,114.9 L61.0,113.8 L62.4,112.7 L63.8,111.6 L65.2,110.5 L66.6,109.3 L67.9,108.2 L69.3,107.0 L70.7,105.9 L72.1,104.7 L73.5,103.5 L74.9,102.3 L76.2,101.1 L77.6,99.9 L79.0,98.7 L80.4,97.5 L81.8,96.2 L83.2,95.0 L84.6,93.7 L85.9,92.5 L87.3,91.2 L88.7,90.0 L90.1,88.7 L91.5,87.4 L92.9,86.2 L94.2,84.9 L95.6,83.6 L97.0,82.4 L98.4,81.1 L99.8,79.8 L101.1,78.5 L102.5,77.3 L103.9,76.0 L105.3,74.8 L106.7,73.5 L108.1,72.3 L109.4,71.0 L110.8,69.8 L112.2,68.5 L112.2,160.0 Z" fill="#a4483f" fill-opacity="0.3" stroke="none"/><path d="M247.8,160.0 L247.8,68.5 L249.2,69.8 L250.6,71.0 L251.9,72.3 L253.3,73.5 L254.7,74.8 L256.1,76.0 L257.5,77.3 L258.9,78.5 L260.2,79.8 L261.6,81.1 L263.0,82.4 L264.4,83.6 L265.8,84.9 L267.1,86.2 L268.5,87.4 L269.9,88.7 L271.3,90.0 L272.7,91.2 L274.1,92.5 L275.4,93.7 L276.8,95.0 L278.2,96.2 L279.6,97.5 L281.0,98.7 L282.4,99.9 L283.8,101.1 L285.1,102.3 L286.5,103.5 L287.9,104.7 L289.3,105.9 L290.7,107.0 L292.1,108.2 L293.4,109.3 L294.8,110.5 L296.2,111.6 L297.6,112.7 L299.0,113.8 L300.4,114.9 L301.7,115.9 L303.1,117.0 L304.5,118.0 L305.9,119.0 L307.3,120.0 L308.6,121.0 L310.0,122.0 L311.4,123.0 L312.8,123.9 L314.2,124.9 L315.6,125.8 L316.9,126.7 L318.3,127.6 L319.7,128.5 L321.1,129.4 L322.5,130.2 L323.9,131.0 L325.2,131.8 L326.6,132.6 L328.0,133.4 L329.4,134.2 L330.8,135.0 L332.2,135.7 L333.6,136.4 L334.9,137.1 L336.3,137.8 L337.7,138.5 L339.1,139.2 L340.5,139.8 L341.9,140.4 L343.2,141.1 L344.6,141.7 L346.0,142.2 L346.0,160.0 Z" fill="#a4483f" fill-opacity="0.3" stroke="none"/><path d="M113.6,160.0 L113.6,67.3 L115.0,66.1 L116.4,64.9 L117.8,63.7 L119.1,62.5 L120.5,61.4 L121.9,60.2 L123.3,59.1 L124.7,58.0 L126.1,56.9 L127.4,55.8 L128.8,54.7 L130.2,53.6 L131.6,52.6 L133.0,51.6 L134.4,50.6 L135.7,49.6 L137.1,48.7 L138.5,47.7 L139.9,46.8 L141.3,45.9 L142.6,45.1 L144.0,44.2 L145.4,43.4 L146.8,42.6 L148.2,41.9 L149.6,41.2 L150.9,40.5 L152.3,39.8 L153.7,39.2 L155.1,38.5 L156.5,38.0 L157.9,37.4 L159.2,36.9 L160.6,36.4 L162.0,35.9 L163.4,35.5 L164.8,35.1 L166.2,34.8 L167.6,34.4 L168.9,34.1 L170.3,33.9 L171.7,33.7 L173.1,33.5 L174.5,33.3 L175.9,33.2 L177.2,33.1 L178.6,33.1 L180.0,33.0 L181.4,33.1 L182.8,33.1 L184.1,33.2 L185.5,33.3 L186.9,33.5 L188.3,33.7 L189.7,33.9 L191.1,34.1 L192.4,34.4 L193.8,34.8 L195.2,35.1 L196.6,35.5 L198.0,35.9 L199.4,36.4 L200.8,36.9 L202.1,37.4 L203.5,38.0 L204.9,38.5 L206.3,39.2 L207.7,39.8 L209.1,40.5 L210.4,41.2 L211.8,41.9 L213.2,42.6 L214.6,43.4 L216.0,44.2 L217.4,45.1 L218.7,45.9 L220.1,46.8 L221.5,47.7 L222.9,48.7 L224.3,49.6 L225.6,50.6 L227.0,51.6 L228.4,52.6 L229.8,53.6 L231.2,54.7 L232.6,55.8 L233.9,56.9 L235.3,58.0 L236.7,59.1 L238.1,60.2 L239.5,61.4 L240.9,62.5 L242.2,63.7 L243.6,64.9 L245.0,66.1 L246.4,67.3 L246.4,160.0 Z" fill="#4a8be0" fill-opacity="0.14" stroke="none"/><path d="M14.0,142.2 L15.4,141.7 L16.8,141.1 L18.1,140.4 L19.5,139.8 L20.9,139.2 L22.3,138.5 L23.7,137.8 L25.1,137.1 L26.4,136.4 L27.8,135.7 L29.2,135.0 L30.6,134.2 L32.0,133.4 L33.4,132.6 L34.8,131.8 L36.1,131.0 L37.5,130.2 L38.9,129.4 L40.3,128.5 L41.7,127.6 L43.1,126.7 L44.4,125.8 L45.8,124.9 L47.2,123.9 L48.6,123.0 L50.0,122.0 L51.4,121.0 L52.7,120.0 L54.1,119.0 L55.5,118.0 L56.9,117.0 L58.3,115.9 L59.6,114.9 L61.0,113.8 L62.4,112.7 L63.8,111.6 L65.2,110.5 L66.6,109.3 L67.9,108.2 L69.3,107.0 L70.7,105.9 L72.1,104.7 L73.5,103.5 L74.9,102.3 L76.2,101.1 L77.6,99.9 L79.0,98.7 L80.4,97.5 L81.8,96.2 L83.2,95.0 L84.6,93.7 L85.9,92.5 L87.3,91.2 L88.7,90.0 L90.1,88.7 L91.5,87.4 L92.9,86.2 L94.2,84.9 L95.6,83.6 L97.0,82.4 L98.4,81.1 L99.8,79.8 L101.1,78.5 L102.5,77.3 L103.9,76.0 L105.3,74.8 L106.7,73.5 L108.1,72.3 L109.4,71.0 L110.8,69.8 L112.2,68.5 L113.6,67.3 L115.0,66.1 L116.4,64.9 L117.8,63.7 L119.1,62.5 L120.5,61.4 L121.9,60.2 L123.3,59.1 L124.7,58.0 L126.1,56.9 L127.4,55.8 L128.8,54.7 L130.2,53.6 L131.6,52.6 L133.0,51.6 L134.4,50.6 L135.7,49.6 L137.1,48.7 L138.5,47.7 L139.9,46.8 L141.3,45.9 L142.6,45.1 L144.0,44.2 L145.4,43.4 L146.8,42.6 L148.2,41.9 L149.6,41.2 L150.9,40.5 L152.3,39.8 L153.7,39.2 L155.1,38.5 L156.5,38.0 L157.9,37.4 L159.2,36.9 L160.6,36.4 L162.0,35.9 L163.4,35.5 L164.8,35.1 L166.2,34.8 L167.6,34.4 L168.9,34.1 L170.3,33.9 L171.7,33.7 L173.1,33.5 L174.5,33.3 L175.9,33.2 L177.2,33.1 L178.6,33.1 L180.0,33.0 L181.4,33.1 L182.8,33.1 L184.1,33.2 L185.5,33.3 L186.9,33.5 L188.3,33.7 L189.7,33.9 L191.1,34.1 L192.4,34.4 L193.8,34.8 L195.2,35.1 L196.6,35.5 L198.0,35.9 L199.4,36.4 L200.8,36.9 L202.1,37.4 L203.5,38.0 L204.9,38.5 L206.3,39.2 L207.7,39.8 L209.1,40.5 L210.4,41.2 L211.8,41.9 L213.2,42.6 L214.6,43.4 L216.0,44.2 L217.4,45.1 L218.7,45.9 L220.1,46.8 L221.5,47.7 L222.9,48.7 L224.3,49.6 L225.6,50.6 L227.0,51.6 L228.4,52.6 L229.8,53.6 L231.2,54.7 L232.6,55.8 L233.9,56.9 L235.3,58.0 L236.7,59.1 L238.1,60.2 L239.5,61.4 L240.9,62.5 L242.2,63.7 L243.6,64.9 L245.0,66.1 L246.4,67.3 L247.8,68.5 L249.2,69.8 L250.6,71.0 L251.9,72.3 L253.3,73.5 L254.7,74.8 L256.1,76.0 L257.5,77.3 L258.9,78.5 L260.2,79.8 L261.6,81.1 L263.0,82.4 L264.4,83.6 L265.8,84.9 L267.1,86.2 L268.5,87.4 L269.9,88.7 L271.3,90.0 L272.7,91.2 L274.1,92.5 L275.4,93.7 L276.8,95.0 L278.2,96.2 L279.6,97.5 L281.0,98.7 L282.4,99.9 L283.8,101.1 L285.1,102.3 L286.5,103.5 L287.9,104.7 L289.3,105.9 L290.7,107.0 L292.1,108.2 L293.4,109.3 L294.8,110.5 L296.2,111.6 L297.6,112.7 L299.0,113.8 L300.4,114.9 L301.7,115.9 L303.1,117.0 L304.5,118.0 L305.9,119.0 L307.3,120.0 L308.6,121.0 L310.0,122.0 L311.4,123.0 L312.8,123.9 L314.2,124.9 L315.6,125.8 L316.9,126.7 L318.3,127.6 L319.7,128.5 L321.1,129.4 L322.5,130.2 L323.9,131.0 L325.2,131.8 L326.6,132.6 L328.0,133.4 L329.4,134.2 L330.8,135.0 L332.2,135.7 L333.6,136.4 L334.9,137.1 L336.3,137.8 L337.7,138.5 L339.1,139.2 L340.5,139.8 L341.9,140.4 L343.2,141.1 L344.6,141.7 L346.0,142.2" fill="none" stroke="#4a8be0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><line x1="14" x2="346" y1="160.0" y2="160.0" stroke="#8b9aab" stroke-width="1"/><line x1="113.2" x2="113.2" y1="160.0" y2="34.4" stroke="#c4912a" stroke-dasharray="4,3"/><line x1="246.8" x2="246.8" y1="160.0" y2="34.4" stroke="#c4912a" stroke-dasharray="4,3"/><text x="180.0" y="101.6" text-anchor="middle" class="lb" fill="#d5dde6">inside: 58%</text><text x="48.6" y="69.5" text-anchor="middle" class="lb" fill="#8b9aab">beyond</text><text x="48.6" y="82.5" text-anchor="middle" class="lb" fill="#d5dde6">21%</text><text x="311.4" y="69.5" text-anchor="middle" class="lb" fill="#8b9aab">beyond</text><text x="311.4" y="82.5" text-anchor="middle" class="lb" fill="#d5dde6">21%</text><text x="180.0" y="24.2" text-anchor="middle" class="lb" fill="#c4912a">straddle $4.83: breakevens 595.2 / 604.8</text></svg><figcaption>Model: SPY at 600 at the open, implied volatility 16% (a typical one-day move of about 1%). The at-the-money straddle costs about $4.83, roughly 0.8 of that typical move.</figcaption></figure><!--/chart-->
+</article>
+
+<article class="page" data-ch="6">
+  <p class="kicker">02 · How often it's beaten</p>
+  <h2>About 4 days in 10, in the model</h2>
+  <p>Under the standard model, the straddle's price is about 0.8 of a typical (one standard deviation) move. That means the stock finishes beyond the straddle's breakevens roughly 42% of the time, and inside them roughly 58%.</p>
+  <p>Real markets have more quiet days and more wild days than the model, so actual frequencies differ, but the idea holds: the expected move is a middle estimate, not a limit.</p>
+</article>
+
+<article class="page" data-ch="6">
+  <p class="kicker">03 · VIX and VIX1D</p>
+  <h2>Volatility as an index</h2>
+  <!--chart:vix--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">VIX level and the typical one-day move it implies</span><span class="ex-tag">Arithmetic</span></div><svg viewBox="0 0 360 170" role="img" aria-label="VIX 12 implies about 0.76% a day, VIX 16 about 1%, VIX 20 about 1.26%, VIX 30 about 1.9%, VIX 40 about 2.5%."><line x1="56.0" x2="56.0" y1="6" y2="146" stroke="#24303c"/><text x="56.0" y="161" text-anchor="middle" class="ax">0%</text><line x1="139.8" x2="139.8" y1="6" y2="146" stroke="#24303c"/><text x="139.8" y="161" text-anchor="middle" class="ax">1%</text><line x1="223.7" x2="223.7" y1="6" y2="146" stroke="#24303c"/><text x="223.7" y="161" text-anchor="middle" class="ax">2%</text><rect x="56.0" y="11.6" width="63.4" height="16.8" rx="3" fill="#4a8be0"><title>VIX 12: about 0.76% a day</title></rect><text x="48" y="24.0" text-anchor="end" class="lb" fill="#d5dde6">VIX 12</text><text x="125.4" y="24.0" class="ax">±0.76% · $5</text><rect x="56.0" y="39.6" width="84.5" height="16.8" rx="3" fill="#4a8be0"><title>VIX 16: about 1.01% a day</title></rect><text x="48" y="52.0" text-anchor="end" class="lb" fill="#d5dde6">VIX 16</text><text x="146.5" y="52.0" class="ax">±1.01% · $6</text><rect x="56.0" y="67.6" width="105.6" height="16.8" rx="3" fill="#4a8be0"><title>VIX 20: about 1.26% a day</title></rect><text x="48" y="80.0" text-anchor="end" class="lb" fill="#d5dde6">VIX 20</text><text x="167.6" y="80.0" class="ax">±1.26% · $8</text><rect x="56.0" y="95.6" width="158.5" height="16.8" rx="3" fill="#4a8be0"><title>VIX 30: about 1.89% a day</title></rect><text x="48" y="108.0" text-anchor="end" class="lb" fill="#d5dde6">VIX 30</text><text x="220.5" y="108.0" class="ax">±1.89% · $11</text><rect x="56.0" y="123.6" width="211.3" height="16.8" rx="3" fill="#4a8be0"><title>VIX 40: about 2.52% a day</title></rect><text x="48" y="136.0" text-anchor="end" class="lb" fill="#d5dde6">VIX 40</text><text x="273.3" y="136.0" class="ax">±2.52% · $15</text></svg><figcaption>VIX ÷ √252 (about 16) gives a typical one-day move as a percent; the dollar figure is for SPY at 600. About two days in three would fall inside it if moves followed the usual bell curve.</figcaption></figure><!--/chart-->
+  <p>The <span class="term">VIX</span> is Cboe's index of the implied volatility of S&P 500 options over the next 30 days, as an annual percent. Dividing by about 16 (the square root of 252 trading days) turns it into a rough one-day move. <span class="term">VIX1D</span> does the same for just the next trading day, which is closer to what same-day options are pricing.</p>
+</article>
+
+<article class="page" data-ch="6">
+  <p class="kicker">04 · Implied vs. realized</p>
+  <h2>The forecast and what happened</h2>
+  <p><span class="term">Realized volatility</span> is how much the stock actually moved. When realized comes in below implied, option buyers lose on average and writers gain; when it comes in above, the reverse.</p>
+  <p>Which one has usually been bigger is the subject of Chapter 15.</p>
+</article>
+
+<article class="page" data-ch="6">
+  <p class="kicker">05 · The move already spent</p>
+  <h2>Less time, smaller expected move</h2>
+  <p>By midday part of the day's range has already happened. The straddle then prices only the move from now to the close, and that shrinks with the square root of the time left: with half the session left, the expected move is about 70% of the full-day figure, not 50%.</p>
+  <div class="box"><b>Yield:</b> a big morning doesn't make the afternoon's expected move bigger by itself; implied volatility would have to rise for that.</div>
+</article>
+
+<article class="page" data-ch="6">
+  <p class="kicker">Glossary · Chapter 6</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Straddle</dt><dd>An at-the-money call and put on the same strike and expiration.</dd>
+    <dt>Expected move</dt><dd>The size of move the straddle's price implies.</dd>
+    <dt>VIX</dt><dd>Cboe's 30-day implied volatility index for the S&P 500.</dd>
+    <dt>VIX1D</dt><dd>Cboe's one-day version of the VIX.</dd>
+    <dt>Realized volatility</dt><dd>How much the price actually moved.</dd>
+  </dl>
+</article>
+
+<article class="page opener" data-ch="7" id="ch7">
+  <p class="kicker">Chapter 7</p>
+  <div class="ch-num">07</div>
+  <h1>Event days</h1>
+  <p class="ch-blurb">CPI, jobs and the Fed: why scheduled news raises same-day premium, and what happens to it the moment the news is out.</p>
+</article>
+
+<article class="page" data-ch="7">
+  <p class="kicker">Chapter 7 · Start</p>
+  <h1>Event days</h1>
+  <p>A few scheduled releases can move the whole market within a minute. Option prices know the calendar, and same-day options feel it most.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
+</article>
+
+<article class="page" data-ch="7">
+  <p class="kicker">01 · The big three</p>
+  <h2>Scheduled releases (times in CT)</h2>
+  <div class="lv">
+    <div><span><b>CPI</b> (inflation)</span><span>7:30, monthly, before the open</span></div>
+    <div><span><b>Jobs report</b></span><span>7:30, usually the first Friday</span></div>
+    <div><span><b><span class="term">FOMC</span></b> (Fed rate decision)</span><span>1:00, then a press conference at 1:30, eight times a year</span></div>
+  </div>
+  <p>The site's Calendar card lists the next ones. Earnings from the very largest companies can move QQQ in a similar way, after the close.</p>
+</article>
+
+<article class="page" data-ch="7">
+  <p class="kicker">02 · Before and after</p>
+  <h2>Premium builds in, then drops out</h2>
+  <!--chart:event--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">600 straddle through the day, SPY pinned at 600</span><span class="ex-tag">Model · illustrative</span></div><div class="tn-legend"><span><i style="background:#c4912a"></i>Fed day</span><span><i style="background:#4a8be0"></i>ordinary day</span></div><svg viewBox="0 0 360 210" role="img" aria-label="On a model Fed day the straddle costs more all morning, then drops by about a dollar at 1:00 when the decision is out, even though SPY didn't move."><line x1="40" x2="346" y1="180.0" y2="180.0" stroke="#24303c" stroke-width="1"/><text x="35" y="183.5" text-anchor="end" class="ax">$0</text><line x1="40" x2="346" y1="124.7" y2="124.7" stroke="#24303c" stroke-width="1"/><text x="35" y="128.2" text-anchor="end" class="ax">$2</text><line x1="40" x2="346" y1="69.3" y2="69.3" stroke="#24303c" stroke-width="1"/><text x="35" y="72.8" text-anchor="end" class="ax">$4</text><line x1="40" x2="346" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="35" y="17.5" text-anchor="end" class="ax">$6</text><text x="40.0" y="195" text-anchor="middle" class="ax">8:30</text><text x="110.6" y="195" text-anchor="middle" class="ax">10:00</text><text x="204.8" y="195" text-anchor="middle" class="ax">12:00</text><text x="251.8" y="195" text-anchor="middle" class="ax">1:00</text><text x="346.0" y="195" text-anchor="middle" class="ax">3:00</text><line x1="251.8" x2="251.8" y1="14.0" y2="180.0" stroke="#8b9aab" stroke-dasharray="3,3"/><text x="254.2" y="25.1" text-anchor="start" class="lb" fill="#8b9aab">Fed decision</text><path d="M40.0,54.8 L42.4,55.3 L44.7,55.8 L47.1,56.3 L49.4,56.8 L51.8,57.3 L54.1,57.8 L56.5,58.2 L58.8,58.7 L61.2,59.2 L63.5,59.7 L65.9,60.2 L68.2,60.7 L70.6,61.3 L73.0,61.8 L75.3,62.3 L77.7,62.8 L80.0,63.3 L82.4,63.8 L84.7,64.3 L87.1,64.9 L89.4,65.4 L91.8,65.9 L94.1,66.4 L96.5,67.0 L98.8,67.5 L101.2,68.0 L103.6,68.6 L105.9,69.1 L108.3,69.7 L110.6,70.2 L113.0,70.8 L115.3,71.3 L117.7,71.9 L120.0,72.4 L122.4,73.0 L124.7,73.6 L127.1,74.1 L129.4,74.7 L131.8,75.3 L134.2,75.9 L136.5,76.4 L138.9,77.0 L141.2,77.6 L143.6,78.2 L145.9,78.8 L148.3,79.4 L150.6,80.0 L153.0,80.6 L155.3,81.2 L157.7,81.8 L160.0,82.4 L162.4,83.0 L164.8,83.7 L167.1,84.3 L169.5,84.9 L171.8,85.6 L174.2,86.2 L176.5,86.8 L178.9,87.5 L181.2,88.1 L183.6,88.8 L185.9,89.5 L188.3,90.1 L190.6,90.8 L193.0,91.5 L195.4,92.2 L197.7,92.9 L200.1,93.6 L202.4,94.3 L204.8,95.0 L207.1,95.7 L209.5,96.4 L211.8,97.1 L214.2,97.8 L216.5,98.6 L218.9,99.3 L221.2,100.1 L223.6,100.8 L226.0,101.6 L228.3,102.4 L230.7,103.2 L233.0,103.9 L235.4,104.7 L237.7,105.5 L240.1,106.4 L242.4,107.2 L244.8,108.0 L247.1,108.9 L249.5,109.7 L251.8,110.6 L254.2,111.4 L256.6,112.3 L258.9,113.2 L261.3,114.1 L263.6,115.1 L266.0,116.0 L268.3,116.9 L270.7,117.9 L273.0,118.9 L275.4,119.9 L277.7,120.9 L280.1,121.9 L282.4,123.0 L284.8,124.0 L287.2,125.1 L289.5,126.2 L291.9,127.4 L294.2,128.5 L296.6,129.7 L298.9,130.9 L301.3,132.1 L303.6,133.4 L306.0,134.7 L308.3,136.1 L310.7,137.5 L313.0,138.9 L315.4,140.4 L317.8,142.0 L320.1,143.6 L322.5,145.3 L324.8,147.1 L327.2,148.9 L329.5,151.0 L331.9,153.1 L334.2,155.5 L336.6,158.0 L338.9,161.0 L341.3,164.5 L343.6,169.0 L346.0,180.0" fill="none" stroke="#4a8be0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M40.0,38.4 L42.4,38.8 L44.7,39.2 L47.1,39.7 L49.4,40.1 L51.8,40.5 L54.1,41.0 L56.5,41.4 L58.8,41.8 L61.2,42.3 L63.5,42.7 L65.9,43.1 L68.2,43.6 L70.6,44.0 L73.0,44.5 L75.3,44.9 L77.7,45.4 L80.0,45.8 L82.4,46.3 L84.7,46.7 L87.1,47.2 L89.4,47.6 L91.8,48.1 L94.1,48.5 L96.5,49.0 L98.8,49.5 L101.2,49.9 L103.6,50.4 L105.9,50.8 L108.3,51.3 L110.6,51.8 L113.0,52.3 L115.3,52.7 L117.7,53.2 L120.0,53.7 L122.4,54.2 L124.7,54.6 L127.1,55.1 L129.4,55.6 L131.8,56.1 L134.2,56.6 L136.5,57.1 L138.9,57.6 L141.2,58.0 L143.6,58.5 L145.9,59.0 L148.3,59.5 L150.6,60.0 L153.0,60.5 L155.3,61.1 L157.7,61.6 L160.0,62.1 L162.4,62.6 L164.8,63.1 L167.1,63.6 L169.5,64.1 L171.8,64.7 L174.2,65.2 L176.5,65.7 L178.9,66.2 L181.2,66.8 L183.6,67.3 L185.9,67.8 L188.3,68.4 L190.6,68.9 L193.0,69.5 L195.4,70.0 L197.7,70.5 L200.1,71.1 L202.4,71.7 L204.8,72.2 L207.1,72.8 L209.5,73.3 L211.8,73.9 L214.2,74.5 L216.5,75.0 L218.9,75.6 L221.2,76.2 L223.6,76.8 L226.0,77.4 L228.3,78.0 L230.7,78.5 L233.0,79.1 L235.4,79.7 L237.7,80.3 L240.1,81.0 L242.4,81.6 L244.8,82.2 L247.1,82.8 L249.5,83.4" fill="none" stroke="#c4912a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M251.8,110.6 L254.2,111.4 L256.6,112.3 L258.9,113.2 L261.3,114.1 L263.6,115.1 L266.0,116.0 L268.3,116.9 L270.7,117.9 L273.0,118.9 L275.4,119.9 L277.7,120.9 L280.1,121.9 L282.4,123.0 L284.8,124.0 L287.2,125.1 L289.5,126.2 L291.9,127.4 L294.2,128.5 L296.6,129.7 L298.9,130.9 L301.3,132.1 L303.6,133.4 L306.0,134.7 L308.3,136.1 L310.7,137.5 L313.0,138.9 L315.4,140.4 L317.8,142.0 L320.1,143.6 L322.5,145.3 L324.8,147.1 L327.2,148.9 L329.5,151.0 L331.9,153.1 L334.2,155.5 L336.6,158.0 L338.9,161.0 L341.3,164.5 L343.6,169.0 L346.0,180.0" fill="none" stroke="#c4912a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><line x1="251.8" x2="251.8" y1="83.4" y2="110.6" stroke="#c4912a" stroke-width="2" stroke-dasharray="2,2"/><text x="249.5" y="101.0" text-anchor="end" class="lb" fill="#d5dde6">−$0.98 at once</text></svg><script type="application/json" class="tn-data">{"x": ["8:30", "8:36", "8:42", "8:48", "8:54", "9:00", "9:06", "9:12", "9:18", "9:24", "9:30", "9:36", "9:42", "9:48", "9:54", "10:00", "10:06", "10:12", "10:18", "10:24", "10:30", "10:36", "10:42", "10:48", "10:54", "11:00", "11:06", "11:12", "11:18", "11:24", "11:30", "11:36", "11:42", "11:48", "11:54", "12:00", "12:06", "12:12", "12:18", "12:24", "12:30", "12:36", "12:42", "12:48", "12:54", "1:00", "1:06", "1:12", "1:18", "1:24", "1:30", "1:36", "1:42", "1:48", "1:54", "2:00", "2:06", "2:12", "2:18", "2:24", "2:30", "2:36", "2:42", "2:48", "2:54", "3:00"], "series": [{"name": "Fed day", "color": "#c4912a", "fmt": "$", "v": [5.12, 5.09, 5.06, 5.03, 4.99, 4.96, 4.93, 4.9, 4.87, 4.83, 4.8, 4.77, 4.74, 4.7, 4.67, 4.63, 4.6, 4.57, 4.53, 4.5, 4.46, 4.43, 4.39, 4.35, 4.32, 4.28, 4.24, 4.21, 4.17, 4.13, 4.09, 4.05, 4.02, 3.98, 3.94, 3.9, 3.86, 3.81, 3.77, 3.73, 3.69, 3.65, 3.6, 3.56, 3.51, 2.51, 2.45, 2.38, 2.31, 2.24, 2.17, 2.1, 2.02, 1.94, 1.86, 1.77, 1.68, 1.59, 1.48, 1.37, 1.25, 1.12, 0.97, 0.79, 0.56, 0.0]}, {"name": "ordinary day", "color": "#4a8be0", "fmt": "$", "v": [4.52, 4.49, 4.45, 4.42, 4.38, 4.35, 4.31, 4.27, 4.24, 4.2, 4.16, 4.12, 4.09, 4.05, 4.01, 3.97, 3.93, 3.89, 3.85, 3.81, 3.76, 3.72, 3.68, 3.64, 3.59, 3.55, 3.5, 3.46, 3.41, 3.37, 3.32, 3.27, 3.22, 3.17, 3.12, 3.07, 3.02, 2.97, 2.92, 2.86, 2.81, 2.75, 2.69, 2.63, 2.57, 2.51, 2.45, 2.38, 2.31, 2.24, 2.17, 2.1, 2.02, 1.94, 1.86, 1.77, 1.68, 1.59, 1.48, 1.37, 1.25, 1.12, 0.97, 0.79, 0.56, 0.0]}], "px": [40.0, 346.0], "py": [14, 180]}</script><figcaption>Model: 15% implied volatility on both days; the Fed day adds an expected 0.5% one-off move at 1:00 CT. The stock never moves, so every change is time and the event leaving the price.</figcaption></figure><!--/chart-->
+  <p>On a Fed day, the decision lands during the session. Until 1:00 CT, same-day options carry the extra uncertainty; at 1:00 it's resolved and that part of the price disappears at once, whichever way the market moves. That sudden drop is <span class="term">IV crush</span>.</p>
+</article>
+
+<article class="page" data-ch="7">
+  <p class="kicker">03 · Morning releases</p>
+  <h2>When the news comes before the open</h2>
+  <p>CPI and the jobs report come out an hour before the 8:30 open, so the first reaction happens in premarket trading. By the open the surprise is mostly in the price already; same-day options are pricing the rest of the day, not the release itself.</p>
+</article>
+
+<article class="page" data-ch="7">
+  <p class="kicker">04 · Priced, not free</p>
+  <h2>Bigger moves, bigger prices</h2>
+  <p>Event days often move more than ordinary days, but the options are priced for that. A large move on a Fed day can still leave a straddle buyer behind if the move was smaller than what was priced, and a quiet reaction can be a windfall for the writer.</p>
+  <div class="box"><b>Yield:</b> the question is never only “will it move?” but “will it move more than it costs?”</div>
+</article>
+
+<article class="page" data-ch="7">
+  <p class="kicker">Glossary · Chapter 7</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>CPI</dt><dd>Consumer Price Index, the monthly inflation report.</dd>
+    <dt>FOMC</dt><dd>The Fed committee that sets interest rates.</dd>
+    <dt>IV crush</dt><dd>The fall in implied volatility once an awaited event is over.</dd>
+  </dl>
+</article>
+
+<article class="page opener" data-ch="8" id="ch8">
+  <p class="kicker">Chapter 8</p>
+  <div class="ch-num">08</div>
+  <h1>Spreads</h1>
+  <p class="ch-blurb">Two options at once: how a vertical spread fixes both the most you can lose and the most you can make, and the writer's version.</p>
+</article>
+
+<article class="page" data-ch="8">
+  <p class="kicker">Chapter 8 · Start</p>
+  <h1>Spreads</h1>
+  <p>A <span class="term">spread</span> combines two or more options in one trade, one bought and one sold. It changes the shape of the outcome: the most it can lose and the most it can make are both fixed in advance.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
+</article>
+
+<article class="page" data-ch="8">
+  <p class="kicker">01 · A call debit spread</p>
+  <h2>Buy one strike, sell a higher one</h2>
+  <!--chart:vertical--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">One call vs. a call spread, at expiration</span><span class="ex-tag">Model · at expiry</span></div><div class="tn-legend"><span><i style="background:#4a8be0"></i>600 call</span><span><i style="background:#c4912a"></i>600/602 spread</span></div><svg viewBox="0 0 360 200" role="img" aria-label="The 600 call costs $2.26 and has open-ended gains; the 600/602 spread costs $0.86, can lose at most that and make at most $1.14."><line x1="32" x2="346" y1="170.0" y2="170.0" stroke="#24303c" stroke-width="1"/><text x="27" y="173.5" text-anchor="end" class="ax">-3</text><line x1="32" x2="346" y1="147.7" y2="147.7" stroke="#24303c" stroke-width="1"/><text x="27" y="151.2" text-anchor="end" class="ax">-2</text><line x1="32" x2="346" y1="125.4" y2="125.4" stroke="#24303c" stroke-width="1"/><text x="27" y="128.9" text-anchor="end" class="ax">-1</text><line x1="32" x2="346" y1="103.1" y2="103.1" stroke="#24303c" stroke-width="1"/><text x="27" y="106.6" text-anchor="end" class="ax">0</text><line x1="32" x2="346" y1="80.9" y2="80.9" stroke="#24303c" stroke-width="1"/><text x="27" y="84.4" text-anchor="end" class="ax">+1</text><line x1="32" x2="346" y1="58.6" y2="58.6" stroke="#24303c" stroke-width="1"/><text x="27" y="62.1" text-anchor="end" class="ax">+2</text><line x1="32" x2="346" y1="36.3" y2="36.3" stroke="#24303c" stroke-width="1"/><text x="27" y="39.8" text-anchor="end" class="ax">+3</text><line x1="32" x2="346" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="27" y="17.5" text-anchor="end" class="ax">+4</text><text x="32.0" y="185" text-anchor="middle" class="ax">594</text><text x="189.0" y="185" text-anchor="middle" class="ax">600</text><text x="241.3" y="185" text-anchor="middle" class="ax">602</text><text x="346.0" y="185" text-anchor="middle" class="ax">606</text><line x1="32" x2="346" y1="103.1" y2="103.1" stroke="#8b9aab" stroke-width="1"/><path d="M32.0,153.5 L34.6,153.5 L37.2,153.5 L39.8,153.5 L42.5,153.5 L45.1,153.5 L47.7,153.5 L50.3,153.5 L52.9,153.5 L55.5,153.5 L58.2,153.5 L60.8,153.5 L63.4,153.5 L66.0,153.5 L68.6,153.5 L71.2,153.5 L73.9,153.5 L76.5,153.5 L79.1,153.5 L81.7,153.5 L84.3,153.5 L87.0,153.5 L89.6,153.5 L92.2,153.5 L94.8,153.5 L97.4,153.5 L100.0,153.5 L102.7,153.5 L105.3,153.5 L107.9,153.5 L110.5,153.5 L113.1,153.5 L115.7,153.5 L118.3,153.5 L121.0,153.5 L123.6,153.5 L126.2,153.5 L128.8,153.5 L131.4,153.5 L134.0,153.5 L136.7,153.5 L139.3,153.5 L141.9,153.5 L144.5,153.5 L147.1,153.5 L149.8,153.5 L152.4,153.5 L155.0,153.5 L157.6,153.5 L160.2,153.5 L162.8,153.5 L165.5,153.5 L168.1,153.5 L170.7,153.5 L173.3,153.5 L175.9,153.5 L178.5,153.5 L181.2,153.5 L183.8,153.5 L186.4,153.5 L189.0,153.5 L191.6,151.3 L194.2,149.1 L196.8,146.8 L199.5,144.6 L202.1,142.4 L204.7,140.1 L207.3,137.9 L209.9,135.7 L212.5,133.5 L215.2,131.2 L217.8,129.0 L220.4,126.8 L223.0,124.5 L225.6,122.3 L228.2,120.1 L230.9,117.9 L233.5,115.6 L236.1,113.4 L238.7,111.2 L241.3,108.9 L244.0,106.7 L246.6,104.5 L249.2,102.3 L251.8,100.0 L254.4,97.8 L257.0,95.6 L259.7,93.3 L262.3,91.1 L264.9,88.9 L267.5,86.7 L270.1,84.4 L272.7,82.2 L275.3,80.0 L278.0,77.7 L280.6,75.5 L283.2,73.3 L285.8,71.1 L288.4,68.8 L291.0,66.6 L293.7,64.4 L296.3,62.1 L298.9,59.9 L301.5,57.7 L304.1,55.5 L306.8,53.2 L309.4,51.0 L312.0,48.8 L314.6,46.5 L317.2,44.3 L319.8,42.1 L322.5,39.9 L325.1,37.6 L327.7,35.4 L330.3,33.2 L332.9,30.9 L335.5,28.7 L338.2,26.5 L340.8,24.3 L343.4,22.0 L346.0,19.8" fill="none" stroke="#4a8be0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M32.0,122.3 L34.6,122.3 L37.2,122.3 L39.8,122.3 L42.5,122.3 L45.1,122.3 L47.7,122.3 L50.3,122.3 L52.9,122.3 L55.5,122.3 L58.2,122.3 L60.8,122.3 L63.4,122.3 L66.0,122.3 L68.6,122.3 L71.2,122.3 L73.9,122.3 L76.5,122.3 L79.1,122.3 L81.7,122.3 L84.3,122.3 L87.0,122.3 L89.6,122.3 L92.2,122.3 L94.8,122.3 L97.4,122.3 L100.0,122.3 L102.7,122.3 L105.3,122.3 L107.9,122.3 L110.5,122.3 L113.1,122.3 L115.7,122.3 L118.3,122.3 L121.0,122.3 L123.6,122.3 L126.2,122.3 L128.8,122.3 L131.4,122.3 L134.0,122.3 L136.7,122.3 L139.3,122.3 L141.9,122.3 L144.5,122.3 L147.1,122.3 L149.8,122.3 L152.4,122.3 L155.0,122.3 L157.6,122.3 L160.2,122.3 L162.8,122.3 L165.5,122.3 L168.1,122.3 L170.7,122.3 L173.3,122.3 L175.9,122.3 L178.5,122.3 L181.2,122.3 L183.8,122.3 L186.4,122.3 L189.0,122.3 L191.6,120.1 L194.2,117.9 L196.8,115.6 L199.5,113.4 L202.1,111.2 L204.7,108.9 L207.3,106.7 L209.9,104.5 L212.5,102.3 L215.2,100.0 L217.8,97.8 L220.4,95.6 L223.0,93.3 L225.6,91.1 L228.2,88.9 L230.9,86.7 L233.5,84.4 L236.1,82.2 L238.7,80.0 L241.3,77.7 L244.0,77.7 L246.6,77.7 L249.2,77.7 L251.8,77.7 L254.4,77.7 L257.0,77.7 L259.7,77.7 L262.3,77.7 L264.9,77.7 L267.5,77.7 L270.1,77.7 L272.7,77.7 L275.3,77.7 L278.0,77.7 L280.6,77.7 L283.2,77.7 L285.8,77.7 L288.4,77.7 L291.0,77.7 L293.7,77.7 L296.3,77.7 L298.9,77.7 L301.5,77.7 L304.1,77.7 L306.8,77.7 L309.4,77.7 L312.0,77.7 L314.6,77.7 L317.2,77.7 L319.8,77.7 L322.5,77.7 L325.1,77.7 L327.7,77.7 L330.3,77.7 L332.9,77.7 L335.5,77.7 L338.2,77.7 L340.8,77.7 L343.4,77.7 L346.0,77.7" fill="none" stroke="#c4912a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="340.8" y="12.8" text-anchor="end" class="lb" fill="#d5dde6">600 call</text><text x="238.7" y="70.7" text-anchor="end" class="lb" fill="#d5dde6">spread max +$1.14</text><text x="37.2" y="168.5" text-anchor="start" class="lb" fill="#d5dde6">call: max −$2.26</text><text x="37.2" y="115.3" text-anchor="start" class="lb" fill="#d5dde6">spread: max −$0.86</text></svg><script type="application/json" class="tn-data">{"x": ["594.0", "594.2", "594.4", "594.6", "594.8", "595.0", "595.2", "595.4", "595.6", "595.8", "596.0", "596.2", "596.4", "596.6", "596.8", "597.0", "597.2", "597.4", "597.6", "597.8", "598.0", "598.2", "598.4", "598.6", "598.8", "599.0", "599.2", "599.4", "599.6", "599.8", "600.0", "600.2", "600.4", "600.6", "600.8", "601.0", "601.2", "601.4", "601.6", "601.8", "602.0", "602.2", "602.4", "602.6", "602.8", "603.0", "603.2", "603.4", "603.6", "603.8", "604.0", "604.2", "604.4", "604.6", "604.8", "605.0", "605.2", "605.4", "605.6", "605.8", "606.0"], "xname": "SPY at 3:00", "series": [{"name": "600 call", "color": "#4a8be0", "fmt": "$+", "v": [-2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.26, -2.06, -1.86, -1.66, -1.46, -1.26, -1.06, -0.86, -0.66, -0.46, -0.26, -0.06, 0.14, 0.34, 0.54, 0.74, 0.94, 1.14, 1.34, 1.54, 1.74, 1.94, 2.14, 2.34, 2.54, 2.74, 2.94, 3.14, 3.34, 3.54, 3.74]}, {"name": "600/602 spread", "color": "#c4912a", "fmt": "$+", "v": [-0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.86, -0.66, -0.46, -0.26, -0.06, 0.14, 0.34, 0.54, 0.74, 0.94, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14, 1.14]}], "px": [32.0, 346.0], "py": [14, 170]}</script><figcaption>Per share, bought at the open from the book's model: the 600 call for $2.26; the spread (buy 600, sell 602) for $0.86. The spread loses less below 600 and stops gaining above 602.</figcaption></figure><!--/chart-->
+  <p>Buy the 600 call and sell the 602 call, same expiration: a <span class="term">vertical spread</span>. The call sold pays for part of the call bought, so it costs less. At expiration the spread is worth between $0 and $2.00, the distance between the strikes (its <span class="term">width</span>), so the most it can make is the width minus what it cost.</p>
+</article>
+
+<article class="page" data-ch="8">
+  <p class="kicker">02 · The trade-offs</p>
+  <h2>What changes compared with one call</h2>
+  <ul>
+    <li><b>Cheaper:</b> the sold call offsets part of the cost.</li>
+    <li><b>Capped:</b> above the upper strike, gains stop.</li>
+    <li><b>Slower decay:</b> the sold call loses time value too, which partly offsets the bought call's decay.</li>
+    <li><b>Two spreads to cross:</b> each leg has its own bid and ask, going in and coming out (Chapter 3).</li>
+  </ul>
+</article>
+
+<article class="page" data-ch="8">
+  <p class="kicker">03 · Credit spreads</p>
+  <h2>The writer's version, with a fence</h2>
+  <p>Reverse it: sell the 600 call and buy the 602 call. You collect a <span class="term">credit</span> up front. The most you can lose is the width minus the credit, instead of the open-ended loss of a lone written call (Chapter 2).</p>
+  <p>Brokers usually require a higher options approval level for spreads than for buying single options.</p>
+</article>
+
+<article class="page" data-ch="8">
+  <p class="kicker">04 · At the bell</p>
+  <h2>When the close lands between the strikes</h2>
+  <p>If the stock finishes between the two strikes, one leg is in the money and the other isn't. For SPY options that can mean shares being bought or sold through exercise or assignment (Chapter 9). Many brokers close or handle such positions near expiration, and the rules vary by broker.</p>
+</article>
+
+<article class="page" data-ch="8">
+  <p class="kicker">Glossary · Chapter 8</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Spread</dt><dd>Two or more options traded together. (Not the same as the bid/ask spread.)</dd>
+    <dt>Vertical spread</dt><dd>Same expiration, different strikes, one bought and one sold.</dd>
+    <dt>Width</dt><dd>The distance between the two strikes.</dd>
+    <dt>Debit / credit</dt><dd>Paid to open / received to open.</dd>
+    <dt>Leg</dt><dd>One option within a multi-option trade.</dd>
+  </dl>
+</article>
+
+<article class="page opener" data-ch="9" id="ch9">
+  <p class="kicker">Chapter 9</p>
+  <div class="ch-num">09</div>
+  <h1>Exercise, assignment and settlement</h1>
+  <p class="ch-blurb">What happens to an option still open at the end of its last day: SPY's shares vs. SPX's cash, automatic exercise, and pin risk after the bell.</p>
+</article>
+
+<article class="page" data-ch="9">
+  <p class="kicker">Chapter 9 · Start</p>
+  <h1>Exercise, assignment and settlement</h1>
+  <p>Most same-day options are closed before the bell. This chapter is about the ones that aren't: what an open option turns into at the end of its last day.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
+</article>
+
+<article class="page" data-ch="9">
+  <p class="kicker">01 · Exercise and assignment</p>
+  <h2>Using the right, and being on the other side</h2>
+  <p>To <span class="term">exercise</span> is to use the right: a call holder buys 100 shares at the strike; a put holder sells 100 shares at the strike. The writer on the other side is <span class="term">assigned</span> and has to deliver.</p>
+  <p>At expiration, options in the money by $0.01 or more are exercised automatically by the clearinghouse (the OCC) unless the holder says otherwise.</p>
+</article>
+
+<article class="page" data-ch="9">
+  <p class="kicker">02 · SPY vs. SPX</p>
+  <h2>Same index, different contracts</h2>
+  <div class="lv">
+    <div><span><b>SPY, QQQ</b></span><span>ETF options: settle in shares</span></div>
+    <div><span></span><span>American-style: can be exercised any day</span></div>
+    <div><span><b>SPX</b></span><span>index options: settle in cash</span></div>
+    <div><span></span><span>European-style: only at expiration</span></div>
+    <div><span></span><span>about 10× the size of SPY</span></div>
+    <div><span><b>XSP</b></span><span>a mini SPX, one-tenth the size</span></div>
+  </div>
+  <p>In the US, index options like SPX are taxed differently from ETF options like SPY. A tax professional can explain how that applies to a particular situation.</p>
+</article>
+
+<article class="page" data-ch="9">
+  <p class="kicker">03 · What one contract turns into</p>
+  <h2>Shares or cash</h2>
+  <!--chart:settle--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">What one in-the-money contract becomes</span><span class="ex-tag">Infographic</span></div><svg viewBox="0 0 360 188" role="img" aria-label="An in-the-money SPY 600 call at expiration becomes 100 shares costing $60,000; an in-the-money SPX 6000 call pays $3,000 in cash."><rect x="4" y="4" width="352" height="84" rx="8" fill="#1a222b" stroke="#24303c"/><rect x="4" y="4" width="4" height="84" rx="2" fill="#4a8be0"/><text x="18" y="26" class="lb" fill="#d5dde6" style="font-weight:600">SPY 600 call</text><text x="346" y="26" text-anchor="end" class="ax">SPY closes 603</text><text x="18" y="50" class="lb" fill="#d5dde6">you buy 100 shares at $600</text><text x="18" y="72" fill="#d5dde6" style="font-family:Georgia,serif;font-size:18px">= $60,000 of SPY</text><rect x="4" y="96" width="352" height="84" rx="8" fill="#1a222b" stroke="#24303c"/><rect x="4" y="96" width="4" height="84" rx="2" fill="#c4912a"/><text x="18" y="118" class="lb" fill="#d5dde6" style="font-weight:600">SPX 6000 call</text><text x="346" y="118" text-anchor="end" class="ax">SPX closes 6030</text><text x="18" y="142" class="lb" fill="#d5dde6">you receive (6030 − 6000) × $100</text><text x="18" y="164" fill="#d5dde6" style="font-family:Georgia,serif;font-size:18px">= $3,000 in cash</text></svg><figcaption>SPY options settle in shares, so the account needs the full cost of 100 shares (or the broker closes the position first). SPX options settle in cash: only the in-the-money amount changes hands.</figcaption></figure><!--/chart-->
+  <p>A small option can turn into a very large stock position. One SPY call that finishes in the money becomes an order to buy 100 shares, which costs far more than the option did.</p>
+</article>
+
+<article class="page" data-ch="9">
+  <p class="kicker">04 · Pin risk</p>
+  <h2>When the close lands near a strike</h2>
+  <p>SPY options stop trading at the 3:00 CT close, but holders can still choose to exercise until about 4:30 CT, and SPY keeps trading after hours. A writer whose short option closed just out of the money can still be assigned if the stock moves after the bell. That uncertainty is <span class="term">pin risk</span>.</p>
+</article>
+
+<article class="page" data-ch="9">
+  <p class="kicker">05 · Brokers step in</p>
+  <h2>Closing positions for you</h2>
+  <p>If an account couldn't pay for the shares an exercise would create, many brokers close the position themselves near expiration, sometimes at a poor price. Each broker publishes its own expiration rules.</p>
+</article>
+
+<article class="page" data-ch="9">
+  <p class="kicker">Glossary · Chapter 9</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Exercise</dt><dd>Using an option's right to buy or sell the shares.</dd>
+    <dt>Assignment</dt><dd>Being required to deliver on an option you wrote.</dd>
+    <dt>American / European</dt><dd>Exercisable any day / only at expiration.</dd>
+    <dt>Cash settlement</dt><dd>Paid in cash instead of shares.</dd>
+    <dt>Pin risk</dt><dd>Not knowing whether an option near its strike will be exercised.</dd>
+  </dl>
+</article>
+
+<article class="page opener" data-ch="10" id="ch10">
+  <p class="kicker">Chapter 10</p>
+  <div class="ch-num">10</div>
   <h1>Reading a loser</h1>
   <p class="ch-blurb">How to tell what actually caused a losing trade: the stock went the other way, time ran out, the spread, or the timing of the entry.</p>
 </article>
 
-<article class="page" data-ch="5">
-  <p class="kicker">Chapter 5 · Start</p>
+<article class="page" data-ch="10">
+  <p class="kicker">Chapter 10 · Start</p>
   <h1>Reading a loser</h1>
   <p>Most same-day option trades lose. Looking back at one is more useful when you can name what caused it than when you just call it bad luck.</p>
   <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
 </article>
 
-<article class="page" data-ch="5">
+<article class="page" data-ch="10">
   <p class="kicker">01 · Four common causes</p>
   <h2>What usually sinks a same-day option</h2>
   <div class="lv">
     <div><span><b>Wrong direction</b></span><span>the stock went the other way</span></div>
-    <div><span><b>Two clocks</b></span><span>the stock went your way, too little or too slowly (Chapter 4)</span></div>
+    <div><span><b>Two clocks</b></span><span>the stock went your way, too little or too slowly (Chapter 5)</span></div>
     <div><span><b>The spread</b></span><span>the round-trip cost was most of the move (Chapter 3)</span></div>
     <div><span><b>Late</b></span><span>the move had mostly happened before the order filled</span></div>
   </div>
   <p>Often more than one applies. Naming the main one is still more informative than “it lost.”</p>
 </article>
 
-<article class="page" data-ch="5">
+<article class="page" data-ch="10">
   <p class="kicker">02 · The first minutes</p>
   <h2>What the start of a trade can show</h2>
   <p>A contract that never trades above its entry price at all often points to timing: the move was largely over when the order filled.</p>
   <p>A contract that goes up first and then falls back points somewhere else: the move happened but didn't last, or the contract wasn't sold while it was up.</p>
 </article>
 
-<article class="page" data-ch="5">
+<article class="page" data-ch="10">
   <p class="kicker">03 · Process vs. result</p>
   <h2>A loss and a mistake are different things</h2>
   <p>A trade can follow a sensible plan and still lose: same-day options lose most of the time. A trade can also ignore every plan and win. Judging by the result alone rewards the second and punishes the first.</p>
   <p>Over many trades, the record of what was done shows more than any single result.</p>
 </article>
 
-<article class="page" data-ch="5">
+<article class="page" data-ch="10">
   <p class="kicker">04 · Small samples</p>
   <h2>One trade proves very little</h2>
   <p>With few trades, one big winner or loser dominates the average. Results over a handful of trades say almost nothing about whether an approach works; the <span class="term">sample size</span> is too small.</p>
   <p>This site's own record is shown in percent for the same reason: it's a log, not proof of anything.</p>
 </article>
 
-<article class="page" data-ch="5">
-  <p class="kicker">Glossary · Chapter 5</p>
+<article class="page" data-ch="10">
+  <p class="kicker">Glossary · Chapter 10</p>
   <h2>Terms from this chapter</h2>
   <dl class="glossary">
     <dt>Sample size</dt><dd>How many results you're judging from. Small samples mislead.</dd>
   </dl>
 </article>
 
-<article class="page opener" data-ch="6" id="ch6">
-  <p class="kicker">Chapter 6</p>
-  <div class="ch-num">06</div>
+<article class="page opener" data-ch="11" id="ch11">
+  <p class="kicker">Chapter 11</p>
+  <div class="ch-num">11</div>
+  <h1>Sizing and losing streaks</h1>
+  <p class="ch-blurb">Why the amount risked per trade matters more than any single result: how long losing streaks get, and how losses compound.</p>
+</article>
+
+<article class="page" data-ch="11">
+  <p class="kicker">Chapter 11 · Start</p>
+  <h1>Sizing and losing streaks</h1>
+  <p>Same-day options lose often. How much each loss takes out of the account, the <span class="term">position size</span>, decides whether an ordinary losing streak is a bad week or the end of the account.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
+</article>
+
+<article class="page" data-ch="11">
+  <p class="kicker">01 · Streaks are normal</p>
+  <h2>Long runs of losers happen</h2>
+  <!--chart:streak--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Chance of at least one losing streak in 100 trades</span><span class="ex-tag">Math</span></div><svg viewBox="0 0 360 190" role="img" aria-label="With a 40% win rate, a streak of 5 losers happens in about 98% of 100-trade runs, 8 in about half, 10 in about one in five."><line x1="38" x2="346" y1="156.0" y2="156.0" stroke="#24303c" stroke-width="1"/><text x="33" y="159.5" text-anchor="end" class="ax">0%</text><line x1="38" x2="346" y1="120.5" y2="120.5" stroke="#24303c" stroke-width="1"/><text x="33" y="124.0" text-anchor="end" class="ax">25%</text><line x1="38" x2="346" y1="85.0" y2="85.0" stroke="#24303c" stroke-width="1"/><text x="33" y="88.5" text-anchor="end" class="ax">50%</text><line x1="38" x2="346" y1="49.5" y2="49.5" stroke="#24303c" stroke-width="1"/><text x="33" y="53.0" text-anchor="end" class="ax">75%</text><line x1="38" x2="346" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="33" y="17.5" text-anchor="end" class="ax">100%</text><rect x="45.3" y="14.0" width="23.9" height="142.0" rx="3" fill="#4a8be0"><title>3+ losers in a row: 100.0%</title></rect><text x="57.2" y="9.0" text-anchor="middle" class="ax">100%</text><text x="57.2" y="170" text-anchor="middle" class="lb" fill="#d5dde6">3</text><rect x="83.8" y="14.1" width="23.9" height="141.9" rx="3" fill="#4a8be0"><title>4+ losers in a row: 99.9%</title></rect><text x="95.8" y="9.1" text-anchor="middle" class="ax">100%</text><text x="95.8" y="170" text-anchor="middle" class="lb" fill="#d5dde6">4</text><rect x="122.3" y="17.4" width="23.9" height="138.6" rx="3" fill="#4a8be0"><title>5+ losers in a row: 97.6%</title></rect><text x="134.2" y="12.4" text-anchor="middle" class="ax">98%</text><text x="134.2" y="170" text-anchor="middle" class="lb" fill="#d5dde6">5</text><rect x="160.8" y="32.1" width="23.9" height="123.9" rx="3" fill="#4a8be0"><title>6+ losers in a row: 87.3%</title></rect><text x="172.8" y="27.1" text-anchor="middle" class="ax">87%</text><text x="172.8" y="170" text-anchor="middle" class="lb" fill="#d5dde6">6</text><rect x="199.3" y="58.1" width="23.9" height="97.9" rx="3" fill="#4a8be0"><title>7+ losers in a row: 68.9%</title></rect><text x="211.2" y="53.1" text-anchor="middle" class="ax">69%</text><text x="211.2" y="170" text-anchor="middle" class="lb" fill="#d5dde6">7</text><rect x="237.8" y="86.5" width="23.9" height="69.5" rx="3" fill="#4a8be0"><title>8+ losers in a row: 49.0%</title></rect><text x="249.8" y="81.5" text-anchor="middle" class="ax">49%</text><text x="249.8" y="170" text-anchor="middle" class="lb" fill="#d5dde6">8</text><rect x="276.3" y="110.0" width="23.9" height="46.0" rx="3" fill="#4a8be0"><title>9+ losers in a row: 32.4%</title></rect><text x="288.2" y="105.0" text-anchor="middle" class="ax">32%</text><text x="288.2" y="170" text-anchor="middle" class="lb" fill="#d5dde6">9</text><rect x="314.8" y="126.9" width="23.9" height="29.1" rx="3" fill="#4a8be0"><title>10+ losers in a row: 20.5%</title></rect><text x="326.8" y="121.9" text-anchor="middle" class="ax">20%</text><text x="326.8" y="170" text-anchor="middle" class="lb" fill="#d5dde6">10</text><text x="192" y="186" text-anchor="middle" class="ax">losers in a row (or more)</text></svg><figcaption>Each trade independently wins 4 times in 10. Calculated exactly, not simulated. Streaks this long need no change in skill or luck, only enough trades.</figcaption></figure><!--/chart-->
+  <p>Even if 4 trades in 10 win, a run of 5 losers in a row is close to certain somewhere in 100 trades, and a run of 8 happens about half the time. Streaks come from chance alone; they don't need anything to be wrong.</p>
+</article>
+
+<article class="page" data-ch="11">
+  <p class="kicker">02 · Losses compound</p>
+  <h2>Getting back to even is harder</h2>
+  <!--chart:recover--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Gain needed to get back to even</span><span class="ex-tag">Arithmetic</span></div><svg viewBox="0 0 360 180" role="img" aria-label="Down 10% needs +11%; down 25% needs +33%; down 50% needs +100%; down 75% needs +300%; down 90% needs +900%."><line x1="64.0" x2="64.0" y1="6" y2="156" stroke="#24303c"/><text x="64.0" y="171" text-anchor="middle" class="ax">+0%</text><line x1="128.0" x2="128.0" y1="6" y2="156" stroke="#24303c"/><text x="128.0" y="171" text-anchor="middle" class="ax">+250%</text><line x1="192.0" x2="192.0" y1="6" y2="156" stroke="#24303c"/><text x="192.0" y="171" text-anchor="middle" class="ax">+500%</text><line x1="256.0" x2="256.0" y1="6" y2="156" stroke="#24303c"/><text x="256.0" y="171" text-anchor="middle" class="ax">+750%</text><line x1="320.0" x2="320.0" y1="6" y2="156" stroke="#24303c"/><text x="320.0" y="171" text-anchor="middle" class="ax">+1000%</text><rect x="64.0" y="12.0" width="2.8" height="18.0" rx="3" fill="#c4912a"><title>down 10%: needs +11%</title></rect><text x="56" y="25.0" text-anchor="end" class="lb" fill="#d5dde6">down 10%</text><text x="72.8" y="25.0" text-anchor="start" class="lb" fill="#d5dde6">+11%</text><rect x="64.0" y="42.0" width="8.5" height="18.0" rx="3" fill="#c4912a"><title>down 25%: needs +33%</title></rect><text x="56" y="55.0" text-anchor="end" class="lb" fill="#d5dde6">down 25%</text><text x="78.5" y="55.0" text-anchor="start" class="lb" fill="#d5dde6">+33%</text><rect x="64.0" y="72.0" width="25.6" height="18.0" rx="3" fill="#c4912a"><title>down 50%: needs +100%</title></rect><text x="56" y="85.0" text-anchor="end" class="lb" fill="#d5dde6">down 50%</text><text x="95.6" y="85.0" text-anchor="start" class="lb" fill="#d5dde6">+100%</text><rect x="64.0" y="102.0" width="76.8" height="18.0" rx="3" fill="#c4912a"><title>down 75%: needs +300%</title></rect><text x="56" y="115.0" text-anchor="end" class="lb" fill="#d5dde6">down 75%</text><text x="146.8" y="115.0" text-anchor="start" class="lb" fill="#d5dde6">+300%</text><rect x="64.0" y="132.0" width="230.4" height="18.0" rx="3" fill="#c4912a"><title>down 90%: needs +900%</title></rect><text x="56" y="145.0" text-anchor="end" class="lb" fill="#d5dde6">down 90%</text><text x="300.4" y="145.0" text-anchor="start" class="lb" fill="#d5dde6">+900%</text></svg><figcaption>The gain needed is measured on what's left, so it grows much faster than the loss.</figcaption></figure><!--/chart-->
+  <p>A 50% <span class="term">drawdown</span> needs a 100% gain to recover. The deeper the loss, the faster the climb back steepens.</p>
+</article>
+
+<article class="page" data-ch="11">
+  <p class="kicker">03 · Same streak, different sizes</p>
+  <h2>Six losers in a row</h2>
+  <p>Suppose every trade can lose its whole premium, and six in a row do. What's left depends only on the share of the account spent on each trade:</p>
+  <div class="lv">
+    <div><span>2% per trade</span><span>88.6% left</span></div>
+    <div><span>10% per trade</span><span>53.1% left</span></div>
+    <div><span>25% per trade</span><span>17.8% left</span></div>
+  </div>
+  <p>The trades are identical in each row. Only the size changed.</p>
+</article>
+
+<article class="page" data-ch="11">
+  <p class="kicker">04 · Why this site shows percent</p>
+  <h2>Percent of premium, not of the account</h2>
+  <p>A +34% trade on this site means the option's price rose 34% from entry to exit. It says nothing about how large the position was compared with the account, which the site deliberately doesn't publish.</p>
+</article>
+
+<article class="page" data-ch="11">
+  <p class="kicker">Glossary · Chapter 11</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Position size</dt><dd>How much of the account a trade puts at risk.</dd>
+    <dt>Losing streak</dt><dd>Losers in a row.</dd>
+    <dt>Drawdown</dt><dd>A fall from the account's high point.</dd>
+  </dl>
+</article>
+
+<article class="page opener" data-ch="12" id="ch12">
+  <p class="kicker">Chapter 12</p>
+  <div class="ch-num">12</div>
+  <h1>Keeping a journal</h1>
+  <p class="ch-blurb">Turning a pile of trades into something you can learn from: what to record, writing the plan first, and tagging causes.</p>
+</article>
+
+<article class="page" data-ch="12">
+  <p class="kicker">Chapter 12 · Start</p>
+  <h1>Keeping a journal</h1>
+  <p>A trade <span class="term">journal</span> turns a pile of fills into something you can learn from. It's the tool behind Chapter 10.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
+</article>
+
+<article class="page" data-ch="12">
+  <p class="kicker">01 · One entry</p>
+  <h2>What a single record can hold</h2>
+  <span class="ex-tag">Example · invented</span>
+  <div class="mock-ticket">
+    <div class="mt-row"><span class="mt-lab">Date, time</span><span class="mt-val">Tue 10:05 CT</span></div>
+    <div class="mt-row"><span class="mt-lab">Contract</span><span class="mt-val">SPY 600 call, 0DTE</span></div>
+    <div class="mt-row"><span class="mt-lab">Bid / ask at entry</span><span class="mt-val">1.40 / 1.42</span></div>
+    <div class="mt-row"><span class="mt-lab">Filled / exited</span><span class="mt-val">1.42 / 1.10</span></div>
+    <div class="mt-row"><span class="mt-lab">Result</span><span class="mt-val">−22.5%</span></div>
+    <div class="mt-row"><span class="mt-lab">Written before</span><span class="mt-val">what I expected, and what would show it was wrong</span></div>
+    <div class="mt-row"><span class="mt-lab">Main cause</span><span class="mt-val">two clocks: right way, too slow</span></div>
+  </div>
+  <p>Prices and times can come straight from the broker's history. The two text lines can only come from you.</p>
+</article>
+
+<article class="page" data-ch="12">
+  <p class="kicker">02 · Write it before</p>
+  <h2>The plan comes first</h2>
+  <p>The most useful line is the one written before the order: what you expect and what would show you're wrong. Written afterwards, memory quietly edits it to fit the result.</p>
+</article>
+
+<article class="page" data-ch="12">
+  <p class="kicker">03 · Tag the cause</p>
+  <h2>What costs the most</h2>
+  <!--chart:journal--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Losers by cause, from an invented journal</span><span class="ex-tag">Example · invented</span></div><svg viewBox="0 0 360 170" role="img" aria-label="Invented example: 22 losing trades tagged two clocks 9, wrong direction 6, late entry 4, the spread 3; wrong direction cost the most per trade."><line x1="104.0" x2="104.0" y1="6" y2="146" stroke="#24303c"/><text x="104.0" y="161" text-anchor="middle" class="ax">0</text><line x1="202.0" x2="202.0" y1="6" y2="146" stroke="#24303c"/><text x="202.0" y="161" text-anchor="middle" class="ax">5</text><line x1="300.0" x2="300.0" y1="6" y2="146" stroke="#24303c"/><text x="300.0" y="161" text-anchor="middle" class="ax">10</text><rect x="104.0" y="13.0" width="176.4" height="21.0" rx="3" fill="#a070dc"><title>Two clocks: 9 losers, average -31%</title></rect><text x="96" y="27.5" text-anchor="end" class="lb" fill="#d5dde6">Two clocks</text><text x="286.4" y="27.5" class="ax">9 · avg -31%</text><rect x="104.0" y="48.0" width="117.6" height="21.0" rx="3" fill="#a070dc"><title>Wrong direction: 6 losers, average -48%</title></rect><text x="96" y="62.5" text-anchor="end" class="lb" fill="#d5dde6">Wrong direction</text><text x="227.6" y="62.5" class="ax">6 · avg -48%</text><rect x="104.0" y="83.0" width="78.4" height="21.0" rx="3" fill="#a070dc"><title>Late entry: 4 losers, average -27%</title></rect><text x="96" y="97.5" text-anchor="end" class="lb" fill="#d5dde6">Late entry</text><text x="188.4" y="97.5" class="ax">4 · avg -27%</text><rect x="104.0" y="118.0" width="58.8" height="21.0" rx="3" fill="#a070dc"><title>The spread: 3 losers, average -12%</title></rect><text x="96" y="132.5" text-anchor="end" class="lb" fill="#d5dde6">The spread</text><text x="168.8" y="132.5" class="ax">3 · avg -12%</text></svg><figcaption>Invented numbers for illustration. Here the most common cause (two clocks) isn't the most expensive one (wrong direction, −48% on average).</figcaption></figure><!--/chart-->
+  <p>Each losing trade gets one <span class="term">cause tag</span> from Chapter 10. After a few dozen trades the tallies show which kind of loss happens most and which costs the most, which are often different.</p>
+</article>
+
+<article class="page" data-ch="12">
+  <p class="kicker">04 · Reading it honestly</p>
+  <h2>Process alongside result</h2>
+  <p>Count how often the written plan was followed, not only how often it won. A plan followed and lost is a different entry from a plan ignored and won (Chapter 10, process vs. result).</p>
+</article>
+
+<article class="page" data-ch="12">
+  <p class="kicker">Glossary · Chapter 12</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Journal</dt><dd>A record of each trade, the plan before it and what happened.</dd>
+    <dt>Cause tag</dt><dd>A label for the main reason a trade lost.</dd>
+  </dl>
+</article>
+
+<article class="page opener" data-ch="13" id="ch13">
+  <p class="kicker">Chapter 13</p>
+  <div class="ch-num">13</div>
   <h1>The levels on this site</h1>
   <p class="ch-blurb">VWAP, prior-day and premarket highs and lows, what “held” and “poked” mean in Desk notes, open interest, and breadth.</p>
 </article>
 
-<article class="page" data-ch="6">
-  <p class="kicker">Chapter 6 · Start</p>
+<article class="page" data-ch="13">
+  <p class="kicker">Chapter 13 · Start</p>
   <h1>The levels on this site</h1>
   <p>The Desk tracker and Desk notes use a few standard reference prices that many intraday traders watch. This chapter explains what each one is and how the site calculates it.</p>
   <div class="box"><b>Job:</b> definitions, not signals. A level is where something happened before, not a promise about what happens next. Not advice.</div>
 </article>
 
-<article class="page" data-ch="6">
+<article class="page" data-ch="13">
   <p class="kicker">01 · VWAP</p>
   <h2>The day's average price, weighted by volume</h2>
   <p><span class="term">VWAP</span> (volume-weighted average price) is the average price of the day's trading so far, with busier moments counting more. It restarts at the open and is recalculated every 5-minute bar from (high + low + close) ÷ 3 × volume.</p>
@@ -487,7 +935,7 @@ header.top a{color:inherit;text-decoration:none}
   <!--chart:spyday--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">SPY on Fri 12/4: price, VWAP and the key levels</span><span class="ex-tag">Real data · Fri 12/4</span></div><div class="tn-legend"><span><i style="background:#4a8be0"></i>SPY</span><span><i style="background:#c4912a"></i>VWAP</span></div><svg viewBox="0 0 360 250" role="img" aria-label="SPY 5-minute closes on 2026-12-04 with VWAP and prior-day and premarket levels."><line x1="40" x2="286" y1="184.6" y2="184.6" stroke="#24303c" stroke-width="1"/><text x="35" y="188.1" text-anchor="end" class="ax">728</text><line x1="40" x2="286" y1="134.9" y2="134.9" stroke="#24303c" stroke-width="1"/><text x="35" y="138.4" text-anchor="end" class="ax">732</text><line x1="40" x2="286" y1="85.2" y2="85.2" stroke="#24303c" stroke-width="1"/><text x="35" y="88.7" text-anchor="end" class="ax">736</text><line x1="40" x2="286" y1="35.5" y2="35.5" stroke="#24303c" stroke-width="1"/><text x="35" y="39.0" text-anchor="end" class="ax">740</text><text x="40.0" y="235" text-anchor="middle" class="ax">8:30</text><text x="96.8" y="235" text-anchor="middle" class="ax">10:00</text><text x="172.5" y="235" text-anchor="middle" class="ax">12:00</text><text x="248.2" y="235" text-anchor="middle" class="ax">2:00</text><text x="286.0" y="235" text-anchor="middle" class="ax">3:00</text><line x1="40" x2="286" y1="26.4" y2="26.4" stroke="#8b9aab" stroke-width="1" stroke-dasharray="3,3"/><text x="290" y="29.9" class="ax">PDH 740.73</text><line x1="40" x2="286" y1="47.5" y2="47.5" stroke="#8b9aab" stroke-width="1" stroke-dasharray="3,3"/><text x="290" y="51.0" class="ax">PDC 739.03</text><line x1="40" x2="286" y1="67.3" y2="67.3" stroke="#8b9aab" stroke-width="1" stroke-dasharray="3,3"/><text x="290" y="70.8" class="ax">PMH 737.44</text><line x1="40" x2="286" y1="122.7" y2="122.7" stroke="#8b9aab" stroke-width="1" stroke-dasharray="3,3"/><text x="290" y="126.2" class="ax">PDL 732.98</text><line x1="40" x2="286" y1="163.6" y2="163.6" stroke="#8b9aab" stroke-width="1" stroke-dasharray="3,3"/><text x="290" y="167.1" class="ax">PML 729.69</text><path d="M43.2,97.1 L46.3,100.0 L49.5,103.2 L52.6,113.0 L55.8,117.5 L58.9,118.2 L62.1,120.8 L65.2,127.2 L68.4,129.4 L71.5,130.7 L74.7,131.8 L77.8,133.0 L81.0,134.3 L84.2,135.1 L87.3,135.5 L90.5,136.1 L93.6,136.6 L96.8,137.0 L99.9,137.5 L103.1,138.0 L106.2,138.6 L109.4,138.9 L112.5,139.1 L115.7,139.2 L118.8,139.4 L122.0,139.4 L125.2,139.5 L128.3,139.6 L131.5,139.6 L134.6,139.4 L137.8,139.4 L140.9,139.4 L144.1,139.4 L147.2,139.4 L150.4,139.5 L153.5,139.6 L156.7,139.8 L159.8,140.3 L163.0,141.0 L166.2,141.5 L169.3,141.7 L172.5,142.1 L175.6,143.0 L178.8,143.8 L181.9,144.2 L185.1,144.7 L188.2,145.2 L191.4,145.7 L194.5,145.8 L197.7,146.1 L200.8,146.3 L204.0,146.4 L207.2,146.7 L210.3,146.9 L213.5,147.3 L216.6,147.6 L219.8,147.8 L222.9,148.0 L226.1,148.2 L229.2,148.2 L232.4,148.3 L235.5,148.4 L238.7,148.6 L241.8,148.8 L245.0,149.2 L248.2,149.7 L251.3,151.0 L254.5,151.9 L257.6,152.5 L260.8,153.0 L263.9,155.3 L267.1,157.8 L270.2,159.0 L273.4,159.9 L276.5,160.7 L279.7,161.3 L282.8,162.0 L286.0,163.0" fill="none" stroke="#c4912a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3"/><path d="M43.2,88.1 L46.3,111.5 L49.5,110.2 L52.6,150.5 L55.8,123.6 L58.9,130.3 L62.1,141.8 L65.2,165.0 L68.4,151.0 L71.5,143.4 L74.7,161.4 L77.8,159.0 L81.0,163.0 L84.2,151.2 L87.3,143.0 L90.5,158.2 L93.6,145.7 L96.8,160.7 L99.9,158.0 L103.1,155.0 L106.2,147.4 L109.4,147.4 L112.5,147.8 L115.7,142.3 L118.8,149.3 L122.0,137.4 L125.2,150.2 L128.3,140.6 L131.5,138.5 L134.6,132.0 L137.8,136.2 L140.9,142.7 L144.1,139.7 L147.2,146.1 L150.4,142.8 L153.5,147.7 L156.7,155.0 L159.8,170.8 L163.0,161.9 L166.2,163.3 L169.3,164.5 L172.5,174.3 L175.6,179.1 L178.8,182.8 L181.9,178.5 L185.1,183.2 L188.2,171.9 L191.4,175.4 L194.5,176.8 L197.7,171.4 L200.8,178.2 L204.0,171.3 L207.2,177.0 L210.3,178.1 L213.5,174.9 L216.6,169.6 L219.8,161.8 L222.9,164.5 L226.1,169.9 L229.2,167.6 L232.4,164.6 L235.5,159.6 L238.7,166.9 L241.8,170.6 L245.0,170.2 L248.2,178.9 L251.3,191.3 L254.5,188.7 L257.6,191.5 L260.8,189.1 L263.9,207.6 L267.1,205.1 L270.2,193.8 L273.4,186.2 L276.5,187.0 L279.7,179.9 L282.8,180.3 L286.0,182.9" fill="none" stroke="#4a8be0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><script type="application/json" class="tn-data">{"x": ["8:35", "8:40", "8:45", "8:50", "8:55", "9:00", "9:05", "9:10", "9:15", "9:20", "9:25", "9:30", "9:35", "9:40", "9:45", "9:50", "9:55", "10:00", "10:05", "10:10", "10:15", "10:20", "10:25", "10:30", "10:35", "10:40", "10:45", "10:50", "10:55", "11:00", "11:05", "11:10", "11:15", "11:20", "11:25", "11:30", "11:35", "11:40", "11:45", "11:50", "11:55", "12:00", "12:05", "12:10", "12:15", "12:20", "12:25", "12:30", "12:35", "12:40", "12:45", "12:50", "12:55", "1:00", "1:05", "1:10", "1:15", "1:20", "1:25", "1:30", "1:35", "1:40", "1:45", "1:50", "1:55", "2:00", "2:05", "2:10", "2:15", "2:20", "2:25", "2:30", "2:35", "2:40", "2:45", "2:50", "2:55", "3:00"], "series": [{"name": "SPY", "color": "#4a8be0", "fmt": "$", "v": [735.77, 733.88, 733.99, 730.75, 732.91, 732.37, 731.44, 729.58, 730.7, 731.32, 729.87, 730.06, 729.74, 730.69, 731.35, 730.12, 731.13, 729.92, 730.14, 730.38, 730.99, 730.99, 730.96, 731.4, 730.84, 731.8, 730.76, 731.54, 731.71, 732.23, 731.89, 731.37, 731.61, 731.1, 731.36, 730.97, 730.38, 729.11, 729.83, 729.71, 729.62, 728.83, 728.44, 728.14, 728.49, 728.11, 729.02, 728.74, 728.63, 729.06, 728.51, 729.07, 728.61, 728.52, 728.78, 729.21, 729.83, 729.62, 729.18, 729.37, 729.61, 730.01, 729.42, 729.13, 729.16, 728.46, 727.46, 727.67, 727.44, 727.63, 726.15, 726.35, 727.26, 727.87, 727.81, 728.38, 728.34, 728.14]}, {"name": "VWAP", "color": "#c4912a", "fmt": "$", "v": [735.04, 734.81, 734.55, 733.76, 733.4, 733.34, 733.14, 732.62, 732.44, 732.34, 732.25, 732.15, 732.05, 731.98, 731.95, 731.9, 731.86, 731.83, 731.79, 731.75, 731.7, 731.68, 731.66, 731.65, 731.64, 731.64, 731.63, 731.62, 731.62, 731.64, 731.64, 731.64, 731.64, 731.64, 731.63, 731.62, 731.61, 731.57, 731.5, 731.47, 731.45, 731.42, 731.35, 731.28, 731.25, 731.21, 731.17, 731.13, 731.12, 731.1, 731.08, 731.07, 731.05, 731.03, 731.0, 730.98, 730.96, 730.95, 730.93, 730.93, 730.92, 730.91, 730.9, 730.88, 730.85, 730.81, 730.71, 730.63, 730.58, 730.54, 730.36, 730.16, 730.06, 729.99, 729.92, 729.87, 729.82, 729.74]}], "px": [43.2, 286.0], "py": [14, 220]}</script><figcaption>Blue: SPY's 5-minute closes. Gold dashed: VWAP, rebuilt bar by bar from the open. Gray dashed: the prior-day high, close and low (PDH, PDC, PDL) and the premarket high and low (PMH, PML).</figcaption></figure><!--/chart-->
 </article>
 
-<article class="page" data-ch="6">
+<article class="page" data-ch="13">
   <p class="kicker">02 · Prior-day levels</p>
   <h2>Yesterday's high, low and close</h2>
   <div class="lv">
@@ -498,13 +946,13 @@ header.top a{color:inherit;text-decoration:none}
   <p>Today's % change is measured from the <span class="term">prior close</span>. Opening above or below it is a <span class="term">gap</span>.</p>
 </article>
 
-<article class="page" data-ch="6">
+<article class="page" data-ch="13">
   <p class="kicker">03 · Premarket levels</p>
   <h2>The high and low before the open</h2>
   <p>SPY and QQQ trade before the 8:30 CT open, on thinner volume. The <span class="term">premarket high</span> (PMH) and <span class="term">premarket low</span> (PML) are the extremes of that early session.</p>
 </article>
 
-<article class="page" data-ch="6">
+<article class="page" data-ch="13">
   <p class="kicker">04 · Held vs. poked</p>
   <h2>How Desk notes describe a level</h2>
   <ul>
@@ -515,21 +963,21 @@ header.top a{color:inherit;text-decoration:none}
   <div class="box"><b>Yield:</b> these describe what price did by a fixed rule. They aren't entries, exits or predictions.</div>
 </article>
 
-<article class="page" data-ch="6">
+<article class="page" data-ch="13">
   <p class="kicker">05 · Open interest</p>
   <h2>How many contracts are still open</h2>
   <p><span class="term">Open interest</span> (OI) is the number of contracts at a strike that exist and haven't been closed or expired. It's counted once a day, overnight. It isn't today's volume, and it doesn't say who is long or short.</p>
   <!--chart:oi--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">SPY same-day open interest, Thu 12/3</span><span class="ex-tag">Real data · Thu 12/3</span></div><div class="tn-legend"><span><i style="background:#4a8be0"></i>Calls</span><span><i style="background:#c4912a"></i>Puts</span></div><svg viewBox="0 0 360 170" role="img" aria-label="Mirror bar chart of call and put open interest by strike."><text x="97.0" y="14" text-anchor="middle" class="lb" fill="#d5dde6">Calls</text><text x="263.0" y="14" text-anchor="middle" class="lb" fill="#d5dde6">Puts</text><rect x="54.0" y="28.0" width="104.0" height="16" rx="2" fill="#4a8be0"><title>745 calls: 9,610 open</title></rect><rect x="202.0" y="28.0" width="5.6" height="16" rx="2" fill="#c4912a"><title>745 puts: 517 open</title></rect><text x="180.0" y="40.0" text-anchor="middle" class="lb" fill="#d5dde6">745</text><text x="50.0" y="40.0" text-anchor="end" class="ax">9,610</text><text x="211.6" y="40.0" class="ax">517</text><rect x="61.1" y="54.0" width="96.9" height="16" rx="2" fill="#4a8be0"><title>740 calls: 8,955 open</title></rect><rect x="202.0" y="54.0" width="62.9" height="16" rx="2" fill="#c4912a"><title>740 puts: 5,814 open</title></rect><text x="180.0" y="66.0" text-anchor="middle" class="lb" fill="#d5dde6">740</text><text x="57.1" y="66.0" text-anchor="end" class="ax">8,955</text><text x="268.9" y="66.0" class="ax">5,814</text><rect x="135.4" y="80.0" width="22.6" height="16" rx="2" fill="#4a8be0"><title>735 calls: 2,084 open</title></rect><rect x="202.0" y="80.0" width="73.2" height="16" rx="2" fill="#c4912a"><title>735 puts: 6,767 open</title></rect><text x="180.0" y="92.0" text-anchor="middle" class="lb" fill="#d5dde6">735</text><text x="131.4" y="92.0" text-anchor="end" class="ax">2,084</text><text x="279.2" y="92.0" class="ax">6,767</text><rect x="144.8" y="106.0" width="13.2" height="16" rx="2" fill="#4a8be0"><title>730 calls: 1,221 open</title></rect><rect x="202.0" y="106.0" width="79.2" height="16" rx="2" fill="#c4912a"><title>730 puts: 7,317 open</title></rect><text x="180.0" y="118.0" text-anchor="middle" class="lb" fill="#d5dde6">730</text><text x="140.8" y="118.0" text-anchor="end" class="ax">1,221</text><text x="285.2" y="118.0" class="ax">7,317</text><rect x="140.1" y="132.0" width="17.9" height="16" rx="2" fill="#4a8be0"><title>725 calls: 1,653 open</title></rect><rect x="202.0" y="132.0" width="41.2" height="16" rx="2" fill="#c4912a"><title>725 puts: 3,808 open</title></rect><text x="180.0" y="144.0" text-anchor="middle" class="lb" fill="#d5dde6">725</text><text x="136.1" y="144.0" text-anchor="end" class="ax">1,653</text><text x="247.2" y="144.0" class="ax">3,808</text></svg><figcaption>Contracts still open at each strike going into the day. Big numbers mark where many positions are tied to the price at 3:00; they don't say who is long or short.</figcaption></figure><!--/chart-->
 </article>
 
-<article class="page" data-ch="6">
+<article class="page" data-ch="13">
   <p class="kicker">06 · Breadth</p>
   <h2>The nine leaders</h2>
   <p>A few very large companies carry much of SPY's and QQQ's weight. The hourly “Leaders: N of 9 above their VWAP” note is a quick read on <span class="term">breadth</span>: whether a move is broad or carried by a few names.</p>
 </article>
 
-<article class="page" data-ch="6">
-  <p class="kicker">Glossary · Chapter 6</p>
+<article class="page" data-ch="13">
+  <p class="kicker">Glossary · Chapter 13</p>
   <h2>Terms from this chapter</h2>
   <dl class="glossary">
     <dt>VWAP</dt><dd>Volume-weighted average price of the session so far.</dd>
@@ -541,28 +989,83 @@ header.top a{color:inherit;text-decoration:none}
   </dl>
 </article>
 
-<article class="page opener" data-ch="7" id="ch7">
-  <p class="kicker">Chapter 7</p>
-  <div class="ch-num">07</div>
+<article class="page opener" data-ch="14" id="ch14">
+  <p class="kicker">Chapter 14</p>
+  <div class="ch-num">14</div>
+  <h1>Dealer hedging and gamma</h1>
+  <p class="ch-blurb">What market makers do with the options they sell, why their hedging can push or calm a move, and the limits of “gamma exposure” numbers.</p>
+</article>
+
+<article class="page" data-ch="14">
+  <p class="kicker">Chapter 14 · Start</p>
+  <h1>Dealer hedging and gamma</h1>
+  <p>You'll hear that “dealer gamma” moves the market. This chapter explains the idea, and why the numbers quoted for it are estimates.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
+</article>
+
+<article class="page" data-ch="14">
+  <p class="kicker">01 · The other side</p>
+  <h2>Market makers</h2>
+  <p>Most option trades are filled by <span class="term">market makers</span>, often called dealers. They earn the bid/ask spread and don't want a bet on direction, so they <span class="term">hedge</span>: a dealer short one call with a delta of 0.50 holds about 50 shares against it.</p>
+</article>
+
+<article class="page" data-ch="14">
+  <p class="kicker">02 · Hedges change with price</p>
+  <h2>Pushing or leaning</h2>
+  <!--chart:hedge--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Shares a hedger trades per 600 call as SPY moves</span><span class="ex-tag">Model · illustrative</span></div><div class="tn-legend"><span><i style="background:#c4912a"></i>dealer short the call</span><span><i style="background:#4a8be0"></i>dealer long the call</span></div><svg viewBox="0 0 360 200" role="img" aria-label="A dealer short one 600 call buys about 28 shares as SPY rises from 600 to 603 at noon, and sells as it falls; a dealer long the call does the opposite."><line x1="36" x2="346" y1="170.0" y2="170.0" stroke="#24303c" stroke-width="1"/><text x="31" y="173.5" text-anchor="end" class="ax">-50</text><line x1="36" x2="346" y1="131.0" y2="131.0" stroke="#24303c" stroke-width="1"/><text x="31" y="134.5" text-anchor="end" class="ax">-25</text><line x1="36" x2="346" y1="92.0" y2="92.0" stroke="#24303c" stroke-width="1"/><text x="31" y="95.5" text-anchor="end" class="ax">0</text><line x1="36" x2="346" y1="53.0" y2="53.0" stroke="#24303c" stroke-width="1"/><text x="31" y="56.5" text-anchor="end" class="ax">+25</text><line x1="36" x2="346" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="31" y="17.5" text-anchor="end" class="ax">+50</text><text x="36.0" y="185" text-anchor="middle" class="ax">597</text><text x="191.0" y="185" text-anchor="middle" class="ax">600</text><text x="346.0" y="185" text-anchor="middle" class="ax">603</text><line x1="36" x2="346" y1="92.0" y2="92.0" stroke="#8b9aab" stroke-width="1"/><path d="M36.0,136.1 L41.2,134.9 L46.3,133.7 L51.5,132.4 L56.7,131.1 L61.8,129.8 L67.0,128.5 L72.2,127.2 L77.3,125.8 L82.5,124.4 L87.7,123.0 L92.8,121.6 L98.0,120.1 L103.2,118.7 L108.3,117.2 L113.5,115.7 L118.7,114.2 L123.8,112.6 L129.0,111.1 L134.2,109.6 L139.3,108.0 L144.5,106.4 L149.7,104.8 L154.8,103.3 L160.0,101.7 L165.2,100.1 L170.3,98.5 L175.5,96.8 L180.7,95.2 L185.8,93.6 L191.0,92.0 L196.2,90.4 L201.3,88.8 L206.5,87.2 L211.7,85.6 L216.8,83.9 L222.0,82.4 L227.2,80.8 L232.3,79.2 L237.5,77.6 L242.7,76.0 L247.8,74.5 L253.0,72.9 L258.2,71.4 L263.3,69.9 L268.5,68.4 L273.7,66.9 L278.8,65.5 L284.0,64.0 L289.2,62.6 L294.3,61.2 L299.5,59.8 L304.7,58.4 L309.8,57.0 L315.0,55.7 L320.2,54.4 L325.3,53.1 L330.5,51.8 L335.7,50.6 L340.8,49.4 L346.0,48.2" fill="none" stroke="#c4912a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M36.0,47.9 L41.2,49.1 L46.3,50.3 L51.5,51.6 L56.7,52.9 L61.8,54.2 L67.0,55.5 L72.2,56.8 L77.3,58.2 L82.5,59.6 L87.7,61.0 L92.8,62.4 L98.0,63.9 L103.2,65.3 L108.3,66.8 L113.5,68.3 L118.7,69.8 L123.8,71.4 L129.0,72.9 L134.2,74.4 L139.3,76.0 L144.5,77.6 L149.7,79.2 L154.8,80.7 L160.0,82.3 L165.2,83.9 L170.3,85.5 L175.5,87.2 L180.7,88.8 L185.8,90.4 L191.0,92.0 L196.2,93.6 L201.3,95.2 L206.5,96.8 L211.7,98.4 L216.8,100.1 L222.0,101.6 L227.2,103.2 L232.3,104.8 L237.5,106.4 L242.7,108.0 L247.8,109.5 L253.0,111.1 L258.2,112.6 L263.3,114.1 L268.5,115.6 L273.7,117.1 L278.8,118.5 L284.0,120.0 L289.2,121.4 L294.3,122.8 L299.5,124.2 L304.7,125.6 L309.8,127.0 L315.0,128.3 L320.2,129.6 L325.3,130.9 L330.5,132.2 L335.7,133.4 L340.8,134.6 L346.0,135.8" fill="none" stroke="#4a8be0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="340.8" y="64.2" text-anchor="end" class="lb" fill="#d5dde6">short options: buys</text><text x="340.8" y="127.8" text-anchor="end" class="lb" fill="#d5dde6">long options: sells</text></svg><script type="application/json" class="tn-data">{"x": ["597.0", "597.2", "597.4", "597.6", "597.8", "598.0", "598.2", "598.4", "598.6", "598.8", "599.0", "599.2", "599.4", "599.6", "599.8", "600.0", "600.2", "600.4", "600.6", "600.8", "601.0", "601.2", "601.4", "601.6", "601.8", "602.0", "602.2", "602.4", "602.6", "602.8", "603.0"], "xname": "SPY", "series": [{"name": "short-option hedger", "color": "#c4912a", "fmt": "", "v": [-28.3, -26.7, -25.1, -23.4, -21.7, -19.9, -18.0, -16.1, -14.2, -12.2, -10.3, -8.2, -6.2, -4.1, -2.1, 0.0, 2.1, 4.1, 6.2, 8.2, 10.2, 12.2, 14.2, 16.1, 17.9, 19.8, 21.6, 23.3, 24.9, 26.6, 28.1]}, {"name": "long-option hedger", "color": "#4a8be0", "fmt": "", "v": [28.3, 26.7, 25.1, 23.4, 21.7, 19.9, 18.0, 16.1, 14.2, 12.2, 10.3, 8.2, 6.2, 4.1, 2.1, -0.0, -2.1, -4.1, -6.2, -8.2, -10.2, -12.2, -14.2, -16.1, -17.9, -19.8, -21.6, -23.3, -24.9, -26.6, -28.1]}], "px": [36.0, 346.0], "py": [14, 170]}</script><figcaption>Model at noon, 3 hours left, 15% implied volatility, starting hedged at SPY 600. Shares bought (+) or sold (−) to stay hedged, per contract. Same-day options need the biggest adjustments.</figcaption></figure><!--/chart-->
+  <p>Delta changes as the stock moves (gamma, Chapter 2), so the hedge has to be adjusted. A dealer who is short options buys as the price rises and sells as it falls, which adds to the move. A dealer who is long options does the opposite, which leans against it.</p>
+</article>
+
+<article class="page" data-ch="14">
+  <p class="kicker">03 · “Gamma exposure”</p>
+  <h2>Estimates built on a guess</h2>
+  <p>Some sites publish <span class="term">gamma exposure</span> (GEX) figures by adding up gamma across strikes using open interest. But open interest doesn't say who is long and who is short (Chapter 13), so these figures have to assume it. Different assumptions give different answers.</p>
+</article>
+
+<article class="page" data-ch="14">
+  <p class="kicker">04 · The limits</p>
+  <h2>One flow among many</h2>
+  <ul>
+    <li>Dealers also hedge with futures and other options, not just shares.</li>
+    <li>Hedging is one source of buying and selling among many.</li>
+    <li>Much same-day volume is opened and closed by the same traders within hours.</li>
+    <li>Studies disagree about how much these flows move the index.</li>
+  </ul>
+  <div class="box"><b>Yield:</b> a useful idea for understanding how prices can behave, not a map of where they'll go.</div>
+</article>
+
+<article class="page" data-ch="14">
+  <p class="kicker">Glossary · Chapter 14</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Market maker</dt><dd>A firm that quotes bids and asks and fills orders.</dd>
+    <dt>Hedge</dt><dd>A position held to offset another position's risk.</dd>
+    <dt>Gamma exposure (GEX)</dt><dd>An estimate of how much dealer hedges change as price moves.</dd>
+  </dl>
+</article>
+
+<article class="page opener" data-ch="15" id="ch15">
+  <p class="kicker">Chapter 15</p>
+  <div class="ch-num">15</div>
   <h1>Who wins and who loses</h1>
   <p class="ch-blurb">The honest odds: why option buyers tend to overpay, how costs weigh on short-lived contracts, what research on retail 0DTE trading found, and what 0DTE does offer.</p>
 </article>
 
-<article class="page" data-ch="7">
-  <p class="kicker">Chapter 7 · Start</p>
+<article class="page" data-ch="15">
+  <p class="kicker">Chapter 15 · Start</p>
   <h1>Who wins and who loses</h1>
   <p>Every option trade has two sides. This chapter looks at the odds on each side of a same-day option, with the evidence, so you can judge the game before you play it.</p>
   <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
 </article>
 
-<article class="page" data-ch="7">
+<article class="page" data-ch="15">
   <p class="kicker">01 · Two sides</p>
   <h2>One side's gain is the other's loss</h2>
   <p>Before costs, an option trade is zero-sum: what the buyer makes, the writer loses, and the reverse. After costs (spreads and fees) the two sides together lose money, and that money goes to market makers and brokers.</p>
   <p>So the question isn't whether 0DTE can pay: some trades pay a lot. It's which side tends to come out ahead over many trades.</p>
 </article>
 
-<article class="page" data-ch="7">
+<article class="page" data-ch="15">
   <p class="kicker">02 · Buyers tend to overpay</p>
   <h2>The volatility risk premium</h2>
   <p>Implied volatility, the move priced into options, has historically tended to be larger than the move that actually happened. That gap is called the <span class="term">volatility risk premium</span>: on average, buyers pay a little more for options than they turn out to be worth, and writers collect it for taking on the risk.</p>
@@ -570,14 +1073,14 @@ header.top a{color:inherit;text-decoration:none}
   <div class="box"><b>Yield:</b> this is an average over many trades. Any single trade can go either way, and writers occasionally take very large losses.</div>
 </article>
 
-<article class="page" data-ch="7">
+<article class="page" data-ch="15">
   <p class="kicker">03 · Costs weigh most on cheap contracts</p>
   <h2>The same spread, a bigger share</h2>
   <!--chart:spreadshare--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">A 2-cent spread, as a share of the price</span><span class="ex-tag">Model · invented spread</span></div><svg viewBox="0 0 360 200" role="img" aria-label="The same 2-cent spread is about 1% of an at-the-money call's price and about 40% of a 4-cent far out-of-the-money call."><line x1="34" x2="346" y1="156.0" y2="156.0" stroke="#24303c" stroke-width="1"/><text x="29" y="159.5" text-anchor="end" class="ax">0%</text><line x1="34" x2="346" y1="108.7" y2="108.7" stroke="#24303c" stroke-width="1"/><text x="29" y="112.2" text-anchor="end" class="ax">20%</text><line x1="34" x2="346" y1="61.3" y2="61.3" stroke="#24303c" stroke-width="1"/><text x="29" y="64.8" text-anchor="end" class="ax">40%</text><line x1="34" x2="346" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="29" y="17.5" text-anchor="end" class="ax">60%</text><rect x="43.9" y="153.6" width="32.2" height="2.4" rx="3" fill="#c4912a"><title>600 call around $1.98: a 2-cent spread is 1.0% of the price</title></rect><text x="60.0" y="148.6" text-anchor="middle" class="ax">1%</text><text x="60.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">600</text><text x="60.0" y="184" text-anchor="middle" class="ax">$1.98</text><rect x="95.9" y="151.9" width="32.2" height="4.1" rx="3" fill="#c4912a"><title>602 call around $1.15: a 2-cent spread is 1.7% of the price</title></rect><text x="112.0" y="146.9" text-anchor="middle" class="ax">2%</text><text x="112.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">602</text><text x="112.0" y="184" text-anchor="middle" class="ax">$1.15</text><rect x="147.9" y="148.2" width="32.2" height="7.8" rx="3" fill="#c4912a"><title>604 call around $0.60: a 2-cent spread is 3.3% of the price</title></rect><text x="164.0" y="143.2" text-anchor="middle" class="ax">3%</text><text x="164.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">604</text><text x="164.0" y="184" text-anchor="middle" class="ax">$0.60</text><rect x="199.9" y="139.7" width="32.2" height="16.3" rx="3" fill="#c4912a"><title>606 call around $0.28: a 2-cent spread is 6.9% of the price</title></rect><text x="216.0" y="134.7" text-anchor="middle" class="ax">7%</text><text x="216.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">606</text><text x="216.0" y="184" text-anchor="middle" class="ax">$0.28</text><rect x="251.9" y="118.7" width="32.2" height="37.3" rx="3" fill="#c4912a"><title>608 call around $0.12: a 2-cent spread is 15.8% of the price</title></rect><text x="268.0" y="113.7" text-anchor="middle" class="ax">16%</text><text x="268.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">608</text><text x="268.0" y="184" text-anchor="middle" class="ax">$0.12</text><rect x="303.9" y="67.0" width="32.2" height="89.0" rx="3" fill="#c4912a"><title>610 call around $0.04: a 2-cent spread is 37.6% of the price</title></rect><text x="320.0" y="62.0" text-anchor="middle" class="ax">38%</text><text x="320.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">610</text><text x="320.0" y="184" text-anchor="middle" class="ax">$0.04</text></svg><figcaption>Same SPY calls as the chart above, each with a 2-cent bid/ask spread. Paying it once in and once out costs the cheapest strike a large part of its price before anything else happens.</figcaption></figure><!--/chart-->
   <p>A spread of a couple of cents is tiny on a $2 contract and enormous on a $0.04 one. The cheapest same-day contracts carry the heaviest costs relative to their price.</p>
 </article>
 
-<article class="page" data-ch="7">
+<article class="page" data-ch="15">
   <p class="kicker">04 · What research found</p>
   <h2>Retail traders and 0DTE</h2>
   <p>Academic studies of retail 0DTE trading have found that retail traders as a group lose money on these contracts, with much of the loss coming from trading costs such as spreads rather than from picking the wrong direction.</p>
@@ -585,7 +1088,7 @@ header.top a{color:inherit;text-decoration:none}
   <p class="src">For example: Beckmeyer, Branger &amp; Gayda, “Retail Traders Love 0DTE Options… But Should They?” (2023 working paper).</p>
 </article>
 
-<article class="page" data-ch="7">
+<article class="page" data-ch="15">
   <p class="kicker">05 · What 0DTE does offer</p>
   <h2>Why people trade it anyway</h2>
   <ul>
@@ -597,15 +1100,15 @@ header.top a{color:inherit;text-decoration:none}
   <p>Those are real features. None of them changes the average odds in pages 02–04.</p>
 </article>
 
-<article class="page" data-ch="7">
+<article class="page" data-ch="15">
   <p class="kicker">06 · Reading this site with that in mind</p>
   <h2>What the trade log is, and isn't</h2>
-  <p>The trades on this site are real and shown as percent of premium. They're a public log of one account, not a track record that proves anything, and not something to copy. Chapter 5 explains why a handful of trades can't settle whether an approach works.</p>
+  <p>The trades on this site are real and shown as percent of premium. They're a public log of one account, not a track record that proves anything, and not something to copy. Chapter 10 explains why a handful of trades can't settle whether an approach works.</p>
   <p>Back to the start: Chapter 1, What you bought.</p>
 </article>
 
-<article class="page" data-ch="7">
-  <p class="kicker">Glossary · Chapter 7</p>
+<article class="page" data-ch="15">
+  <p class="kicker">Glossary · Chapter 15</p>
   <h2>Terms from this chapter</h2>
   <dl class="glossary">
     <dt>Zero-sum</dt><dd>One side's gain equals the other side's loss, before costs.</dd>
@@ -638,7 +1141,7 @@ header.top a{color:inherit;text-decoration:none}
 </div>
 <script>
 const pages=[...document.querySelectorAll("article.page")];
-const TITLES={"0": "", "99": "The end", "1": "Ch 1 \u00b7 What you bought", "2": "Ch 2 \u00b7 The 0DTE clock", "3": "Ch 3 \u00b7 The fill is a tax", "4": "Ch 4 \u00b7 Two clocks", "5": "Ch 5 \u00b7 Reading a loser", "6": "Ch 6 \u00b7 The levels on this site", "7": "Ch 7 \u00b7 Who wins and who loses"};
+const TITLES={"0": "", "99": "The end", "1": "Ch 1 \u00b7 What you bought", "2": "Ch 2 \u00b7 The 0DTE clock", "3": "Ch 3 \u00b7 The fill is a tax", "4": "Ch 4 \u00b7 Reading an options chain", "5": "Ch 5 \u00b7 Two clocks", "6": "Ch 6 \u00b7 The expected move", "7": "Ch 7 \u00b7 Event days", "8": "Ch 8 \u00b7 Spreads", "9": "Ch 9 \u00b7 Exercise, assignment and settlement", "10": "Ch 10 \u00b7 Reading a loser", "11": "Ch 11 \u00b7 Sizing and losing streaks", "12": "Ch 12 \u00b7 Keeping a journal", "13": "Ch 13 \u00b7 The levels on this site", "14": "Ch 14 \u00b7 Dealer hedging and gamma", "15": "Ch 15 \u00b7 Who wins and who loses"};
 const pg=document.getElementById("pg"),prev=document.getElementById("prev"),next=document.getElementById("next"),prog=document.getElementById("prog"),where=document.getElementById("where");
 let i=0;
 function save(){try{localStorage.setItem("dte-book-page",String(i))}catch(e){}}
