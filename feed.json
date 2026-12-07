@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:17:53Z",
+  "generated_at": "2026-12-07T11:32:53Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47609,
-      "chg_pct": 5.58,
+      "last": 47741,
+      "chg_pct": 5.86,
       "history": [
-        46921,
         46910,
         47129,
         47268,
@@ -211,16 +210,16 @@
         47865,
         47592,
         47495,
-        47609
+        47609,
+        47741
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1479.36,
-      "chg_pct": 4.75,
+      "last": 1482.95,
+      "chg_pct": 5.33,
       "history": [
-        1455.49,
         1454.27,
         1465.14,
         1473.26,
@@ -259,16 +258,16 @@
         1492.45,
         1485.2,
         1480.57,
-        1479.36
+        1479.36,
+        1482.95
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.01,
-      "chg_pct": 3.38,
+      "last": 61.99,
+      "chg_pct": 3.02,
       "history": [
-        61.65,
         61.5,
         61.71,
         62.04,
@@ -307,7 +306,8 @@
         62.44,
         62.11,
         62.02,
-        62.01
+        62.01,
+        61.99
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -528,7 +528,7 @@
         19.08,
         19.04,
         19.07,
-        19.08,
+        19.07,
         19.02,
         18.99,
         19.04,
@@ -828,7 +828,7 @@
         283.88,
         284.32,
         283.66,
-        283.7,
+        283.71,
         284.36,
         284.46,
         284.62,
@@ -1021,7 +1021,7 @@
         27.26,
         27.22,
         26.97,
-        27.42,
+        27.41,
         27.42,
         27.17,
         27.29,
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+      "summary": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
+      "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+      "ts": "2026-12-07T11:30:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
       "summary": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
       "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
@@ -1150,13 +1157,6 @@
       "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
       "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
       "ts": "2026-12-07T10:30:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is \u2018near the bottom\u2019",
-      "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
-      "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
-      "ts": "2026-12-07T10:25:36Z"
     }
   ],
   "calendar": [
@@ -1201,17 +1201,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47640,
+    "last": 47718,
     "high_24h": 48702,
     "low_24h": 44862,
-    "chg_pct": 5.66
+    "chg_pct": 5.78
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.64,
-    "WTI": 83.6,
+    "DXY": 104.59,
+    "WTI": 83.62,
     "VIX": 22.06,
-    "asof": "2026-12-07T11:17:53Z"
+    "asof": "2026-12-07T11:32:53Z"
   },
   "pulse": null,
   "today_label": "Sun 12/6",
@@ -1219,7 +1219,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Week sits 2-2.",
-  "board_asof": "2026-12-07T11:17:53Z",
+  "board_asof": "2026-12-07T11:32:53Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
