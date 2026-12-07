@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:46:45Z",
+  "generated_at": "2026-12-07T03:49:42Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47066,
-      "chg_pct": 6.28,
+      "last": 47117,
+      "chg_pct": 6.58,
       "history": [
-        46151,
         46039,
         46072,
         46345,
@@ -211,16 +210,16 @@
         46822,
         46824,
         46859,
-        47066
+        47066,
+        47117
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1465.13,
-      "chg_pct": 4.76,
+      "last": 1467.11,
+      "chg_pct": 5.02,
       "history": [
-        1445.36,
         1441.33,
         1436.98,
         1442.31,
@@ -259,16 +258,16 @@
         1462.71,
         1463.38,
         1461.76,
-        1465.13
+        1465.13,
+        1467.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.34,
-      "chg_pct": 3.37,
+      "last": 61.41,
+      "chg_pct": 3.64,
       "history": [
-        61.74,
         61.54,
         61.75,
         61.67,
@@ -307,7 +306,8 @@
         61.28,
         61.28,
         61.17,
-        61.34
+        61.34,
+        61.41
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -528,7 +528,7 @@
         19.08,
         19.04,
         19.07,
-        19.07,
+        19.08,
         19.02,
         18.99,
         19.04,
@@ -828,7 +828,7 @@
         283.88,
         284.32,
         283.66,
-        283.71,
+        283.7,
         284.36,
         284.46,
         284.62,
@@ -1021,7 +1021,7 @@
         27.26,
         27.22,
         26.97,
-        27.41,
+        27.42,
         27.42,
         27.17,
         27.29,
@@ -1164,13 +1164,6 @@
       "summary": "In November 2026, Cboe FX Spot ADV reached $63.1 billion, a 27.2% increase from $49.6 billion in November 2025.",
       "url": "https://www.cboe.com/insights/posts/market-metrics-that-matter-cboe-fx-november-volume-highlights/",
       "ts": "2026-12-04T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Market Gets a One-Two Punch",
-      "summary": "The market got hit hard with a double whammy today, and even some potential relief on the interest rate front couldn't cushion the blow. Reports that OpenAI is falling short of its revenue targets had the market stumbling toward the ropes, ",
-      "url": "https://www.cboe.com/insights/posts/market-gets-a-one-two-punch/",
-      "ts": "2026-12-04T05:00:00Z"
     }
   ],
   "calendar": [
@@ -1215,17 +1208,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47046,
+    "last": 47089,
     "high_24h": 47406,
     "low_24h": 43426,
-    "chg_pct": 6.23
+    "chg_pct": 6.47
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.99,
-    "WTI": 84.34,
+    "DXY": 105.0,
+    "WTI": 84.37,
     "VIX": 21.67,
-    "asof": "2026-12-07T03:46:45Z"
+    "asof": "2026-12-07T03:49:42Z"
   },
   "pulse": null,
   "today_label": "Sun 12/6",
@@ -1233,7 +1226,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Week sits 2-2.",
-  "board_asof": "2026-12-07T03:46:45Z",
+  "board_asof": "2026-12-07T03:49:42Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
