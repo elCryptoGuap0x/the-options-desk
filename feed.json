@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:17:43Z",
+  "generated_at": "2026-12-07T10:32:53Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47943,
-      "chg_pct": 7.07,
+      "last": 47865,
+      "chg_pct": 6.88,
       "history": [
-        46183,
         46146,
         46858,
         46995,
@@ -211,16 +210,16 @@
         48409,
         48154,
         48097,
-        47943
+        47943,
+        47865
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1497.14,
-      "chg_pct": 6.12,
+      "last": 1492.45,
+      "chg_pct": 5.74,
       "history": [
-        1432.81,
         1433.88,
         1452.44,
         1458.61,
@@ -259,16 +258,16 @@
         1514.05,
         1503.78,
         1502.71,
-        1497.14
+        1497.14,
+        1492.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.74,
-      "chg_pct": 5.23,
+      "last": 62.44,
+      "chg_pct": 4.25,
       "history": [
-        60.69,
         60.6,
         61.41,
         61.73,
@@ -307,7 +306,8 @@
         62.78,
         62.78,
         62.76,
-        62.74
+        62.74,
+        62.44
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -528,7 +528,7 @@
         19.08,
         19.04,
         19.07,
-        19.07,
+        19.08,
         19.02,
         18.99,
         19.04,
@@ -828,7 +828,7 @@
         283.88,
         284.32,
         283.66,
-        283.71,
+        283.7,
         284.36,
         284.46,
         284.62,
@@ -1021,7 +1021,7 @@
         27.26,
         27.22,
         26.97,
-        27.41,
+        27.42,
         27.42,
         27.17,
         27.29,
@@ -1132,6 +1132,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+      "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
+      "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+      "ts": "2026-12-07T10:30:01Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is \u2018near the bottom\u2019",
+      "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
+      "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
+      "ts": "2026-12-07T10:25:36Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
       "summary": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. intelligence points to little change on the frontline by spring.",
       "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
@@ -1139,24 +1153,10 @@
     },
     {
       "tag": "MARKETS",
-      "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is \u2018near the bottom\u2019",
-      "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
-      "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
-      "ts": "2026-12-07T09:54:11Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
       "summary": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
       "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
       "ts": "2026-12-07T09:36:11Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles",
-      "summary": "China\u2019s vast carbon emissions and its enormous push into green technology paint a complex picture.",
-      "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-      "ts": "2026-12-07T06:47:44Z"
     }
   ],
   "calendar": [
@@ -1201,17 +1201,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47954,
+    "last": 47893,
     "high_24h": 48702,
     "low_24h": 44862,
-    "chg_pct": 7.03
+    "chg_pct": 6.86
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.7,
-    "WTI": 83.89,
-    "VIX": 21.98,
-    "asof": "2026-12-07T10:17:43Z"
+    "DXY": 104.74,
+    "WTI": 83.73,
+    "VIX": 21.78,
+    "asof": "2026-12-07T10:32:53Z"
   },
   "pulse": null,
   "today_label": "Sun 12/6",
@@ -1219,7 +1219,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Week sits 2-2.",
-  "board_asof": "2026-12-07T10:17:43Z",
+  "board_asof": "2026-12-07T10:32:53Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
