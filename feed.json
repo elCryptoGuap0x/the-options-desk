@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:48:02Z",
+  "generated_at": "2026-12-07T13:03:02Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46886,
-      "chg_pct": 0.02,
+      "last": 46818,
+      "chg_pct": 0.85,
       "history": [
-        46859,
         47066,
         47117,
         47160,
@@ -211,16 +210,16 @@
         47585,
         47394,
         47162,
-        46886
+        46886,
+        46818
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1463.03,
-      "chg_pct": 1.34,
+      "last": 1463.39,
+      "chg_pct": 2.07,
       "history": [
-        1461.76,
         1465.13,
         1467.11,
         1467.62,
@@ -259,16 +258,16 @@
         1479.15,
         1475.38,
         1466.54,
-        1463.03
+        1463.03,
+        1463.39
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.5,
-      "chg_pct": 0.03,
+      "last": 61.48,
+      "chg_pct": -0.12,
       "history": [
-        61.17,
         61.34,
         61.41,
         61.4,
@@ -307,7 +306,8 @@
         62.18,
         61.87,
         61.74,
-        61.5
+        61.5,
+        61.48
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1133,9 +1133,16 @@
     {
       "tag": "MARKETS",
       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-      "summary": "",
+      "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
       "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-      "ts": "2026-12-07T12:46:38Z"
+      "ts": "2026-12-07T12:58:50Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+      "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
+      "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+      "ts": "2026-12-07T12:52:19Z"
     },
     {
       "tag": "MARKETS",
@@ -1150,13 +1157,6 @@
       "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
       "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
       "ts": "2026-12-07T12:24:53Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-      "summary": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
-      "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-      "ts": "2026-12-07T11:30:01Z"
     }
   ],
   "calendar": [
@@ -1201,17 +1201,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46882,
+    "last": 46835,
     "high_24h": 48702,
     "low_24h": 45612,
-    "chg_pct": -0.1
+    "chg_pct": 1.07
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.65,
-    "WTI": 83.38,
-    "VIX": 22.5,
-    "asof": "2026-12-07T12:48:02Z"
+    "DXY": 104.69,
+    "WTI": 83.06,
+    "VIX": 22.78,
+    "asof": "2026-12-07T13:03:02Z"
   },
   "pulse": null,
   "today_label": "Sun 12/6",
@@ -1219,7 +1219,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Week sits 2-2.",
-  "board_asof": "2026-12-07T12:48:02Z",
+  "board_asof": "2026-12-07T13:03:02Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
