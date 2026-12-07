@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:59:56Z",
+  "generated_at": "2026-12-07T22:14:59Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47718,
-      "chg_pct": 2.6,
+      "last": 47697,
+      "chg_pct": 2.85,
       "history": [
-        46923,
         47162,
         47184,
         47108,
@@ -224,16 +223,16 @@
         47568,
         47573,
         47528,
-        47718
+        47718,
+        47697
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1451.23,
-      "chg_pct": 0.77,
+      "last": 1453.04,
+      "chg_pct": 0.96,
       "history": [
-        1460.74,
         1462.08,
         1457.64,
         1455.79,
@@ -272,16 +271,16 @@
         1451.52,
         1451.82,
         1449.45,
-        1451.23
+        1451.23,
+        1453.04
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.31,
-      "chg_pct": -3.64,
+      "last": 59.32,
+      "chg_pct": -3.41,
       "history": [
-        61.39,
         61.41,
         61.24,
         61.18,
@@ -320,7 +319,8 @@
         59.47,
         59.66,
         59.34,
-        59.31
+        59.31,
+        59.32
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -365,7 +365,7 @@
         719.66,
         720.48,
         720.35,
-        720.82,
+        720.81,
         720.43,
         721.11,
         721.14
@@ -490,7 +490,7 @@
         271.59,
         271.79,
         271.89,
-        271.69,
+        271.68,
         271.68,
         271.36,
         271.35,
@@ -703,7 +703,7 @@
         129.94,
         130.26,
         130.92,
-        130.83,
+        130.82,
         130.87
       ],
       "status": "watching",
@@ -751,7 +751,7 @@
         254.82,
         255.03,
         254.85,
-        255.32,
+        255.31,
         255.26
       ],
       "status": "watching",
@@ -847,7 +847,7 @@
         288.05,
         288.01,
         287.29,
-        287.76,
+        287.77,
         287.75
       ],
       "status": "watching",
@@ -1152,6 +1152,13 @@
     },
     {
       "tag": "MARKETS",
+      "title": "Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+      "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
+      "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+      "ts": "2026-12-07T21:55:04Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
       "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
       "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
@@ -1163,13 +1170,6 @@
       "summary": "Lilly CEO David Ricks spoke to CNBC about the company's obesity drug pipeline and new developments beyond the booming space.",
       "url": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
       "ts": "2026-12-07T21:25:21Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
-      "summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said.",
-      "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-      "ts": "2026-12-07T20:45:45Z"
     },
     {
       "tag": "OPTIONS",
@@ -1228,17 +1228,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47718,
+    "last": 47697,
     "high_24h": 48702,
-    "low_24h": 45612,
-    "chg_pct": 2.65
+    "low_24h": 45781,
+    "chg_pct": 2.9
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.65,
+    "DXY": 104.64,
     "WTI": 81.24,
     "VIX": 23.26,
-    "asof": "2026-12-07T21:59:56Z"
+    "asof": "2026-12-07T22:14:59Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1246,7 +1246,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-07T21:59:56Z",
+  "board_asof": "2026-12-07T22:14:59Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
