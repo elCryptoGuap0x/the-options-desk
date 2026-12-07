@@ -67,7 +67,7 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v4
         with:
-          repository: theoptionsdesk/robinhood-agent-private
+          repository: ${{ vars.CLERK_REPO }}   # repo variable (12/7): keeps the private repo name out of this public file
           ref: claude/jolly-johnson-b9u9wn
           token: ${{ secrets.DESK_TOKEN }}
           path: cal-repo
