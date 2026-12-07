@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:06:48Z",
+  "generated_at": "2026-12-07T02:21:50Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46858,
-      "chg_pct": 7.54,
+      "last": 46995,
+      "chg_pct": 8.0,
       "history": [
-        46586,
         46856,
         46592,
         46603,
@@ -211,16 +210,16 @@
         46289,
         46183,
         46146,
-        46858
+        46858,
+        46995
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1452.44,
-      "chg_pct": 7.23,
+      "last": 1458.61,
+      "chg_pct": 7.43,
       "history": [
-        1449.02,
         1456.07,
         1451.51,
         1450.3,
@@ -259,16 +258,16 @@
         1433.29,
         1432.81,
         1433.88,
-        1452.44
+        1452.44,
+        1458.61
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.41,
-      "chg_pct": 4.52,
+      "last": 61.73,
+      "chg_pct": 4.74,
       "history": [
-        62.08,
         62.81,
         62.35,
         62.36,
@@ -307,7 +306,8 @@
         60.86,
         60.69,
         60.6,
-        61.41
+        61.41,
+        61.73
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -528,7 +528,7 @@
         19.08,
         19.04,
         19.07,
-        19.07,
+        19.08,
         19.02,
         18.99,
         19.04,
@@ -828,7 +828,7 @@
         283.88,
         284.32,
         283.66,
-        283.71,
+        283.7,
         284.36,
         284.46,
         284.62,
@@ -1021,7 +1021,7 @@
         27.26,
         27.22,
         26.97,
-        27.41,
+        27.42,
         27.42,
         27.17,
         27.29,
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+      "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+      "ts": "2026-12-07T02:20:00Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
       "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
       "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
@@ -1150,13 +1157,6 @@
       "summary": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
       "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
       "ts": "2026-12-06T20:36:32Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-      "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
-      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-      "ts": "2026-12-06T20:23:06Z"
     },
     {
       "tag": "OPTIONS",
@@ -1215,17 +1215,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46858,
+    "last": 46995,
     "high_24h": 47139,
     "low_24h": 43426,
-    "chg_pct": 7.62
+    "chg_pct": 8.0
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.99,
-    "WTI": 83.92,
+    "DXY": 105.03,
+    "WTI": 84.1,
     "VIX": 21.67,
-    "asof": "2026-12-07T02:06:48Z"
+    "asof": "2026-12-07T02:21:50Z"
   },
   "pulse": null,
   "today_label": "Fri 12/4",
@@ -1233,7 +1233,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-07T02:06:48Z",
+  "board_asof": "2026-12-07T02:21:50Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
