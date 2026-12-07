@@ -1,3 +1,4 @@
+<meta charset="utf-8">
 <title>The Options Desk</title>
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 <meta name="description" content="Live 0DTE tracker for SPY and QQQ: VWAP, key levels, 0DTE open interest and session notes, plus real trades shown in percent only. Entertainment only. Not advice.">
@@ -390,6 +391,12 @@
     .board-strip { grid-template-columns: repeat(3, 1fr); }
   }
   /* ---- desk notes (12/4): event-driven session timeline ---- */
+  .commentary { display: flex; flex-direction: column; }
+  .cm-row { padding: 9px 0; border-bottom: 1px solid var(--border-soft); }
+  .cm-row:last-of-type { border-bottom: 0; }
+  .cm-t { font-family: var(--mono); font-size: 11px; color: var(--text-faint); font-variant-numeric: tabular-nums; margin-bottom: 3px; }
+  .cm-text { font-size: 14px; color: var(--text-dim); line-height: 1.5; }
+  .cm-row.latest .cm-text { color: var(--text); font-size: 15px; }
   .notes { display: flex; flex-direction: column; }
   .note-row { display: grid; grid-template-columns: 62px 10px 1fr; gap: 0 8px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid var(--border-soft); }
   .note-row:last-child { border-bottom: 0; }
@@ -939,6 +946,18 @@
     <div class="tracker-grid tracker-main" id="tracker-grid"></div>
   </section>
 
+  <!-- 12/7: Desk commentary -- the clerk's plain-English read of the
+       market (desk_commentary in feed.json, from the clerk's
+       commentary-DATE.json, filtered by scripts/desk_commentary.py so no
+       bias, setups or trade talk reaches the page). Hidden when empty. -->
+  <section class="desk-section" id="commentary-section" hidden>
+    <div class="tracker-head">
+      <div class="section-title">Desk commentary</div>
+      <div class="tracker-asof" id="commentary-asof"></div>
+    </div>
+    <div class="commentary" id="desk-commentary"></div>
+  </section>
+
   <!-- 12/4: "On the desk" became Desk notes -- a short, event-driven
        timeline of the session (desk_notes in feed.json, written by
        scripts/desk_notes.py from the clerk's 5-minute bars). The old
@@ -1450,6 +1469,35 @@
     }).join("") + (rows.length > 8 ?
       '<button class="notes-more" onclick="toggleNotes()">' + (_notesOpen ? "Show latest 8" : "Show all " + rows.length) + '</button>' : "");
   }
+  // Desk commentary (12/7): newest first; the latest 3 until "Show all".
+  // Text is escaped; it is shown only for today's session (or, outside
+  // market hours, labelled as the last session).
+  var _cmOpen = false;
+  function renderDeskCommentary(c, session) {
+    var sec = document.getElementById("commentary-section");
+    var el = document.getElementById("desk-commentary");
+    var asof = document.getElementById("commentary-asof");
+    if (!sec || !el) return;
+    var esc = function (x) { return String(x).replace(/[&<>"]/g, function (ch) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]; }); };
+    var today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Chicago" });
+    var open = session && session.market_state === "OPEN";
+    if (!c || !c.lines || !c.lines.length || (open && c.date !== today)) { sec.hidden = true; return; }
+    sec.hidden = false;
+    if (c.date !== today) {
+      var dd = new Date(c.date + "T12:00:00Z");
+      asof.textContent = "Last session · " + dd.toLocaleDateString("en-US", { weekday: "short", month: "numeric", day: "numeric", timeZone: "UTC" });
+    } else {
+      asof.textContent = "Today · as of " + (c.asof || "");
+    }
+    var rows = c.lines.slice().reverse();
+    var shown = _cmOpen ? rows : rows.slice(0, 3);
+    el.innerHTML = shown.map(function (x, k) {
+      return '<div class="cm-row' + (k === 0 ? " latest" : "") + '"><div class="cm-t">' + esc(String(x.t || "").replace(" CT", "") + " CT") +
+        '</div><div class="cm-text">' + esc(x.text) + '</div></div>';
+    }).join("") + (rows.length > 3 ?
+      '<button class="notes-more" onclick="toggleCommentary()">' + (_cmOpen ? "Show latest 3" : "Show all " + rows.length) + '</button>' : "");
+  }
+  window.toggleCommentary = function () { _cmOpen = !_cmOpen; if (window._lastFeed) renderDeskCommentary(window._lastFeed.desk_commentary, window._lastFeed.session); };
   window.toggleNotes = function () { _notesOpen = !_notesOpen; if (window._lastFeed) renderDeskNotes(window._lastFeed.desk_notes, window._lastFeed.session); };
 
   function renderTracker(t) {
@@ -2878,6 +2926,7 @@
     renderTracker(data.desk_tracker);
     renderTickets(data);
     window._lastFeed = data;
+    renderDeskCommentary(data.desk_commentary, data.session);
     renderDeskNotes(data.desk_notes, data.session);
     renderDeskBoard(data.desk_board, data.desk_events, data.session, data.tickets);
     renderDeskFreshness(data.desk_freshness, data.session, data.generated_at);

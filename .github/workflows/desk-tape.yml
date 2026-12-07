@@ -25,6 +25,7 @@ on:
       - scripts/live_feed.py
       - scripts/desk_tracker.py
       - scripts/desk_notes.py
+      - scripts/desk_commentary.py
       - scripts/clerk_fill.py
       - scripts/paper_feed.py
       - scripts/tape_update.py
@@ -80,6 +81,7 @@ jobs:
             logs/jj-clerk/state/leader-bars-*.json
             logs/jj-clerk/state/levels-*.json
             logs/jj-clerk/state/oi-*.json
+            logs/jj-clerk/state/commentary-*.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
@@ -99,6 +101,7 @@ jobs:
             python3 scripts/clerk_fill.py --state cal-repo/logs/jj-clerk/state || echo "clerk_fill failed -- continuing"
             python3 scripts/desk_tracker.py --state cal-repo/logs/jj-clerk/state || echo "desk_tracker failed -- continuing"
             python3 scripts/desk_notes.py --state cal-repo/logs/jj-clerk/state || echo "desk_notes failed -- continuing"
+            python3 scripts/desk_commentary.py --state cal-repo/logs/jj-clerk/state || echo "desk_commentary failed -- continuing"
             if git diff --quiet feed.json; then echo "No changes -- skipping commit."; exit 0; fi
             git add feed.json
             git commit -q -m "Desk tape $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
