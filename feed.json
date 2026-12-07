@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:17:44Z",
+  "generated_at": "2026-12-07T09:32:49Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48616,
-      "chg_pct": 10.46,
+      "last": 48409,
+      "chg_pct": 9.99,
       "history": [
-        46543,
         46487,
         45958,
         46289,
@@ -211,16 +210,16 @@
         48344,
         48413,
         48515,
-        48616
+        48616,
+        48409
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1511.69,
-      "chg_pct": 8.23,
+      "last": 1514.05,
+      "chg_pct": 8.54,
       "history": [
-        1432.96,
         1436.1,
         1423.08,
         1433.29,
@@ -259,16 +258,16 @@
         1506.44,
         1501.74,
         1503.05,
-        1511.69
+        1511.69,
+        1514.05
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.68,
-      "chg_pct": 5.98,
+      "last": 62.78,
+      "chg_pct": 6.61,
       "history": [
-        61.08,
         61.18,
         60.46,
         60.86,
@@ -307,7 +306,8 @@
         62.65,
         62.72,
         62.62,
-        62.68
+        62.68,
+        62.78
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -528,7 +528,7 @@
         19.08,
         19.04,
         19.07,
-        19.07,
+        19.08,
         19.02,
         18.99,
         19.04,
@@ -828,7 +828,7 @@
         283.88,
         284.32,
         283.66,
-        283.71,
+        283.7,
         284.36,
         284.46,
         284.62,
@@ -1021,7 +1021,7 @@
         27.26,
         27.22,
         26.97,
-        27.41,
+        27.42,
         27.42,
         27.17,
         27.29,
@@ -1132,10 +1132,10 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "\u2018Unfounded rumors\u2019: Binance CEO dismisses imminent quantum risk as bitcoin rebounds",
-      "summary": "",
+      "title": "\u2018Unfounded rumors\u2019: Binance co-CEO dismisses imminent quantum risk as bitcoin rebounds",
+      "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around the risk posed by quantum were based on \"unfounded rumors,\" and that he's accumulating more crypto.",
       "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
-      "ts": "2026-12-07T09:00:33Z"
+      "ts": "2026-12-07T09:30:20Z"
     },
     {
       "tag": "MARKETS",
@@ -1201,17 +1201,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48657,
+    "last": 48380,
     "high_24h": 48585,
     "low_24h": 44566,
-    "chg_pct": 10.62
+    "chg_pct": 10.03
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.69,
-    "WTI": 84.67,
-    "VIX": 21.97,
-    "asof": "2026-12-07T09:17:44Z"
+    "DXY": 104.71,
+    "WTI": 84.07,
+    "VIX": 21.72,
+    "asof": "2026-12-07T09:32:49Z"
   },
   "pulse": null,
   "today_label": "Sun 12/6",
@@ -1219,7 +1219,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Week sits 2-2.",
-  "board_asof": "2026-12-07T09:17:44Z",
+  "board_asof": "2026-12-07T09:32:49Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
