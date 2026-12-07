@@ -1,6 +1,6 @@
 # The Options Desk: public site
 
-Static GitHub Pages site (theoptionsdesk.github.io/the-options-desk): `index.html` renders `feed.json`. Since 2026-12-03 it shows the **real** trades of the agentic account (Robinhood account "MCP"), read from `data/trades.jsonl`. The paper-clerk weeks (11/30–12/2) were dropped. The Weeks rows before 10/2 are the closed record of an earlier real-money system; leave them as they are.
+Static GitHub Pages site (theoptionsdesk.github.io/the-options-desk; repo moved from the owner's personal account to the free `theoptionsdesk` organization on 12/7, old URLs redirect): `index.html` renders `feed.json`. Since 2026-12-03 it shows the **real** trades of the agentic account (Robinhood account "MCP"), read from `data/trades.jsonl`. The paper-clerk weeks (11/30–12/2) were dropped. The Weeks rows before 10/2 are the closed record of an earlier real-money system; leave them as they are.
 
 ## Who writes what (don't fight the bots)
 - `feed.json` is written by two GitHub Actions. **Don't hand-edit it**; change the script that writes the field instead.
