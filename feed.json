@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:47:47Z",
+  "generated_at": "2026-12-07T11:02:50Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47592,
-      "chg_pct": 6.3,
+      "last": 47495,
+      "chg_pct": 5.57,
       "history": [
-        46858,
         46995,
         46921,
         46910,
@@ -211,16 +210,16 @@
         48097,
         47943,
         47865,
-        47592
+        47592,
+        47495
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1485.2,
-      "chg_pct": 5.43,
+      "last": 1480.57,
+      "chg_pct": 4.76,
       "history": [
-        1452.44,
         1458.61,
         1455.49,
         1454.27,
@@ -259,16 +258,16 @@
         1502.71,
         1497.14,
         1492.45,
-        1485.2
+        1485.2,
+        1480.57
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.11,
-      "chg_pct": 4.12,
+      "last": 62.02,
+      "chg_pct": 3.51,
       "history": [
-        61.41,
         61.73,
         61.65,
         61.5,
@@ -307,7 +306,8 @@
         62.76,
         62.74,
         62.44,
-        62.11
+        62.11,
+        62.02
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+      "summary": "Asset managers entered Fed week heavily long the dollar, but November payrolls fell by 6,000, raising questions about the 2027 rate path.",
+      "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+      "ts": "2026-12-07T11:01:00Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
       "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
       "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
@@ -1150,13 +1157,6 @@
       "summary": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. intelligence points to little change on the frontline by spring.",
       "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
       "ts": "2026-12-07T09:54:25Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-      "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
-      "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-      "ts": "2026-12-07T07:26:07Z"
     }
   ],
   "calendar": [
@@ -1201,17 +1201,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47610,
+    "last": 47495,
     "high_24h": 48702,
     "low_24h": 44862,
-    "chg_pct": 6.34
+    "chg_pct": 5.57
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.67,
-    "WTI": 83.61,
-    "VIX": 22.02,
-    "asof": "2026-12-07T10:47:47Z"
+    "DXY": 104.66,
+    "WTI": 83.69,
+    "VIX": 22.1,
+    "asof": "2026-12-07T11:02:50Z"
   },
   "pulse": null,
   "today_label": "Sun 12/6",
@@ -1219,7 +1219,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Week sits 2-2.",
-  "board_asof": "2026-12-07T10:47:47Z",
+  "board_asof": "2026-12-07T11:02:50Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
