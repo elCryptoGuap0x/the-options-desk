@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:02:57Z",
+  "generated_at": "2026-12-07T12:17:56Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47585,
-      "chg_pct": 5.99,
+      "last": 47394,
+      "chg_pct": 5.07,
       "history": [
-        47059,
         46822,
         46824,
         46859,
@@ -211,16 +210,16 @@
         47741,
         47773,
         47568,
-        47585
+        47585,
+        47394
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1479.15,
-      "chg_pct": 5.43,
+      "last": 1475.38,
+      "chg_pct": 4.83,
       "history": [
-        1468.76,
         1462.71,
         1463.38,
         1461.76,
@@ -259,16 +258,16 @@
         1482.95,
         1483.59,
         1478.65,
-        1479.15
+        1479.15,
+        1475.38
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.18,
-      "chg_pct": 3.68,
+      "last": 61.87,
+      "chg_pct": 2.63,
       "history": [
-        61.5,
         61.28,
         61.28,
         61.17,
@@ -307,7 +306,8 @@
         61.99,
         62.38,
         62.21,
-        62.18
+        62.18,
+        61.87
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "SpaceX and Tesla terminate merger talks",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "ts": "2026-12-07T12:07:03Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
       "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
       "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
@@ -1146,17 +1153,10 @@
     },
     {
       "tag": "MARKETS",
-      "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-      "summary": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
-      "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-      "ts": "2026-12-07T11:08:31Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
-      "summary": "Asset managers entered Fed week heavily long the dollar, but November payrolls fell by 6,000, raising questions about the 2027 rate path.",
-      "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
-      "ts": "2026-12-07T11:01:00Z"
+      "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+      "summary": "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
+      "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
+      "ts": "2026-12-07T11:12:41Z"
     }
   ],
   "calendar": [
@@ -1201,17 +1201,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47562,
+    "last": 47394,
     "high_24h": 48702,
     "low_24h": 45612,
-    "chg_pct": 5.77
+    "chg_pct": 5.07
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.6,
-    "WTI": 83.2,
-    "VIX": 21.81,
-    "asof": "2026-12-07T12:02:57Z"
+    "DXY": 104.62,
+    "WTI": 83.05,
+    "VIX": 22.13,
+    "asof": "2026-12-07T12:17:56Z"
   },
   "pulse": null,
   "today_label": "Sun 12/6",
@@ -1219,7 +1219,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Week sits 2-2.",
-  "board_asof": "2026-12-07T12:02:57Z",
+  "board_asof": "2026-12-07T12:17:56Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
