@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T04:31:50Z",
+  "generated_at": "2026-12-07T04:46:52Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47265,
-      "chg_pct": 6.63,
+      "last": 47351,
+      "chg_pct": 7.42,
       "history": [
-        46682,
         46570,
         46702,
         46675,
@@ -211,16 +210,16 @@
         47117,
         47160,
         47128,
-        47265
+        47265,
+        47351
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1471.73,
-      "chg_pct": 5.34,
+      "last": 1472.34,
+      "chg_pct": 5.84,
       "history": [
-        1450.73,
         1449.33,
         1453.97,
         1452.0,
@@ -259,16 +258,16 @@
         1467.11,
         1467.62,
         1466.74,
-        1471.73
+        1471.73,
+        1472.34
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.48,
-      "chg_pct": 4.27,
+      "last": 61.44,
+      "chg_pct": 4.58,
       "history": [
-        62.02,
         62.04,
         62.19,
         62.08,
@@ -307,7 +306,8 @@
         61.41,
         61.4,
         61.26,
-        61.48
+        61.48,
+        61.44
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+      "summary": "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
+      "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
+      "ts": "2026-12-07T04:36:05Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
       "summary": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported.",
       "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
@@ -1150,13 +1157,6 @@
       "summary": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
       "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
       "ts": "2026-12-07T02:47:29Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
-      "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
-      "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
-      "ts": "2026-12-07T02:20:00Z"
     },
     {
       "tag": "OPTIONS",
@@ -1208,17 +1208,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47265,
+    "last": 47332,
     "high_24h": 47406,
     "low_24h": 43426,
-    "chg_pct": 6.56
+    "chg_pct": 7.4
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.99,
-    "WTI": 84.38,
+    "DXY": 105.0,
+    "WTI": 84.44,
     "VIX": 21.67,
-    "asof": "2026-12-07T04:31:50Z"
+    "asof": "2026-12-07T04:46:52Z"
   },
   "pulse": null,
   "today_label": "Sun 12/6",
@@ -1226,7 +1226,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Week sits 2-2.",
-  "board_asof": "2026-12-07T04:31:50Z",
+  "board_asof": "2026-12-07T04:46:52Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
