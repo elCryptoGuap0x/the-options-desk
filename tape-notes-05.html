@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tape Notes · Issue 05</title>
+  <style>
+    :root { --bg:#0c1014;--panel:#141a21;--line:#24303c;--ink:#e8edf2;--muted:#8b9aab;--dim:#5e6d7c;--gold:#c9b37a;--good:#3a8f5c;--bad:#a4483f; }
+    *{box-sizing:border-box} html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Iowan Old Style",Palatino,Georgia,serif}
+    .wrap{max-width:440px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column}
+    header.top{padding:14px 18px 8px;display:flex;justify-content:space-between;font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+    .stage{flex:1;padding:8px 16px 12px}
+    article.page{display:none;background:var(--panel);border:1px solid var(--line);border-radius:14px;min-height:620px;padding:22px 20px 18px}
+    article.page.on{display:block}
+    .kicker{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+    h1{font-weight:500;font-size:24px;line-height:1.15;margin:0 0 12px}
+    h2{font-weight:500;font-size:19px;line-height:1.2;margin:0 0 10px}
+    p{font-size:15px;line-height:1.45;color:#d5dde6;margin:0 0 9px}
+    p.fine{font-size:12px;color:var(--muted);line-height:1.45}
+    ul{margin:0 0 10px;padding:0 0 0 16px}
+    li{margin:0 0 6px;font-size:14.5px;line-height:1.4;color:#d5dde6}
+    .box{border:1px solid var(--line);border-radius:10px;padding:9px 11px;margin:8px 0 10px;font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;line-height:1.4}
+    .box b{color:var(--gold)}
+    table{width:100%;border-collapse:collapse;font-family:ui-sans-serif,system-ui,sans-serif;font-size:12.5px;margin:8px 0 12px}
+    th,td{text-align:left;padding:5px 4px;border-bottom:1px solid var(--line);color:#d5dde6}
+    th{color:var(--dim);font-weight:600;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+    nav.bar{display:flex;align-items:center;gap:8px;padding:6px 16px 20px;font-family:ui-sans-serif,system-ui,sans-serif}
+    button{background:#1c242e;color:var(--ink);border:1px solid var(--line);border-radius:50%;width:34px;height:34px;padding:0;cursor:pointer;font-size:17px;display:flex;align-items:center;justify-content:center}
+    button:hover{border-color:var(--gold);color:var(--gold)}
+    button:disabled{opacity:.35;cursor:default;border-color:var(--line);color:var(--ink)}
+    .dots{flex:1;display:flex;justify-content:center;gap:4px;flex-wrap:wrap}
+    .dots i{width:6px;height:6px;border-radius:50%;background:#2a3542;display:inline-block}
+    .dots i.on{background:var(--gold)}
+    .pg{color:var(--dim);font-size:11px;min-width:48px;text-align:right}
+    .term{color:var(--gold);border-bottom:1px dashed var(--gold)}
+    dl.glossary dt{font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;color:var(--gold);margin:12px 0 2px}
+    dl.glossary dt:first-child{margin-top:0}
+    dl.glossary dd{margin:0 0 2px;font-size:13.5px;line-height:1.42;color:#d5dde6}
+    .ex-tag{display:inline-block;font-family:ui-sans-serif,system-ui,sans-serif;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);border:1px solid var(--line);border-radius:4px;padding:1px 5px;margin-bottom:8px}
+    .viz-caption{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10.5px;color:var(--dim);text-align:center;margin:6px 0 12px}
+    .updown{display:flex;justify-content:center;gap:28px;margin:10px 0 4px}
+    .updown-col{text-align:center;font-family:ui-sans-serif,system-ui,sans-serif}
+    .updown-arrow{font-size:30px;line-height:1;margin-bottom:4px}
+    .updown-col.call .updown-arrow{color:var(--good)}
+    .updown-col.put .updown-arrow{color:var(--bad)}
+    .updown-col b{display:block;font-size:11px;color:var(--ink)}
+    .updown-col span{font-size:9px;color:var(--dim)}
+    .split{display:flex;gap:8px;margin:6px 0 4px}
+    .split-cell{flex:1;border:1px solid var(--line);border-radius:8px;padding:10px 8px;text-align:center;font-family:ui-sans-serif,system-ui,sans-serif}
+    .split-cell b{display:block;font-size:12.5px;color:var(--gold);margin-bottom:2px}
+    .split-cell span{font-size:9.5px;color:var(--dim)}
+    .w-tenor{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:6px 0 4px}
+    .w-tenor-cell{text-align:center}
+    .w-tenor-tube{position:relative;width:20px;height:44px;margin:0 auto 6px;border:1px solid var(--line);border-radius:6px;background:#1a222b;overflow:hidden}
+    .w-tenor-tube i{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(201,179,122,.55),rgba(201,179,122,.25))}
+    .w-tenor-cell b{display:block;font-family:ui-sans-serif,system-ui,sans-serif;font-size:10.5px;color:var(--gold)}
+    .w-tenor-cell span{font-family:ui-sans-serif,system-ui,sans-serif;font-size:8.5px;color:var(--dim)}
+    .mock-ticket{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-family:ui-sans-serif,system-ui,sans-serif;font-size:12px}
+    .mock-ticket .mt-row{display:flex;justify-content:space-between;margin-bottom:4px}
+    .mock-ticket .mt-row:last-child{margin-bottom:0}
+    .mock-ticket .mt-lab{color:var(--dim)}
+    .mock-ticket .mt-val{color:var(--ink);font-weight:600}
+    .lv{font-family:ui-sans-serif,system-ui,sans-serif;font-size:12.5px;border:1px solid var(--line);border-radius:10px;padding:8px 11px;margin:8px 0 10px}
+    .lv div{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid var(--line)}
+    .lv div:last-child{border-bottom:0}
+    .lv .now{color:var(--gold)}
+    .lv .itm{color:#7cc49a} .lv .otm{color:#d48a82}
+  </style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><span>The Options Desk</span><span>Issue 05 · Free</span></header>
+<div class="stage">
+
+<article class="page on">
+  <p class="kicker">Tape Notes · 05</p>
+  <h1>The levels on this site</h1>
+  <p>The Desk tracker and Desk notes use a handful of standard reference prices that many intraday traders watch. This issue explains what each one is and how it is calculated.</p>
+  <div class="box"><b>Job:</b> definitions, not signals. A level is a place where something happened before, not a promise about what happens next. Not advice.</div>
+</article>
+
+<article class="page">
+  <p class="kicker">01 · VWAP</p>
+  <h2>The day's average price, weighted by volume</h2>
+  <p><span class="term">VWAP</span> (volume-weighted average price) is the average price everyone paid today, with heavier trading counting more. It starts fresh at the open and is recalculated on every 5-minute bar from (high + low + close) ÷ 3 × volume.</p>
+  <p>Above VWAP means the price is higher than the average trade of the day so far; below means lower. The tracker's ▲ / ■ / ▼ compares each ticker with its own VWAP, within a 0.05% band counting as "at."</p>
+  <div class="box"><b>Yield:</b> VWAP is a description of the day so far. It moves as the day goes on.</div>
+</article>
+
+<article class="page">
+  <p class="kicker">02 · Prior-day levels</p>
+  <h2>Yesterday's high, low and close</h2>
+  <div class="lv">
+    <div><span>Prior-day high (PDH)</span><span>yesterday's top</span></div>
+    <div><span>Prior close (PDC)</span><span>yesterday's last price</span></div>
+    <div><span>Prior-day low (PDL)</span><span>yesterday's bottom</span></div>
+  </div>
+  <p>These mark where buyers and sellers stopped yesterday. Today's % change on the tracker is measured from the <span class="term">prior close</span>. Opening above or below it is a <span class="term">gap</span> up or down.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">03 · Premarket levels</p>
+  <h2>The high and low before the open</h2>
+  <p>SPY and QQQ trade before the 8:30 CT open, on thinner volume. The <span class="term">premarket high</span> (PMH) and <span class="term">premarket low</span> (PML) are the extremes of that early session.</p>
+  <p>Because fewer shares trade premarket, these levels are rougher than the regular-session ones, but they show how far the market reached before most participants arrived.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">04 · Held vs poked</p>
+  <h2>How Desk notes describe a level</h2>
+  <ul>
+    <li><b>Held:</b> three 5-minute closes in a row on the far side of a level. The note says it "broke above … and held" or "lost … and stayed below."</li>
+    <li><b>Poked:</b> a close past the level, then a close back on the original side before three. The note says it "poked over … but closed back under."</li>
+    <li><b>New high or low of the day:</b> a new extreme after the first 30 minutes, noted at most once an hour.</li>
+  </ul>
+  <div class="box"><b>Yield:</b> these are descriptions of what price did, using a fixed rule. They are not entries, exits or predictions.</div>
+</article>
+
+<article class="page">
+  <p class="kicker">05 · Open interest</p>
+  <h2>How many contracts are still open</h2>
+  <p><span class="term">Open interest</span> (OI) is the number of option contracts at a strike that exist and haven't been closed or expired. It is counted once a day, overnight, so it doesn't change during the session.</p>
+  <p>It is not volume (contracts traded today) and it doesn't say who is long or short. A big number at one strike means a lot of positions are tied to that price at expiry, nothing more.</p>
+  <div class="box"><b>Yield:</b> on the tracker, the brightest call and put bars are just the strikes with the most open contracts.</div>
+</article>
+
+<article class="page">
+  <p class="kicker">06 · Breadth</p>
+  <h2>The nine leaders</h2>
+  <p>SPY and QQQ are baskets. A few very large companies (NVDA, AAPL, MSFT, AMZN, META, GOOGL, AVGO, TSLA) and the chip ETF SMH carry much of the weight. The hourly "Leaders: N of 9 above their VWAP" note is a quick read on <span class="term">breadth</span>: whether the move is broad or carried by a few names.</p>
+  <p class="fine">Issue 00 is 0DTE itself. Issues 01–04 are the instrument, the cost of trading it, time, and reading a loss. Not advice.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">Glossary · Issue 05</p>
+  <h2>Starred terms, in order</h2>
+  <dl class="glossary">
+    <dt>VWAP</dt><dd>Volume-weighted average price of the session so far.</dd>
+    <dt>Prior close</dt><dd>Yesterday's last regular-session price; the base for today's % change.</dd>
+    <dt>Gap</dt><dd>Opening above or below the prior close.</dd>
+    <dt>Premarket high / low</dt><dd>The extremes of trading before the 8:30 CT open.</dd>
+    <dt>Open interest</dt><dd>Contracts at a strike still open, counted once a day.</dd>
+    <dt>Breadth</dt><dd>How many names share a move, versus a few carrying it.</dd>
+  </dl>
+</article>
+
+</div>
+<nav class="bar">
+  <button id="prev" type="button" aria-label="Previous page">&larr;</button>
+  <div class="dots" id="dots"></div>
+  <span class="pg" id="pg">1 / 8</span>
+  <button id="next" type="button" aria-label="Next page">&rarr;</button>
+</nav>
+</div>
+<script>
+const pages=[...document.querySelectorAll("article.page")];
+const dots=document.getElementById("dots"),pg=document.getElementById("pg"),prev=document.getElementById("prev"),next=document.getElementById("next");
+let i=0; pages.forEach(()=>dots.appendChild(document.createElement("i")));
+function show(n){i=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,k)=>p.classList.toggle("on",k===i));[...dots.children].forEach((d,k)=>d.classList.toggle("on",k===i));pg.textContent=(i+1)+" / "+pages.length;prev.disabled=i===0;next.disabled=i===pages.length-1;}
+prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key===" "){e.preventDefault();show(i+1)}if(e.key==="ArrowLeft")show(i-1)});
+let x0=null;const st=document.querySelector(".stage");
+st.addEventListener("touchstart",e=>{x0=e.changedTouches[0].screenX},{passive:true});
+st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].screenX-x0;if(dx<-40)show(i+1);if(dx>40)show(i-1);x0=null});
+show(0);
+</script>
+</body>
+</html>
