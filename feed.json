@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:32:49Z",
+  "generated_at": "2026-12-07T09:47:49Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48409,
-      "chg_pct": 9.99,
+      "last": 48154,
+      "chg_pct": 8.85,
       "history": [
-        46487,
         45958,
         46289,
         46183,
@@ -211,16 +210,16 @@
         48413,
         48515,
         48616,
-        48409
+        48409,
+        48154
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1514.05,
-      "chg_pct": 8.54,
+      "last": 1503.78,
+      "chg_pct": 7.46,
       "history": [
-        1436.1,
         1423.08,
         1433.29,
         1432.81,
@@ -259,16 +258,16 @@
         1501.74,
         1503.05,
         1511.69,
-        1514.05
+        1514.05,
+        1503.78
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 62.78,
-      "chg_pct": 6.61,
+      "chg_pct": 6.24,
       "history": [
-        61.18,
         60.46,
         60.86,
         60.69,
@@ -307,6 +306,7 @@
         62.72,
         62.62,
         62.68,
+        62.78,
         62.78
       ],
       "status": "tracked",
@@ -1132,6 +1132,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+      "summary": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. intelligence points to little change on the frontline by spring.",
+      "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+      "ts": "2026-12-07T09:43:34Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+      "summary": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
+      "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+      "ts": "2026-12-07T09:36:11Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "\u2018Unfounded rumors\u2019: Binance co-CEO dismisses imminent quantum risk as bitcoin rebounds",
       "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around the risk posed by quantum were based on \"unfounded rumors,\" and that he's accumulating more crypto.",
       "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
@@ -1139,24 +1153,10 @@
     },
     {
       "tag": "MARKETS",
-      "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-      "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
-      "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-      "ts": "2026-12-07T07:26:07Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles",
       "summary": "China\u2019s vast carbon emissions and its enormous push into green technology paint a complex picture.",
       "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
       "ts": "2026-12-07T06:47:44Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
-      "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
-      "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-      "ts": "2026-12-07T05:49:05Z"
     }
   ],
   "calendar": [
@@ -1201,17 +1201,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48380,
+    "last": 48163,
     "high_24h": 48585,
     "low_24h": 44566,
-    "chg_pct": 10.03
+    "chg_pct": 8.85
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.71,
-    "WTI": 84.07,
-    "VIX": 21.72,
-    "asof": "2026-12-07T09:32:49Z"
+    "DXY": 104.73,
+    "WTI": 83.62,
+    "VIX": 21.42,
+    "asof": "2026-12-07T09:47:49Z"
   },
   "pulse": null,
   "today_label": "Sun 12/6",
@@ -1219,7 +1219,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Week sits 2-2.",
-  "board_asof": "2026-12-07T09:32:49Z",
+  "board_asof": "2026-12-07T09:47:49Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
