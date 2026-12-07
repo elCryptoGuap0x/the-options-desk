@@ -5,7 +5,7 @@ desk_tracker.py -- puts the clerk's market and options tracking on the site.
 Added 12/3 (user: "update the site with the session's market and options
 info"). The clerk (the RH-Agentic-Backup session, trading retired 12/3)
 tracks SPY, QQQ and nine leaders and commits its state every 5 minutes to
-robinhood-agent-private, branch claude/jolly-johnson-b9u9wn,
+the clerk's private repo (repo variable CLERK_REPO), branch claude/jolly-johnson-b9u9wn,
 logs/jj-clerk/state/. desk-tape.yml checks those files out read-only and
 runs this script, which writes ONE field: feed["desk_tracker"].
 
