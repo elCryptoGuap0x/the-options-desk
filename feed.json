@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:04:37Z",
+  "generated_at": "2026-12-07T19:34:37Z",
   "session": {
     "day_label": "MON",
     "market_state": "OPEN",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47523,
-      "chg_pct": 3.04,
+      "last": 47510,
+      "chg_pct": 3.12,
       "history": [
-        47585,
         47394,
         47162,
         46886,
@@ -224,16 +223,16 @@
         48117,
         47903,
         47751,
-        47523
+        47523,
+        47510
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1456.07,
-      "chg_pct": 0.78,
+      "last": 1453.37,
+      "chg_pct": 1.1,
       "history": [
-        1479.15,
         1475.38,
         1466.54,
         1463.03,
@@ -272,16 +271,16 @@
         1470.49,
         1467.39,
         1463.68,
-        1456.07
+        1456.07,
+        1453.37
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.61,
-      "chg_pct": -3.43,
+      "last": 59.46,
+      "chg_pct": -3.7,
       "history": [
-        62.18,
         61.87,
         61.74,
         61.5,
@@ -320,21 +319,16 @@
         60.56,
         60.47,
         60.02,
-        59.61
+        59.61,
+        59.46
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 720.32,
-      "chg_pct": -1.07,
+      "last": 719.5,
+      "chg_pct": -1.18,
       "history": [
-        722.61,
-        721.56,
-        721.63,
-        722.01,
-        721.49,
-        721.67,
         721.11,
         720.33,
         720.51,
@@ -367,22 +361,22 @@
         720.61,
         720.28,
         719.59,
-        720.16,
-        720.32
+        720.29,
+        720.75,
+        720.4,
+        720.63,
+        719.93,
+        719.6,
+        719.59,
+        719.5
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "QQQ": {
-      "last": 643.04,
-      "chg_pct": -1.74,
+      "last": 642.36,
+      "chg_pct": -1.84,
       "history": [
-        645.57,
-        644.27,
-        644.17,
-        645.03,
-        644.21,
-        644.41,
         643.58,
         642.68,
         643.2,
@@ -415,22 +409,22 @@
         643.42,
         643.14,
         642.23,
-        642.96,
-        643.04
+        643.07,
+        643.78,
+        643.42,
+        643.61,
+        642.92,
+        642.47,
+        642.45,
+        642.36
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 503.99,
-      "chg_pct": -0.7,
+      "last": 503.68,
+      "chg_pct": -0.76,
       "history": [
-        506.18,
-        505.35,
-        505.49,
-        505.54,
-        505.37,
-        505.55,
         505.32,
         504.9,
         504.78,
@@ -461,24 +455,24 @@
         504.97,
         504.82,
         504.38,
-        504.17,
+        504.15,
         503.86,
-        503.99,
-        503.99
+        504.1,
+        504.19,
+        504.17,
+        504.22,
+        503.74,
+        503.71,
+        503.67,
+        503.68
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "IWM": {
-      "last": 271.76,
-      "chg_pct": -1.46,
+      "last": 271.21,
+      "chg_pct": -1.66,
       "history": [
-        273.09,
-        272.67,
-        272.67,
-        272.57,
-        272.41,
-        272.45,
         272.16,
         271.93,
         272.05,
@@ -511,22 +505,22 @@
         271.93,
         271.79,
         271.59,
-        271.76,
-        271.76
+        271.79,
+        271.89,
+        271.68,
+        271.68,
+        271.36,
+        271.35,
+        271.24,
+        271.21
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 20.8,
-      "chg_pct": 6.12,
+      "last": 20.92,
+      "chg_pct": 6.73,
       "history": [
-        20.16,
-        20.33,
-        20.36,
-        20.35,
-        20.44,
-        20.48,
         20.55,
         20.73,
         20.73,
@@ -559,22 +553,22 @@
         20.72,
         20.78,
         20.91,
-        20.82,
-        20.8
+        20.79,
+        20.74,
+        20.77,
+        20.75,
+        20.88,
+        20.91,
+        20.92,
+        20.92
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "AAPL": {
-      "last": 347.62,
-      "chg_pct": 0.51,
+      "last": 348.2,
+      "chg_pct": 0.67,
       "history": [
-        347.75,
-        347.46,
-        347.72,
-        347.53,
-        346.93,
-        347.02,
         347.33,
         347.03,
         346.39,
@@ -607,22 +601,22 @@
         347.91,
         347.73,
         347.66,
-        347.51,
-        347.62
+        347.6,
+        347.82,
+        347.79,
+        347.94,
+        347.85,
+        348.04,
+        348.25,
+        348.2
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "MSFT": {
-      "last": 452.2,
-      "chg_pct": 0.49,
+      "last": 451.51,
+      "chg_pct": 0.34,
       "history": [
-        454.35,
-        452.96,
-        453.02,
-        453.27,
-        453.14,
-        453.8,
         453.93,
         453.91,
         453.58,
@@ -655,22 +649,22 @@
         452.32,
         452.36,
         451.99,
-        452.31,
-        452.2
+        452.11,
+        452.56,
+        452.26,
+        452.14,
+        451.95,
+        452.08,
+        451.43,
+        451.52
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "NVDA": {
-      "last": 129.76,
-      "chg_pct": -6.52,
+      "last": 129.34,
+      "chg_pct": -6.82,
       "history": [
-        131.57,
-        132.18,
-        131.74,
-        132.37,
-        131.65,
-        131.68,
         130.92,
         130.08,
         130.72,
@@ -703,22 +697,22 @@
         129.76,
         129.79,
         129.59,
-        129.7,
-        129.76
+        129.77,
+        129.96,
+        129.76,
+        129.82,
+        129.57,
+        129.25,
+        129.42,
+        129.34
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "AMZN": {
-      "last": 255.02,
-      "chg_pct": 0.2,
+      "last": 254.64,
+      "chg_pct": 0.05,
       "history": [
-        256.32,
-        255.66,
-        255.58,
-        256.07,
-        255.67,
-        255.84,
         255.68,
         255.16,
         255.62,
@@ -751,22 +745,22 @@
         255.09,
         254.88,
         254.73,
-        254.98,
-        255.02
+        255.02,
+        255.24,
+        255.12,
+        255.32,
+        255.01,
+        254.88,
+        254.58,
+        254.64
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "META": {
-      "last": 652.37,
-      "chg_pct": 4.26,
+      "last": 651.17,
+      "chg_pct": 4.07,
       "history": [
-        653.46,
-        652.28,
-        654.02,
-        657.39,
-        656.45,
-        656.03,
         654.44,
         653.99,
         653.23,
@@ -799,22 +793,22 @@
         651.91,
         650.6,
         650.28,
-        652.33,
-        652.37
+        652.52,
+        653.18,
+        652.78,
+        653.11,
+        652.26,
+        650.54,
+        650.85,
+        651.17
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "GOOGL": {
-      "last": 288.61,
-      "chg_pct": 1.21,
+      "last": 288.42,
+      "chg_pct": 1.14,
       "history": [
-        289.88,
-        288.85,
-        289.12,
-        289.4,
-        289.45,
-        289.7,
         289.27,
         288.79,
         289.08,
@@ -847,22 +841,22 @@
         289.4,
         288.89,
         288.35,
-        288.62,
-        288.61
+        288.64,
+        289.29,
+        289.08,
+        289.17,
+        288.84,
+        288.27,
+        288.42,
+        288.42
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "TSLA": {
-      "last": 366.31,
-      "chg_pct": -10.8,
+      "last": 366.49,
+      "chg_pct": -10.75,
       "history": [
-        367.92,
-        367.62,
-        366.79,
-        365.94,
-        367.0,
-        367.45,
         367.0,
         366.6,
         367.96,
@@ -895,22 +889,22 @@
         366.63,
         366.23,
         365.95,
-        366.04,
-        366.31
+        366.78,
+        366.85,
+        366.43,
+        366.28,
+        366.29,
+        366.17,
+        366.33,
+        366.49
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "MSTR": {
-      "last": 64.39,
-      "chg_pct": -0.02,
+      "last": 64.92,
+      "chg_pct": 0.81,
       "history": [
-        65.26,
-        64.99,
-        64.97,
-        64.82,
-        64.53,
-        65.23,
         64.83,
         64.07,
         63.75,
@@ -943,22 +937,22 @@
         64.52,
         64.56,
         64.26,
-        64.34,
-        64.39
+        64.4,
+        64.86,
+        64.86,
+        64.79,
+        64.74,
+        64.89,
+        64.89,
+        64.92
       ],
       "status": "ruled out",
       "why": "Not in play."
     },
     "COIN": {
-      "last": 97.8,
-      "chg_pct": 7.09,
+      "last": 97.76,
+      "chg_pct": 7.06,
       "history": [
-        97.27,
-        97.58,
-        97.27,
-        97.18,
-        97.44,
-        98.08,
         97.71,
         97.33,
         97.56,
@@ -991,22 +985,22 @@
         98.31,
         98.13,
         97.63,
-        97.79,
-        97.8
+        97.81,
+        98.11,
+        98.17,
+        98.1,
+        97.9,
+        97.87,
+        97.65,
+        97.76
       ],
       "status": "ruled out",
       "why": "Not in play."
     },
     "IBIT": {
-      "last": 26.87,
-      "chg_pct": -2.47,
+      "last": 26.91,
+      "chg_pct": -2.34,
       "history": [
-        27.05,
-        26.95,
-        27.08,
-        27.15,
-        27.07,
-        27.15,
         27.01,
         26.84,
         26.84,
@@ -1039,22 +1033,22 @@
         27.03,
         26.98,
         26.86,
-        26.88,
-        26.87
+        26.87,
+        26.97,
+        26.94,
+        26.98,
+        26.92,
+        26.93,
+        26.9,
+        26.91
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "IREN": {
-      "last": 13.32,
-      "chg_pct": -8.0,
+      "last": 13.3,
+      "chg_pct": -8.15,
       "history": [
-        13.75,
-        13.75,
-        13.68,
-        13.73,
-        13.66,
-        13.72,
         13.64,
         13.57,
         13.57,
@@ -1087,22 +1081,22 @@
         13.4,
         13.4,
         13.32,
+        13.33,
+        13.36,
+        13.29,
         13.32,
-        13.32
+        13.3,
+        13.29,
+        13.28,
+        13.3
       ],
       "status": "ruled out",
       "why": "Not in play."
     },
     "XLE": {
-      "last": 62.95,
-      "chg_pct": 0.06,
+      "last": 62.75,
+      "chg_pct": -0.25,
       "history": [
-        62.94,
-        62.89,
-        62.92,
-        62.89,
-        62.9,
-        62.9,
         62.87,
         62.79,
         62.79,
@@ -1134,9 +1128,15 @@
         62.9,
         62.89,
         62.87,
-        62.83,
-        62.92,
-        62.94
+        62.84,
+        62.96,
+        62.97,
+        62.9,
+        62.9,
+        62.82,
+        62.78,
+        62.75,
+        62.75
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -1145,31 +1145,31 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "summary": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Huang.",
+      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+      "ts": "2026-12-07T19:34:01Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia",
+      "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
+      "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+      "ts": "2026-12-07T19:31:44Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "ts": "2026-12-07T19:17:18Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
       "summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
       "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-      "ts": "2026-12-07T18:59:09Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "The Fed is likely to raise interest rates on Dec. 9 \u2014 here's what that means for borrowers",
-      "summary": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter percentage point at its December meeting.",
-      "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-      "ts": "2026-12-07T18:39:32Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Kalshi traders caught holding \u2018worthless\u2019 Tesla-SpaceX merger tickets after deal talks fail",
-      "summary": "Kalshi traders placed a 55% chance that a merger between SpaceX and Tesla will happen before 2028 despite SEC filings showing such talks have terminated.",
-      "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
-      "ts": "2026-12-07T18:31:19Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Uncle Nearest whiskey founders charged in $250M fraud",
-      "summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said.",
-      "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-      "ts": "2026-12-07T18:28:22Z"
+      "ts": "2026-12-07T19:07:59Z"
     },
     {
       "tag": "OPTIONS",
@@ -1221,17 +1221,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47513,
+    "last": 47529,
     "high_24h": 48702,
     "low_24h": 45612,
-    "chg_pct": 3.04
+    "chg_pct": 3.16
   },
   "macro": {
-    "10Y": 5.01,
-    "DXY": 104.61,
-    "WTI": 81.97,
-    "VIX": 23.66,
-    "asof": "2026-12-07T19:04:33Z"
+    "10Y": 5.02,
+    "DXY": 104.69,
+    "WTI": 81.83,
+    "VIX": 23.6,
+    "asof": "2026-12-07T19:34:33Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1239,96 +1239,96 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-07T19:04:33Z",
+  "board_asof": "2026-12-07T19:34:33Z",
   "desk_tracker": {
     "date": "2026-12-07",
-    "asof": "1:00 PM CT (5-minute bars)",
+    "asof": "1:30 PM CT (5-minute bars)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 719.59,
+        "price": 719.6,
         "chg_pct": -1.18,
-        "ref": 721.94,
+        "ref": 721.83,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "QQQ",
-        "price": 642.23,
-        "chg_pct": -1.88,
-        "ref": 644.6,
+        "price": 642.47,
+        "chg_pct": -1.85,
+        "ref": 644.53,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "NVDA",
-        "price": 129.59,
-        "chg_pct": -6.52,
-        "ref": 129.88,
+        "price": 129.25,
+        "chg_pct": -6.77,
+        "ref": 129.87,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "AAPL",
-        "price": 347.66,
-        "chg_pct": 0.57,
-        "ref": 348.42,
+        "price": 348.04,
+        "chg_pct": 0.68,
+        "ref": 348.38,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "MSFT",
-        "price": 451.99,
-        "chg_pct": 0.44,
-        "ref": 454.44,
+        "price": 452.07,
+        "chg_pct": 0.46,
+        "ref": 454.34,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "AMZN",
-        "price": 254.73,
-        "chg_pct": 0.14,
-        "ref": 255.84,
+        "price": 254.88,
+        "chg_pct": 0.2,
+        "ref": 255.8,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "META",
-        "price": 650.28,
-        "chg_pct": 3.94,
-        "ref": 651.39,
+        "price": 650.54,
+        "chg_pct": 3.98,
+        "ref": 651.44,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "GOOGL",
-        "price": 288.35,
-        "chg_pct": 1.07,
-        "ref": 289.32,
+        "price": 288.26,
+        "chg_pct": 1.04,
+        "ref": 289.3,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "AVGO",
-        "price": 309.29,
+        "price": 309.3,
         "chg_pct": -2.4,
-        "ref": 307.74,
+        "ref": 307.84,
         "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 365.95,
-        "chg_pct": -10.85,
-        "ref": 364.72,
+        "price": 366.17,
+        "chg_pct": -10.8,
+        "ref": 364.79,
         "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "SMH",
-        "price": 422.31,
-        "chg_pct": -4.19,
-        "ref": 421.65,
+        "price": 422.25,
+        "chg_pct": -4.21,
+        "ref": 421.74,
         "ref_name": "VWAP",
         "state": "above"
       }
@@ -1339,31 +1339,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 736.2,
-          "dist": 16.61
+          "dist": 16.6
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 729.86,
-          "dist": 10.27
+          "dist": 10.26
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 728.16,
-          "dist": 8.57
+          "dist": 8.56
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 725.66,
-          "dist": 6.07
+          "dist": 6.06
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 724.52,
-          "dist": 4.93
+          "dist": 4.92
         }
       ],
       "QQQ": [
@@ -1371,31 +1371,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 663.9,
-          "dist": 21.67
+          "dist": 21.43
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 655.25,
-          "dist": 13.02
+          "dist": 12.78
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 654.55,
-          "dist": 12.32
+          "dist": 12.08
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 652.06,
-          "dist": 9.83
+          "dist": 9.59
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 646.36,
-          "dist": 4.13
+          "dist": 3.89
         }
       ]
     },
@@ -1467,7 +1467,7 @@
   },
   "desk_notes": {
     "date": "2026-12-07",
-    "asof": "1:00 PM CT",
+    "asof": "1:30 PM CT",
     "notes": [
       {
         "t": "8:30 AM CT",
@@ -1585,32 +1585,8 @@
   },
   "desk_commentary": {
     "date": "2026-12-07",
-    "asof": "1:00 PM CT",
+    "asof": "1:30 PM CT",
     "lines": [
-      {
-        "t": "09:45 CT",
-        "text": "Stocks slipped back: SPY fell to about 722.75 (down 0.7%) and QQQ to about 645.7 (down 1.3%), each giving up the prior bar's small gains. Tesla pushed to about 368.8 (down 10.2%) and Meta to about 652.9 (up 4.3%), while Bitcoin eased to about 47,560, up only 0.1% on the day."
-      },
-      {
-        "t": "09:50 CT",
-        "text": "SPY dropped to a new low of the day at about 721.66 and closed the five-minute bar near 721.76 (down 0.9%), on its heaviest volume in an hour. QQQ fell to about 644.5 (down 1.5%), the semiconductor ETF slid to about 421.9 (down 4.3%), and small caps (IWM) hit their weakest level of the day, down 1.1%."
-      },
-      {
-        "t": "09:55 CT",
-        "text": "SPY dipped to a new low of the day near 721.3 but recovered to close the five-minute bar at about 722.6 (down 0.8%), and QQQ rebounded to about 645.6 (down 1.35%). Chip stocks bounced, with Nvidia at 131.6 (down 5.2%) and the semiconductor ETF at 423.6 (down 3.9%), and Bitcoin rose to about 47,800, up 0.7% on the day."
-      },
-      {
-        "t": "10:00 CT",
-        "text": "Stocks gave back the bounce: SPY closed at its low of the bar near 721.56 (down 0.9%), just above the day's low of 721.34, and QQQ slipped to about 644.3 (down 1.55%). Nvidia kept climbing to about 132.2 (down 4.8%), but Tesla, Apple and Microsoft eased and gold and silver fell about 0.8% and 2.9%."
-      },
-      {
-        "t": "10:05 CT",
-        "text": "SPY set another low of the day at 721.00 but closed the bar near 721.63 (down 0.9%), and QQQ held about 644.2 (down 1.6%), both on lighter volume. Meta rose to about 654 (up 4.5%) while Nvidia, Broadcom and the semiconductor ETF eased slightly, and Bitcoin held near 47,850, up about 0.7%."
-      },
-      {
-        "t": "10:10 CT",
-        "text": "Stocks edged higher: SPY rose to about 722.0 (down 0.8%) and QQQ to about 645.0 (down 1.4%), on light volume. Meta jumped to about 657.4 (up 5.1%), its best level of the day, and Nvidia climbed back to about 132.4 (down 4.6%), while Bitcoin rose to about 47,950, up nearly 1% on the day."
-      },
       {
         "t": "10:15 CT",
         "text": "Stocks drifted lower again: SPY slipped to about 721.5 (down 0.9%) and QQQ to about 644.2 (down 1.55%), with volume still light. Apple fell to about 347 (up 0.3% on the day) while Meta held near 656.5 (up 4.9%), and Bitcoin eased to about 47,840, up 0.7%."
@@ -1746,6 +1722,30 @@
       {
         "t": "13:00 CT",
         "text": "Selling picks up into the top of the hour: SPY closes on its low at 719.59 on its heaviest volume in half an hour, and QQQ slides to 642.23, just above its recent lows. Nvidia drops to about -6.6%, Meta slips below +4%, and the chip ETF SMH falls to about -4.2%."
+      },
+      {
+        "t": "13:05 CT",
+        "text": "A rebound on lighter volume: SPY recovers to 720.29 and QQQ to 643.07, with Meta back above +4.2% and Tesla trimming its loss to about -10.7%. Nvidia and Broadcom stabilize near -6.5% and -2.4%, and bitcoin is flat on the day."
+      },
+      {
+        "t": "13:10 CT",
+        "text": "The recovery continues: SPY rises to 720.75 and QQQ to 643.78, with the chip ETF SMH narrowing its loss to about -3.8% and Alphabet back above +1.3%. Nvidia sits near -6.4%, Tesla near -10.7%, and Microsoft and Apple hold gains of roughly 0.6%."
+      },
+      {
+        "t": "13:15 CT",
+        "text": "A quiet, lower-volume pullback: SPY eases to 720.41 and QQQ to 643.42, both within a narrow range. Nvidia is near -6.5%, Meta near +4.3%, Tesla near -10.8%, and the chip ETF SMH is down about 3.9%."
+      },
+      {
+        "t": "13:20 CT",
+        "text": "Another tight, rangebound bar: SPY edges up to 720.63 and QQQ to 643.61, with oil sliding to about -1.5% on the day. Apple is up about 0.6%, Nvidia is near -6.5%, Meta near +4.4%, and Tesla near -10.8%."
+      },
+      {
+        "t": "13:25 CT",
+        "text": "A modest dip: SPY slips to 719.93, just under 720, and QQQ to 642.92. Nvidia drifts down to about -6.7%, SMH to -4.1%, and Meta eases to roughly +4.2%, while Apple and Alphabet hold their gains."
+      },
+      {
+        "t": "13:30 CT",
+        "text": "Another slow slide: SPY drifts to 719.60 and QQQ to 642.47, with Nvidia sliding to about -6.9%, Meta below +4%, and the chip ETF SMH near -4.2%. Oil is down about 1.7%, and Apple and Microsoft hold small gains."
       }
     ]
   }
