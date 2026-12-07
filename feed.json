@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46642,
-      "chg_pct": 1.47,
+      "last": 46637,
+      "chg_pct": 1.46,
       "history": [
-        47265,
         47351,
         47438,
         47675,
@@ -211,16 +210,16 @@
         46426,
         46701,
         46661,
-        46642
+        46642,
+        46637
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1457.24,
-      "chg_pct": 2.77,
+      "last": 1459.12,
+      "chg_pct": 2.47,
       "history": [
-        1471.73,
         1472.34,
         1479.78,
         1491.44,
@@ -259,16 +258,16 @@
         1456.59,
         1461.52,
         1455.06,
-        1457.24
+        1457.24,
+        1459.12
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.01,
-      "chg_pct": 0.42,
+      "last": 61.06,
+      "chg_pct": 0.51,
       "history": [
-        61.48,
         61.44,
         61.69,
         62.01,
@@ -307,7 +306,8 @@
         61.2,
         61.25,
         60.95,
-        61.01
+        61.01,
+        61.06
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -528,7 +528,7 @@
         19.08,
         19.04,
         19.07,
-        19.08,
+        19.07,
         19.02,
         18.99,
         19.04,
@@ -828,7 +828,7 @@
         283.88,
         284.32,
         283.66,
-        283.7,
+        283.71,
         284.36,
         284.46,
         284.62,
@@ -1021,7 +1021,7 @@
         27.26,
         27.22,
         26.97,
-        27.42,
+        27.41,
         27.42,
         27.17,
         27.29,
@@ -1132,6 +1132,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+      "summary": "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
+      "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+      "ts": "2026-12-07T14:10:40Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+      "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
+      "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+      "ts": "2026-12-07T14:09:44Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
       "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
       "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
@@ -1143,20 +1157,6 @@
       "summary": "Mercedes-Benz workers agreed to work an extra 2.5 hours a week without pay under a tentative deal to keep the automaker\u2019s German factories open.",
       "url": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
       "ts": "2026-12-07T13:49:33Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
-      "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
-      "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
-      "ts": "2026-12-07T13:32:35Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
-      "summary": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. intelligence points to little change on the frontline by spring.",
-      "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
-      "ts": "2026-12-07T13:20:35Z"
     }
   ],
   "calendar": [
@@ -1201,17 +1201,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46602,
+    "last": 46613,
     "high_24h": 48702,
     "low_24h": 45612,
-    "chg_pct": 1.51
+    "chg_pct": 1.38
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 104.64,
-    "WTI": 83.59,
-    "VIX": 22.82,
-    "asof": "2026-12-07T14:03:12Z"
+    "DXY": 104.67,
+    "WTI": 83.31,
+    "VIX": 22.77,
+    "asof": "2026-12-07T14:18:13Z"
   },
   "pulse": null,
   "today_label": "Sun 12/6",
@@ -1219,7 +1219,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Week sits 2-2.",
-  "board_asof": "2026-12-07T14:03:12Z",
+  "board_asof": "2026-12-07T14:18:13Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
