@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:27:33Z",
+  "generated_at": "2026-12-07T02:36:50Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46921,
-      "chg_pct": 7.51,
+      "last": 46910,
+      "chg_pct": 7.34,
       "history": [
-        46592,
         46603,
         46685,
         46637,
@@ -211,16 +210,16 @@
         46146,
         46858,
         46995,
-        46921
+        46921,
+        46910
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1455.49,
-      "chg_pct": 6.9,
+      "last": 1454.27,
+      "chg_pct": 6.67,
       "history": [
-        1451.51,
         1450.3,
         1447.26,
         1443.75,
@@ -259,16 +258,16 @@
         1433.88,
         1452.44,
         1458.61,
-        1455.49
+        1455.49,
+        1454.27
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.65,
-      "chg_pct": 4.19,
+      "last": 61.5,
+      "chg_pct": 4.21,
       "history": [
-        62.35,
         62.36,
         62.03,
         62.03,
@@ -307,7 +306,8 @@
         60.6,
         61.41,
         61.73,
-        61.65
+        61.65,
+        61.5
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -528,7 +528,7 @@
         19.08,
         19.04,
         19.07,
-        19.08,
+        19.07,
         19.02,
         18.99,
         19.04,
@@ -828,7 +828,7 @@
         283.88,
         284.32,
         283.66,
-        283.7,
+        283.71,
         284.36,
         284.46,
         284.62,
@@ -1021,7 +1021,7 @@
         27.26,
         27.22,
         26.97,
-        27.42,
+        27.41,
         27.42,
         27.17,
         27.29,
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+      "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
+      "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+      "ts": "2026-12-07T02:30:31Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
       "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
       "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
@@ -1152,17 +1159,17 @@
       "ts": "2026-12-06T21:51:06Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Jensen Huang\u2019s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
-      "summary": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
-      "ts": "2026-12-06T20:36:32Z"
-    },
-    {
       "tag": "OPTIONS",
       "title": "Market Metrics That Matter: Cboe FX November Volume Highlights",
       "summary": "In November 2026, Cboe FX Spot ADV reached $63.1 billion, a 27.2% increase from $49.6 billion in November 2025.",
       "url": "https://www.cboe.com/insights/posts/market-metrics-that-matter-cboe-fx-november-volume-highlights/",
+      "ts": "2026-12-04T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Market Gets a One-Two Punch",
+      "summary": "The market got hit hard with a double whammy today, and even some potential relief on the interest rate front couldn't cushion the blow. Reports that OpenAI is falling short of its revenue targets had the market stumbling toward the ropes, ",
+      "url": "https://www.cboe.com/insights/posts/market-gets-a-one-two-punch/",
       "ts": "2026-12-04T05:00:00Z"
     }
   ],
@@ -1208,17 +1215,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46921,
+    "last": 46910,
     "high_24h": 47139,
     "low_24h": 43426,
-    "chg_pct": 7.51
+    "chg_pct": 7.31
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 105.03,
-    "WTI": 84.18,
+    "DXY": 105.04,
+    "WTI": 84.17,
     "VIX": 21.67,
-    "asof": "2026-12-07T02:27:33Z"
+    "asof": "2026-12-07T02:36:50Z"
   },
   "pulse": null,
   "today_label": "Fri 12/4",
@@ -1226,7 +1233,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-07T02:27:33Z",
+  "board_asof": "2026-12-07T02:36:50Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
