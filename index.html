@@ -1300,6 +1300,15 @@
     var parts = new Date().toLocaleTimeString("en-US", { hour12: false, hour: "2-digit", minute: "2-digit", timeZone: "America/Chicago" }).split(":");
     return parseInt(parts[0], 10) * 60 + parseInt(parts[1], 10);
   }
+  // 12/7 (user: "status should read pre market instead of market closed"):
+  // a trading day's morning before the 8:30 open, from 3:00 CT when
+  // extended-hours trading starts. The feed marks such a morning with
+  // next_open "TODAY ..." (tape_update.py), so holidays and weekends stay
+  // CLOSED.
+  function isPreMarket(session) {
+    var m = ctMinutesNow();
+    return /^TODAY/.test(session.next_open || "") && m >= 3 * 60 && m < 8 * 60 + 30;
+  }
   function isPastOwnClose() {
     return ctMinutesNow() >= 15 * 60; // 3:00 PM CT / 4:00 PM ET close
   }
@@ -1538,6 +1547,8 @@
       text.textContent = "IN TRADE";
     } else if (session.market_state === "WEEKEND") {
       text.textContent = "CLOSED FOR WEEKEND";
+    } else if (session.market_state === "CLOSED" && isPreMarket(session)) {
+      text.textContent = "PRE-MARKET";
     } else if (session.market_state === "CLOSED") {
       text.textContent = "MARKET CLOSED";
     } else if (session.market_state === "OPEN") {
