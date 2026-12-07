@@ -378,10 +378,10 @@ INDEX = """<!DOCTYPE html>
 """
 
 REDIRECT = """<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8" /><meta http-equiv="refresh" content="0; url=tape-notes-index.html" />
-<title>Tape Notes</title><link rel="canonical" href="tape-notes-index.html" /></head>
+<html lang="en"><head><meta charset="utf-8" /><meta http-equiv="refresh" content="0; url=book.html#contents" />
+<title>Tape Notes</title><link rel="canonical" href="book.html" /></head>
 <body style="background:#0c1014;color:#e8edf2;font-family:system-ui,sans-serif;padding:24px">
-Tape Notes moved: <a href="tape-notes-index.html" style="color:#c9b37a">see all issues</a>.</body></html>
+Tape Notes is now a free book: <a href="book.html#contents" style="color:#c9b37a">0DTE: Dumb Traders Exist</a>.</body></html>
 """
 
 NEXT_UP = "Issue 08, reading an options chain"
@@ -397,9 +397,11 @@ def main():
                      f'        <div class="issue-head"><span>Issue {n:02d}</span>{start}</div>\n'
                      f'        <div class="issue-title">{html.escape(it["title"])}</div>\n'
                      f'        <div class="issue-body">{html.escape(it["blurb"], quote=False)}</div>\n      </a>')
-    (ROOT / "tape-notes-index.html").write_text(INDEX.format(items="\n".join(items), next_up=NEXT_UP))
+    # 12/7: the issues became the book (scripts/build_book.py -> book.html);
+    # both old hub URLs forward to its contents page.
+    (ROOT / "tape-notes-index.html").write_text(REDIRECT)
     (ROOT / "tape-notes.html").write_text(REDIRECT)
-    print(f"[build_tape_notes] wrote {len(ISSUES)} issues, index, redirect")
+    print(f"[build_tape_notes] wrote {len(ISSUES)} chapter pages and the hub redirects")
 
 
 if __name__ == "__main__":
