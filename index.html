@@ -309,6 +309,7 @@
   .pass-lines { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border-soft); font-family: var(--mono); font-size: 11.5px; color: var(--text-faint); line-height: 1.8; }
   .pass-lines-title { font-size: 9px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-faint); margin-bottom: 4px; }
   .macro-section { margin: 28px 0 0; }
+  .macro-section.macro-rail { margin: 0; }
   .macro-strip {
     display: flex; flex-wrap: wrap; gap: 8px 22px;
     font-family: var(--mono); font-size: 12.5px; color: var(--text);
@@ -419,6 +420,20 @@
   .c-SPY { color: #6aa8ff; } .c-QQQ { color: #b794f6; } .c-NVDA { color: #56d364; } .c-AAPL { color: #3ddbd9; }
   .c-MSFT { color: #ff922b; } .c-AMZN { color: #f5c542; } .c-META { color: #ff7ad9; } .c-GOOGL { color: #b5e853; }
   .c-AVGO { color: #d6a36a; } .c-TSLA { color: #ff8a80; } .c-SMH { color: #a5b8d0; }
+  .tracker-main { grid-template-columns: 1fr 1fr; }
+  .tracker-main .tk-chip { padding: 11px 13px; }
+  .tracker-main .tk-price { font-size: 24px; }
+  .tracker-main .tk-chg { font-size: 12px; }
+  .tracker-more { margin-top: 22px; }
+  .leaders-card h4 .ld-sub { text-transform: none; letter-spacing: 0; color: var(--text-faint); margin-left: 6px; font-size: 10.5px; }
+  .ld-list { display: grid; grid-template-columns: 1fr; column-gap: 28px; }
+  @media (min-width: 700px) { .ld-list { grid-template-columns: 1fr 1fr; } }
+  .ld-row { display: grid; grid-template-columns: 58px 1fr 64px 62px; align-items: baseline; gap: 6px; font-family: var(--mono); font-size: 12.5px; padding: 6px 0; border-bottom: 1px solid var(--border-soft); }
+  .ld-row .tk-sym { font-size: 12.5px; }
+  .ld-px { color: var(--text); text-align: right; font-variant-numeric: tabular-nums; }
+  .ld-chg { text-align: right; font-variant-numeric: tabular-nums; }
+  .ld-chg.good { color: var(--good); } .ld-chg.bad { color: var(--bad); }
+  .ld-row .tk-state { text-align: right; font-size: 10px; }
   .tracker-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
   @media (max-width: 700px) { .tracker-pair { grid-template-columns: 1fr; } }
   .tracker-card { background: var(--surface); border: 1px solid var(--border-soft); border-radius: 8px; padding: 12px 14px; min-width: 0; }
@@ -921,10 +936,7 @@
       <div class="section-title">Desk tracker</div>
       <div class="tracker-asof" id="tracker-asof"></div>
     </div>
-    <div class="tracker-grid" id="tracker-grid"></div>
-    <div class="tracker-pair" id="tracker-levels"></div>
-    <div class="tracker-pair" id="tracker-oi"></div>
-    <div class="tracker-note" id="tracker-note"></div>
+    <div class="tracker-grid tracker-main" id="tracker-grid"></div>
   </section>
 
   <!-- 12/4: "On the desk" became Desk notes -- a short, event-driven
@@ -938,6 +950,18 @@
     </div>
     <div class="notes" id="desk-notes"></div>
     <div class="desk-freshness" id="desk-freshness"></div>
+  </section>
+
+  <!-- 12/6 layout: SPY/QQQ cards, then Desk notes, then the nine
+       leaders as a compact table, key levels and open interest. -->
+  <section class="tracker-section tracker-more" id="tracker-more" hidden>
+    <div class="tracker-card leaders-card">
+      <h4>Leaders <span class="ld-sub">vs VWAP · change on the day</span></h4>
+      <div class="ld-list" id="tracker-leaders"></div>
+    </div>
+    <div class="tracker-pair" id="tracker-levels"></div>
+    <div class="tracker-pair" id="tracker-oi"></div>
+    <div class="tracker-note" id="tracker-note"></div>
   </section>
 
   <!-- 12/4 reorder: the tracker and notes lead (they update all day);
@@ -1047,27 +1071,24 @@
     </div>
 
     <div class="rail-right">
-      <section>
-        <div class="section-title">Market board</div>
-        <div class="board-strip" id="board-strip"></div>
-        <button class="board-more-btn" id="board-more-btn" type="button" hidden onclick="toggleBoardAll()"></button>
-        <div class="board-foot" id="board-foot"></div>
+      <!-- 12/6: the crypto-heavy Market board was dropped (SPY/QQQ and the
+           leaders are in the Desk tracker); Macro moved up into its rail. -->
+      <!-- Added 9/18: real, free numbers below the fold instead of a third
+           copy of the tape -- 10Y/DXY/WTI/VIX last print (Yahoo) and BTC's
+           real 24h range (CoinGecko), both already fetched by the 24/7
+           Action. Hidden entirely if neither field is present yet rather
+           than show an empty strip. -->
+      <section class="macro-section macro-rail" id="macro-section" hidden>
+        <div class="section-title">Macro</div>
+        <div class="macro-strip" id="macro-strip"></div>
+        <div class="macro-asof" id="macro-asof"></div>
+        <div class="btc-range-line" id="btc-range-line"></div>
       </section>
     </div>
 
   </div>
 
-  <!-- Added 9/18: real, free numbers below the fold instead of a third
-       copy of the tape -- 10Y/DXY/WTI/VIX last print (Yahoo) and BTC's
-       real 24h range (CoinGecko), both already fetched by the 24/7
-       Action. Hidden entirely if neither field is present yet rather
-       than show an empty strip. -->
-  <section class="macro-section" id="macro-section" hidden>
-    <div class="section-title">Macro</div>
-    <div class="macro-strip" id="macro-strip"></div>
-    <div class="macro-asof" id="macro-asof"></div>
-    <div class="btc-range-line" id="btc-range-line"></div>
-  </section>
+
 
   <section class="weeks-section">
     <div class="section-title">Weeks</div>
@@ -1347,7 +1368,8 @@
       var arms = (session.market_state === "WEEKEND" && session.desk_arms)
         ? (" Desk arms " + session.desk_arms + ".")
         : "";
-      el.textContent = closedCaption + next + arms;
+      // 12/6: next open / arms time dropped here -- the top bar shows it
+      el.textContent = closedCaption;
     } else {
       el.textContent = "";
     }
@@ -1426,9 +1448,11 @@
 
   function renderTracker(t) {
     var sec = document.getElementById("tracker-section");
+    var more = document.getElementById("tracker-more");
     if (!sec) return;
-    if (!t || !t.tickers || !t.tickers.length) { sec.hidden = true; return; }
+    if (!t || !t.tickers || !t.tickers.length) { sec.hidden = true; if (more) more.hidden = true; return; }
     sec.hidden = false;
+    if (more) more.hidden = false;
     var esc = function (x) { return String(x).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
     var cls = function (sym) { return /^[A-Z]{1,6}$/.test(sym) ? " c-" + sym : ""; };
     var num = function (v, d) { return (typeof v === "number") ? v.toFixed(d === undefined ? 2 : d) : "—"; };
@@ -1441,7 +1465,15 @@
     }
     document.getElementById("tracker-asof").textContent = t.asof ? dayNote + "as of " + t.asof : "";
     var arrows = { above: "▲ above", below: "▼ below", at: "■ at" };
-    document.getElementById("tracker-grid").innerHTML = t.tickers.map(function (x) {
+    var isMain = function (x) { return x.sym === "SPY" || x.sym === "QQQ"; };
+    document.getElementById("tracker-leaders").innerHTML = t.tickers.filter(function (x) { return !isMain(x); }).map(function (x) {
+      var chg = typeof x.chg_pct === "number"
+        ? '<span class="ld-chg ' + (x.chg_pct >= 0 ? "good" : "bad") + '">' + (x.chg_pct >= 0 ? "+" : "") + x.chg_pct.toFixed(2) + "%</span>" : '<span class="ld-chg">—</span>';
+      return '<div class="ld-row"><span class="tk-sym' + cls(x.sym) + '">' + esc(x.sym) + '</span>' +
+        '<span class="ld-px">' + num(x.price) + '</span>' + chg +
+        '<span class="tk-state ' + esc(x.state) + '">' + (arrows[x.state] || "") + '</span></div>';
+    }).join("");
+    document.getElementById("tracker-grid").innerHTML = t.tickers.filter(isMain).map(function (x) {
       var chg = typeof x.chg_pct === "number"
         ? '<span class="tk-chg ' + (x.chg_pct >= 0 ? "good" : "bad") + '">' + (x.chg_pct >= 0 ? "+" : "") + x.chg_pct.toFixed(2) + "%</span>" : "";
       return '<div class="tk-chip"><div class="tk-top"><span class="tk-sym' + cls(x.sym) + '">' + esc(x.sym) + '</span>' +
@@ -1773,6 +1805,7 @@
   var _boardShowAll = false;
   function renderMarketBoard(board, session) {
     _lastBoard = board || {};
+    if (!document.getElementById("board-strip")) return;  // 12/6: board removed from the page
     // Server sends a fixed ~20-name universe now (site-build.py's
     // BOARD_UNIVERSE, added 9/18 -- real reversal of the 9/14 "grows
     // with whatever Watch is tracking" design, which read as a
@@ -2459,12 +2492,22 @@
     var parts = [];
     var session = data.session;
     if (session) {
-      var deskLabel = session.market_state === "OPEN"
-        ? "DESK OPEN"
-        : "DESK " + session.market_state + " · NEXT OPEN " + (session.next_open || "--");
+      // 12/6: "next open" lives in the top bar only (was shown 3 times)
+      var deskLabel = session.market_state === "OPEN" ? "MARKET OPEN" : "MARKET CLOSED";
       parts.push('<span class="ribbon-desk">' + deskLabel + "</span>");
     }
-    var board = data.market_board || {};
+    // 12/6: the ribbon follows the Desk tracker (SPY, QQQ, leaders) plus
+    // VIX and the 10Y instead of the old crypto-heavy market board.
+    var tk = (data.desk_tracker && data.desk_tracker.tickers) || [];
+    tk.forEach(function (x) {
+      if (typeof x.chg_pct !== "number") return;
+      var good = x.chg_pct >= 0;
+      parts.push(x.sym + " " + x.price.toFixed(2) + ' <span class="' + (good ? "good" : "bad") + '">' + (good ? "+" : "") + x.chg_pct.toFixed(2) + "%</span>");
+    });
+    var mac = data.macro || {};
+    if (typeof mac.VIX === "number") parts.push("VIX " + mac.VIX.toFixed(2));
+    if (typeof mac["10Y"] === "number") parts.push("10Y " + mac["10Y"].toFixed(2) + "%");
+    var board = tk.length ? {} : (data.market_board || {});
     // Fixed 9/18, real feedback: capping this at the top 10 movers meant
     // a day where crypto genuinely moved most (today) pushed every
     // steady-state name (SPY, QQQ, AAPL...) off the ribbon entirely --
