@@ -3,153 +3,60 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tape Notes · Issue 04</title>
-  <style>
-    :root { --bg:#0c1014;--panel:#141a21;--line:#24303c;--ink:#e8edf2;--muted:#8b9aab;--dim:#5e6d7c;--gold:#c9b37a;--good:#3a8f5c;--bad:#a4483f; }
-    *{box-sizing:border-box} html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Iowan Old Style",Palatino,Georgia,serif}
-    .wrap{max-width:440px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column}
-    header.top{padding:14px 18px 8px;display:flex;justify-content:space-between;font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
-    .stage{flex:1;padding:8px 16px 12px}
-    article.page{display:none;background:var(--panel);border:1px solid var(--line);border-radius:14px;min-height:620px;padding:22px 20px 18px}
-    article.page.on{display:block}
-    .kicker{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
-    h1{font-weight:500;font-size:24px;line-height:1.15;margin:0 0 12px}
-    h2{font-weight:500;font-size:19px;line-height:1.2;margin:0 0 10px}
-    p{font-size:15px;line-height:1.45;color:#d5dde6;margin:0 0 9px}
-    p.fine{font-size:12px;color:var(--muted);line-height:1.45}
-    ul{margin:0 0 10px;padding:0 0 0 16px}
-    li{margin:0 0 6px;font-size:14.5px;line-height:1.4;color:#d5dde6}
-    .box{border:1px solid var(--line);border-radius:10px;padding:9px 11px;margin:8px 0 10px;font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;line-height:1.4}
-    .box b{color:var(--gold)}
-    table{width:100%;border-collapse:collapse;font-family:ui-sans-serif,system-ui,sans-serif;font-size:12.5px;margin:8px 0 12px}
-    th,td{text-align:left;padding:5px 4px;border-bottom:1px solid var(--line);color:#d5dde6}
-    th{color:var(--dim);font-weight:600;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
-    nav.bar{display:flex;align-items:center;gap:8px;padding:6px 16px 20px;font-family:ui-sans-serif,system-ui,sans-serif}
-    button{background:#1c242e;color:var(--ink);border:1px solid var(--line);border-radius:50%;width:34px;height:34px;padding:0;cursor:pointer;font-size:17px;display:flex;align-items:center;justify-content:center}
-    button:hover{border-color:var(--gold);color:var(--gold)}
-    button:disabled{opacity:.35;cursor:default;border-color:var(--line);color:var(--ink)}
-    .dots{flex:1;display:flex;justify-content:center;gap:4px;flex-wrap:wrap}
-    .dots i{width:6px;height:6px;border-radius:50%;background:#2a3542;display:inline-block}
-    .dots i.on{background:var(--gold)}
-    .pg{color:var(--dim);font-size:11px;min-width:48px;text-align:right}
-    .term{color:var(--gold);border-bottom:1px dashed var(--gold)}
-    dl.glossary dt{font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;color:var(--gold);margin:12px 0 2px}
-    dl.glossary dt:first-child{margin-top:0}
-    dl.glossary dd{margin:0 0 2px;font-size:13.5px;line-height:1.42;color:#d5dde6}
-    .ex-tag{display:inline-block;font-family:ui-sans-serif,system-ui,sans-serif;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);border:1px solid var(--line);border-radius:4px;padding:1px 5px;margin-bottom:8px}
-    .viz-caption{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10.5px;color:var(--dim);text-align:center;margin:6px 0 12px}
-    .w1-row{display:flex;align-items:center;gap:10px;margin:5px 0}
-    .w1-lab{font-family:ui-sans-serif,system-ui,sans-serif;font-size:9px;letter-spacing:.06em;color:var(--dim);width:62px;flex-shrink:0;text-transform:uppercase}
-    .w1-line{flex:1;height:26px}
-    .w1-line svg{width:100%;height:100%;display:block}
-    .w1-dots{flex:1;display:flex;gap:3px}
-    .w1-dots i{flex:1;height:18px;border-radius:3px}
-    .w1-dots i.g{background:var(--good)}
-    .w1-dots i.r{background:var(--bad)}
-    .w4{display:flex;gap:3px;margin:8px 0 4px}
-    .w4 i{flex:1;height:18px;border-radius:3px}
-    .w4 i.g{background:var(--good)}
-    .w4 i.r{background:var(--bad)}
-    .grid4{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 4px}
-    .mini-ticket{border:1px solid var(--line);border-radius:8px;padding:8px 9px;font-family:ui-sans-serif,system-ui,sans-serif;font-size:10.5px;}
-    .mini-tag{display:inline-block;font-size:8px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);border-radius:4px;padding:1px 5px;margin-bottom:5px}
-    .mini-ticket .mrow{display:flex;justify-content:space-between;color:var(--dim);margin-bottom:2px}
-    .mini-ticket .mrow b{color:var(--ink);font-weight:600}
-    .mini-ticket .mcap{color:var(--muted);font-size:9.5px;margin-top:4px;line-height:1.3}
-  </style>
+  <title>Tape Notes · Issue 04 · Two clocks</title>
+  <link rel="stylesheet" href="tape-notes.css" />
   <link rel="stylesheet" href="tape-notes-charts.css" />
 </head>
 <body>
 <div class="wrap">
-<header class="top"><span>The Options Desk</span><span>Issue 04 · Free</span></header>
+<header class="top"><a href="tape-notes-index.html" style="color:inherit;text-decoration:none">Tape Notes</a><span>Issue 04 of 07 · Free</span></header>
 <div class="stage">
 
 <article class="page on">
   <p class="kicker">Tape Notes · 04</p>
-  <h1>Reading a loser</h1>
-  <p>A red ticket is data. It is not a personality test. Not advice.</p>
-  <div class="box"><b>Job:</b> separate tuition from malpractice. Education only. Not a post-mortem of any live name.</div>
+  <h1>Two clocks</h1>
+  <p>The stock runs on one clock: price. The option runs on two: price and time. They usually agree. This issue is about when they don't.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
 </article>
 
 <article class="page">
-  <p class="kicker">01 · Name the clock that killed it</p>
-  <span class="ex-tag">Example · not live tickets</span>
-  <h2>Four fake tickets, four different deaths</h2>
-  <div class="grid4">
-    <div class="mini-ticket"><span class="mini-tag">LATE</span>
-      <div class="mrow"><span>Side</span><b>Call</b></div>
-      <div class="mrow"><span>Fill</span><b>+9m after burst</b></div>
-      <div class="mcap">Impulse was over when the order landed.</div>
-    </div>
-    <div class="mini-ticket"><span class="mini-tag">THIN</span>
-      <div class="mrow"><span>Side</span><b>Put</b></div>
-      <div class="mrow"><span>Book</span><b>1.50×1 / 1.52×1</b></div>
-      <div class="mcap">Quote flicked, stock barely moved.</div>
-    </div>
-    <div class="mini-ticket"><span class="mini-tag">THESIS</span>
-      <div class="mrow"><span>Side</span><b>Call</b></div>
-      <div class="mrow"><span>Underlying</span><b>never broke level</b></div>
-      <div class="mcap">The stock never did the thing.</div>
-    </div>
-    <div class="mini-ticket"><span class="mini-tag">CLOCK</span>
-      <div class="mrow"><span>Side</span><b>Put</b></div>
-      <div class="mrow"><span>Underlying</span><b>right, late</b></div>
-      <div class="mcap">Stock finished the move after the contract died.</div>
-    </div>
-  </div>
-  <table>
-    <tr><th>What happened</th><th>Usual name</th><th>What it is</th></tr>
-    <tr><td>Underlying never did the thing</td><td>Thesis miss</td><td>Side or timing of the <em>stock</em></td></tr>
-    <tr><td>Underlying did it; premium did not</td><td>Two-clock miss</td><td>Decay, spread, or a move too small for this strike</td></tr>
-    <tr><td>Premium never printed green after entry</td><td>Late</td><td>Impulse was over at the fill</td></tr>
-  </table>
-  <div class="box"><b>Yield:</b> if you cannot put the ticket in one tag, you cannot learn from it. "Red" is not a diagnosis.</div>
+  <p class="kicker">01 · The worked example</p>
+  <h2>Right direction, losing contract</h2>
+  <!--chart:twoclocks--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Right direction, losing contract</span><span class="ex-tag">Model · illustrative</span></div><div class="tn-legend"><span><i style="background:#4a8be0"></i>SPY, % change</span><span><i style="background:#c4912a"></i>603 call, % change</span></div><svg viewBox="0 0 360 210" role="img" aria-label="SPY grinds up about a third of a percent while a 603 call loses more than half its value."><line x1="40" x2="346" y1="180.0" y2="180.0" stroke="#24303c" stroke-width="1"/><text x="35" y="183.5" text-anchor="end" class="ax">-60%</text><line x1="40" x2="346" y1="132.6" y2="132.6" stroke="#24303c" stroke-width="1"/><text x="35" y="136.1" text-anchor="end" class="ax">-40%</text><line x1="40" x2="346" y1="85.1" y2="85.1" stroke="#24303c" stroke-width="1"/><text x="35" y="88.6" text-anchor="end" class="ax">-20%</text><line x1="40" x2="346" y1="37.7" y2="37.7" stroke="#24303c" stroke-width="1"/><text x="35" y="41.2" text-anchor="end" class="ax">0%</text><line x1="40" x2="346" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="35" y="17.5" text-anchor="end" class="ax">+10%</text><text x="40.0" y="195" text-anchor="middle" class="ax">8:30</text><text x="123.5" y="195" text-anchor="middle" class="ax">10:00</text><text x="234.7" y="195" text-anchor="middle" class="ax">12:00</text><text x="346.0" y="195" text-anchor="middle" class="ax">2:00</text><line x1="40" x2="346" y1="37.7" y2="37.7" stroke="#8b9aab" stroke-width="1"/><path d="M40.0,37.7 L45.6,37.7 L51.1,37.7 L56.7,37.7 L62.3,37.7 L67.8,37.6 L73.4,37.6 L78.9,37.6 L84.5,37.6 L90.1,37.6 L95.6,37.6 L101.2,37.6 L106.8,37.5 L112.3,37.5 L117.9,37.5 L123.5,37.5 L129.0,37.5 L134.6,37.5 L140.1,37.5 L145.7,37.4 L151.3,37.4 L156.8,37.4 L162.4,37.4 L168.0,37.4 L173.5,37.4 L179.1,37.3 L184.7,37.3 L190.2,37.3 L195.8,37.3 L201.3,37.3 L206.9,37.3 L212.5,37.3 L218.0,37.2 L223.6,37.2 L229.2,37.2 L234.7,37.2 L240.3,37.2 L245.9,37.2 L251.4,37.2 L257.0,37.1 L262.5,37.1 L268.1,37.1 L273.7,37.1 L279.2,37.1 L284.8,37.1 L290.4,37.1 L295.9,37.0 L301.5,37.0 L307.1,37.0 L312.6,37.0 L318.2,37.0 L323.7,37.0 L329.3,37.0 L334.9,36.9 L340.4,36.9 L346.0,36.9" fill="none" stroke="#4a8be0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M40.0,37.7 L45.6,38.6 L51.1,39.6 L56.7,40.5 L62.3,41.5 L67.8,42.5 L73.4,43.6 L78.9,44.6 L84.5,45.7 L90.1,46.8 L95.6,48.0 L101.2,49.2 L106.8,50.4 L112.3,51.6 L117.9,52.9 L123.5,54.2 L129.0,55.6 L134.6,57.0 L140.1,58.4 L145.7,59.9 L151.3,61.4 L156.8,63.0 L162.4,64.6 L168.0,66.2 L173.5,67.9 L179.1,69.7 L184.7,71.5 L190.2,73.4 L195.8,75.3 L201.3,77.3 L206.9,79.3 L212.5,81.4 L218.0,83.6 L223.6,85.8 L229.2,88.2 L234.7,90.6 L240.3,93.1 L245.9,95.6 L251.4,98.3 L257.0,101.1 L262.5,104.0 L268.1,107.0 L273.7,110.1 L279.2,113.3 L284.8,116.7 L290.4,120.2 L295.9,123.9 L301.5,127.8 L307.1,131.8 L312.6,136.0 L318.2,140.5 L323.7,145.2 L329.3,150.2 L334.9,155.5 L340.4,161.1 L346.0,167.1" fill="none" stroke="#c4912a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="340.4" y="28.9" text-anchor="end" class="lb" fill="#d5dde6">SPY +0.34%</text><text x="340.4" y="183.1" text-anchor="end" class="lb" fill="#d5dde6">603 call -55%</text></svg><script type="application/json" class="tn-data">{"x": ["8:30", "8:42", "8:54", "9:06", "9:18", "9:30", "9:42", "9:54", "10:06", "10:18", "10:30", "10:42", "10:54", "11:06", "11:18", "11:30", "11:42", "11:54", "12:06", "12:18", "12:30", "12:42", "12:54", "1:06", "1:18", "1:30", "1:42", "1:54"], "series": [{"name": "SPY", "color": "#4a8be0", "fmt": "%", "v": [0.0, 0.01, 0.02, 0.04, 0.05, 0.06, 0.07, 0.09, 0.1, 0.11, 0.12, 0.14, 0.15, 0.16, 0.17, 0.18, 0.2, 0.21, 0.22, 0.23, 0.25, 0.26, 0.27, 0.28, 0.3, 0.31, 0.32, 0.33]}, {"name": "603 call", "color": "#c4912a", "fmt": "%", "v": [0.0, -0.8, -1.6, -2.5, -3.4, -4.3, -5.3, -6.4, -7.5, -8.7, -10.0, -11.3, -12.7, -14.2, -15.8, -17.5, -19.3, -21.3, -23.3, -25.6, -27.9, -30.5, -33.3, -36.3, -39.7, -43.3, -47.4, -52.0]}], "px": [40.0, 340.4], "py": [14, 180]}</script><figcaption>SPY climbs steadily from 600.00 to 602.03 by 2:00 CT. The 603 call, bought at $1.08 at the open, is worth $0.49: the move was real, but too small and too slow for the time it had.</figcaption></figure><!--/chart-->
+  <p>SPY rose all session with no pullback. The call still lost more than half its value, because the move was too small to reach the strike and too slow to beat the time decay.</p>
 </article>
 
 <article class="page">
-  <p class="kicker">02 · First minute is the tell</p>
-  <span class="ex-tag">Example · not a live ticket</span>
-  <h2>The fuse that never goes green</h2>
-  <div class="w4"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i></div>
-  <div class="viz-caption">Never green after entry, on a liquid contract, is usually late — not unlucky side.</div>
-  <p>The stock can still be "in play." You bought the tail. A quick spike through +15% then a straight line to the stop is often <b>quote + no lock</b>, not "the idea was garbage."</p>
-  <p>Stock finishes green, option finishes red: you learned issue 03. Do not "prove it" by holding to expiration.</p>
-</article>
-
-<article class="page">
-  <p class="kicker">03 · Clean vs sloppy</p>
-  <h2>Grade the process</h2>
-  <p><b>Clean loser:</b> tight market, fill near the quote you approved, stop or time cut as planned, dollars inside the cap. Tuition. Keep the rulebook.</p>
-  <p><b>Sloppy loser:</b> wide open, chase, no stop, extra size, "it should come back," held into the last hour because the day was already red.</p>
-  <div class="box"><b>Yield:</b> process-clean and $-red can coexist. Process-sloppy and $-green is the dangerous one.</div>
-</article>
-
-<article class="page">
-  <p class="kicker">04 · Do not average the autopsy</p>
-  <h2>One hero winner is not the system</h2>
-  <p>One hero winner plus four sloppy losers is not "the system works if you ignore the noise." The hero is the noise if n is small.</p>
-  <p>Write one line per ticket: <em>late / thin / thesis / clock / exit</em>. If the same word shows up four times in a week, that word is the work — not a new indicator.</p>
-</article>
-
-<article class="page">
-  <p class="kicker">05 · What a loser is not</p>
-  <h2>Guardrails</h2>
+  <p class="kicker">02 · Three things between the clocks</p>
+  <h2>Size, speed and path</h2>
   <ul>
-    <li>Not proof the opposite side would have paid (hindsight).</li>
-    <li>Not proof you should loosen the next entry.</li>
-    <li>Not proof you should skip the next valid tape.</li>
-    <li>One red 0DTE is a sample of one.</li>
+    <li><b>Size:</b> the move has to be big enough to get past the strike and the spread.</li>
+    <li><b>Speed:</b> it has to happen before time decay eats the extrinsic value.</li>
+    <li><b>Path:</b> a move that dips first can push an option's price down a lot before the stock recovers.</li>
   </ul>
-  <p class="fine">Issue 01 is the instrument, issue 03 is the two clocks. This issue is the <span class="term">autopsy</span>. Not advice.</p>
+  <div class="box"><b>Yield:</b> being right about direction is necessary, never sufficient.</div>
+</article>
+
+<article class="page">
+  <p class="kicker">03 · Flat is not neutral</p>
+  <h2>Time costs money every minute</h2>
+  <p>If the stock goes nowhere, a same-day option buyer loses value anyway: Issue 02's decay chart shows an at-the-money call losing most of its value by 2:00 with the stock pinned in place.</p>
+  <p>For the writer on the other side of that contract, the same flat afternoon is a gain.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">04 · Small move, big swing</p>
+  <h2>Option prices move more than the stock</h2>
+  <p>Because of gamma (Issue 02), a 0.2% wiggle in SPY can move a same-day option 20% or more. That swing isn't always a change in the bigger picture; it can just be <span class="term">quote noise</span> on a contract with little time left.</p>
+  <a class="next" href="tape-notes-05.html">Next: Issue 05 · Reading a loser →</a>
 </article>
 
 <article class="page">
   <p class="kicker">Glossary · Issue 04</p>
-  <h2>Starred terms, in order</h2>
+  <h2>Terms from this issue</h2>
   <dl class="glossary">
-    <dt>Thesis</dt><dd>The specific claim ("this push continues / this push is spent"). Not "I think the stock is good."</dd>
-    <dt>Late</dt><dd>Confirmation and fill happened after the burst that would have paid.</dd>
-    <dt>Autopsy</dt><dd>Review after the close, with fills and minutes, not mid-session rule rewriting.</dd>
+    <dt>Quote noise</dt><dd>An option's price moving a lot while the stock barely moves.</dd>
+    <dt>Time decay</dt><dd>See theta, Issue 02.</dd>
   </dl>
 </article>
 
@@ -157,7 +64,7 @@
 <nav class="bar">
   <button id="prev" type="button" aria-label="Previous page">&larr;</button>
   <div class="dots" id="dots"></div>
-  <span class="pg" id="pg">1 / 7</span>
+  <span class="pg" id="pg">1 / 6</span>
   <button id="next" type="button" aria-label="Next page">&rarr;</button>
 </nav>
 </div>
@@ -165,12 +72,12 @@
 const pages=[...document.querySelectorAll("article.page")];
 const dots=document.getElementById("dots"),pg=document.getElementById("pg"),prev=document.getElementById("prev"),next=document.getElementById("next");
 let i=0; pages.forEach(()=>dots.appendChild(document.createElement("i")));
-function show(n){i=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,k)=>p.classList.toggle("on",k===i));[...dots.children].forEach((d,k)=>d.classList.toggle("on",k===i));pg.textContent=(i+1)+" / "+pages.length;prev.disabled=i===0;next.disabled=i===pages.length-1;}
+function show(n){i=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,k)=>p.classList.toggle("on",k===i));[...dots.children].forEach((d,k)=>d.classList.toggle("on",k===i));pg.textContent=(i+1)+" / "+pages.length;prev.disabled=i===0;next.disabled=i===pages.length-1;window.scrollTo(0,0);}
 prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);
-document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key===" "){e.preventDefault();show(i+1)}if(e.key==="ArrowLeft")show(i-1)});
-let x0=null;const st=document.querySelector(".stage");
-st.addEventListener("touchstart",e=>{x0=e.changedTouches[0].screenX},{passive:true});
-st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].screenX-x0;if(dx<-40)show(i+1);if(dx>40)show(i-1);x0=null});
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();show(i+1)}if(e.key==="ArrowLeft")show(i-1)});
+let x0=null,y0=null;const st=document.querySelector(".stage");
+st.addEventListener("touchstart",e=>{if(e.target.closest("svg"))return;x0=e.changedTouches[0].screenX;y0=e.changedTouches[0].screenY},{passive:true});
+st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].screenX-x0,dy=e.changedTouches[0].screenY-y0;if(Math.abs(dx)>Math.abs(dy)){if(dx<-40)show(i+1);if(dx>40)show(i-1)}x0=null});
 show(0);
 </script>
 <script src="tape-notes-charts.js"></script>

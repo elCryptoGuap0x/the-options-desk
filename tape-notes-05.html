@@ -3,147 +3,61 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tape Notes · Issue 05</title>
-  <style>
-    :root { --bg:#0c1014;--panel:#141a21;--line:#24303c;--ink:#e8edf2;--muted:#8b9aab;--dim:#5e6d7c;--gold:#c9b37a;--good:#3a8f5c;--bad:#a4483f; }
-    *{box-sizing:border-box} html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Iowan Old Style",Palatino,Georgia,serif}
-    .wrap{max-width:440px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column}
-    header.top{padding:14px 18px 8px;display:flex;justify-content:space-between;font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
-    .stage{flex:1;padding:8px 16px 12px}
-    article.page{display:none;background:var(--panel);border:1px solid var(--line);border-radius:14px;min-height:620px;padding:22px 20px 18px}
-    article.page.on{display:block}
-    .kicker{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
-    h1{font-weight:500;font-size:24px;line-height:1.15;margin:0 0 12px}
-    h2{font-weight:500;font-size:19px;line-height:1.2;margin:0 0 10px}
-    p{font-size:15px;line-height:1.45;color:#d5dde6;margin:0 0 9px}
-    p.fine{font-size:12px;color:var(--muted);line-height:1.45}
-    ul{margin:0 0 10px;padding:0 0 0 16px}
-    li{margin:0 0 6px;font-size:14.5px;line-height:1.4;color:#d5dde6}
-    .box{border:1px solid var(--line);border-radius:10px;padding:9px 11px;margin:8px 0 10px;font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;line-height:1.4}
-    .box b{color:var(--gold)}
-    table{width:100%;border-collapse:collapse;font-family:ui-sans-serif,system-ui,sans-serif;font-size:12.5px;margin:8px 0 12px}
-    th,td{text-align:left;padding:5px 4px;border-bottom:1px solid var(--line);color:#d5dde6}
-    th{color:var(--dim);font-weight:600;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
-    nav.bar{display:flex;align-items:center;gap:8px;padding:6px 16px 20px;font-family:ui-sans-serif,system-ui,sans-serif}
-    button{background:#1c242e;color:var(--ink);border:1px solid var(--line);border-radius:50%;width:34px;height:34px;padding:0;cursor:pointer;font-size:17px;display:flex;align-items:center;justify-content:center}
-    button:hover{border-color:var(--gold);color:var(--gold)}
-    button:disabled{opacity:.35;cursor:default;border-color:var(--line);color:var(--ink)}
-    .dots{flex:1;display:flex;justify-content:center;gap:4px;flex-wrap:wrap}
-    .dots i{width:6px;height:6px;border-radius:50%;background:#2a3542;display:inline-block}
-    .dots i.on{background:var(--gold)}
-    .pg{color:var(--dim);font-size:11px;min-width:48px;text-align:right}
-    .term{color:var(--gold);border-bottom:1px dashed var(--gold)}
-    dl.glossary dt{font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;color:var(--gold);margin:12px 0 2px}
-    dl.glossary dt:first-child{margin-top:0}
-    dl.glossary dd{margin:0 0 2px;font-size:13.5px;line-height:1.42;color:#d5dde6}
-    .ex-tag{display:inline-block;font-family:ui-sans-serif,system-ui,sans-serif;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);border:1px solid var(--line);border-radius:4px;padding:1px 5px;margin-bottom:8px}
-    .viz-caption{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10.5px;color:var(--dim);text-align:center;margin:6px 0 12px}
-    .updown{display:flex;justify-content:center;gap:28px;margin:10px 0 4px}
-    .updown-col{text-align:center;font-family:ui-sans-serif,system-ui,sans-serif}
-    .updown-arrow{font-size:30px;line-height:1;margin-bottom:4px}
-    .updown-col.call .updown-arrow{color:var(--good)}
-    .updown-col.put .updown-arrow{color:var(--bad)}
-    .updown-col b{display:block;font-size:11px;color:var(--ink)}
-    .updown-col span{font-size:9px;color:var(--dim)}
-    .split{display:flex;gap:8px;margin:6px 0 4px}
-    .split-cell{flex:1;border:1px solid var(--line);border-radius:8px;padding:10px 8px;text-align:center;font-family:ui-sans-serif,system-ui,sans-serif}
-    .split-cell b{display:block;font-size:12.5px;color:var(--gold);margin-bottom:2px}
-    .split-cell span{font-size:9.5px;color:var(--dim)}
-    .w-tenor{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:6px 0 4px}
-    .w-tenor-cell{text-align:center}
-    .w-tenor-tube{position:relative;width:20px;height:44px;margin:0 auto 6px;border:1px solid var(--line);border-radius:6px;background:#1a222b;overflow:hidden}
-    .w-tenor-tube i{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(201,179,122,.55),rgba(201,179,122,.25))}
-    .w-tenor-cell b{display:block;font-family:ui-sans-serif,system-ui,sans-serif;font-size:10.5px;color:var(--gold)}
-    .w-tenor-cell span{font-family:ui-sans-serif,system-ui,sans-serif;font-size:8.5px;color:var(--dim)}
-    .mock-ticket{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-family:ui-sans-serif,system-ui,sans-serif;font-size:12px}
-    .mock-ticket .mt-row{display:flex;justify-content:space-between;margin-bottom:4px}
-    .mock-ticket .mt-row:last-child{margin-bottom:0}
-    .mock-ticket .mt-lab{color:var(--dim)}
-    .mock-ticket .mt-val{color:var(--ink);font-weight:600}
-    .lv{font-family:ui-sans-serif,system-ui,sans-serif;font-size:12.5px;border:1px solid var(--line);border-radius:10px;padding:8px 11px;margin:8px 0 10px}
-    .lv div{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid var(--line)}
-    .lv div:last-child{border-bottom:0}
-    .lv .now{color:var(--gold)}
-    .lv .itm{color:#7cc49a} .lv .otm{color:#d48a82}
-  </style>
+  <title>Tape Notes · Issue 05 · Reading a loser</title>
+  <link rel="stylesheet" href="tape-notes.css" />
   <link rel="stylesheet" href="tape-notes-charts.css" />
 </head>
 <body>
 <div class="wrap">
-<header class="top"><span>The Options Desk</span><span>Issue 05 · Free</span></header>
+<header class="top"><a href="tape-notes-index.html" style="color:inherit;text-decoration:none">Tape Notes</a><span>Issue 05 of 07 · Free</span></header>
 <div class="stage">
 
 <article class="page on">
   <p class="kicker">Tape Notes · 05</p>
-  <h1>The levels on this site</h1>
-  <p>The Desk tracker and Desk notes use a handful of standard reference prices that many intraday traders watch. This issue explains what each one is and how it is calculated.</p>
-  <div class="box"><b>Job:</b> definitions, not signals. A level is a place where something happened before, not a promise about what happens next. Not advice.</div>
+  <h1>Reading a loser</h1>
+  <p>Most same-day option trades lose. Looking back at one is more useful when you can name what caused it than when you just call it bad luck.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
 </article>
 
 <article class="page">
-  <p class="kicker">01 · VWAP</p>
-  <h2>The day's average price, weighted by volume</h2>
-  <p><span class="term">VWAP</span> (volume-weighted average price) is the average price everyone paid today, with heavier trading counting more. It starts fresh at the open and is recalculated on every 5-minute bar from (high + low + close) ÷ 3 × volume.</p>
-  <p>Above VWAP means the price is higher than the average trade of the day so far; below means lower. The tracker's ▲ / ■ / ▼ compares each ticker with its own VWAP, within a 0.05% band counting as "at."</p>
-  <!--chart:spyday--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">SPY on Fri 12/4: price, VWAP and the key levels</span><span class="ex-tag">Real data · Fri 12/4</span></div><div class="tn-legend"><span><i style="background:#4a8be0"></i>SPY</span><span><i style="background:#c4912a"></i>VWAP</span></div><svg viewBox="0 0 360 250" role="img" aria-label="SPY 5-minute closes on 2026-12-04 with VWAP and prior-day and premarket levels."><line x1="40" x2="286" y1="184.6" y2="184.6" stroke="#24303c" stroke-width="1"/><text x="35" y="188.1" text-anchor="end" class="ax">728</text><line x1="40" x2="286" y1="134.9" y2="134.9" stroke="#24303c" stroke-width="1"/><text x="35" y="138.4" text-anchor="end" class="ax">732</text><line x1="40" x2="286" y1="85.2" y2="85.2" stroke="#24303c" stroke-width="1"/><text x="35" y="88.7" text-anchor="end" class="ax">736</text><line x1="40" x2="286" y1="35.5" y2="35.5" stroke="#24303c" stroke-width="1"/><text x="35" y="39.0" text-anchor="end" class="ax">740</text><text x="40.0" y="235" text-anchor="middle" class="ax">8:30</text><text x="96.8" y="235" text-anchor="middle" class="ax">10:00</text><text x="172.5" y="235" text-anchor="middle" class="ax">12:00</text><text x="248.2" y="235" text-anchor="middle" class="ax">2:00</text><text x="286.0" y="235" text-anchor="middle" class="ax">3:00</text><line x1="40" x2="286" y1="26.4" y2="26.4" stroke="#8b9aab" stroke-width="1" stroke-dasharray="3,3"/><text x="290" y="29.9" class="ax">PDH 740.73</text><line x1="40" x2="286" y1="47.5" y2="47.5" stroke="#8b9aab" stroke-width="1" stroke-dasharray="3,3"/><text x="290" y="51.0" class="ax">PDC 739.03</text><line x1="40" x2="286" y1="67.3" y2="67.3" stroke="#8b9aab" stroke-width="1" stroke-dasharray="3,3"/><text x="290" y="70.8" class="ax">PMH 737.44</text><line x1="40" x2="286" y1="122.7" y2="122.7" stroke="#8b9aab" stroke-width="1" stroke-dasharray="3,3"/><text x="290" y="126.2" class="ax">PDL 732.98</text><line x1="40" x2="286" y1="163.6" y2="163.6" stroke="#8b9aab" stroke-width="1" stroke-dasharray="3,3"/><text x="290" y="167.1" class="ax">PML 729.69</text><path d="M43.2,97.1 L46.3,100.0 L49.5,103.2 L52.6,113.0 L55.8,117.5 L58.9,118.2 L62.1,120.8 L65.2,127.2 L68.4,129.4 L71.5,130.7 L74.7,131.8 L77.8,133.0 L81.0,134.3 L84.2,135.1 L87.3,135.5 L90.5,136.1 L93.6,136.6 L96.8,137.0 L99.9,137.5 L103.1,138.0 L106.2,138.6 L109.4,138.9 L112.5,139.1 L115.7,139.2 L118.8,139.4 L122.0,139.4 L125.2,139.5 L128.3,139.6 L131.5,139.6 L134.6,139.4 L137.8,139.4 L140.9,139.4 L144.1,139.4 L147.2,139.4 L150.4,139.5 L153.5,139.6 L156.7,139.8 L159.8,140.3 L163.0,141.0 L166.2,141.5 L169.3,141.7 L172.5,142.1 L175.6,143.0 L178.8,143.8 L181.9,144.2 L185.1,144.7 L188.2,145.2 L191.4,145.7 L194.5,145.8 L197.7,146.1 L200.8,146.3 L204.0,146.4 L207.2,146.7 L210.3,146.9 L213.5,147.3 L216.6,147.6 L219.8,147.8 L222.9,148.0 L226.1,148.2 L229.2,148.2 L232.4,148.3 L235.5,148.4 L238.7,148.6 L241.8,148.8 L245.0,149.2 L248.2,149.7 L251.3,151.0 L254.5,151.9 L257.6,152.5 L260.8,153.0 L263.9,155.3 L267.1,157.8 L270.2,159.0 L273.4,159.9 L276.5,160.7 L279.7,161.3 L282.8,162.0 L286.0,163.0" fill="none" stroke="#c4912a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3"/><path d="M43.2,88.1 L46.3,111.5 L49.5,110.2 L52.6,150.5 L55.8,123.6 L58.9,130.3 L62.1,141.8 L65.2,165.0 L68.4,151.0 L71.5,143.4 L74.7,161.4 L77.8,159.0 L81.0,163.0 L84.2,151.2 L87.3,143.0 L90.5,158.2 L93.6,145.7 L96.8,160.7 L99.9,158.0 L103.1,155.0 L106.2,147.4 L109.4,147.4 L112.5,147.8 L115.7,142.3 L118.8,149.3 L122.0,137.4 L125.2,150.2 L128.3,140.6 L131.5,138.5 L134.6,132.0 L137.8,136.2 L140.9,142.7 L144.1,139.7 L147.2,146.1 L150.4,142.8 L153.5,147.7 L156.7,155.0 L159.8,170.8 L163.0,161.9 L166.2,163.3 L169.3,164.5 L172.5,174.3 L175.6,179.1 L178.8,182.8 L181.9,178.5 L185.1,183.2 L188.2,171.9 L191.4,175.4 L194.5,176.8 L197.7,171.4 L200.8,178.2 L204.0,171.3 L207.2,177.0 L210.3,178.1 L213.5,174.9 L216.6,169.6 L219.8,161.8 L222.9,164.5 L226.1,169.9 L229.2,167.6 L232.4,164.6 L235.5,159.6 L238.7,166.9 L241.8,170.6 L245.0,170.2 L248.2,178.9 L251.3,191.3 L254.5,188.7 L257.6,191.5 L260.8,189.1 L263.9,207.6 L267.1,205.1 L270.2,193.8 L273.4,186.2 L276.5,187.0 L279.7,179.9 L282.8,180.3 L286.0,182.9" fill="none" stroke="#4a8be0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><script type="application/json" class="tn-data">{"x": ["8:35", "8:40", "8:45", "8:50", "8:55", "9:00", "9:05", "9:10", "9:15", "9:20", "9:25", "9:30", "9:35", "9:40", "9:45", "9:50", "9:55", "10:00", "10:05", "10:10", "10:15", "10:20", "10:25", "10:30", "10:35", "10:40", "10:45", "10:50", "10:55", "11:00", "11:05", "11:10", "11:15", "11:20", "11:25", "11:30", "11:35", "11:40", "11:45", "11:50", "11:55", "12:00", "12:05", "12:10", "12:15", "12:20", "12:25", "12:30", "12:35", "12:40", "12:45", "12:50", "12:55", "1:00", "1:05", "1:10", "1:15", "1:20", "1:25", "1:30", "1:35", "1:40", "1:45", "1:50", "1:55", "2:00", "2:05", "2:10", "2:15", "2:20", "2:25", "2:30", "2:35", "2:40", "2:45", "2:50", "2:55", "3:00"], "series": [{"name": "SPY", "color": "#4a8be0", "fmt": "$", "v": [735.77, 733.88, 733.99, 730.75, 732.91, 732.37, 731.44, 729.58, 730.7, 731.32, 729.87, 730.06, 729.74, 730.69, 731.35, 730.12, 731.13, 729.92, 730.14, 730.38, 730.99, 730.99, 730.96, 731.4, 730.84, 731.8, 730.76, 731.54, 731.71, 732.23, 731.89, 731.37, 731.61, 731.1, 731.36, 730.97, 730.38, 729.11, 729.83, 729.71, 729.62, 728.83, 728.44, 728.14, 728.49, 728.11, 729.02, 728.74, 728.63, 729.06, 728.51, 729.07, 728.61, 728.52, 728.78, 729.21, 729.83, 729.62, 729.18, 729.37, 729.61, 730.01, 729.42, 729.13, 729.16, 728.46, 727.46, 727.67, 727.44, 727.63, 726.15, 726.35, 727.26, 727.87, 727.81, 728.38, 728.34, 728.14]}, {"name": "VWAP", "color": "#c4912a", "fmt": "$", "v": [735.04, 734.81, 734.55, 733.76, 733.4, 733.34, 733.14, 732.62, 732.44, 732.34, 732.25, 732.15, 732.05, 731.98, 731.95, 731.9, 731.86, 731.83, 731.79, 731.75, 731.7, 731.68, 731.66, 731.65, 731.64, 731.64, 731.63, 731.62, 731.62, 731.64, 731.64, 731.64, 731.64, 731.64, 731.63, 731.62, 731.61, 731.57, 731.5, 731.47, 731.45, 731.42, 731.35, 731.28, 731.25, 731.21, 731.17, 731.13, 731.12, 731.1, 731.08, 731.07, 731.05, 731.03, 731.0, 730.98, 730.96, 730.95, 730.93, 730.93, 730.92, 730.91, 730.9, 730.88, 730.85, 730.81, 730.71, 730.63, 730.58, 730.54, 730.36, 730.16, 730.06, 729.99, 729.92, 729.87, 729.82, 729.74]}], "px": [43.2, 286.0], "py": [14, 220]}</script><figcaption>Blue: SPY's 5-minute closes. Gold dashed: VWAP, rebuilt bar by bar from the open. Gray dashed: the prior-day high, close and low (PDH, PDC, PDL) and the premarket high and low (PMH, PML).</figcaption></figure><!--/chart-->
-  <div class="box"><b>Yield:</b> VWAP is a description of the day so far. It moves as the day goes on.</div>
-</article>
-
-<article class="page">
-  <p class="kicker">02 · Prior-day levels</p>
-  <h2>Yesterday's high, low and close</h2>
+  <p class="kicker">01 · Four common causes</p>
+  <h2>What usually sinks a same-day option</h2>
   <div class="lv">
-    <div><span>Prior-day high (PDH)</span><span>yesterday's top</span></div>
-    <div><span>Prior close (PDC)</span><span>yesterday's last price</span></div>
-    <div><span>Prior-day low (PDL)</span><span>yesterday's bottom</span></div>
+    <div><span><b>Wrong direction</b></span><span>the stock went the other way</span></div>
+    <div><span><b>Two clocks</b></span><span>the stock went your way, too little or too slowly (Issue 04)</span></div>
+    <div><span><b>The spread</b></span><span>the round-trip cost was most of the move (Issue 03)</span></div>
+    <div><span><b>Late</b></span><span>the move had mostly happened before the order filled</span></div>
   </div>
-  <p>These mark where buyers and sellers stopped yesterday. Today's % change on the tracker is measured from the <span class="term">prior close</span>. Opening above or below it is a <span class="term">gap</span> up or down.</p>
+  <p>Often more than one applies. Naming the main one is still more informative than “it lost.”</p>
 </article>
 
 <article class="page">
-  <p class="kicker">03 · Premarket levels</p>
-  <h2>The high and low before the open</h2>
-  <p>SPY and QQQ trade before the 8:30 CT open, on thinner volume. The <span class="term">premarket high</span> (PMH) and <span class="term">premarket low</span> (PML) are the extremes of that early session.</p>
-  <p>Because fewer shares trade premarket, these levels are rougher than the regular-session ones, but they show how far the market reached before most participants arrived.</p>
+  <p class="kicker">02 · The first minutes</p>
+  <h2>What the start of a trade can show</h2>
+  <p>A contract that never trades above its entry price at all often points to timing: the move was largely over when the order filled.</p>
+  <p>A contract that goes up first and then falls back points somewhere else: the move happened but didn't last, or the contract wasn't sold while it was up.</p>
 </article>
 
 <article class="page">
-  <p class="kicker">04 · Held vs poked</p>
-  <h2>How Desk notes describe a level</h2>
-  <ul>
-    <li><b>Held:</b> three 5-minute closes in a row on the far side of a level. The note says it "broke above … and held" or "lost … and stayed below."</li>
-    <li><b>Poked:</b> a close past the level, then a close back on the original side before three. The note says it "poked over … but closed back under."</li>
-    <li><b>New high or low of the day:</b> a new extreme after the first 30 minutes, noted at most once an hour.</li>
-  </ul>
-  <div class="box"><b>Yield:</b> these are descriptions of what price did, using a fixed rule. They are not entries, exits or predictions.</div>
+  <p class="kicker">03 · Process vs. result</p>
+  <h2>A loss and a mistake are different things</h2>
+  <p>A trade can follow a sensible plan and still lose: same-day options lose most of the time. A trade can also ignore every plan and win. Judging by the result alone rewards the second and punishes the first.</p>
+  <p>Over many trades, the record of what was done shows more than any single result.</p>
 </article>
 
 <article class="page">
-  <p class="kicker">05 · Open interest</p>
-  <h2>How many contracts are still open</h2>
-  <p><span class="term">Open interest</span> (OI) is the number of option contracts at a strike that exist and haven't been closed or expired. It is counted once a day, overnight, so it doesn't change during the session.</p>
-  <p>It is not volume (contracts traded today) and it doesn't say who is long or short. A big number at one strike means a lot of positions are tied to that price at expiry, nothing more.</p>
-  <!--chart:oi--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">SPY same-day open interest, Thu 12/3</span><span class="ex-tag">Real data · Thu 12/3</span></div><div class="tn-legend"><span><i style="background:#4a8be0"></i>Calls</span><span><i style="background:#c4912a"></i>Puts</span></div><svg viewBox="0 0 360 170" role="img" aria-label="Mirror bar chart of call and put open interest by strike."><text x="97.0" y="14" text-anchor="middle" class="lb" fill="#d5dde6">Calls</text><text x="263.0" y="14" text-anchor="middle" class="lb" fill="#d5dde6">Puts</text><rect x="54.0" y="28.0" width="104.0" height="16" rx="2" fill="#4a8be0"><title>745 calls: 9,610 open</title></rect><rect x="202.0" y="28.0" width="5.6" height="16" rx="2" fill="#c4912a"><title>745 puts: 517 open</title></rect><text x="180.0" y="40.0" text-anchor="middle" class="lb" fill="#d5dde6">745</text><text x="50.0" y="40.0" text-anchor="end" class="ax">9,610</text><text x="211.6" y="40.0" class="ax">517</text><rect x="61.1" y="54.0" width="96.9" height="16" rx="2" fill="#4a8be0"><title>740 calls: 8,955 open</title></rect><rect x="202.0" y="54.0" width="62.9" height="16" rx="2" fill="#c4912a"><title>740 puts: 5,814 open</title></rect><text x="180.0" y="66.0" text-anchor="middle" class="lb" fill="#d5dde6">740</text><text x="57.1" y="66.0" text-anchor="end" class="ax">8,955</text><text x="268.9" y="66.0" class="ax">5,814</text><rect x="135.4" y="80.0" width="22.6" height="16" rx="2" fill="#4a8be0"><title>735 calls: 2,084 open</title></rect><rect x="202.0" y="80.0" width="73.2" height="16" rx="2" fill="#c4912a"><title>735 puts: 6,767 open</title></rect><text x="180.0" y="92.0" text-anchor="middle" class="lb" fill="#d5dde6">735</text><text x="131.4" y="92.0" text-anchor="end" class="ax">2,084</text><text x="279.2" y="92.0" class="ax">6,767</text><rect x="144.8" y="106.0" width="13.2" height="16" rx="2" fill="#4a8be0"><title>730 calls: 1,221 open</title></rect><rect x="202.0" y="106.0" width="79.2" height="16" rx="2" fill="#c4912a"><title>730 puts: 7,317 open</title></rect><text x="180.0" y="118.0" text-anchor="middle" class="lb" fill="#d5dde6">730</text><text x="140.8" y="118.0" text-anchor="end" class="ax">1,221</text><text x="285.2" y="118.0" class="ax">7,317</text><rect x="140.1" y="132.0" width="17.9" height="16" rx="2" fill="#4a8be0"><title>725 calls: 1,653 open</title></rect><rect x="202.0" y="132.0" width="41.2" height="16" rx="2" fill="#c4912a"><title>725 puts: 3,808 open</title></rect><text x="180.0" y="144.0" text-anchor="middle" class="lb" fill="#d5dde6">725</text><text x="136.1" y="144.0" text-anchor="end" class="ax">1,653</text><text x="247.2" y="144.0" class="ax">3,808</text></svg><figcaption>Contracts still open at each strike going into the day. Big numbers mark where many positions are tied to the price at 3:00; they don't say who is long or short.</figcaption></figure><!--/chart-->
-  <div class="box"><b>Yield:</b> on the tracker, the brightest call and put bars are just the strikes with the most open contracts.</div>
-</article>
-
-<article class="page">
-  <p class="kicker">06 · Breadth</p>
-  <h2>The nine leaders</h2>
-  <p>SPY and QQQ are baskets. A few very large companies (NVDA, AAPL, MSFT, AMZN, META, GOOGL, AVGO, TSLA) and the chip ETF SMH carry much of the weight. The hourly "Leaders: N of 9 above their VWAP" note is a quick read on <span class="term">breadth</span>: whether the move is broad or carried by a few names.</p>
-  <p class="fine">Issue 00 is 0DTE itself. Issues 01–04 are the instrument, the cost of trading it, time, and reading a loss. Not advice.</p>
+  <p class="kicker">04 · Small samples</p>
+  <h2>One trade proves very little</h2>
+  <p>With few trades, one big winner or loser dominates the average. Results over a handful of trades say almost nothing about whether an approach works; the <span class="term">sample size</span> is too small.</p>
+  <p>This site's own record is shown in percent for the same reason: it's a log, not proof of anything.</p>
+  <a class="next" href="tape-notes-06.html">Next: Issue 06 · The levels on this site →</a>
 </article>
 
 <article class="page">
   <p class="kicker">Glossary · Issue 05</p>
-  <h2>Starred terms, in order</h2>
+  <h2>Terms from this issue</h2>
   <dl class="glossary">
-    <dt>VWAP</dt><dd>Volume-weighted average price of the session so far.</dd>
-    <dt>Prior close</dt><dd>Yesterday's last regular-session price; the base for today's % change.</dd>
-    <dt>Gap</dt><dd>Opening above or below the prior close.</dd>
-    <dt>Premarket high / low</dt><dd>The extremes of trading before the 8:30 CT open.</dd>
-    <dt>Open interest</dt><dd>Contracts at a strike still open, counted once a day.</dd>
-    <dt>Breadth</dt><dd>How many names share a move, versus a few carrying it.</dd>
+    <dt>Sample size</dt><dd>How many results you're judging from. Small samples mislead.</dd>
   </dl>
 </article>
 
@@ -151,7 +65,7 @@
 <nav class="bar">
   <button id="prev" type="button" aria-label="Previous page">&larr;</button>
   <div class="dots" id="dots"></div>
-  <span class="pg" id="pg">1 / 8</span>
+  <span class="pg" id="pg">1 / 6</span>
   <button id="next" type="button" aria-label="Next page">&rarr;</button>
 </nav>
 </div>
@@ -159,12 +73,12 @@
 const pages=[...document.querySelectorAll("article.page")];
 const dots=document.getElementById("dots"),pg=document.getElementById("pg"),prev=document.getElementById("prev"),next=document.getElementById("next");
 let i=0; pages.forEach(()=>dots.appendChild(document.createElement("i")));
-function show(n){i=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,k)=>p.classList.toggle("on",k===i));[...dots.children].forEach((d,k)=>d.classList.toggle("on",k===i));pg.textContent=(i+1)+" / "+pages.length;prev.disabled=i===0;next.disabled=i===pages.length-1;}
+function show(n){i=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,k)=>p.classList.toggle("on",k===i));[...dots.children].forEach((d,k)=>d.classList.toggle("on",k===i));pg.textContent=(i+1)+" / "+pages.length;prev.disabled=i===0;next.disabled=i===pages.length-1;window.scrollTo(0,0);}
 prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);
-document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key===" "){e.preventDefault();show(i+1)}if(e.key==="ArrowLeft")show(i-1)});
-let x0=null;const st=document.querySelector(".stage");
-st.addEventListener("touchstart",e=>{x0=e.changedTouches[0].screenX},{passive:true});
-st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].screenX-x0;if(dx<-40)show(i+1);if(dx>40)show(i-1);x0=null});
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();show(i+1)}if(e.key==="ArrowLeft")show(i-1)});
+let x0=null,y0=null;const st=document.querySelector(".stage");
+st.addEventListener("touchstart",e=>{if(e.target.closest("svg"))return;x0=e.changedTouches[0].screenX;y0=e.changedTouches[0].screenY},{passive:true});
+st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].screenX-x0,dy=e.changedTouches[0].screenY-y0;if(Math.abs(dx)>Math.abs(dy)){if(dx<-40)show(i+1);if(dx>40)show(i-1)}x0=null});
 show(0);
 </script>
 <script src="tape-notes-charts.js"></script>

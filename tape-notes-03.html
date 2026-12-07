@@ -3,152 +3,78 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tape Notes · Issue 03</title>
-  <style>
-    :root { --bg:#0c1014;--panel:#141a21;--line:#24303c;--ink:#e8edf2;--muted:#8b9aab;--dim:#5e6d7c;--gold:#c9b37a;--good:#3a8f5c;--bad:#a4483f; }
-    *{box-sizing:border-box} html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Iowan Old Style",Palatino,Georgia,serif}
-    .wrap{max-width:440px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column}
-    header.top{padding:14px 18px 8px;display:flex;justify-content:space-between;font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
-    .stage{flex:1;padding:8px 16px 12px}
-    article.page{display:none;background:var(--panel);border:1px solid var(--line);border-radius:14px;min-height:620px;padding:22px 20px 18px}
-    article.page.on{display:block}
-    .kicker{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
-    h1{font-weight:500;font-size:24px;line-height:1.15;margin:0 0 12px}
-    h2{font-weight:500;font-size:19px;line-height:1.2;margin:0 0 10px}
-    p{font-size:15px;line-height:1.45;color:#d5dde6;margin:0 0 9px}
-    p.fine{font-size:12px;color:var(--muted);line-height:1.45}
-    ul{margin:0 0 10px;padding:0 0 0 16px}
-    li{margin:0 0 6px;font-size:14.5px;line-height:1.4;color:#d5dde6}
-    .box{border:1px solid var(--line);border-radius:10px;padding:9px 11px;margin:8px 0 10px;font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;line-height:1.4}
-    .box b{color:var(--gold)}
-    nav.bar{display:flex;align-items:center;gap:8px;padding:6px 16px 20px;font-family:ui-sans-serif,system-ui,sans-serif}
-    button{background:#1c242e;color:var(--ink);border:1px solid var(--line);border-radius:50%;width:34px;height:34px;padding:0;cursor:pointer;font-size:17px;display:flex;align-items:center;justify-content:center}
-    button:hover{border-color:var(--gold);color:var(--gold)}
-    button:disabled{opacity:.35;cursor:default;border-color:var(--line);color:var(--ink)}
-    .dots{flex:1;display:flex;justify-content:center;gap:4px;flex-wrap:wrap}
-    .dots i{width:6px;height:6px;border-radius:50%;background:#2a3542;display:inline-block}
-    .dots i.on{background:var(--gold)}
-    .pg{color:var(--dim);font-size:11px;min-width:48px;text-align:right}
-    .term{color:var(--gold);border-bottom:1px dashed var(--gold)}
-    dl.glossary dt{font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;color:var(--gold);margin:12px 0 2px}
-    dl.glossary dt:first-child{margin-top:0}
-    dl.glossary dd{margin:0 0 2px;font-size:13.5px;line-height:1.42;color:#d5dde6}
-    .ex-tag{display:inline-block;font-family:ui-sans-serif,system-ui,sans-serif;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);border:1px solid var(--line);border-radius:4px;padding:1px 5px;margin-bottom:8px}
-    .viz-caption{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10.5px;color:var(--dim);text-align:center;margin:6px 0 12px}
-    /* Two-clock strip -- the only visual in this issue, reused with different examples */
-    .w1-row{display:flex;align-items:center;gap:10px;margin:5px 0}
-    .w1-lab{font-family:ui-sans-serif,system-ui,sans-serif;font-size:9px;letter-spacing:.06em;color:var(--dim);width:78px;flex-shrink:0;text-transform:uppercase}
-    .w1-line{flex:1;height:26px}
-    .w1-line svg{width:100%;height:100%;display:block}
-    .w1-dots{flex:1;display:flex;gap:3px}
-    .w1-dots i{flex:1;height:18px;border-radius:3px}
-    .w1-dots i.g{background:var(--good)}
-    .w1-dots i.r{background:var(--bad)}
-    .w1-vals{display:flex;justify-content:space-between;font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;color:var(--muted);margin:2px 0 10px 88px}
-  </style>
+  <title>Tape Notes · Issue 03 · The fill is a tax</title>
+  <link rel="stylesheet" href="tape-notes.css" />
   <link rel="stylesheet" href="tape-notes-charts.css" />
 </head>
 <body>
 <div class="wrap">
-<header class="top"><span>The Options Desk</span><span>Issue 03 · Free</span></header>
+<header class="top"><a href="tape-notes-index.html" style="color:inherit;text-decoration:none">Tape Notes</a><span>Issue 03 of 07 · Free</span></header>
 <div class="stage">
 
 <article class="page on">
   <p class="kicker">Tape Notes · 03</p>
-  <h1>Two clocks</h1>
-  <p>The underlying runs on one clock. The option runs on another. They usually move together. When they don't, this is the issue that explains why — and why "the stock did what I thought" is not the same claim as "the trade worked."</p>
-  <div class="box"><b>Job:</b> one idea, in depth. Generic mechanics, not this desk's rules. Not advice.</div>
+  <h1>The fill is a tax</h1>
+  <p>Every trade has a hidden cost before the stock moves at all: the gap between the price you can buy at and the price you can sell at. On contracts that live a few hours, that gap is a big share of the whole price.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
 </article>
 
 <article class="page">
-  <p class="kicker">01 · The two clocks</p>
-  <span class="ex-tag">Example · not a live ticket</span>
-  <h2>Same event, two readings</h2>
-  <div class="w1-row">
-    <span class="w1-lab">Underlying</span>
-    <div class="w1-line"><svg viewBox="0 0 100 26" preserveAspectRatio="none"><polyline points="0,18 15,17 30,16 45,15 60,14 75,13 90,11 100,10" fill="none" stroke="var(--dim)" stroke-width="1.5"/></svg></div>
+  <p class="kicker">01 · Four prices</p>
+  <h2>Bid, ask, mid, last</h2>
+  <div class="lv">
+    <div><span><b>Bid</b> 1.40</span><span>the most anyone will pay you right now</span></div>
+    <div><span><b>Ask</b> 1.42</span><span>the least anyone will sell to you for</span></div>
+    <div><span><b>Mid</b> 1.41</span><span>halfway between; not a price anyone has to honor</span></div>
+    <div><span><b>Last</b> 1.50</span><span>the last trade; can be minutes old</span></div>
   </div>
-  <div class="w1-row">
-    <span class="w1-lab">Option</span>
-    <div class="w1-dots"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i></div>
-  </div>
-  <div class="viz-caption">Underlying grinds slowly up. Option is red every minute. Different clocks, same eight minutes.</div>
-  <p>The stock's clock measures price. The option's clock measures price <em>and</em> time <em>and</em> the tax of trading it. A move that's real by the stock's clock can still be a loss by the option's.</p>
-  <div class="box"><b>Yield:</b> "the stock did what I expected" and "the trade worked" are two separate claims. This issue is about the gap between them.</div>
+  <p>You buy at (or near) the ask and sell at (or near) the bid. The difference is the <span class="term">spread</span>. Apps often value your position at the mid or last, which can look better than what you could actually sell for.</p>
 </article>
 
 <article class="page">
-  <p class="kicker">02 · Time is rent</p>
-  <span class="ex-tag">Example · not a live ticket</span>
-  <h2>Theta doesn't wait for a verdict</h2>
-  <div class="w1-row">
-    <span class="w1-lab">Underlying</span>
-    <div class="w1-line"><svg viewBox="0 0 100 26" preserveAspectRatio="none"><polyline points="0,13 20,13 40,14 60,13 80,14 100,13" fill="none" stroke="var(--dim)" stroke-width="1.5"/></svg></div>
-  </div>
-  <div class="w1-row">
-    <span class="w1-lab">Option</span>
-    <div class="w1-dots"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i></div>
-  </div>
-  <div class="viz-caption">Underlying goes nowhere. Option bleeds anyway — quiet minutes still charge <span class="term">theta</span>.</div>
-  <p>A flat stock is not a neutral outcome for a short-dated contract. Every quiet minute is rent paid whether or not the idea eventually plays out.</p>
-  <div class="box"><b>Yield:</b> "it hasn't moved yet" is not the same as "nothing is happening." Time is always happening.</div>
+  <p class="kicker">02 · The round trip</p>
+  <h2>You pay the spread twice</h2>
+  <!--chart:tax--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Lost to the spread on a round trip</span><span class="ex-tag">Example · invented quotes</span></div><svg viewBox="0 0 360 150" role="img" aria-label="Bar chart: a penny-wide spread costs 1.4%, a 20-cent spread 12.5%, a 5-cent spread on a 10-cent option 50%."><text x="172.0" y="139" text-anchor="middle" class="ax">0%</text><text x="224.7" y="139" text-anchor="middle" class="ax">20%</text><text x="277.3" y="139" text-anchor="middle" class="ax">40%</text><text x="330.0" y="139" text-anchor="middle" class="ax">60%</text><line x1="172.0" x2="172.0" y1="8" y2="124" stroke="#24303c"/><line x1="224.7" x2="224.7" y1="8" y2="124" stroke="#24303c"/><line x1="277.3" x2="277.3" y1="8" y2="124" stroke="#24303c"/><line x1="330.0" x2="330.0" y1="8" y2="124" stroke="#24303c"/><rect x="172.0" y="17.7" width="3.7" height="21.3" rx="2" fill="#c4912a"><title>Index, penny-wide: 1.40 / 1.42: 1.4% lost to the spread</title></rect><text x="166" y="32.3" text-anchor="end" class="lb" fill="#d5dde6">Index, penny-wide: 1.40 / 1.42</text><text x="180.7" y="32.3" class="ax">1.4%</text><rect x="172.0" y="56.3" width="32.9" height="21.3" rx="2" fill="#c4912a"><title>Wider: 1.40 / 1.60: 12.5% lost to the spread</title></rect><text x="166" y="71.0" text-anchor="end" class="lb" fill="#d5dde6">Wider: 1.40 / 1.60</text><text x="209.9" y="71.0" class="ax">12.5%</text><rect x="172.0" y="95.0" width="131.7" height="21.3" rx="2" fill="#c4912a"><title>Thin cheap strike: 0.05 / 0.10: 50.0% lost to the spread</title></rect><text x="166" y="109.6" text-anchor="end" class="lb" fill="#d5dde6">Thin cheap strike: 0.05 / 0.10</text><text x="308.7" y="109.6" class="ax">50.0%</text></svg><figcaption>Buy at the ask, sell straight back at the bid, nothing else changes: this is the loss, as a percent of what you paid. The contract has to gain that much before you are even.</figcaption></figure><!--/chart-->
+  <p>Buy at the ask and sell straight back at the bid, with nothing else changing: you lose the spread. As a share of what you paid, that's small on a busy index contract with a penny-wide quote and large on a cheap or thinly traded one.</p>
 </article>
 
 <article class="page">
-  <p class="kicker">03 · A small dip, a big hole</p>
-  <span class="ex-tag">Example · not a live ticket</span>
-  <h2>Quote noise vs. a real move</h2>
-  <div class="w1-row">
-    <span class="w1-lab">Underlying</span>
-    <div class="w1-line"><svg viewBox="0 0 100 26" preserveAspectRatio="none"><polyline points="0,10 20,11 40,10 60,14 80,12 100,11" fill="none" stroke="var(--dim)" stroke-width="1.5"/></svg></div>
+  <p class="kicker">03 · Size</p>
+  <h2>How many contracts a quote is good for</h2>
+  <p>Quotes come with <span class="term">size</span>: how many contracts are offered at that bid or ask. “1.40 × 50” means 50 contracts at 1.40. If the size is 1, the quote may vanish after one small order, and the next price can be noticeably worse.</p>
+  <div class="lv">
+    <div><span>1.40 × 50 / 1.42 × 60</span><span>deep: many contracts at those prices</span></div>
+    <div><span>1.40 × 1 / 1.42 × 1</span><span>thin: one contract each side</span></div>
   </div>
-  <div class="w1-row">
-    <span class="w1-lab">Option</span>
-    <div class="w1-dots"><i class="g"></i><i class="g"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="g"></i></div>
-  </div>
-  <div class="viz-caption">A small wobble in the underlying can print a much bigger swing in the option — <span class="term">quote noise</span>, not a real reversal.</div>
-  <p>Same-day contracts amplify small underlying moves into large premium swings, especially on a thin book. Not every red dot means the thesis broke.</p>
-  <div class="box"><b>Yield:</b> before reacting to an option's own wiggle, check whether the underlying actually did anything.</div>
 </article>
 
 <article class="page">
-  <p class="kicker">04 · Why the stock's clock can win and yours can still lose</p>
-  <h2>Three things sit between the two clocks</h2>
+  <p class="kicker">04 · Order types</p>
+  <h2>Limit and market orders</h2>
   <ul>
-    <li><b>Time</b> — the move has to happen soon enough to matter before expiry.</li>
-    <li><b>Size</b> — the move has to be big enough to clear the spread and still be worth something.</li>
-    <li><b>Path</b> — a move that arrives the "long way," with a dip first, can shake you out before it pays.</li>
+    <li>A <span class="term">limit order</span> sets the worst price you'll accept. It may not fill if the market moves away.</li>
+    <li>A <span class="term">market order</span> fills right away at whatever price is available, which on a thin or fast-moving contract can be well past the quote you saw.</li>
+    <li>Fast markets can move the quote in seconds, so a limit at the old price may sit unfilled while the price walks away.</li>
   </ul>
-  <div class="box"><b>Yield:</b> being right about direction is necessary. It has never been sufficient.</div>
 </article>
 
 <article class="page">
-  <p class="kicker">05 · What "early" actually means</p>
-  <h2>Early is not the same as patient</h2>
-  <p>If the underlying has not done anything useful in the first several minutes, holding is not "being early" — it's paying rent on a move that hasn't started. Genuinely early looks like a fresh, small move just beginning. Falsely early looks like a flat line and a hopeful story.</p>
-  <div class="box"><b>Yield:</b> a thesis that needs "just a little more time" every few minutes is usually a thesis that already failed quietly.</div>
-</article>
-
-<article class="page">
-  <p class="kicker">06 · Reading a ticket through two clocks</p>
-  <h2>The question behind every closed ticket</h2>
-  <p>When a ticket closes red, the first useful question is not "was I wrong," it's "which clock actually killed this." The underlying can be blameless and the contract can still die on time or on the spread. All three are real outcomes, and they call for different lessons.</p>
-</article>
-
-<article class="page">
-  <p class="kicker">07 · Reading a real divergence</p>
-  <h2>Walking through one, start to finish</h2>
-  <!--chart:twoclocks--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Right direction, losing contract</span><span class="ex-tag">Model · illustrative</span></div><div class="tn-legend"><span><i style="background:#4a8be0"></i>SPY, % change</span><span><i style="background:#c4912a"></i>603 call, % change</span></div><svg viewBox="0 0 360 210" role="img" aria-label="SPY grinds up about a third of a percent while a 603 call loses more than half its value."><line x1="40" x2="346" y1="180.0" y2="180.0" stroke="#24303c" stroke-width="1"/><text x="35" y="183.5" text-anchor="end" class="ax">-60%</text><line x1="40" x2="346" y1="132.6" y2="132.6" stroke="#24303c" stroke-width="1"/><text x="35" y="136.1" text-anchor="end" class="ax">-40%</text><line x1="40" x2="346" y1="85.1" y2="85.1" stroke="#24303c" stroke-width="1"/><text x="35" y="88.6" text-anchor="end" class="ax">-20%</text><line x1="40" x2="346" y1="37.7" y2="37.7" stroke="#24303c" stroke-width="1"/><text x="35" y="41.2" text-anchor="end" class="ax">0%</text><line x1="40" x2="346" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="35" y="17.5" text-anchor="end" class="ax">+10%</text><text x="40.0" y="195" text-anchor="middle" class="ax">8:30</text><text x="123.5" y="195" text-anchor="middle" class="ax">10:00</text><text x="234.7" y="195" text-anchor="middle" class="ax">12:00</text><text x="346.0" y="195" text-anchor="middle" class="ax">2:00</text><line x1="40" x2="346" y1="37.7" y2="37.7" stroke="#8b9aab" stroke-width="1"/><path d="M40.0,37.7 L45.6,37.7 L51.1,37.7 L56.7,37.7 L62.3,37.7 L67.8,37.6 L73.4,37.6 L78.9,37.6 L84.5,37.6 L90.1,37.6 L95.6,37.6 L101.2,37.6 L106.8,37.5 L112.3,37.5 L117.9,37.5 L123.5,37.5 L129.0,37.5 L134.6,37.5 L140.1,37.5 L145.7,37.4 L151.3,37.4 L156.8,37.4 L162.4,37.4 L168.0,37.4 L173.5,37.4 L179.1,37.3 L184.7,37.3 L190.2,37.3 L195.8,37.3 L201.3,37.3 L206.9,37.3 L212.5,37.3 L218.0,37.2 L223.6,37.2 L229.2,37.2 L234.7,37.2 L240.3,37.2 L245.9,37.2 L251.4,37.2 L257.0,37.1 L262.5,37.1 L268.1,37.1 L273.7,37.1 L279.2,37.1 L284.8,37.1 L290.4,37.1 L295.9,37.0 L301.5,37.0 L307.1,37.0 L312.6,37.0 L318.2,37.0 L323.7,37.0 L329.3,37.0 L334.9,36.9 L340.4,36.9 L346.0,36.9" fill="none" stroke="#4a8be0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M40.0,37.7 L45.6,38.6 L51.1,39.6 L56.7,40.5 L62.3,41.5 L67.8,42.5 L73.4,43.6 L78.9,44.6 L84.5,45.7 L90.1,46.8 L95.6,48.0 L101.2,49.2 L106.8,50.4 L112.3,51.6 L117.9,52.9 L123.5,54.2 L129.0,55.6 L134.6,57.0 L140.1,58.4 L145.7,59.9 L151.3,61.4 L156.8,63.0 L162.4,64.6 L168.0,66.2 L173.5,67.9 L179.1,69.7 L184.7,71.5 L190.2,73.4 L195.8,75.3 L201.3,77.3 L206.9,79.3 L212.5,81.4 L218.0,83.6 L223.6,85.8 L229.2,88.2 L234.7,90.6 L240.3,93.1 L245.9,95.6 L251.4,98.3 L257.0,101.1 L262.5,104.0 L268.1,107.0 L273.7,110.1 L279.2,113.3 L284.8,116.7 L290.4,120.2 L295.9,123.9 L301.5,127.8 L307.1,131.8 L312.6,136.0 L318.2,140.5 L323.7,145.2 L329.3,150.2 L334.9,155.5 L340.4,161.1 L346.0,167.1" fill="none" stroke="#c4912a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="340.4" y="28.9" text-anchor="end" class="lb" fill="#d5dde6">SPY +0.34%</text><text x="340.4" y="183.1" text-anchor="end" class="lb" fill="#d5dde6">603 call -55%</text></svg><script type="application/json" class="tn-data">{"x": ["8:30", "8:42", "8:54", "9:06", "9:18", "9:30", "9:42", "9:54", "10:06", "10:18", "10:30", "10:42", "10:54", "11:06", "11:18", "11:30", "11:42", "11:54", "12:06", "12:18", "12:30", "12:42", "12:54", "1:06", "1:18", "1:30", "1:42", "1:54"], "series": [{"name": "SPY", "color": "#4a8be0", "fmt": "%", "v": [0.0, 0.01, 0.02, 0.04, 0.05, 0.06, 0.07, 0.09, 0.1, 0.11, 0.12, 0.14, 0.15, 0.16, 0.17, 0.18, 0.2, 0.21, 0.22, 0.23, 0.25, 0.26, 0.27, 0.28, 0.3, 0.31, 0.32, 0.33]}, {"name": "603 call", "color": "#c4912a", "fmt": "%", "v": [0.0, -0.8, -1.6, -2.5, -3.4, -4.3, -5.3, -6.4, -7.5, -8.7, -10.0, -11.3, -12.7, -14.2, -15.8, -17.5, -19.3, -21.3, -23.3, -25.6, -27.9, -30.5, -33.3, -36.3, -39.7, -43.3, -47.4, -52.0]}], "px": [40.0, 340.4], "py": [14, 180]}</script><figcaption>SPY climbs steadily from 600.00 to 602.03 by 2:00 CT. The 603 call, bought at $1.08 at the open, is worth $0.49: the move was real, but too small and too slow for the time it had.</figcaption></figure><!--/chart-->
-  <p>SPY did move the right way — up, all session, no reversal. The call still lost more than half its value. Why: the move was small relative to the strike, it took most of the session to arrive, and theta was charging the whole time it waited. Right direction, wrong size, wrong pace.</p>
-  <div class="box"><b>Yield:</b> "the underlying went the right way" is the beginning of reading a ticket, not the end of it.</div>
+  <p class="kicker">05 · Getting out</p>
+  <h2>Exit prices can be worse than entry prices</h2>
+  <p>The bid you saw when you bought isn't promised later. When a same-day contract is falling, buyers step back, sizes shrink, and the spread can widen exactly when you want to sell.</p>
+  <p>Stop orders on options trigger on the option's own quote, which can jump around more than the stock does.</p>
+  <a class="next" href="tape-notes-04.html">Next: Issue 04 · Two clocks →</a>
 </article>
 
 <article class="page">
   <p class="kicker">Glossary · Issue 03</p>
-  <h2>Starred terms, in order</h2>
+  <h2>Terms from this issue</h2>
   <dl class="glossary">
-    <dt>Theta</dt><dd>Daily (and intra-day) decay of an option's premium. Quiet minutes still charge rent.</dd>
-    <dt>Quote noise</dt><dd>An option's bid/ask moving without a proportionally real move in the underlying.</dd>
+    <dt>Bid / ask</dt><dd>Best price to sell at / buy at, right now.</dd>
+    <dt>Spread</dt><dd>Ask minus bid: a cost paid on the way in and the way out.</dd>
+    <dt>Size</dt><dd>How many contracts are available at a quoted price.</dd>
+    <dt>Limit order</dt><dd>An order with a worst acceptable price.</dd>
+    <dt>Market order</dt><dd>An order that fills immediately at whatever is available.</dd>
   </dl>
 </article>
 
@@ -156,7 +82,7 @@
 <nav class="bar">
   <button id="prev" type="button" aria-label="Previous page">&larr;</button>
   <div class="dots" id="dots"></div>
-  <span class="pg" id="pg">1 / 9</span>
+  <span class="pg" id="pg">1 / 7</span>
   <button id="next" type="button" aria-label="Next page">&rarr;</button>
 </nav>
 </div>
@@ -164,12 +90,12 @@
 const pages=[...document.querySelectorAll("article.page")];
 const dots=document.getElementById("dots"),pg=document.getElementById("pg"),prev=document.getElementById("prev"),next=document.getElementById("next");
 let i=0; pages.forEach(()=>dots.appendChild(document.createElement("i")));
-function show(n){i=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,k)=>p.classList.toggle("on",k===i));[...dots.children].forEach((d,k)=>d.classList.toggle("on",k===i));pg.textContent=(i+1)+" / "+pages.length;prev.disabled=i===0;next.disabled=i===pages.length-1;}
+function show(n){i=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,k)=>p.classList.toggle("on",k===i));[...dots.children].forEach((d,k)=>d.classList.toggle("on",k===i));pg.textContent=(i+1)+" / "+pages.length;prev.disabled=i===0;next.disabled=i===pages.length-1;window.scrollTo(0,0);}
 prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);
-document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key===" "){e.preventDefault();show(i+1)}if(e.key==="ArrowLeft")show(i-1)});
-let x0=null;const st=document.querySelector(".stage");
-st.addEventListener("touchstart",e=>{x0=e.changedTouches[0].screenX},{passive:true});
-st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].screenX-x0;if(dx<-40)show(i+1);if(dx>40)show(i-1);x0=null});
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();show(i+1)}if(e.key==="ArrowLeft")show(i-1)});
+let x0=null,y0=null;const st=document.querySelector(".stage");
+st.addEventListener("touchstart",e=>{if(e.target.closest("svg"))return;x0=e.changedTouches[0].screenX;y0=e.changedTouches[0].screenY},{passive:true});
+st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].screenX-x0,dy=e.changedTouches[0].screenY-y0;if(Math.abs(dx)>Math.abs(dy)){if(dx<-40)show(i+1);if(dx>40)show(i-1)}x0=null});
 show(0);
 </script>
 <script src="tape-notes-charts.js"></script>
