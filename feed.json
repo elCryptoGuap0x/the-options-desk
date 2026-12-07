@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46701,
-      "chg_pct": 0.08,
+      "last": 46661,
+      "chg_pct": 1.56,
       "history": [
-        47160,
         47128,
         47265,
         47351,
@@ -211,16 +210,16 @@
         46886,
         46818,
         46426,
-        46701
+        46701,
+        46661
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1461.52,
-      "chg_pct": 2.12,
+      "last": 1455.06,
+      "chg_pct": 2.87,
       "history": [
-        1467.62,
         1466.74,
         1471.73,
         1472.34,
@@ -259,16 +258,16 @@
         1463.03,
         1463.39,
         1456.59,
-        1461.52
+        1461.52,
+        1455.06
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.25,
-      "chg_pct": 0.27,
+      "last": 60.95,
+      "chg_pct": 0.96,
       "history": [
-        61.4,
         61.26,
         61.48,
         61.44,
@@ -307,7 +306,8 @@
         61.5,
         61.48,
         61.2,
-        61.25
+        61.25,
+        60.95
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -528,7 +528,7 @@
         19.08,
         19.04,
         19.07,
-        19.07,
+        19.08,
         19.02,
         18.99,
         19.04,
@@ -828,7 +828,7 @@
         283.88,
         284.32,
         283.66,
-        283.71,
+        283.7,
         284.36,
         284.46,
         284.62,
@@ -1021,7 +1021,7 @@
         27.26,
         27.22,
         26.97,
-        27.41,
+        27.42,
         27.42,
         27.17,
         27.29,
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "ts": "2026-12-07T13:46:18Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
       "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
       "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
@@ -1150,13 +1157,6 @@
       "summary": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. intelligence points to little change on the frontline by spring.",
       "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
       "ts": "2026-12-07T13:20:35Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-      "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
-      "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-      "ts": "2026-12-07T13:18:33Z"
     }
   ],
   "calendar": [
@@ -1201,17 +1201,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46662,
+    "last": 46670,
     "high_24h": 48702,
     "low_24h": 45612,
-    "chg_pct": 0.07
+    "chg_pct": 1.62
   },
   "macro": {
-    "10Y": 5.02,
-    "DXY": 104.64,
-    "WTI": 83.13,
-    "VIX": 22.61,
-    "asof": "2026-12-07T13:33:05Z"
+    "10Y": 5.01,
+    "DXY": 104.62,
+    "WTI": 83.45,
+    "VIX": 22.73,
+    "asof": "2026-12-07T13:48:16Z"
   },
   "pulse": null,
   "today_label": "Sun 12/6",
@@ -1219,7 +1219,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Week sits 2-2.",
-  "board_asof": "2026-12-07T13:33:05Z",
+  "board_asof": "2026-12-07T13:48:16Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
