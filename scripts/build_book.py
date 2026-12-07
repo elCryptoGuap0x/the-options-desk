@@ -39,6 +39,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_tape_notes import ISSUES  # noqa: E402
+sys.path.insert(0, str(ROOT / "private"))
 
 TITLE = "0DTE: Dumb Traders Exist"
 SUB = "Same-day options, explained for the rest of us"
@@ -47,7 +48,6 @@ EDITION = "First edition · December 2026"
 # is git-ignored and never committed. Without it the full edition is built
 # without them.
 try:
-    sys.path.insert(0, str(ROOT / "private"))
     from scenarios import SCENARIOS, FORMULAS  # noqa: E402
 except ImportError:
     SCENARIOS, FORMULAS = [], []
@@ -59,12 +59,26 @@ PARTS = [("Part 1 · The basics", [1, 2, 3, 4]), ("Part 2 · Price and time", [5
          ("Part 3 · Structures and the bell", [8, 9]), ("Part 4 · Your own trades", [10, 11, 12]),
          ("Part 5 · The market and the odds", [13, 14, 15])]
 
+# Full-edition-only chapters (private/chapters.py, git-ignored): new parts
+# after Part 5. Without the file the book is the 15 public chapters.
+try:
+    from chapters import CH as EXTRA_CH, EXTRA_PARTS  # noqa: E402  (private/ is on sys.path)
+    for _c in EXTRA_CH:
+        _c["private"] = True
+except ImportError:
+    EXTRA_CH, EXTRA_PARTS = [], []
+BOOK_CH = ISSUES + EXTRA_CH
+BOOK_PARTS = PARTS + EXTRA_PARTS
+TOC_MAX = 17  # rows per contents page (the free edition's single page has 17)
+NUM_WORDS = {15: "fifteen", 27: "twenty-seven"}
+
 ART = re.compile(r'<article class="page(?: on)?">.*?</article>', re.S)
 
 
 def chapter_pages(it):
     n = it["n"]
-    src = (ROOT / f"tape-notes-{n:02d}.html").read_text()
+    src = ("\n".join(it["pages"]) if it.get("private")
+           else (ROOT / f"tape-notes-{n:02d}.html").read_text())
     pages = ART.findall(src)
     if not pages:
         sys.exit(f"[build_book] tape-notes-{n:02d}.html is a redirect stub; rerun "
@@ -122,9 +136,9 @@ def front(full):
   <p>It explains how the instrument works: prices, time, costs, odds. It never says what to trade, when, or how much. There are no setups or signals in here.</p>
 {"" if full else FREE_BOX}
 </article>"""
-    by_n = {it["n"]: it for it in ISSUES}
+    by_n = {it["n"]: it for it in BOOK_CH}
     toc_rows = []
-    for part, ns in PARTS:
+    for part, ns in BOOK_PARTS:
         toc_rows.append(f'    <div class="part">{html.escape(part)}</div>')
         for n in ns:
             if full or n in FREE_CHAPTERS:
@@ -133,21 +147,28 @@ def front(full):
                 lid = locked_id(n)
                 toc_rows.append(f'    <a class="locked" href="#{lid}" data-go="{lid}"><span>{n:02d}</span><b>{html.escape(by_n[n]["title"])}</b>{LOCK}</a>')
         if full and SCENARIOS:
-            k = [p for p, _ in PARTS].index(part) + 1
+            k = [p for p, _ in BOOK_PARTS].index(part) + 1
             toc_rows.append(f'    <a href="#check-p{k}" data-go="check-p{k}"><span>✓</span><b>Check yourself</b></a>')
     after = ('    <div class="part">After</div>\n' + (AFTER_EXTRA if (full and SCENARIOS) else "")
              + '    <a href="#glossary" data-go="glossary"><span>··</span><b>Glossary</b></a>\n'
              + f'    <a href="#end" data-go="end"><span>··</span><b>{"The end" if full else "The end and the PDF"}</b></a>')
     # The full edition's contents (with "Check yourself" rows) is too tall for
     # one page: split it before Part 4.
-    cut = next(i for i, r in enumerate(toc_rows) if "Part 4" in r) if (full and SCENARIOS) else len(toc_rows)
-    blocks = [toc_rows[:cut], toc_rows[cut:]] if cut < len(toc_rows) else [toc_rows]
+    starts = [i for i, r in enumerate(toc_rows) if 'class="part"' in r] + [len(toc_rows)]
+    groups = [toc_rows[a:b] for a, b in zip(starts, starts[1:])]
+    blocks, cur = [], []
+    for g in groups:
+        if cur and len(cur) + len(g) > TOC_MAX:
+            blocks.append(cur)
+            cur = []
+        cur = cur + g
+    blocks.append(cur)
     tocs = []
     for i, rows in enumerate(blocks):
         last = i == len(blocks) - 1
         tocs.append(f"""<article class="page" data-ch="0"{' id="contents"' if i == 0 else ""}>
   <p class="kicker">Contents{f" · {i + 1} of {len(blocks)}" if len(blocks) > 1 else ""}</p>
-{f"  <h2>{len(ISSUES)} chapters</h2>" + chr(10) if i == 0 else ""}  <nav class="toc">
+{f"  <h2>{len(BOOK_CH)} chapters</h2>" + chr(10) if i == 0 else ""}  <nav class="toc">
 {chr(10).join(rows)}
 {after if last else ""}
   </nav>
@@ -157,13 +178,13 @@ def front(full):
 
 BLURB = [
     "Same-day options are the fastest-growing corner of the stock market, and most people learn them the expensive way.",
-    "This book is the cheap way. In fifteen short chapters and more than twenty-five charts, it explains what you're actually buying, why an option can lose money even when you called the direction right, what the bid/ask spread quietly costs, how the expected move is priced, what happens at the 3:00 bell, how losing streaks and position size interact, and who tends to win and lose at 0DTE.",
+    "This book is the cheap way. In __N__ short chapters and more than twenty-five charts, it explains what you're actually buying, why an option can lose money even when you called the direction right, what the bid/ask spread quietly costs, how the expected move is priced, what happens at the 3:00 bell, how losing streaks and position size interact, and who tends to win and lose at 0DTE.",
     "No setups. No signals. No guru. Just how the thing works, in plain English, from people honest enough to put “dumb traders” on the cover.",
 ]
 
 
 def back_cover(full):
-    blurb = BLURB[:2] + (["Fifty scenarios with answers let you check yourself as you go, and a formula sheet keeps the math in one place."]
+    blurb = [BLURB[0], BLURB[1].replace("__N__", NUM_WORDS.get(len(BOOK_CH), str(len(BOOK_CH))))] + (["Fifty scenarios with answers let you check yourself as you go, and a formula sheet keeps the math in one place."]
                          if SCENARIOS else []) + BLURB[2:]
     paras = "\n".join(f"  <p>{html.escape(t, quote=False)}</p>" for t in blurb)
     return f"""<article class="page backcover" data-ch="99" id="back">
@@ -186,7 +207,7 @@ def back(full):
     return [f"""<article class="page" data-ch="99" id="end">
   <p class="kicker">The end (for now)</p>
   <h2>That's Part 1.</h2>
-  <p>You now know what you're buying, how the same-day clock works, what the fill costs and how to read a chain. Chapters 5 to 15 (price and time, spreads, the bell, sizing, and who wins and loses) are in the full book.</p>
+  <p>You now know what you're buying, how the same-day clock works, what the fill costs and how to read a chain. Chapters 5 to {len(BOOK_CH)} (price and time, spreads, the bell, sizing, who wins and loses{", and much more" if EXTRA_CH else ""}) are in the full book.</p>
   {buy_button()}
   <a class="dl ghost" href="book.pdf" download>Download Part 1 as a PDF</a>
   <p class="fine">Part 1 is free to share with anyone who's about to learn 0DTE the expensive way.</p>
@@ -199,7 +220,7 @@ RIGHTS_FULL = "All rights reserved."
 RIGHTS_FREE = ("Free sample: Part 1 (Chapters 1 to 4) and the glossary. Free to read and to share, "
                "unchanged, with credit. The full book is sold on Amazon.")
 FREE_BOX = ('  <div class="box"><b>Free sample:</b> Part 1 (Chapters 1 to 4) and the glossary of every term in the book. '
-            'The full book, all 15 chapters, is on Amazon.</div>')
+            f'The full book, all {len(BOOK_CH)} chapters, is on Amazon.</div>')
 
 
 AFTER_EXTRA = ('    <a href="#formulas" data-go="formulas"><span>··</span><b>Formula sheet</b></a>\n'
@@ -213,7 +234,7 @@ def scenario_pages(k):
     items = [(i + 1, sc) for i, sc in enumerate(SCENARIOS) if sc["part"] == k]
     if not items:
         return []
-    part = PARTS[k - 1][0]
+    part = BOOK_PARTS[k - 1][0]
     first, last = items[0][0], items[-1][0]
     out = [f"""<article class="page" data-ch="Q" id="check-p{k}">
   <p class="kicker">{E(part)} · Check yourself</p>
@@ -280,31 +301,45 @@ def buy_button():
     return '<span class="dl soon">Full book coming soon on Amazon</span>'
 
 
+def lock_chunks(ns):
+    """A part's chapters split so no locked page lists more than 4."""
+    if len(ns) <= 4:
+        return [ns]
+    h = (len(ns) + 1) // 2
+    return [ns[:h], ns[h:]]
+
+
 def locked_id(n):
-    k = next(i for i, (_, ns) in enumerate(PARTS) if n in ns)
-    return f"locked-p{k + 1}"
+    k = next(i for i, (_, ns) in enumerate(BOOK_PARTS) if n in ns)
+    j = next(j for j, c in enumerate(lock_chunks(BOOK_PARTS[k][1])) if n in c)
+    return f"locked-p{k + 1}" + (f"-{j + 1}" if j else "")
 
 
 def locked_pages():
     """One page per part after Part 1: its chapters' titles and blurbs, locked."""
-    by_n = {it["n"]: it for it in ISSUES}
+    by_n = {it["n"]: it for it in BOOK_CH}
     out, first = [], True
-    for k, (part, ns) in enumerate(PARTS):
+    for k, (part, ns) in enumerate(BOOK_PARTS):
         if all(n in FREE_CHAPTERS for n in ns):
             continue
-        intro = ('  <p>That\'s the end of the free part. The rest of the book is in the full edition; '
-                 'the glossary at the back still covers every term in all 15 chapters.</p>\n') if first else ""
-        rows = "\n".join(
-            f'    <div class="lk"><span>{n:02d}</span><div><b>{html.escape(by_n[n]["title"])}</b>'
-            f'<p>{html.escape(by_n[n]["blurb"], quote=False)}</p></div>{LOCK}</div>' for n in ns)
-        out.append(f"""<article class="page locked-part" data-ch="L" id="locked-p{k + 1}">
-  <p class="kicker">{html.escape(part)} · In the full book</p>
+        intro = (f'  <p>That\'s the end of the free part. The rest of the book is in the full edition; '
+                 f'the glossary at the back still covers every term in all {len(BOOK_CH)} chapters.</p>\n') if first else ""
+        chunks = lock_chunks(ns)
+        for j, cns in enumerate(chunks):
+            rows = "\n".join(
+                f'    <div class="lk"><span>{n:02d}</span><div><b>{html.escape(by_n[n]["title"])}</b>'
+                f'<p>{html.escape(by_n[n]["blurb"], quote=False)}</p></div>{LOCK}</div>' for n in cns)
+            more = f" · {j + 1} of {len(chunks)}" if len(chunks) > 1 else ""
+            pid = f"locked-p{k + 1}" + (f"-{j + 1}" if j else "")
+            out.append(f"""<article class="page locked-part" data-ch="L" id="{pid}">
+  <p class="kicker">{html.escape(part)} · In the full book{more}</p>
   <h2>{"Part 1 ends here" if first else html.escape(part.split(" · ", 1)[1])}</h2>
-{intro}{f"  <p class='fine'>{EXTRAS_LINE}</p>{chr(10)}" if (first and SCENARIOS) else ""}  <div class="lk-list">
+{intro if first else ""}{f"  <p class='fine'>{EXTRAS_LINE}</p>{chr(10)}" if (first and SCENARIOS) else ""}  <div class="lk-list">
 {rows}
   </div>
   {buy_button()}
 </article>""")
+            first = False
         first = False
     return out
 
@@ -316,8 +351,9 @@ GL_PER_PAGE = 11
 def glossary_pages():
     """Every chapter's glossary terms, merged, A-Z, with the chapters they come from."""
     terms = {}
-    for it in ISSUES:
-        src = (ROOT / f"tape-notes-{it['n']:02d}.html").read_text()
+    for it in BOOK_CH:
+        src = ("\n".join(it["pages"]) if it.get("private")
+               else (ROOT / f"tape-notes-{it['n']:02d}.html").read_text())
         for t, d in GL_ROW.findall(src):
             d = re.sub(r"Issue (\d\d)", lambda m: f"Chapter {int(m.group(1))}", d)
             key = re.sub(r"<[^>]+>", "", t).lower()
@@ -477,10 +513,10 @@ window.addEventListener("hashchange",()=>{const h=location.hash.slice(1),m=h.mat
 
 def main():
     gloss = glossary_pages()
-    chapters = {it["n"]: chapter_pages(it) for it in ISSUES}
+    chapters = {it["n"]: chapter_pages(it) for it in BOOK_CH}
     for full in (True, False):
         pages = front(full)
-        for k, (_, ns) in enumerate(PARTS, 1):
+        for k, (_, ns) in enumerate(BOOK_PARTS, 1):
             for n in ns:
                 if full or n in FREE_CHAPTERS:
                     pages += chapters[n]
@@ -501,7 +537,7 @@ def main():
 def write(pages, full):
     titles = {"0": "", "99": "The end", "G": "Glossary", "L": "In the full book",
               "Q": "Check yourself", "F": "Formula sheet", "A": "Answers"}
-    titles.update({str(it["n"]): f'Ch {it["n"]} · {it["title"]}' for it in ISSUES})
+    titles.update({str(it["n"]): f'Ch {it["n"]} · {it["title"]}' for it in BOOK_CH})
     import json
     desc = (f"{SUB}." if full else
             f"{SUB}. Part 1 free from The Options Desk; the full book is on Amazon. Education only, not advice.")

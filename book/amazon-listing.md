@@ -19,8 +19,8 @@ if the book is ever listed.
 Same-day options are the fastest-growing corner of the stock market, and most
 people learn them the expensive way.
 
-This book is the cheap way. In fifteen short chapters and more than twenty-five
-charts, it explains:
+This book is the cheap way. In twenty-seven short chapters, more than twenty-five
+charts, fifty practice scenarios with answers and a formula sheet, it explains:
 - what you're actually buying when you buy an option, and why one contract means 100 shares
 - why an option can lose money even when you called the direction right
 - what the bid/ask spread quietly costs on contracts that live a few hours
@@ -28,6 +28,10 @@ charts, it explains:
 - what happens at the 3:00 bell: exercise, assignment, settlement and pin risk
 - how losing streaks and position size interact
 - who tends to win and who tends to lose at 0DTE, with the evidence
+- how to read an order ticket, and how stops, brackets and multi-leg orders behave
+- breakevens, the odds hidden in the chain, and the greeks working together
+- SPX vs SPY vs XSP, account rules, the day-trading rule, taxes and wash sales
+- expectancy, position size and risk of ruin, and the habits that cost traders money
 
 No setups. No signals. No guru. Just how the thing works, in plain English, from
 people honest enough to put "dumb traders" on the cover.
