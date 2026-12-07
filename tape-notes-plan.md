@@ -1,4 +1,7 @@
-# Tape Notes: issue plan
+# 0DTE: Dumb Traders Exist (the free book): chapter plan
+
+The Tape Notes issues are the book's chapters (renamed 12/7/2026). `book.html` and
+`book.pdf` are rebuilt from them; see CLAUDE.md for the order.
 
 One new issue a month, education only: how options and same-day (0DTE)
 options work. No setups, no signals, no trade ideas. Every issue gets
@@ -33,4 +36,4 @@ draws the charts into them. Renumbered 12/7/2026 so 01 is the real start.
 | 14 | Jul 2027 | Dealer hedging and "gamma exposure": what it claims, and its limits | model hedging flow chart |
 | 15 | Aug 2027 | Keeping a trade journal: reading your own results honestly | sample journal layout |
 
-To write the next one: ask Claude for "the next Tape Notes issue".
+To write the next one: ask Claude for "the next chapter of the book".
