@@ -70,18 +70,33 @@ def tips_block():
 
 
 def front():
-    cover = f"""<article class="page cover" data-ch="0">
-  <p class="kicker">The Options Desk · Free book</p>
-  <div class="big">0DTE</div>
-  <div class="dte"><span><b>D</b>umb</span><span><b>T</b>raders</span><span><b>E</b>xist</span></div>
-  <svg class="cover-art" viewBox="0 0 300 120" aria-hidden="true">
-    <path d="M10 18 C 90 22, 170 34, 220 60 S 280 108, 290 112" fill="none" stroke="#c9b37a" stroke-width="2"/>
-    <line x1="10" y1="112" x2="290" y2="112" stroke="#24303c"/>
-    <text x="10" y="10" fill="#5e6d7c" font-size="9" font-family="system-ui,sans-serif">8:30 AM</text>
-    <text x="290" y="10" fill="#5e6d7c" font-size="9" text-anchor="end" font-family="system-ui,sans-serif">3:00 PM</text>
-  </svg>
-  <p class="sub">{SUB}</p>
-  <p class="fine">{EDITION} · {len(ISSUES)} chapters · free forever</p>
+    cover = """<article class="page cover" data-ch="0">
+  <img class="cover-img" src="book/cover.jpg" alt="Cover: 0DTE: Dumb Traders Exist. Same-day options, explained for the rest of us. The Options Desk, first edition." />
+</article>"""
+    title = f"""<article class="page titlepage" data-ch="0">
+  <div class="tp-big">0DTE</div>
+  <div class="tp-acr"><span><b>D</b>umb</span> <span><b>T</b>raders</span> <span><b>E</b>xist</span></div>
+  <p class="tp-sub">{SUB}</p>
+  <div class="tp-rule"></div>
+  <p class="tp-by">The Options Desk</p>
+  <p class="fine">{EDITION}</p>
+</article>"""
+    rights = f"""<article class="page copyright" data-ch="0">
+  <p class="kicker">Copyright and disclosures</p>
+  <p><b>0DTE: Dumb Traders Exist</b><br>Same-day options, explained for the rest of us</p>
+  <p>© 2026 The Options Desk. {EDITION}.<br>Free to read and to share in full, unchanged, with credit. Not for resale.<br>{SITE}</p>
+  <h3>Written with AI</h3>
+  <p>This book was written with the help of artificial intelligence. The text and charts were drafted by Claude, an AI model made by Anthropic, at the direction of The Options Desk, which planned the book and is responsible for what it says. AI can make mistakes; if you find one, please tell us so we can fix it in the next edition.</p>
+  <h3>Not financial advice</h3>
+  <p>This book is for education and entertainment only. It explains how options work; it does not recommend buying or selling any security or using any strategy, and it is not investment, tax or legal advice. The author is not a registered investment adviser or broker-dealer. Options involve substantial risk and are not suitable for every investor; same-day options can lose their entire value within minutes. Before trading options, read <i>Characteristics and Risks of Standardized Options</i>, the options disclosure document published by the Options Clearing Corporation.</p>
+  <h3>About the charts and examples</h3>
+  <p>Charts marked “Model” are calculated illustrations, not market data or forecasts. Prices, trades and journal entries marked “Example” are invented. Real-data charts carry their date. Past performance does not guarantee future results.</p>
+  <h3>Trademarks</h3>
+  <p>SPY, QQQ, SPX, XSP, VIX and VIX1D are trademarks of their respective owners. This book is not affiliated with or endorsed by them, by any exchange or by any broker.</p>
+</article>"""
+    dedication = """<article class="page dedication" data-ch="0">
+  <p>For everyone who bought the lottery ticket at 2:55.</p>
+  <p class="fine">We've all been there.</p>
 </article>"""
     foreword = f"""<article class="page" data-ch="0">
   <p class="kicker">Before you start</p>
@@ -90,7 +105,6 @@ def front():
   <p>The title is a joke on us. Most people learn 0DTE by losing money first. This book is the explanation we wish we'd read before that.</p>
   <p>It explains how the instrument works: prices, time, costs, odds. It never says what to trade, when, or how much. There are no setups or signals in here.</p>
   <div class="box"><b>Free:</b> the whole book, on the site and as a PDF. If it helped, tips keep it going. They're on the last page.</div>
-  <p class="fine">Entertainment and education only. Not financial advice. Options can lose 100% of what you pay, and same-day options can do it in minutes.</p>
 </article>"""
     by_n = {it["n"]: it for it in ISSUES}
     toc_rows = []
@@ -107,7 +121,25 @@ def front():
     <a href="#end" data-go="end"><span>··</span><b>The end, tips and the PDF</b></a>
   </nav>
 </article>"""
-    return [cover, foreword, toc]
+    return [cover, title, rights, dedication, foreword, toc]
+
+
+BLURB = [
+    "Same-day options are the fastest-growing corner of the stock market, and most people learn them the expensive way.",
+    "This book is the cheap way. In fifteen short chapters and more than twenty-five charts, it explains what you're actually buying, why an option can lose money even when you called the direction right, what the bid/ask spread quietly costs, how the expected move is priced, what happens at the 3:00 bell, how losing streaks and position size interact, and who tends to win and lose at 0DTE.",
+    "No setups. No signals. No guru. Just how the thing works, in plain English, from people honest enough to put “dumb traders” on the cover.",
+]
+
+
+def back_cover():
+    paras = "\n".join(f"  <p>{html.escape(t, quote=False)}</p>" for t in BLURB)
+    return f"""<article class="page backcover" data-ch="99" id="back">
+  <p class="kicker">0DTE: Dumb Traders Exist</p>
+  <h2>Here today, gone by 3:00.</h2>
+{paras}
+  <div class="bc-foot"><span>The Options Desk</span><span>Education · Personal finance</span></div>
+  <p class="fine">Written with AI assistance. Not financial advice. Free.</p>
+</article>"""
 
 
 def back():
@@ -125,8 +157,25 @@ def back():
 
 
 STYLE = """
-.page.cover{display:none;text-align:center;padding-top:44px}
-.page.cover.on{display:block}
+.page.cover{padding:0;overflow:hidden;border:0;background:#0a0f15;min-height:0}
+.cover-img{display:block;width:100%;height:auto}
+.titlepage{text-align:center;padding-top:110px}
+.tp-big{font-size:72px;line-height:1;letter-spacing:-.02em}
+.tp-acr{font-size:21px;margin:10px 0 18px}.tp-acr b{color:var(--gold);font-weight:500}
+.tp-sub{font-style:italic;color:var(--muted)}
+.tp-rule{width:48px;height:1px;background:var(--gold);margin:40px auto 16px}
+.tp-by{font-family:ui-sans-serif,system-ui,sans-serif;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink)}
+.copyright p{font-size:12.5px;line-height:1.45;color:var(--muted)}
+.copyright p b{color:var(--ink);font-weight:600}
+.copyright p.kicker{font-size:10px;line-height:1.2;color:var(--gold);margin-bottom:12px}
+.copyright h3{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:14px 0 4px;font-weight:600}
+.dedication{display:flex;flex-direction:column;justify-content:center;text-align:center;font-style:italic}
+article.page.dedication.on{display:flex}
+.dedication p{font-size:18px}
+.backcover{background:linear-gradient(180deg,#141c26,#0d141c)}
+.backcover h2{font-size:24px}
+.backcover p{font-size:14.5px}
+.bc-foot{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px;margin-top:16px;font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
 .cover .big{font-size:78px;line-height:1;letter-spacing:-.02em;margin:18px 0 6px}
 .cover .dte{display:flex;justify-content:center;gap:10px;font-size:22px;margin-bottom:22px}
 .cover .dte b{color:var(--gold);font-weight:500}
@@ -166,6 +215,8 @@ header.top{gap:14px}
   article.page,article.page.cover{display:block !important;break-after:page;break-inside:avoid;min-height:0;border:0;background:transparent}
   article.page:last-child{break-after:auto}
   .opener{padding-top:160px}
+  article.page.dedication{display:flex !important;min-height:600px}
+  .page.cover{padding:0 !important}
 }
 """
 
@@ -212,7 +263,7 @@ def main():
     pages = front()
     for it in ISSUES:
         pages += chapter_pages(it)
-    pages += back()
+    pages += back() + [back_cover()]
     titles = {"0": "", "99": "The end"}
     titles.update({str(it["n"]): f'Ch {it["n"]} · {it["title"]}' for it in ISSUES})
     import json
