@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:17:09Z",
+  "generated_at": "2026-12-07T07:32:14Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48090,
-      "chg_pct": 10.04,
+      "last": 48157,
+      "chg_pct": 10.15,
       "history": [
-        45997,
         45767,
         45975,
         46284,
@@ -211,16 +210,16 @@
         48133,
         48237,
         48099,
-        48090
+        48090,
+        48157
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1491.08,
-      "chg_pct": 7.18,
+      "last": 1489.94,
+      "chg_pct": 7.06,
       "history": [
-        1432.49,
         1428.95,
         1429.68,
         1435.5,
@@ -259,16 +258,16 @@
         1491.73,
         1494.01,
         1489.3,
-        1491.08
+        1491.08,
+        1489.94
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.92,
-      "chg_pct": 5.55,
+      "last": 61.94,
+      "chg_pct": 5.24,
       "history": [
-        61.28,
         60.53,
         60.67,
         60.98,
@@ -307,7 +306,8 @@
         62.0,
         62.02,
         61.79,
-        61.92
+        61.92,
+        61.94
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -528,7 +528,7 @@
         19.08,
         19.04,
         19.07,
-        19.07,
+        19.08,
         19.02,
         18.99,
         19.04,
@@ -828,7 +828,7 @@
         283.88,
         284.32,
         283.66,
-        283.71,
+        283.7,
         284.36,
         284.46,
         284.62,
@@ -1021,7 +1021,7 @@
         27.26,
         27.22,
         26.97,
-        27.41,
+        27.42,
         27.42,
         27.17,
         27.29,
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+      "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
+      "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+      "ts": "2026-12-07T07:26:07Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles",
       "summary": "China\u2019s vast carbon emissions and its enormous push into green technology paint a complex picture.",
       "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
@@ -1150,13 +1157,6 @@
       "summary": "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
       "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
       "ts": "2026-12-07T04:36:05Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
-      "summary": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported.",
-      "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
-      "ts": "2026-12-07T03:54:38Z"
     }
   ],
   "calendar": [
@@ -1201,17 +1201,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48079,
+    "last": 48152,
     "high_24h": 48387,
     "low_24h": 43678,
-    "chg_pct": 10.04
+    "chg_pct": 10.01
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.93,
+    "DXY": 104.92,
     "WTI": 84.47,
     "VIX": 21.67,
-    "asof": "2026-12-07T07:17:09Z"
+    "asof": "2026-12-07T07:32:14Z"
   },
   "pulse": null,
   "today_label": "Sun 12/6",
@@ -1219,7 +1219,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Week sits 2-2.",
-  "board_asof": "2026-12-07T07:17:09Z",
+  "board_asof": "2026-12-07T07:32:14Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
