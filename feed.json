@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:30:00Z",
+  "generated_at": "2026-12-07T21:44:54Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47573,
-      "chg_pct": 2.08,
+      "last": 47528,
+      "chg_pct": 2.03,
       "history": [
-        46474,
         46639,
         46923,
         47162,
@@ -224,16 +223,16 @@
         47574,
         47658,
         47568,
-        47573
+        47573,
+        47528
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1451.82,
-      "chg_pct": 0.57,
+      "last": 1449.45,
+      "chg_pct": 0.53,
       "history": [
-        1449.19,
         1453.51,
         1460.74,
         1462.08,
@@ -272,16 +271,16 @@
         1455.51,
         1456.41,
         1451.52,
-        1451.82
+        1451.82,
+        1449.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.66,
-      "chg_pct": -3.46,
+      "last": 59.34,
+      "chg_pct": -3.98,
       "history": [
-        60.74,
         61.07,
         61.39,
         61.41,
@@ -320,13 +319,14 @@
         59.58,
         59.61,
         59.47,
-        59.66
+        59.66,
+        59.34
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 721.19,
+      "last": 721.14,
       "chg_pct": -0.95,
       "history": [
         719.41,
@@ -365,10 +365,10 @@
         719.66,
         720.48,
         720.35,
-        720.81,
+        720.82,
         720.43,
         721.11,
-        721.19
+        721.14
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -422,7 +422,7 @@
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 504.43,
+      "last": 504.42,
       "chg_pct": -0.62,
       "history": [
         503.87,
@@ -464,7 +464,7 @@
         504.49,
         504.14,
         504.41,
-        504.43
+        504.42
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -490,7 +490,7 @@
         271.59,
         271.79,
         271.89,
-        271.68,
+        271.69,
         271.68,
         271.36,
         271.35,
@@ -703,7 +703,7 @@
         129.94,
         130.26,
         130.92,
-        130.82,
+        130.83,
         130.87
       ],
       "status": "watching",
@@ -751,7 +751,7 @@
         254.82,
         255.03,
         254.85,
-        255.31,
+        255.32,
         255.26
       ],
       "status": "watching",
@@ -847,7 +847,7 @@
         288.05,
         288.01,
         287.29,
-        287.77,
+        287.76,
         287.75
       ],
       "status": "watching",
@@ -1145,10 +1145,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "ts": "2026-12-07T21:44:32Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Nvidia lawyer Tim Teter to House committees: \u2018I don\u2019t know what Jensen was thinking\u2019: Transcript",
       "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
       "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-      "ts": "2026-12-07T21:28:12Z"
+      "ts": "2026-12-07T21:36:58Z"
     },
     {
       "tag": "MARKETS",
@@ -1156,13 +1163,6 @@
       "summary": "Lilly CEO David Ricks spoke to CNBC about the company's obesity drug pipeline and new developments beyond the booming space.",
       "url": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
       "ts": "2026-12-07T21:25:21Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-      "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
-      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-      "ts": "2026-12-07T21:04:23Z"
     },
     {
       "tag": "MARKETS",
@@ -1176,6 +1176,13 @@
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+      "ts": "2026-12-07T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
+      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
+      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -1221,17 +1228,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47573,
+    "last": 47558,
     "high_24h": 48702,
     "low_24h": 45612,
-    "chg_pct": 2.08
+    "chg_pct": 2.05
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.68,
-    "WTI": 81.29,
+    "DXY": 104.67,
+    "WTI": 81.3,
     "VIX": 23.26,
-    "asof": "2026-12-07T21:30:00Z"
+    "asof": "2026-12-07T21:44:54Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1239,7 +1246,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-07T21:30:00Z",
+  "board_asof": "2026-12-07T21:44:54Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
