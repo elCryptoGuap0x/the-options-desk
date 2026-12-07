@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:01:26Z",
+  "generated_at": "2026-12-07T12:02:57Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47568,
-      "chg_pct": 5.77,
+      "last": 47585,
+      "chg_pct": 5.99,
       "history": [
-        47268,
         47059,
         46822,
         46824,
@@ -211,16 +210,16 @@
         47609,
         47741,
         47773,
-        47568
+        47568,
+        47585
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1478.65,
-      "chg_pct": 5.27,
+      "last": 1479.15,
+      "chg_pct": 5.43,
       "history": [
-        1473.26,
         1468.76,
         1462.71,
         1463.38,
@@ -259,16 +258,16 @@
         1479.36,
         1482.95,
         1483.59,
-        1478.65
+        1478.65,
+        1479.15
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.21,
-      "chg_pct": 3.78,
+      "last": 62.18,
+      "chg_pct": 3.68,
       "history": [
-        62.04,
         61.5,
         61.28,
         61.28,
@@ -307,7 +306,8 @@
         62.01,
         61.99,
         62.38,
-        62.21
+        62.21,
+        62.18
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1201,17 +1201,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47568,
+    "last": 47562,
     "high_24h": 48702,
-    "low_24h": 44862,
+    "low_24h": 45612,
     "chg_pct": 5.77
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.59,
-    "WTI": 83.16,
-    "VIX": 21.6,
-    "asof": "2026-12-07T12:01:26Z"
+    "DXY": 104.6,
+    "WTI": 83.2,
+    "VIX": 21.81,
+    "asof": "2026-12-07T12:02:57Z"
   },
   "pulse": null,
   "today_label": "Sun 12/6",
@@ -1219,7 +1219,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Week sits 2-2.",
-  "board_asof": "2026-12-07T12:01:26Z",
+  "board_asof": "2026-12-07T12:02:57Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
