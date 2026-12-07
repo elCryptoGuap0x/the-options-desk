@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:29:59Z",
+  "generated_at": "2026-12-07T22:45:01Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47739,
-      "chg_pct": 3.62,
+      "last": 47867,
+      "chg_pct": 4.4,
       "history": [
-        47184,
         47108,
         47815,
         47696,
@@ -224,16 +223,16 @@
         47528,
         47718,
         47697,
-        47739
+        47739,
+        47867
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1452.49,
-      "chg_pct": 1.26,
+      "last": 1456.57,
+      "chg_pct": 1.86,
       "history": [
-        1457.64,
         1455.79,
         1478.58,
         1470.97,
@@ -272,16 +271,16 @@
         1449.45,
         1451.23,
         1453.04,
-        1452.49
+        1452.49,
+        1456.57
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.19,
-      "chg_pct": -3.36,
+      "last": 59.36,
+      "chg_pct": -2.23,
       "history": [
-        61.24,
         61.18,
         61.98,
         61.33,
@@ -320,7 +319,8 @@
         59.34,
         59.31,
         59.32,
-        59.19
+        59.19,
+        59.36
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1145,6 +1145,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+      "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
+      "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+      "ts": "2026-12-07T22:27:44Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
       "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
       "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
@@ -1159,13 +1166,6 @@
     },
     {
       "tag": "MARKETS",
-      "title": "Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-      "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
-      "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-      "ts": "2026-12-07T21:55:04Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
       "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
       "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
@@ -1176,13 +1176,6 @@
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
-      "ts": "2026-12-07T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
-      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
-      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -1228,17 +1221,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47739,
+    "last": 47872,
     "high_24h": 48702,
     "low_24h": 45781,
-    "chg_pct": 3.53
+    "chg_pct": 4.41
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.65,
+    "DXY": 104.64,
     "WTI": 81.23,
     "VIX": 23.26,
-    "asof": "2026-12-07T22:29:59Z"
+    "asof": "2026-12-07T22:45:01Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1246,7 +1239,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-07T22:29:59Z",
+  "board_asof": "2026-12-07T22:45:01Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
