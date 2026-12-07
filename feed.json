@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:36:38Z",
+  "generated_at": "2026-12-07T00:51:53Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -169,10 +169,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46543,
-      "chg_pct": 7.66,
+      "last": 46487,
+      "chg_pct": 7.8,
       "history": [
-        46018,
         45878,
         46172,
         46861,
@@ -211,16 +210,16 @@
         46498,
         46396,
         46505,
-        46543
+        46543,
+        46487
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1432.96,
-      "chg_pct": 6.99,
+      "last": 1436.1,
+      "chg_pct": 7.72,
       "history": [
-        1430.2,
         1423.25,
         1430.42,
         1444.15,
@@ -259,16 +258,16 @@
         1434.83,
         1428.64,
         1431.45,
-        1432.96
+        1432.96,
+        1436.1
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.08,
-      "chg_pct": 6.38,
+      "last": 61.18,
+      "chg_pct": 6.82,
       "history": [
-        60.91,
         61.0,
         61.35,
         61.87,
@@ -307,7 +306,8 @@
         61.19,
         61.07,
         61.27,
-        61.08
+        61.08,
+        61.18
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1132,6 +1132,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "China\u2019s $3 trillion succession planning test for Beijing\u2019s \u2018common prosperity\u2019",
+      "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+      "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+      "ts": "2026-12-07T00:46:21Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "I\u2019ve studied over 200 kids\u2014these 6 parenting habits add to school stress: 'Good intentions can turn into pressure'",
       "summary": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
       "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
@@ -1152,24 +1159,10 @@
       "ts": "2026-12-06T20:23:06Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-      "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
-      "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-      "ts": "2026-12-06T17:21:36Z"
-    },
-    {
       "tag": "OPTIONS",
       "title": "Market Metrics That Matter: Cboe FX November Volume Highlights",
       "summary": "In November 2026, Cboe FX Spot ADV reached $63.1 billion, a 27.2% increase from $49.6 billion in November 2025.",
       "url": "https://www.cboe.com/insights/posts/market-metrics-that-matter-cboe-fx-november-volume-highlights/",
-      "ts": "2026-12-04T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Market Gets a One-Two Punch",
-      "summary": "The market got hit hard with a double whammy today, and even some potential relief on the interest rate front couldn't cushion the blow. Reports that OpenAI is falling short of its revenue targets had the market stumbling toward the ropes, ",
-      "url": "https://www.cboe.com/insights/posts/market-gets-a-one-two-punch/",
       "ts": "2026-12-04T05:00:00Z"
     }
   ],
@@ -1215,17 +1208,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46483,
+    "last": 46481,
     "high_24h": 47139,
     "low_24h": 42934,
-    "chg_pct": 7.66
+    "chg_pct": 7.8
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 104.96,
-    "WTI": 83.11,
+    "DXY": 104.95,
+    "WTI": 83.08,
     "VIX": 21.67,
-    "asof": "2026-12-07T00:36:38Z"
+    "asof": "2026-12-07T00:51:53Z"
   },
   "pulse": null,
   "today_label": "Fri 12/4",
@@ -1233,7 +1226,7 @@
   "session_caption": "Agentic account: 1 trade closed today.",
   "delayed_pass_lines": [],
   "closed_caption": "Friday: 1 trade. Week sits 2-2.",
-  "board_asof": "2026-12-07T00:36:38Z",
+  "board_asof": "2026-12-07T00:51:53Z",
   "desk_tracker": {
     "date": "2026-12-04",
     "asof": "3:00 PM CT (5-minute bars)",
