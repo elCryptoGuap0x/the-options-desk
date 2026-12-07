@@ -7,10 +7,20 @@ title "Dumb Traders Exist"). Reads the finished chapter pages
 tape-notes-01.html ... (text from build_tape_notes.py, charts from
 tape_notes_charts.py) and writes:
 
-    book.html    the whole book as one flip-through page: cover, foreword,
-                 contents, a title page per chapter, the chapters, the end
-                 (PDF download). Remembers the reader's page.
-    book.pdf     is made from book.html by scripts/build_book_pdf.js
+    book-full.html  the full edition (all chapters + glossary), the one sold
+                    on Amazon. GIT-IGNORED: never commit it, this repo is public.
+    book.html       the free edition on the site (12/7, user: "part 1 for free
+                    including the glossary, then a link to the full book"):
+                    front matter, contents, Part 1, one locked page per later
+                    part (chapter titles and blurbs, Amazon link), the glossary
+                    of every term in the book, the end. Remembers the page.
+    tape-notes-NN.html for every chapter after Part 1: replaced by a redirect
+                    to its locked page, so the site no longer serves them.
+    book.pdf / book-full.pdf are printed by scripts/build_book_pdf.js
+
+AMAZON_URL below is the "full book" link; empty shows "coming soon".
+Because the chapter pages after Part 1 are stubbed at the end of a run,
+rerun build_tape_notes.py and the charts script before building again.
 
 Chapter text is never edited here -- only "Issue 0N" -> "Chapter N" wording
 and the per-issue "next issue" links (the page turn does that in a book).
@@ -33,6 +43,10 @@ from build_tape_notes import ISSUES  # noqa: E402
 TITLE = "0DTE: Dumb Traders Exist"
 SUB = "Same-day options, explained for the rest of us"
 EDITION = "First edition · December 2026"
+AMAZON_URL = ""  # the full book's Amazon page; empty = "coming soon"
+FREE_CHAPTERS = {1, 2, 3, 4}  # Part 1
+LOCK = ('<svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/>'
+        '<path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg>')
 PARTS = [("Part 1 · The basics", [1, 2, 3, 4]), ("Part 2 · Price and time", [5, 6, 7]),
          ("Part 3 · Structures and the bell", [8, 9]), ("Part 4 · Your own trades", [10, 11, 12]),
          ("Part 5 · The market and the odds", [13, 14, 15])]
@@ -44,6 +58,9 @@ def chapter_pages(it):
     n = it["n"]
     src = (ROOT / f"tape-notes-{n:02d}.html").read_text()
     pages = ART.findall(src)
+    if not pages:
+        sys.exit(f"[build_book] tape-notes-{n:02d}.html is a redirect stub; rerun "
+                 "build_tape_notes.py and tape_notes_charts.py first")
     out = []
     for p in pages:
         p = p.replace('<article class="page on">', '<article class="page">')
@@ -60,7 +77,7 @@ def chapter_pages(it):
     return [opener] + out
 
 
-def front():
+def front(full):
     cover = """<article class="page cover" data-ch="0">
   <img class="cover-img" src="book/cover.jpg" alt="Cover: 0DTE: Dumb Traders Exist. Same-day options, explained for the rest of us. The Options Desk, first edition." />
 </article>"""
@@ -75,7 +92,7 @@ def front():
     rights = f"""<article class="page copyright" data-ch="0">
   <p class="kicker">Copyright and disclosures</p>
   <p><b>0DTE: Dumb Traders Exist</b><br>Same-day options, explained for the rest of us</p>
-  <p>© 2026 The Options Desk. {EDITION}.<br>Free to read and to share in full, unchanged, with credit. Not for resale.</p>
+  <p>© 2026 The Options Desk. {EDITION}.<br>{RIGHTS_FULL if full else RIGHTS_FREE}</p>
   <h3>Written with AI</h3>
   <p>This book was written with the help of artificial intelligence. The text and charts were drafted by Claude, an AI model made by Anthropic, at the direction of The Options Desk, which planned the book and is responsible for what it says. AI can make mistakes; if you find one, please tell us so we can fix it in the next edition.</p>
   <h3>Not financial advice</h3>
@@ -95,13 +112,18 @@ def front():
   <p>For anyone who has heard about 0DTE (options that expire the same day they're traded) and wants to understand what they are before putting a dollar in. No experience needed: Chapter 1 starts from "what is an option."</p>
   <p>The title is a joke on us. Most people learn 0DTE by losing money first. This book is the explanation we wish we'd read before that.</p>
   <p>It explains how the instrument works: prices, time, costs, odds. It never says what to trade, when, or how much. There are no setups or signals in here.</p>
-  <div class="box"><b>Free:</b> the whole book, on the site and as a PDF. Share it with anyone who's curious.</div>
+{"" if full else FREE_BOX}
 </article>"""
     by_n = {it["n"]: it for it in ISSUES}
     toc_rows = []
     for part, ns in PARTS:
         toc_rows.append(f'    <div class="part">{html.escape(part)}</div>')
-        toc_rows += [f'    <a href="#ch{n}" data-go="ch{n}"><span>{n:02d}</span><b>{html.escape(by_n[n]["title"])}</b></a>' for n in ns]
+        for n in ns:
+            if full or n in FREE_CHAPTERS:
+                toc_rows.append(f'    <a href="#ch{n}" data-go="ch{n}"><span>{n:02d}</span><b>{html.escape(by_n[n]["title"])}</b></a>')
+            else:
+                lid = locked_id(n)
+                toc_rows.append(f'    <a class="locked" href="#{lid}" data-go="{lid}"><span>{n:02d}</span><b>{html.escape(by_n[n]["title"])}</b>{LOCK}</a>')
     toc_rows = "\n".join(toc_rows)
     toc = f"""<article class="page" data-ch="0" id="contents">
   <p class="kicker">Contents</p>
@@ -109,7 +131,8 @@ def front():
   <nav class="toc">
 {toc_rows}
     <div class="part">After</div>
-    <a href="#end" data-go="end"><span>··</span><b>The end and the PDF</b></a>
+    <a href="#glossary" data-go="glossary"><span>··</span><b>Glossary</b></a>
+    <a href="#end" data-go="end"><span>··</span><b>{"The end" if full else "The end and the PDF"}</b></a>
   </nav>
 </article>"""
     return [cover, title, rights, dedication, foreword, toc]
@@ -122,28 +145,117 @@ BLURB = [
 ]
 
 
-def back_cover():
+def back_cover(full):
     paras = "\n".join(f"  <p>{html.escape(t, quote=False)}</p>" for t in BLURB)
     return f"""<article class="page backcover" data-ch="99" id="back">
   <p class="kicker">0DTE: Dumb Traders Exist</p>
   <h2>Here today, gone by 3:00.</h2>
 {paras}
   <div class="bc-foot"><span>The Options Desk</span><span>Education · Personal finance</span></div>
-  <p class="fine">Written with AI assistance. Not financial advice. Free.</p>
+  <p class="fine">Written with AI assistance. Not financial advice.{"" if full else " Part 1 free; the full book is on Amazon."}</p>
 </article>"""
 
 
-def back():
-    return [f"""<article class="page" data-ch="99" id="end">
+def back(full):
+    if full:
+        return ["""<article class="page" data-ch="99" id="end">
   <p class="kicker">The end (for now)</p>
   <h2>That's the book.</h2>
   <p>If you got this far, you know more about same-day options than most people trading them. That's the whole point.</p>
-  <p>This book is free and stays free.</p>
-  <a class="dl" href="book.pdf" download>Download the free PDF</a>
-  <p class="fine">Share it with anyone who's about to learn 0DTE the expensive way.</p>
+  <p class="fine">Entertainment and education only. Not financial advice. Nothing here is a recommendation to buy or sell anything. Options involve risk and aren't suitable for everyone.</p>
+</article>"""]
+    return [f"""<article class="page" data-ch="99" id="end">
+  <p class="kicker">The end (for now)</p>
+  <h2>That's Part 1.</h2>
+  <p>You now know what you're buying, how the same-day clock works, what the fill costs and how to read a chain. Chapters 5 to 15 (price and time, spreads, the bell, sizing, and who wins and loses) are in the full book.</p>
+  {buy_button()}
+  <a class="dl ghost" href="book.pdf" download>Download Part 1 as a PDF</a>
+  <p class="fine">Part 1 is free to share with anyone who's about to learn 0DTE the expensive way.</p>
   <p class="fine">Entertainment and education only. Not financial advice. Nothing here is a recommendation to buy or sell anything. Options involve risk and aren't suitable for everyone.</p>
   <p class="fine"><a href="index.html">Back to The Options Desk</a></p>
 </article>"""]
+
+
+RIGHTS_FULL = "All rights reserved."
+RIGHTS_FREE = ("Free sample: Part 1 (Chapters 1 to 4) and the glossary. Free to read and to share, "
+               "unchanged, with credit. The full book is sold on Amazon.")
+FREE_BOX = ('  <div class="box"><b>Free sample:</b> Part 1 (Chapters 1 to 4) and the glossary of every term in the book. '
+            'The full book, all 15 chapters, is on Amazon.</div>')
+
+
+def buy_button():
+    if AMAZON_URL:
+        return f'<a class="dl" href="{html.escape(AMAZON_URL)}" target="_blank" rel="noopener">Get the full book on Amazon</a>'
+    return '<span class="dl soon">Full book coming soon on Amazon</span>'
+
+
+def locked_id(n):
+    k = next(i for i, (_, ns) in enumerate(PARTS) if n in ns)
+    return f"locked-p{k + 1}"
+
+
+def locked_pages():
+    """One page per part after Part 1: its chapters' titles and blurbs, locked."""
+    by_n = {it["n"]: it for it in ISSUES}
+    out, first = [], True
+    for k, (part, ns) in enumerate(PARTS):
+        if all(n in FREE_CHAPTERS for n in ns):
+            continue
+        intro = ('  <p>That\'s the end of the free part. The rest of the book is in the full edition; '
+                 'the glossary at the back still covers every term in all 15 chapters.</p>\n') if first else ""
+        rows = "\n".join(
+            f'    <div class="lk"><span>{n:02d}</span><div><b>{html.escape(by_n[n]["title"])}</b>'
+            f'<p>{html.escape(by_n[n]["blurb"], quote=False)}</p></div>{LOCK}</div>' for n in ns)
+        out.append(f"""<article class="page locked-part" data-ch="L" id="locked-p{k + 1}">
+  <p class="kicker">{html.escape(part)} · In the full book</p>
+  <h2>{"Part 1 ends here" if first else html.escape(part.split(" · ", 1)[1])}</h2>
+{intro}  <div class="lk-list">
+{rows}
+  </div>
+  {buy_button()}
+</article>""")
+        first = False
+    return out
+
+
+GL_ROW = re.compile(r"<dt>(.*?)</dt><dd>(.*?)</dd>", re.S)
+GL_PER_PAGE = 11
+
+
+def glossary_pages():
+    """Every chapter's glossary terms, merged, A-Z, with the chapters they come from."""
+    terms = {}
+    for it in ISSUES:
+        src = (ROOT / f"tape-notes-{it['n']:02d}.html").read_text()
+        for t, d in GL_ROW.findall(src):
+            d = re.sub(r"Issue (\d\d)", lambda m: f"Chapter {int(m.group(1))}", d)
+            key = re.sub(r"<[^>]+>", "", t).lower()
+            if key in terms:
+                terms[key][2].append(it["n"])
+            else:
+                terms[key] = [t, d, [it["n"]]]
+    rows = [terms[k] for k in sorted(terms)]
+    chunks = [rows[i:i + GL_PER_PAGE] for i in range(0, len(rows), GL_PER_PAGE)]
+    out = []
+    for i, chunk in enumerate(chunks):
+        dl = "\n".join(f'    <dt>{t} <span class="gl-ch">Ch {", ".join(str(n) for n in sorted(set(ns)))}</span></dt><dd>{d}</dd>'
+                       for t, d, ns in chunk)
+        head = ('  <h2>Every term in the book</h2>\n' if i == 0 else "")
+        out.append(f"""<article class="page" data-ch="G"{' id="glossary"' if i == 0 else ""}>
+  <p class="kicker">Glossary · {i + 1} of {len(chunks)}</p>
+{head}  <dl class="glossary">
+{dl}
+  </dl>
+</article>""")
+    return out
+
+
+STUB = """<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8" /><meta http-equiv="refresh" content="0; url=book.html#{lid}" />
+<title>0DTE: Dumb Traders Exist</title><link rel="canonical" href="book.html" /></head>
+<body style="background:#0c1014;color:#e8edf2;font-family:system-ui,sans-serif;padding:24px">
+This chapter is in the full book: <a href="book.html#{lid}" style="color:#c9b37a">0DTE: Dumb Traders Exist</a>.</body></html>
+"""
 
 
 STYLE = """
@@ -175,7 +287,7 @@ article.page.dedication.on{display:flex}
 .ch-num{font-size:84px;line-height:1;color:#24303c;margin:4px 0 14px}
 .ch-blurb{color:var(--muted)}
 nav.toc{display:flex;flex-direction:column;margin:6px 0 14px}
-nav.toc a{display:flex;gap:12px;align-items:baseline;padding:6px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+nav.toc a{display:flex;gap:12px;align-items:baseline;padding:5px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
 nav.toc a span{font-family:ui-sans-serif,system-ui,sans-serif;font-size:11px;color:var(--gold);min-width:20px}
 nav.toc a b{font-weight:500;font-size:15px}
 nav.toc .part{font-family:ui-sans-serif,system-ui,sans-serif;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:12px 0 2px}
@@ -183,6 +295,20 @@ nav.toc .part:first-child{margin-top:0}
 nav.toc a:hover b{color:var(--gold)}
 a.dl{display:block;text-align:center;margin:4px 0 14px;padding:12px;border:1px solid var(--gold);border-radius:10px;color:var(--gold);text-decoration:none;font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px}
 a.dl:hover{background:rgba(201,179,122,.08)}
+a.dl.ghost{border-color:var(--line);color:var(--muted)}
+.dl.soon{display:block;text-align:center;margin:4px 0 14px;padding:12px;border:1px dashed var(--line);border-radius:10px;color:var(--muted);font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px}
+svg.lk-ic{width:13px;height:13px;flex:none;fill:none;stroke:var(--dim);stroke-width:1.4}
+svg.lk-ic rect{fill:var(--dim);fill-opacity:.25}
+nav.toc a.locked b{color:var(--muted)}
+nav.toc a.locked svg{margin-left:auto}
+.lk-list{display:flex;flex-direction:column;margin:6px 0 16px}
+.lk{display:flex;gap:12px;align-items:flex-start;padding:9px 2px;border-bottom:1px solid var(--line)}
+.lk>span{font-family:ui-sans-serif,system-ui,sans-serif;font-size:11px;color:var(--gold);min-width:20px;padding-top:3px}
+.lk>div{flex:1}
+.lk b{font-weight:500;font-size:15px}
+.lk p{margin:2px 0 0;font-size:13px;line-height:1.4;color:var(--muted)}
+.lk svg{margin-top:4px}
+.gl-ch{font-family:ui-sans-serif,system-ui,sans-serif;font-size:9.5px;letter-spacing:.08em;color:var(--dim);font-weight:400;margin-left:6px}
 p.fine a{color:var(--muted)}
 .prog{flex:1;height:4px;background:#2a3542;border-radius:2px;overflow:hidden}
 .prog i{display:block;height:100%;background:var(--gold);width:0}
@@ -242,20 +368,36 @@ window.addEventListener("hashchange",()=>{const h=location.hash.slice(1),m=h.mat
 
 
 def main():
-    pages = front()
+    gloss = glossary_pages()
+    chapters = {it["n"]: chapter_pages(it) for it in ISSUES}
+    for full in (True, False):
+        pages = front(full)
+        for it in ISSUES:
+            if full or it["n"] in FREE_CHAPTERS:
+                pages += chapters[it["n"]]
+        if not full:
+            pages += locked_pages()
+        pages += gloss + back(full) + [back_cover(full)]
+        write(pages, full)
     for it in ISSUES:
-        pages += chapter_pages(it)
-    pages += back() + [back_cover()]
-    titles = {"0": "", "99": "The end"}
+        if it["n"] not in FREE_CHAPTERS:
+            (ROOT / f"tape-notes-{it['n']:02d}.html").write_text(STUB.format(lid=locked_id(it["n"])))
+    print(f"[build_book] chapter pages after Part 1 replaced by redirects")
+
+
+def write(pages, full):
+    titles = {"0": "", "99": "The end", "G": "Glossary", "L": "In the full book"}
     titles.update({str(it["n"]): f'Ch {it["n"]} · {it["title"]}' for it in ISSUES})
     import json
+    desc = (f"{SUB}." if full else
+            f"{SUB}. Part 1 free from The Options Desk; the full book is on Amazon. Education only, not advice.")
     head = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{html.escape(TITLE)}</title>
-  <meta name="description" content="{html.escape(SUB)}. A free book from The Options Desk. Education only, not advice." />
+  <meta name="description" content="{html.escape(desc)}" />
   <link rel="stylesheet" href="tape-notes.css" />
   <link rel="stylesheet" href="tape-notes-charts.css" />
   <style>{STYLE}</style>
@@ -267,8 +409,12 @@ def main():
 """
     body = "\n\n".join(pages)
     out = head + body + "\n</div>\n" + NAV.replace("__TITLES__", json.dumps(titles))
-    (ROOT / "book.html").write_text(out)
-    print(f"[build_book] wrote book.html ({len(pages)} pages)")
+    name = "book-full.html" if full else "book.html"
+    if not full:
+        out = out.replace('localStorage.setItem("dte-book-page"', 'localStorage.setItem("dte-book-free-page"').replace(
+            'localStorage.getItem("dte-book-page")', 'localStorage.getItem("dte-book-free-page")')
+    (ROOT / name).write_text(out)
+    print(f"[build_book] wrote {name} ({len(pages)} pages)")
 
 
 if __name__ == "__main__":

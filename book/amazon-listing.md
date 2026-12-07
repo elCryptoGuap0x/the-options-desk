@@ -10,8 +10,10 @@ if the book is ever listed.
 - **Edition:** First edition (December 2026)
 - **Language:** English
 - **Cover:** `book/cover.jpg`, 1600 × 2560 px (Kindle's recommended size)
-- **Manuscript:** `book.pdf` (phone-shaped pages for the free download). A
-  Kindle upload would use an EPUB or a print-size interior; neither is built yet.
+- **Manuscript:** `book-full.pdf`, built by `scripts/build_book.py` +
+  `scripts/build_book_pdf.js` and git-ignored (this repo is public; the site's
+  `book.pdf` is only Part 1 and the glossary). Phone-shaped pages; a Kindle
+  upload would use an EPUB or a print-size interior, neither built yet.
 
 ## Description
 Same-day options are the fastest-growing corner of the stock market, and most
@@ -51,7 +53,6 @@ Written with AI assistance. Education and entertainment only; not financial advi
 - The book's copyright page also says so.
 
 ## Price
-KDP doesn't let you set a permanent price of $0. The lowest list price is $0.99. A
-KDP Select book can be free for 5 days in each 90-day period. Amazon may also
-match a lower price it finds elsewhere, such as this site's free PDF, but that
-isn't guaranteed. The site copy and PDF stay free regardless.
+Paid (12/7). The site gives away Part 1 and the glossary as a sample (about 40%
+of the pages). Check KDP Select's exclusivity terms before enrolling: they limit
+how much of the book may be offered elsewhere.
