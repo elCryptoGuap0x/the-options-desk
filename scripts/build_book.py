@@ -43,6 +43,14 @@ from build_tape_notes import ISSUES  # noqa: E402
 TITLE = "0DTE: Dumb Traders Exist"
 SUB = "Same-day options, explained for the rest of us"
 EDITION = "First edition · December 2026"
+# Full-edition-only extras (50 scenarios, formula sheet) live in private/, which
+# is git-ignored and never committed. Without it the full edition is built
+# without them.
+try:
+    sys.path.insert(0, str(ROOT / "private"))
+    from scenarios import SCENARIOS, FORMULAS  # noqa: E402
+except ImportError:
+    SCENARIOS, FORMULAS = [], []
 AMAZON_URL = ""  # the full book's Amazon page; empty = "coming soon"
 FREE_CHAPTERS = {1, 2, 3, 4}  # Part 1
 LOCK = ('<svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/>'
@@ -124,18 +132,27 @@ def front(full):
             else:
                 lid = locked_id(n)
                 toc_rows.append(f'    <a class="locked" href="#{lid}" data-go="{lid}"><span>{n:02d}</span><b>{html.escape(by_n[n]["title"])}</b>{LOCK}</a>')
-    toc_rows = "\n".join(toc_rows)
-    toc = f"""<article class="page" data-ch="0" id="contents">
-  <p class="kicker">Contents</p>
-  <h2>{len(ISSUES)} chapters</h2>
-  <nav class="toc">
-{toc_rows}
-    <div class="part">After</div>
-    <a href="#glossary" data-go="glossary"><span>··</span><b>Glossary</b></a>
-    <a href="#end" data-go="end"><span>··</span><b>{"The end" if full else "The end and the PDF"}</b></a>
+        if full and SCENARIOS:
+            k = [p for p, _ in PARTS].index(part) + 1
+            toc_rows.append(f'    <a href="#check-p{k}" data-go="check-p{k}"><span>✓</span><b>Check yourself</b></a>')
+    after = ('    <div class="part">After</div>\n' + (AFTER_EXTRA if (full and SCENARIOS) else "")
+             + '    <a href="#glossary" data-go="glossary"><span>··</span><b>Glossary</b></a>\n'
+             + f'    <a href="#end" data-go="end"><span>··</span><b>{"The end" if full else "The end and the PDF"}</b></a>')
+    # The full edition's contents (with "Check yourself" rows) is too tall for
+    # one page: split it before Part 4.
+    cut = next(i for i, r in enumerate(toc_rows) if "Part 4" in r) if (full and SCENARIOS) else len(toc_rows)
+    blocks = [toc_rows[:cut], toc_rows[cut:]] if cut < len(toc_rows) else [toc_rows]
+    tocs = []
+    for i, rows in enumerate(blocks):
+        last = i == len(blocks) - 1
+        tocs.append(f"""<article class="page" data-ch="0"{' id="contents"' if i == 0 else ""}>
+  <p class="kicker">Contents{f" · {i + 1} of {len(blocks)}" if len(blocks) > 1 else ""}</p>
+{f"  <h2>{len(ISSUES)} chapters</h2>" + chr(10) if i == 0 else ""}  <nav class="toc">
+{chr(10).join(rows)}
+{after if last else ""}
   </nav>
-</article>"""
-    return [cover, title, rights, dedication, foreword, toc]
+</article>""")
+    return [cover, title, rights, dedication, foreword] + tocs
 
 
 BLURB = [
@@ -146,7 +163,9 @@ BLURB = [
 
 
 def back_cover(full):
-    paras = "\n".join(f"  <p>{html.escape(t, quote=False)}</p>" for t in BLURB)
+    blurb = BLURB[:2] + (["Fifty scenarios with answers let you check yourself as you go, and a formula sheet keeps the math in one place."]
+                         if SCENARIOS else []) + BLURB[2:]
+    paras = "\n".join(f"  <p>{html.escape(t, quote=False)}</p>" for t in blurb)
     return f"""<article class="page backcover" data-ch="99" id="back">
   <p class="kicker">0DTE: Dumb Traders Exist</p>
   <h2>Here today, gone by 3:00.</h2>
@@ -183,6 +202,78 @@ FREE_BOX = ('  <div class="box"><b>Free sample:</b> Part 1 (Chapters 1 to 4) and
             'The full book, all 15 chapters, is on Amazon.</div>')
 
 
+AFTER_EXTRA = ('    <a href="#formulas" data-go="formulas"><span>··</span><b>Formula sheet</b></a>\n'
+               '    <a href="#answers" data-go="answers"><span>··</span><b>Answers to the scenarios</b></a>\n')
+EXTRAS_LINE = "The full book also has 50 scenarios with answers and reasoning, and a formula sheet."
+E = lambda t: html.escape(t, quote=False)
+
+
+def scenario_pages(k):
+    """Part k's scenarios: an opener, then one page per scenario."""
+    items = [(i + 1, sc) for i, sc in enumerate(SCENARIOS) if sc["part"] == k]
+    if not items:
+        return []
+    part = PARTS[k - 1][0]
+    first, last = items[0][0], items[-1][0]
+    out = [f"""<article class="page" data-ch="Q" id="check-p{k}">
+  <p class="kicker">{E(part)} · Check yourself</p>
+  <h2>Scenarios {first} to {last}</h2>
+  <p>{len(items)} situations built from the chapters you just read. Each asks what happens, what something costs or what a number means. None of them is a trade to take.</p>
+  <p>Pick an answer before you turn the page. The answers, with the reasoning and the chapter to reread, are at the back of the book.</p>
+  <div class="box">The prices are invented, most of them from the book's own model. Education only. Not advice.</div>
+</article>"""]
+    for num, sc in items:
+        ch = "\n".join(f'    <li><b>{L}</b><span>{E(c)}</span></li>' for L, c in zip("ABCD", sc["choices"]))
+        out.append(f"""<article class="page scen" data-ch="Q">
+  <p class="kicker">Scenario {num} of {len(SCENARIOS)} · Chapter {sc["ch"]}</p>
+  <h2>{E(sc["title"])}</h2>
+  <p>{E(sc["setup"])}</p>
+  <p class="sq">{E(sc["q"])}</p>
+  <ol class="choices">
+{ch}
+  </ol>
+  <p class="fine">Answer {num} is at the back of the book.</p>
+</article>""")
+    return out
+
+
+def formula_pages():
+    if not FORMULAS:
+        return []
+    groups = [FORMULAS[:1], FORMULAS[1:3], FORMULAS[3:]]
+    out = []
+    for i, grp in enumerate(groups):
+        body = ""
+        for sec, rows in grp:
+            r = "\n".join(f'    <div class="fx"><span>{E(a)}</span><b>{E(b)}</b>{f"<i>{E(c)}</i>" if c else ""}</div>' for a, b, c in rows)
+            body += f'  <h3 class="fx-h">{E(sec)}</h3>\n  <div class="fx-list">\n{r}\n  </div>\n'
+        out.append(f"""<article class="page" data-ch="F"{' id="formulas"' if i == 0 else ""}>
+  <p class="kicker">Formula sheet · {i + 1} of {len(groups)}</p>
+{"  <h2>The math in one place</h2>" + chr(10) if i == 0 else ""}{body}</article>""")
+    return out
+
+
+ANS_PER_PAGE = 2
+
+
+def answer_pages():
+    if not SCENARIOS:
+        return []
+    nums = list(enumerate(SCENARIOS, 1))
+    chunks = [nums[i:i + ANS_PER_PAGE] for i in range(0, len(nums), ANS_PER_PAGE)]
+    out = []
+    for i, chunk in enumerate(chunks):
+        body = "\n".join(
+            f'  <div class="ans"><p class="ans-h"><span>{n}</span>{E(sc["title"])} <b>{sc["ans"]}</b></p>'
+            f'<p class="ans-c">{E(sc["choices"]["ABCD".index(sc["ans"])])}</p>'
+            f'<p>{E(sc["why"])}</p><p class="ans-ref">Chapter {sc["ch"]}</p></div>' for n, sc in chunk)
+        out.append(f"""<article class="page" data-ch="A"{' id="answers"' if i == 0 else ""}>
+  <p class="kicker">Answers · {chunk[0][0]}{"–" + str(chunk[-1][0]) if len(chunk) > 1 else ""}</p>
+{body}
+</article>""")
+    return out
+
+
 def buy_button():
     if AMAZON_URL:
         return f'<a class="dl" href="{html.escape(AMAZON_URL)}" target="_blank" rel="noopener">Get the full book on Amazon</a>'
@@ -209,7 +300,7 @@ def locked_pages():
         out.append(f"""<article class="page locked-part" data-ch="L" id="locked-p{k + 1}">
   <p class="kicker">{html.escape(part)} · In the full book</p>
   <h2>{"Part 1 ends here" if first else html.escape(part.split(" · ", 1)[1])}</h2>
-{intro}  <div class="lk-list">
+{intro}{f"  <p class='fine'>{EXTRAS_LINE}</p>{chr(10)}" if (first and SCENARIOS) else ""}  <div class="lk-list">
 {rows}
   </div>
   {buy_button()}
@@ -308,6 +399,23 @@ nav.toc a.locked svg{margin-left:auto}
 .lk b{font-weight:500;font-size:15px}
 .lk p{margin:2px 0 0;font-size:13px;line-height:1.4;color:var(--muted)}
 .lk svg{margin-top:4px}
+.scen h2{margin-bottom:8px}
+p.sq{font-weight:600;color:var(--ink)}
+ol.choices{list-style:none;padding:0;margin:8px 0 14px}
+ol.choices li{display:flex;gap:12px;align-items:baseline;padding:8px 2px;border-bottom:1px solid var(--line)}
+ol.choices li b{font-family:ui-sans-serif,system-ui,sans-serif;font-size:12px;color:var(--gold);min-width:14px}
+h3.fx-h{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:14px 0 4px;font-weight:600}
+.fx{display:grid;grid-template-columns:1fr 1.15fr;gap:2px 10px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.35}
+.fx span{color:var(--muted)}.fx b{font-weight:500;color:var(--ink)}
+.fx i{grid-column:2;font-style:normal;font-size:11px;color:var(--dim)}
+.ans{border-bottom:1px solid var(--line);padding:4px 0 10px;margin-bottom:8px}
+.ans:last-child{border-bottom:0}
+.ans p{font-size:14px;line-height:1.45}
+p.ans-h{font-size:16px;color:var(--ink);margin-bottom:2px}
+p.ans-h span{font-family:ui-sans-serif,system-ui,sans-serif;font-size:11px;color:var(--gold);margin-right:10px}
+p.ans-h b{float:right;font-family:ui-sans-serif,system-ui,sans-serif;color:var(--gold);font-weight:600}
+p.ans-c{font-style:italic;color:var(--muted);margin-top:0}
+p.ans-ref{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
 .gl-ch{font-family:ui-sans-serif,system-ui,sans-serif;font-size:9.5px;letter-spacing:.08em;color:var(--dim);font-weight:400;margin-left:6px}
 p.fine a{color:var(--muted)}
 .prog{flex:1;height:4px;background:#2a3542;border-radius:2px;overflow:hidden}
@@ -372,10 +480,15 @@ def main():
     chapters = {it["n"]: chapter_pages(it) for it in ISSUES}
     for full in (True, False):
         pages = front(full)
-        for it in ISSUES:
-            if full or it["n"] in FREE_CHAPTERS:
-                pages += chapters[it["n"]]
-        if not full:
+        for k, (_, ns) in enumerate(PARTS, 1):
+            for n in ns:
+                if full or n in FREE_CHAPTERS:
+                    pages += chapters[n]
+            if full:
+                pages += scenario_pages(k)
+        if full:
+            pages += formula_pages() + answer_pages()
+        else:
             pages += locked_pages()
         pages += gloss + back(full) + [back_cover(full)]
         write(pages, full)
@@ -386,7 +499,8 @@ def main():
 
 
 def write(pages, full):
-    titles = {"0": "", "99": "The end", "G": "Glossary", "L": "In the full book"}
+    titles = {"0": "", "99": "The end", "G": "Glossary", "L": "In the full book",
+              "Q": "Check yourself", "F": "Formula sheet", "A": "Answers"}
     titles.update({str(it["n"]): f'Ch {it["n"]} · {it["title"]}' for it in ISSUES})
     import json
     desc = (f"{SUB}." if full else
