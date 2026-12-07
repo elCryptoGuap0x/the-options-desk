@@ -2,14 +2,14 @@
 """
 build_book.py -- assembles the Tape Notes into one book: "0DTE: Dumb Traders Exist".
 
-Added 12/7 (user: "make it like a book ... totally free, only rely on tips",
+Added 12/7 (user: "make it like a book ... totally free",
 title "Dumb Traders Exist"). Reads the finished chapter pages
 tape-notes-01.html ... (text from build_tape_notes.py, charts from
 tape_notes_charts.py) and writes:
 
     book.html    the whole book as one flip-through page: cover, foreword,
                  contents, a title page per chapter, the chapters, the end
-                 (tips + PDF download). Remembers the reader's page.
+                 (PDF download). Remembers the reader's page.
     book.pdf     is made from book.html by scripts/build_book_pdf.js
 
 Chapter text is never edited here -- only "Issue 0N" -> "Chapter N" wording
@@ -33,13 +33,9 @@ from build_tape_notes import ISSUES  # noqa: E402
 TITLE = "0DTE: Dumb Traders Exist"
 SUB = "Same-day options, explained for the rest of us"
 EDITION = "First edition · December 2026"
-TIPS = [("SOL", "CMxhzYabaGiuDjx7pv99Y5pucxtSn9HKnmSVqfnkH2Pj"),
-        ("ETH", "0xfD6b122cFfF907870F250617f881FCB231509b7E"),
-        ("Cash App", "$elCryptoGuap0")]
 PARTS = [("Part 1 · The basics", [1, 2, 3, 4]), ("Part 2 · Price and time", [5, 6, 7]),
          ("Part 3 · Structures and the bell", [8, 9]), ("Part 4 · Your own trades", [10, 11, 12]),
          ("Part 5 · The market and the odds", [13, 14, 15])]
-SITE = "https://theoptionsdesk.github.io/the-options-desk/"
 
 ART = re.compile(r'<article class="page(?: on)?">.*?</article>', re.S)
 
@@ -64,11 +60,6 @@ def chapter_pages(it):
     return [opener] + out
 
 
-def tips_block():
-    rows = "\n".join(f'    <div class="tip"><span>{k}</span><code>{html.escape(v)}</code></div>' for k, v in TIPS)
-    return f'  <div class="tips">\n{rows}\n  </div>'
-
-
 def front():
     cover = """<article class="page cover" data-ch="0">
   <img class="cover-img" src="book/cover.jpg" alt="Cover: 0DTE: Dumb Traders Exist. Same-day options, explained for the rest of us. The Options Desk, first edition." />
@@ -84,7 +75,7 @@ def front():
     rights = f"""<article class="page copyright" data-ch="0">
   <p class="kicker">Copyright and disclosures</p>
   <p><b>0DTE: Dumb Traders Exist</b><br>Same-day options, explained for the rest of us</p>
-  <p>© 2026 The Options Desk. {EDITION}.<br>Free to read and to share in full, unchanged, with credit. Not for resale.<br>{SITE}</p>
+  <p>© 2026 The Options Desk. {EDITION}.<br>Free to read and to share in full, unchanged, with credit. Not for resale.</p>
   <h3>Written with AI</h3>
   <p>This book was written with the help of artificial intelligence. The text and charts were drafted by Claude, an AI model made by Anthropic, at the direction of The Options Desk, which planned the book and is responsible for what it says. AI can make mistakes; if you find one, please tell us so we can fix it in the next edition.</p>
   <h3>Not financial advice</h3>
@@ -104,7 +95,7 @@ def front():
   <p>For anyone who has heard about 0DTE (options that expire the same day they're traded) and wants to understand what they are before putting a dollar in. No experience needed: Chapter 1 starts from "what is an option."</p>
   <p>The title is a joke on us. Most people learn 0DTE by losing money first. This book is the explanation we wish we'd read before that.</p>
   <p>It explains how the instrument works: prices, time, costs, odds. It never says what to trade, when, or how much. There are no setups or signals in here.</p>
-  <div class="box"><b>Free:</b> the whole book, on the site and as a PDF. If it helped, tips keep it going. They're on the last page.</div>
+  <div class="box"><b>Free:</b> the whole book, on the site and as a PDF. Share it with anyone who's curious.</div>
 </article>"""
     by_n = {it["n"]: it for it in ISSUES}
     toc_rows = []
@@ -118,7 +109,7 @@ def front():
   <nav class="toc">
 {toc_rows}
     <div class="part">After</div>
-    <a href="#end" data-go="end"><span>··</span><b>The end, tips and the PDF</b></a>
+    <a href="#end" data-go="end"><span>··</span><b>The end and the PDF</b></a>
   </nav>
 </article>"""
     return [cover, title, rights, dedication, foreword, toc]
@@ -147,12 +138,11 @@ def back():
   <p class="kicker">The end (for now)</p>
   <h2>That's the book.</h2>
   <p>If you got this far, you know more about same-day options than most people trading them. That's the whole point.</p>
-  <p>This book is free and stays free. No paywall, no email list. If it was worth something to you, a tip is how it keeps going (tap one to copy it):</p>
-{tips_block()}
+  <p>This book is free and stays free.</p>
   <a class="dl" href="book.pdf" download>Download the free PDF</a>
   <p class="fine">Share it with anyone who's about to learn 0DTE the expensive way.</p>
   <p class="fine">Entertainment and education only. Not financial advice. Nothing here is a recommendation to buy or sell anything. Options involve risk and aren't suitable for everyone.</p>
-  <p class="fine"><a href="index.html">Back to The Options Desk</a> · {SITE}</p>
+  <p class="fine"><a href="index.html">Back to The Options Desk</a></p>
 </article>"""]
 
 
@@ -191,12 +181,6 @@ nav.toc a b{font-weight:500;font-size:15px}
 nav.toc .part{font-family:ui-sans-serif,system-ui,sans-serif;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:12px 0 2px}
 nav.toc .part:first-child{margin-top:0}
 nav.toc a:hover b{color:var(--gold)}
-.tips{border:1px solid var(--line);border-radius:10px;padding:4px 11px;margin:8px 0 12px;font-family:ui-sans-serif,system-ui,sans-serif}
-.tip{display:flex;flex-direction:column;gap:2px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer}
-.tip:last-child{border-bottom:0}
-.tip span{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
-.tip code{font-size:12px;color:var(--ink);word-break:break-all}
-.tip.copied span::after{content:" · copied";color:var(--gold)}
 a.dl{display:block;text-align:center;margin:4px 0 14px;padding:12px;border:1px solid var(--gold);border-radius:10px;color:var(--gold);text-decoration:none;font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px}
 a.dl:hover{background:rgba(201,179,122,.08)}
 p.fine a{color:var(--muted)}
@@ -241,8 +225,6 @@ function go(id){const k=pages.findIndex(p=>p.id===id);if(k>=0)show(k)}
 prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);
 document.querySelectorAll("[data-go]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();go(a.dataset.go)}));
 document.getElementById("toc-link").addEventListener("click",e=>{e.preventDefault();go("contents")});
-document.querySelectorAll(".tip").forEach(t=>t.addEventListener("click",()=>{const v=t.querySelector("code").textContent;
-  if(navigator.clipboard)navigator.clipboard.writeText(v).then(()=>{t.classList.add("copied");setTimeout(()=>t.classList.remove("copied"),1500)}).catch(()=>{})}));
 document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();show(i+1)}if(e.key==="ArrowLeft")show(i-1)});
 let x0=null,y0=null;const st=document.querySelector(".stage");
 st.addEventListener("touchstart",e=>{if(e.target.closest("svg"))return;x0=e.changedTouches[0].screenX;y0=e.changedTouches[0].screenY},{passive:true});
