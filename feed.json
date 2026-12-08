@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:11:39Z",
+  "generated_at": "2026-12-08T14:11:59Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47566,
-      "chg_pct": 2.14,
+      "last": 47627,
+      "chg_pct": 2.08,
       "history": [
-        47253,
         47316,
         47345,
         47548,
@@ -89,16 +88,16 @@
         47662,
         47579,
         47573,
-        47566
+        47566,
+        47627
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1447.75,
-      "chg_pct": -0.52,
+      "last": 1447.97,
+      "chg_pct": -0.61,
       "history": [
-        1444.49,
         1446.54,
         1446.71,
         1450.34,
@@ -137,16 +136,16 @@
         1446.23,
         1445.97,
         1445.88,
-        1447.75
+        1447.75,
+        1447.97
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.79,
-      "chg_pct": -1.83,
+      "last": 59.82,
+      "chg_pct": -1.88,
       "history": [
-        59.7,
         59.69,
         59.84,
         59.9,
@@ -185,7 +184,8 @@
         60.0,
         59.85,
         59.79,
-        59.79
+        59.79,
+        59.82
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -230,7 +230,7 @@
         719.66,
         720.48,
         720.35,
-        720.81,
+        720.82,
         720.43,
         721.11,
         721.14
@@ -355,7 +355,7 @@
         271.59,
         271.79,
         271.89,
-        271.68,
+        271.69,
         271.68,
         271.36,
         271.35,
@@ -568,7 +568,7 @@
         129.94,
         130.26,
         130.92,
-        130.82,
+        130.83,
         130.87
       ],
       "status": "watching",
@@ -616,7 +616,7 @@
         254.82,
         255.03,
         254.85,
-        255.31,
+        255.32,
         255.26
       ],
       "status": "watching",
@@ -712,7 +712,7 @@
         288.05,
         288.01,
         287.29,
-        287.77,
+        287.76,
         287.75
       ],
       "status": "watching",
@@ -1013,7 +1013,7 @@
       "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
       "summary": "Most of the survey respondents are convinced that the inflation problem\u00a0facing Kevin Warsh and his Fed colleagues\u00a0is broader than just energy.",
       "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-      "ts": "2026-12-08T14:11:18Z"
+      "ts": "2026-12-08T14:11:26Z"
     },
     {
       "tag": "MARKETS",
@@ -1094,9 +1094,9 @@
   "macro": {
     "10Y": 5.0,
     "DXY": 104.81,
-    "WTI": 81.97,
+    "WTI": 81.89,
     "VIX": 22.64,
-    "asof": "2026-12-08T14:11:39Z"
+    "asof": "2026-12-08T14:11:59Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-08T14:11:39Z",
+  "board_asof": "2026-12-08T14:11:59Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "premarket",
@@ -1129,8 +1129,8 @@
       {
         "sym": "NVDA",
         "price": 131.77,
-        "chg_pct": 0.73,
-        "ref": 130.82,
+        "chg_pct": 0.72,
+        "ref": 130.83,
         "ref_name": "prior close",
         "state": "above"
       },
@@ -1154,7 +1154,7 @@
         "sym": "AMZN",
         "price": 256.56,
         "chg_pct": 0.49,
-        "ref": 255.31,
+        "ref": 255.32,
         "ref_name": "prior close",
         "state": "above"
       },
@@ -1169,8 +1169,8 @@
       {
         "sym": "GOOGL",
         "price": 289.97,
-        "chg_pct": 0.76,
-        "ref": 287.77,
+        "chg_pct": 0.77,
+        "ref": 287.76,
         "ref_name": "prior close",
         "state": "above"
       },
