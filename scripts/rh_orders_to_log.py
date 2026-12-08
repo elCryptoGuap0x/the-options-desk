@@ -94,6 +94,12 @@ def expiry_close_iso(expiry):
     return d.astimezone(ZoneInfo("UTC")).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+# Fresh start (user, 12/8): the site's record begins on this day. Round trips
+# opened earlier stay off the log, even though the account's order history
+# still holds them.
+LOG_START = "2026-12-08"
+
+
 def round_trips(fs, expired_ids=frozenset()):
     by_contract = defaultdict(list)
     for f in fs:
@@ -162,6 +168,7 @@ def main():
                 merged[(r["id"], r["event"])] = r
     for r in new:
         merged[(r["id"], r["event"])] = r  # newer data wins (e.g. an open that later closed)
+    merged = {k: r for k, r in merged.items() if r["id"][:10] >= LOG_START}
     rows = sorted(merged.values(), key=lambda r: (r["time"], r["event"] != "open"))
     log.parent.mkdir(parents=True, exist_ok=True)
     log.write_text("".join(json.dumps(r) + "\n" for r in rows))

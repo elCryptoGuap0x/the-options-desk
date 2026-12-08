@@ -30,8 +30,8 @@ Public rules (see CLAUDE.md), enforced here:
     sentence per ticket is generated from symbol/side/hold only.
   - Never invents a ticket: a trade shows once it has both a fill in and a
     fill out. An open trade only flips the status pill to IN TRADE.
-  - The paper weeks (11/30 onward) are dropped; the September live-system
-    weeks are kept exactly as they are.
+  - Fresh start 12/8 (user): all earlier trades and weeks, the September
+    live-system record included, were removed; weeks come from the log only.
 
 Usage: python3 scripts/live_feed.py --log PATH [--feed feed.json]
                                     [--calendar-config live_config.py] [--dry-run]
@@ -177,11 +177,9 @@ def stats_for(week, prior, today_iso):
 
 
 def build_weeks(existing, tickets, this_ws):
-    # Keep the closed September live-system rows untouched; drop paper rows.
-    weeks = [w for w in (existing or [])
-             if "paper" not in str(w.get("product", "")).lower()
-             and "paper" not in str(w.get("week_label", "")).lower()
-             and w.get("product") != LIVE_PRODUCT]
+    # Fresh start (user, 12/8): every earlier row, the September live-system
+    # record included, is dropped; the weeks are rebuilt from the log alone.
+    weeks = []
     by_week = {}
     for t in tickets:
         by_week.setdefault(week_start(date.fromisoformat(t["_date"])), []).append(t)
