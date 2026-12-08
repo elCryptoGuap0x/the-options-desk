@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:43:41Z",
+  "generated_at": "2026-12-08T21:58:42Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47420,
-      "chg_pct": -0.23,
+      "last": 47412,
+      "chg_pct": -0.61,
       "history": [
-        46814,
         46809,
         46689,
         46590,
@@ -89,16 +88,16 @@
         47401,
         47441,
         47471,
-        47420
+        47420,
+        47412
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1430.23,
-      "chg_pct": -1.31,
+      "last": 1432.54,
+      "chg_pct": -1.29,
       "history": [
-        1421.38,
         1421.75,
         1415.45,
         1414.84,
@@ -137,16 +136,16 @@
         1431.33,
         1432.36,
         1433.2,
-        1430.23
+        1430.23,
+        1432.54
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.79,
-      "chg_pct": 0.8,
+      "last": 59.94,
+      "chg_pct": 1.05,
       "history": [
-        59.09,
         59.07,
         58.79,
         58.78,
@@ -185,7 +184,8 @@
         59.85,
         59.89,
         60.0,
-        59.79
+        59.79,
+        59.94
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "ts": "2026-12-08T21:54:50Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+      "summary": "Look to tried-and-true, high-quality bonds to cushion the ride as stocks stumble in the fourth quarter.",
+      "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+      "ts": "2026-12-08T21:49:12Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Congress scrambles to avoid government shutdown looming days away",
       "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
       "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
@@ -1021,20 +1035,6 @@
       "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
       "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
       "ts": "2026-12-08T21:36:51Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-      "summary": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
-      "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-      "ts": "2026-12-08T20:29:54Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Why we're raising our J&J price target \u2014 plus, Boeing's latest deliveries",
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
-      "ts": "2026-12-08T20:26:50Z"
     },
     {
       "tag": "OPTIONS",
@@ -1089,14 +1089,14 @@
     "last": 47417,
     "high_24h": 48100,
     "low_24h": 46205,
-    "chg_pct": -0.23
+    "chg_pct": -0.66
   },
   "macro": {
     "10Y": 5.0,
     "DXY": 104.73,
-    "WTI": 82.31,
+    "WTI": 82.3,
     "VIX": 21.83,
-    "asof": "2026-12-08T21:43:41Z"
+    "asof": "2026-12-08T21:58:42Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-08T21:43:41Z",
+  "board_asof": "2026-12-08T21:58:42Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
