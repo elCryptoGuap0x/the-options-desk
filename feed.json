@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:32:28Z",
+  "generated_at": "2026-12-08T14:42:25Z",
   "session": {
     "day_label": "TUE",
     "market_state": "OPEN",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47547,
-      "chg_pct": 2.83,
+      "last": 47281,
+      "chg_pct": 2.02,
       "history": [
-        47548,
         47495,
         47578,
         47605,
@@ -89,16 +88,16 @@
         47566,
         47627,
         47598,
-        47547
+        47547,
+        47281
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1446.61,
-      "chg_pct": 0.1,
+      "last": 1439.51,
+      "chg_pct": -0.76,
       "history": [
-        1450.34,
         1449.13,
         1451.91,
         1453.14,
@@ -137,16 +136,16 @@
         1447.75,
         1447.97,
         1447.72,
-        1446.61
+        1446.61,
+        1439.51
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.94,
-      "chg_pct": -0.91,
+      "last": 59.77,
+      "chg_pct": -1.35,
       "history": [
-        59.9,
         59.81,
         60.03,
         59.97,
@@ -185,177 +184,212 @@
         59.79,
         59.82,
         59.85,
-        59.94
+        59.94,
+        59.77
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 723.27,
-      "chg_pct": 0.29,
+      "last": 724.3,
+      "chg_pct": 0.43,
       "history": [
-        722.84,
-        723.28
+        723.37,
+        724.36,
+        724.08,
+        724.3
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "QQQ": {
-      "last": 647.32,
-      "chg_pct": 0.49,
+      "last": 648.94,
+      "chg_pct": 0.74,
       "history": [
-        647.01,
-        647.32
+        647.38,
+        649.2,
+        648.69,
+        648.94
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 506.06,
-      "chg_pct": 0.32,
+      "last": 505.75,
+      "chg_pct": 0.26,
       "history": [
-        505.8,
-        506.06
+        505.67,
+        506.01,
+        505.51,
+        505.74
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "IWM": {
-      "last": 271.14,
-      "chg_pct": -0.12,
+      "last": 270.02,
+      "chg_pct": -0.53,
       "history": [
-        271.34,
-        271.14
+        270.81,
+        270.35,
+        269.95,
+        270.02
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 20.2,
-      "chg_pct": -2.11,
+      "last": 20.02,
+      "chg_pct": -2.98,
       "history": [
-        20.17,
-        20.2
+        20.12,
+        20.0,
+        20.06,
+        20.02
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "AAPL": {
-      "last": 350.19,
-      "chg_pct": 0.21,
+      "last": 352.68,
+      "chg_pct": 0.92,
       "history": [
-        348.33,
-        350.19
+        351.48,
+        351.71,
+        352.55,
+        352.68
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "MSFT": {
-      "last": 465.75,
-      "chg_pct": 1.57,
+      "last": 471.78,
+      "chg_pct": 2.88,
       "history": [
-        464.15,
-        465.75
+        468.59,
+        470.25,
+        471.47,
+        471.78
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "NVDA": {
-      "last": 131.31,
-      "chg_pct": 0.33,
+      "last": 131.37,
+      "chg_pct": 0.38,
       "history": [
-        131.73,
-        131.31
+        131.9,
+        132.14,
+        131.74,
+        131.37
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "AMZN": {
-      "last": 257.0,
-      "chg_pct": 0.68,
+      "last": 259.73,
+      "chg_pct": 1.75,
       "history": [
-        256.67,
-        257.0
+        257.51,
+        259.5,
+        259.52,
+        259.73
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "META": {
-      "last": 661.91,
-      "chg_pct": 1.74,
+      "last": 666.0,
+      "chg_pct": 2.37,
       "history": [
-        657.65,
-        661.91
+        656.2,
+        666.65,
+        664.66,
+        666.0
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "GOOGL": {
-      "last": 289.42,
-      "chg_pct": 0.58,
+      "last": 288.84,
+      "chg_pct": 0.38,
       "history": [
-        289.41,
-        289.42
+        287.61,
+        289.01,
+        288.75,
+        288.84
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "TSLA": {
-      "last": 355.0,
-      "chg_pct": -3.56,
+      "last": 358.4,
+      "chg_pct": -2.64,
       "history": [
-        354.51,
-        355.0
+        353.48,
+        357.25,
+        358.11,
+        358.4
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "MSTR": {
-      "last": 65.41,
-      "chg_pct": 0.52,
+      "last": 65.06,
+      "chg_pct": -0.02,
       "history": [
-        65.55,
-        65.41
+        65.48,
+        65.11,
+        65.0,
+        65.06
       ],
       "status": "ruled out",
       "why": "Not in play."
     },
     "COIN": {
-      "last": 97.95,
-      "chg_pct": -0.6,
+      "last": 97.5,
+      "chg_pct": -1.07,
       "history": [
-        98.2,
-        97.96
+        98.22,
+        97.39,
+        97.45,
+        97.5
       ],
       "status": "ruled out",
       "why": "Not in play."
     },
     "IBIT": {
-      "last": 26.88,
-      "chg_pct": -0.32,
+      "last": 26.68,
+      "chg_pct": -1.06,
       "history": [
-        26.88,
-        26.88
+        26.81,
+        26.75,
+        26.68,
+        26.67
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "IREN": {
       "last": 13.07,
-      "chg_pct": -1.51,
+      "chg_pct": -1.5,
       "history": [
         13.1,
+        13.12,
+        13.05,
         13.07
       ],
       "status": "ruled out",
       "why": "Not in play."
     },
     "XLE": {
-      "last": 62.65,
-      "chg_pct": 0.24,
+      "last": 62.69,
+      "chg_pct": 0.3,
       "history": [
+        62.54,
         62.68,
-        62.65
+        62.74,
+        62.69
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -364,17 +398,24 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-      "summary": "Most of the survey respondents are convinced that the inflation problem\u00a0facing Kevin Warsh and his Fed colleagues\u00a0is broader than just energy.",
-      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-      "ts": "2026-12-08T14:30:49Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
       "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
       "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-      "ts": "2026-12-08T14:24:19Z"
+      "ts": "2026-12-08T14:40:53Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "summary": "Most of the survey respondents are convinced that the inflation problem\u00a0facing Kevin Warsh and his Fed colleagues\u00a0is broader than just energy.",
+      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "ts": "2026-12-08T14:32:57Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Trafigura to pay a record $8 billion to its 1,400 traders on Iran war windfall",
+      "summary": "The Swiss commodities trader declared $8.05 billion in dividends, with most of the payout expected to go to top traders and senior executives.",
+      "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+      "ts": "2026-12-08T14:31:14Z"
     },
     {
       "tag": "MARKETS",
@@ -384,17 +425,17 @@
       "ts": "2026-12-08T14:24:05Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Jim Cramer's Top 10 things to watch in the stock market Tuesday",
-      "summary": "Stock futures are bouncing back, and Johnson & Johnson holds an investor day.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-      "ts": "2026-12-08T14:08:42Z"
-    },
-    {
       "tag": "OPTIONS",
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+      "ts": "2026-12-07T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
+      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
+      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -440,17 +481,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47583,
+    "last": 47281,
     "high_24h": 48213,
     "low_24h": 46509,
-    "chg_pct": 3.03
+    "chg_pct": 2.02
   },
   "macro": {
-    "10Y": 5.0,
-    "DXY": 104.78,
-    "WTI": 81.64,
-    "VIX": 22.47,
-    "asof": "2026-12-08T14:32:24Z"
+    "10Y": 4.98,
+    "DXY": 104.75,
+    "WTI": 81.61,
+    "VIX": 22.46,
+    "asof": "2026-12-08T14:42:20Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -458,98 +499,98 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-08T14:32:24Z",
+  "board_asof": "2026-12-08T14:42:20Z",
   "desk_tracker": {
     "date": "2026-12-08",
-    "phase": "premarket",
-    "asof": "8:30 AM CT (premarket)",
+    "phase": "session",
+    "asof": "8:40 AM CT (5-minute bars)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 722.88,
-        "chg_pct": 0.25,
-        "ref": 721.11,
-        "ref_name": "prior close",
+        "price": 724.36,
+        "chg_pct": 0.45,
+        "ref": 723.4,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "QQQ",
-        "price": 646.23,
-        "chg_pct": 0.33,
-        "ref": 644.08,
-        "ref_name": "prior close",
+        "price": 649.2,
+        "chg_pct": 0.79,
+        "ref": 647.65,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "NVDA",
-        "price": 130.71,
-        "chg_pct": -0.08,
-        "ref": 130.82,
-        "ref_name": "prior close",
-        "state": "below"
+        "price": 132.14,
+        "chg_pct": 1.0,
+        "ref": 131.79,
+        "ref_name": "VWAP",
+        "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 350.68,
-        "chg_pct": 0.35,
-        "ref": 349.46,
-        "ref_name": "prior close",
+        "price": 351.71,
+        "chg_pct": 0.65,
+        "ref": 350.8,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 462.29,
-        "chg_pct": 0.78,
-        "ref": 458.72,
-        "ref_name": "prior close",
+        "price": 470.25,
+        "chg_pct": 2.51,
+        "ref": 467.52,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 257.12,
-        "chg_pct": 0.71,
-        "ref": 255.31,
-        "ref_name": "prior close",
+        "price": 259.5,
+        "chg_pct": 1.64,
+        "ref": 257.71,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "META",
-        "price": 660.0,
-        "chg_pct": 1.42,
-        "ref": 650.79,
-        "ref_name": "prior close",
+        "price": 666.65,
+        "chg_pct": 2.44,
+        "ref": 660.12,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "GOOGL",
-        "price": 289.6,
-        "chg_pct": 0.64,
-        "ref": 287.77,
-        "ref_name": "prior close",
+        "price": 289.01,
+        "chg_pct": 0.43,
+        "ref": 288.53,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "AVGO",
-        "price": 312.39,
-        "chg_pct": 0.67,
-        "ref": 310.32,
-        "ref_name": "prior close",
+        "price": 314.5,
+        "chg_pct": 1.35,
+        "ref": 313.32,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 360.05,
-        "chg_pct": -2.18,
-        "ref": 368.08,
-        "ref_name": "prior close",
-        "state": "below"
+        "price": 357.25,
+        "chg_pct": -2.94,
+        "ref": 355.65,
+        "ref_name": "VWAP",
+        "state": "above"
       },
       {
         "sym": "SMH",
-        "price": 428.25,
-        "chg_pct": 1.14,
-        "ref": 423.44,
-        "ref_name": "prior close",
+        "price": 428.83,
+        "chg_pct": 1.27,
+        "ref": 428.46,
+        "ref_name": "VWAP",
         "state": "above"
       }
     ],
@@ -559,31 +600,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 725.64,
-          "dist": 2.76
+          "dist": 1.28
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 725.32,
-          "dist": 2.44
+          "dist": 0.96
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 722.29,
-          "dist": -0.59
+          "dist": -2.07
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 721.11,
-          "dist": -1.77
+          "dist": -3.25
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 718.92,
-          "dist": -3.96
+          "dist": -5.44
         }
       ],
       "QQQ": [
@@ -591,215 +632,125 @@
           "key": "PMH",
           "name": "Premarket high",
           "px": 650.27,
-          "dist": 4.04
+          "dist": 1.07
         },
         {
           "key": "PDH",
           "name": "Prior-day high",
           "px": 648.66,
-          "dist": 2.43
+          "dist": -0.54
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 644.08,
-          "dist": -2.15
+          "dist": -5.12
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 643.68,
-          "dist": -2.55
+          "dist": -5.52
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 641.28,
-          "dist": -4.95
+          "dist": -7.92
         }
       ]
     },
-    "oi": {},
-    "oi_asof": null
+    "oi": {
+      "SPY": {
+        "rows": [
+          {
+            "strike": "735",
+            "call": 5949,
+            "put": 151
+          },
+          {
+            "strike": "730",
+            "call": 7886,
+            "put": 1845
+          },
+          {
+            "strike": "725",
+            "call": 6105,
+            "put": 1996
+          },
+          {
+            "strike": "720",
+            "call": 3931,
+            "put": 10154
+          },
+          {
+            "strike": "715",
+            "call": 342,
+            "put": 9443
+          }
+        ],
+        "top_call": "730",
+        "top_put": "720"
+      },
+      "QQQ": {
+        "rows": [
+          {
+            "strike": "660",
+            "call": 3829,
+            "put": 7874
+          },
+          {
+            "strike": "655",
+            "call": 5010,
+            "put": 532
+          },
+          {
+            "strike": "650",
+            "call": 3680,
+            "put": 3136
+          },
+          {
+            "strike": "645",
+            "call": 4014,
+            "put": 6503
+          },
+          {
+            "strike": "640",
+            "call": 717,
+            "put": 2960
+          }
+        ],
+        "top_call": "655",
+        "top_put": "660"
+      }
+    },
+    "oi_asof": "12/07 close (OI for 12/08 expiry)"
   },
   "desk_notes": {
     "date": "2026-12-08",
-    "phase": "premarket",
-    "asof": "8:30 AM CT",
+    "asof": "8:40 AM CT",
     "notes": [
       {
         "t": "8:30 AM CT",
-        "iso": "",
+        "iso": "2026-12-08T14:30:00Z",
         "sym": "",
-        "kind": "premarket",
+        "kind": "open",
         "tone": "good",
-        "text": "Premarket: SPY 722.88 (+0.25%), QQQ 646.23 (+0.33%) vs yesterday's close. Range so far: SPY 722.29-725.32, QQQ 643.68-650.27. Leaders: 7 of 9 green; up most META +1.42%, SMH +1.14%; down most TSLA -2.18%, NVDA -0.08%."
+        "text": "Open: SPY 722.79 (+0.23%), QQQ 646.23 (+0.33%) vs yesterday's close."
       }
     ]
   },
   "desk_commentary": {
-    "date": "2026-12-07",
-    "asof": "3:00 PM CT",
+    "date": "2026-12-08",
+    "asof": "8:40 AM CT",
     "lines": [
       {
-        "t": "11:45 CT",
-        "text": "The market steadies: SPY holds near 719.94 and QQQ climbs to 642.86 on a quiet bar. Meta is back above +4.5%, Google rises to about +1.4%, and bitcoin turns slightly positive on the day, while Tesla stays near -10.7% and Nvidia near -6.4%."
+        "t": "08:35 CT",
+        "text": "Stocks opened higher, with SPY at 723.37 (+0.3%) and QQQ at 647.38 (+0.5%) after the first five minutes. Microsoft jumped 2.2% to 468.59 and Broadcom gained 1.3%, while Tesla fell about 4.0% to 353.49 on heavy volume."
       },
       {
-        "t": "11:50 CT",
-        "text": "Mild pressure returns: SPY sets another low of the day at 719.20 intrabar and closes at 719.41, and QQQ eases to 642.19. Meta gives back to about +4.2%, Nvidia is down about 6.5% and Broadcom is off nearly 2.8%, while bitcoin is back to flat on the day."
-      },
-      {
-        "t": "11:55 CT",
-        "text": "New lows of the day on the heaviest SPY volume since 11:35: SPY dips to 718.99 and closes at 719.14, while QQQ hits 641.37 and ends at 641.53. Nvidia is down about 6.7% and Broadcom about 3.0%, the chip ETF SMH is off 4.6%, and Meta eases to about +4.1%."
-      },
-      {
-        "t": "12:00 CT",
-        "text": "A flat, tight bar at the lows: SPY holds 719.13 in a 0.35-point range and QQQ sits at 641.56, both within a hair of their lows of the day. Nvidia is down about 6.8%, Broadcom 3.0% and Tesla 10.9%, while Meta holds near +4.1% and Google near +1.1%."
-      },
-      {
-        "t": "12:05 CT",
-        "text": "A bounce off the lows: QQQ dipped to a new low of the day at 641.28 before recovering to 642.10, and SPY edged up to 719.51. Chips led the rebound (Broadcom back to about -2.7%, SMH -4.4%), while Meta slipped to roughly +4.0% and bitcoin turned flat on the day."
-      },
-      {
-        "t": "12:10 CT",
-        "text": "The bounce extends: SPY climbs back to 720.00 and QQQ to 642.50, with Meta back above +4.3% and Apple rising to about +0.25%. Tesla bucks the trend, sliding to about -11% on heavy volume of roughly 378,000 shares in the bar."
-      },
-      {
-        "t": "12:15 CT",
-        "text": "A strong push higher: SPY rises to 720.94 and QQQ to 643.80, its highest close in nearly an hour. Nvidia trims its loss to about -6.2%, Meta climbs back to roughly +4.5%, bitcoin gains about 0.6% on the day and Google rises about 1.5%."
-      },
-      {
-        "t": "12:20 CT",
-        "text": "A pause after the rally: SPY holds 720.78 and QQQ 643.56 on lighter volume, with Meta climbing to about +4.7% and bitcoin pushing above $48,000, up roughly 1.1% on the day. Nvidia is still down about 6.3%, Tesla about 10.9%, and Microsoft is up about 0.6%."
-      },
-      {
-        "t": "12:25 CT",
-        "text": "A quiet grind higher on thin volume: SPY edges up to 721.12 and QQQ to 643.90, with Meta now up nearly 4.9% and Apple above +0.4%. Bitcoin extends to about $48,100, up 1.3% on the day, while Nvidia is down about 6.4% and Tesla about 10.9%."
-      },
-      {
-        "t": "12:30 CT",
-        "text": "The rally cools on rising volume: SPY slips to 720.72 after reaching 721.44, and QQQ eases to 643.38. Meta gives back some of its lead, now about +4.4%, and Nvidia, Broadcom and the chip ETF SMH all drift lower again, while bitcoin holds near $48,100."
-      },
-      {
-        "t": "12:35 CT",
-        "text": "Buyers return to lift the indexes: SPY recovers to 721.23 and QQQ to 644.09 after an early dip to 720.44. Apple and Microsoft each rise to about +0.6%, Meta is back to +4.6%, and the chip ETF SMH narrows its loss to about -3.8%."
-      },
-      {
-        "t": "12:40 CT",
-        "text": "A steady, low-volume climb: SPY inches up to 721.42 and QQQ to 644.44, both near the high end of the last hour's range. Apple and Microsoft are each up about 0.7%, Broadcom is back to -2.3%, and Meta holds near +4.5% as bitcoin eases to about 0.9% on the day."
-      },
-      {
-        "t": "12:45 CT",
-        "text": "Another quiet, low-volume bar: SPY slips to 721.21 and QQQ to 644.13, near the middle of the day's recent range. Apple climbs to about +0.7%, Nvidia drifts to -6.6%, Tesla stays near -10.7%, and bitcoin is up about 0.8%."
-      },
-      {
-        "t": "12:50 CT",
-        "text": "Mild selling returns: SPY slips to 720.62 after a push to 721.44, and QQQ eases to 643.42. Meta slips to about +4.2%, Apple and Microsoft give back a little, and Broadcom and Nvidia stay near -2.3% and -6.5%."
-      },
-      {
-        "t": "12:55 CT",
-        "text": "Drifting lower on a heavier bar: SPY eases to 720.28 and QQQ to 643.14, while Meta slips to about +4.0% and Alphabet, Amazon and Apple shave their gains. Broadcom edges up to roughly -2.2%, bitcoin gives back some of its rise to about +0.4%, and Tesla holds near -10.8%."
-      },
-      {
-        "t": "13:00 CT",
-        "text": "Selling picks up into the top of the hour: SPY closes on its low at 719.59 on its heaviest volume in half an hour, and QQQ slides to 642.23, just above its recent lows. Nvidia drops to about -6.6%, Meta slips below +4%, and the chip ETF SMH falls to about -4.2%."
-      },
-      {
-        "t": "13:05 CT",
-        "text": "A rebound on lighter volume: SPY recovers to 720.29 and QQQ to 643.07, with Meta back above +4.2% and Tesla trimming its loss to about -10.7%. Nvidia and Broadcom stabilize near -6.5% and -2.4%, and bitcoin is flat on the day."
-      },
-      {
-        "t": "13:10 CT",
-        "text": "The recovery continues: SPY rises to 720.75 and QQQ to 643.78, with the chip ETF SMH narrowing its loss to about -3.8% and Alphabet back above +1.3%. Nvidia sits near -6.4%, Tesla near -10.7%, and Microsoft and Apple hold gains of roughly 0.6%."
-      },
-      {
-        "t": "13:15 CT",
-        "text": "A quiet, lower-volume pullback: SPY eases to 720.41 and QQQ to 643.42, both within a narrow range. Nvidia is near -6.5%, Meta near +4.3%, Tesla near -10.8%, and the chip ETF SMH is down about 3.9%."
-      },
-      {
-        "t": "13:20 CT",
-        "text": "Another tight, rangebound bar: SPY edges up to 720.63 and QQQ to 643.61, with oil sliding to about -1.5% on the day. Apple is up about 0.6%, Nvidia is near -6.5%, Meta near +4.4%, and Tesla near -10.8%."
-      },
-      {
-        "t": "13:25 CT",
-        "text": "A modest dip: SPY slips to 719.93, just under 720, and QQQ to 642.92. Nvidia drifts down to about -6.7%, SMH to -4.1%, and Meta eases to roughly +4.2%, while Apple and Alphabet hold their gains."
-      },
-      {
-        "t": "13:30 CT",
-        "text": "Another slow slide: SPY drifts to 719.60 and QQQ to 642.47, with Nvidia sliding to about -6.9%, Meta below +4%, and the chip ETF SMH near -4.2%. Oil is down about 1.7%, and Apple and Microsoft hold small gains."
-      },
-      {
-        "t": "13:35 CT",
-        "text": "Heavier volume but little price change: SPY holds 719.46 after briefly touching 720, and QQQ steadies at 642.34 after dipping to 642.16. Meta recovers to about +4.1%, Apple climbs to roughly +0.7%, and oil falls further to about -1.9%."
-      },
-      {
-        "t": "13:40 CT",
-        "text": "Indexes hold near the lows of the day, SPY at 719.27 (-1.2%) and QQQ at 642.07 (-1.9%). Tesla is still down about 10.7% and Nvidia 6.8%, while Meta is up about 4.1%."
-      },
-      {
-        "t": "13:45 CT",
-        "text": "The indexes barely moved, with SPY up a few cents to 719.49 (-1.2% on the day) and QQQ steady at 642.05 (-1.9%). Meta is still up about 4% and Tesla down nearly 11%, with chip names Nvidia and Broadcom among the weakest."
-      },
-      {
-        "t": "13:50 CT",
-        "text": "SPY slipped back to 719.27 (-1.2% on the day) and QQQ to 641.87 (-1.9%) in another narrow bar. Tesla is down nearly 11% and Nvidia about 7%, while Meta holds a gain of roughly 4% and Microsoft is up 0.5%."
-      },
-      {
-        "t": "13:55 CT",
-        "text": "Stocks edged higher, with SPY up to 719.53 (-1.2% on the day) and QQQ to 642.37 (-1.8%). The semiconductor ETF SMH bounced to 421.97 on unusually heavy volume, while Nvidia recovered to 129.63 (-6.6%)."
-      },
-      {
-        "t": "14:00 CT",
-        "text": "Stocks gave back the bounce, with SPY falling to 719.02 (-1.2% on the day), a new low of the day at 718.92, and QQQ to 641.52 (-2.0%). Tesla is still down about 10.8% and Nvidia 6.9%, while Meta is up about 3.9% and Microsoft 0.7%."
-      },
-      {
-        "t": "14:05 CT",
-        "text": "Stocks rebounded, with SPY up to 719.64 (-1.2% on the day) and QQQ to 642.28 (-1.8%). Tesla bounced to 367.81 on heavier volume, trimming its drop to about 10.4%, and Meta is up about 4.1%."
-      },
-      {
-        "t": "14:10 CT",
-        "text": "The rebound extended, with SPY climbing above 720 to close the bar at 720.05 (-1.1% on the day) and QQQ rising to 642.97 (-1.75%). Tesla kept recovering to 368.62 on heavy volume, now down about 10.2%, while Nvidia gained back to 129.89 (-6.4%)."
-      },
-      {
-        "t": "14:15 CT",
-        "text": "Stocks kept grinding higher, with SPY at 720.22 (-1.1% on the day) and QQQ at 643.29 (-1.7%). Nvidia traded about 2 million shares in the bar and rose to 130.32 (-6.1%), and the semiconductor ETF SMH reached 423.25 (-4.0%)."
-      },
-      {
-        "t": "14:20 CT",
-        "text": "The indexes pulled back slightly, with SPY closing the bar at 720.05 (-1.1% on the day) and QQQ at 643.15 (-1.7%). Microsoft jumped to 454.63 (+1.0%) on heavier volume than the prior bar, while Tesla traded about 439k shares and is down about 10%."
-      },
-      {
-        "t": "14:25 CT",
-        "text": "The indexes were nearly flat for a second bar, with SPY at 720.01 (-1.1% on the day) and QQQ at 642.97 (-1.75%). Microsoft kept climbing to 455.30 (+1.2%), Alphabet eased to 287.95 (+0.9%), and Tesla is down about 10%."
-      },
-      {
-        "t": "14:30 CT",
-        "text": "SPY slipped back under 720 to close the bar at 719.89 (-1.1% on the day), while QQQ edged up to 643.06 (-1.7%). Tesla reached 370.20 (-9.9%) and Microsoft 455.45 (+1.2%), with Alphabet and Amazon slightly lower."
-      },
-      {
-        "t": "14:35 CT",
-        "text": "The indexes edged lower, with SPY at 719.66 (-1.2% on the day) and QQQ at 642.60 (-1.8%). Broadcom fell to 308.55 (-2.7%) and Tesla slipped back to 369.52 (-10.0%), while Microsoft held near 455 (+1.2%)."
-      },
-      {
-        "t": "14:40 CT",
-        "text": "Stocks rallied in the bar, with SPY up to 720.48 (-1.0% on the day) and QQQ to 643.48 (-1.7%). Microsoft jumped to 457.52 (+1.7%) on about 278k shares, and Meta rose to 653.04 (+4.4%)."
-      },
-      {
-        "t": "14:45 CT",
-        "text": "The indexes held their gains, with SPY at 720.35 (-1.1% on the day) after touching 721.00, and QQQ at 643.33 (-1.7%). Microsoft traded about 573k shares, peaking at 459.17 before settling at 457.64 (+1.7%), while Tesla dropped back to 367.30 (-10.6%)."
-      },
-      {
-        "t": "14:50 CT",
-        "text": "Stocks edged higher, with SPY rising to 720.82 (-1.0% on the day) on about 299k shares and QQQ to 643.98 (-1.6%). Amazon traded about 275k shares and rose to 255.03, and Nvidia climbed to 130.26 (-6.2%)."
-      },
-      {
-        "t": "14:55 CT",
-        "text": "Volume surged into the final stretch, with SPY trading about 377k shares and QQQ 403k while both slipped slightly to 720.43 (-1.05% on the day) and 643.63 (-1.65%). Nvidia traded 3.4 million shares and rose to 130.92 (-5.7%), while Meta fell back to 650.56 (+4.0%) and Alphabet to 287.29 (+0.7%)."
-      },
-      {
-        "t": "15:00 CT",
-        "text": "Stocks finished with a late push on heavy closing volume, with SPY ending the last 5-minute bar at 721.05 (-0.97% on the day) and QQQ at 644.08 (-1.58%). Microsoft closed near 458.72 (+1.9%) and Apple 349.46 (+1.0%), while Tesla finished near 368.08 (-10.4%) and Nvidia 130.82 (-5.8%)."
+        "t": "08:40 CT",
+        "text": "The rally extended, with SPY up to 724.36 (+0.45% on the day) and QQQ to 649.20 (+0.8%). Meta jumped about 1.6% within the bar to 666.65 (+2.5% on the day), Amazon reached 259.50 (+1.7%), and Tesla pared its drop to about 3% at 357.25."
       }
     ]
   }
