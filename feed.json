@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:46:48Z",
+  "generated_at": "2026-12-08T12:01:49Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47890,
-      "chg_pct": 0.24,
+      "last": 47837,
+      "chg_pct": 0.55,
       "history": [
-        46814,
         47192,
         47157,
         47180,
@@ -224,16 +223,16 @@
         47514,
         47785,
         47879,
-        47890
+        47890,
+        47837
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1460.66,
-      "chg_pct": -1.55,
+      "last": 1457.84,
+      "chg_pct": -1.44,
       "history": [
-        1428.89,
         1438.61,
         1436.62,
         1436.63,
@@ -272,16 +271,16 @@
         1449.23,
         1455.99,
         1463.85,
-        1460.66
+        1460.66,
+        1457.84
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.4,
-      "chg_pct": -3.26,
+      "last": 60.31,
+      "chg_pct": -3.06,
       "history": [
-        59.1,
         59.41,
         59.5,
         59.37,
@@ -320,7 +319,8 @@
         59.99,
         60.09,
         60.45,
-        60.4
+        60.4,
+        60.31
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1145,17 +1145,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+      "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
+      "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+      "ts": "2026-12-08T11:53:36Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "2026 farm bill deal would delay SNAP cost shift, allow year-round E15",
       "summary": "The farm bill would allow rotisserie chickens to be bought with SNAP, which has long had restrictions on hot foods.",
       "url": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
       "ts": "2026-12-08T11:30:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-      "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
-      "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-      "ts": "2026-12-08T11:00:01Z"
     },
     {
       "tag": "MARKETS",
@@ -1221,17 +1221,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47888,
+    "last": 47837,
     "high_24h": 48213,
     "low_24h": 46159,
-    "chg_pct": 0.2
+    "chg_pct": 0.55
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.83,
-    "WTI": 82.42,
-    "VIX": 22.3,
-    "asof": "2026-12-08T11:46:48Z"
+    "DXY": 104.92,
+    "WTI": 82.5,
+    "VIX": 22.2,
+    "asof": "2026-12-08T12:01:49Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1239,7 +1239,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T11:46:48Z",
+  "board_asof": "2026-12-08T12:01:49Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
