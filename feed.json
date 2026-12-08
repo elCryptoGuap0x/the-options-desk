@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:46:18Z",
+  "generated_at": "2026-12-08T08:01:20Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47537,
-      "chg_pct": -0.59,
+      "last": 47612,
+      "chg_pct": -0.54,
       "history": [
-        47697,
         47739,
         47867,
         47711,
@@ -224,16 +223,16 @@
         47576,
         47506,
         47406,
-        47537
+        47537,
+        47612
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1438.72,
-      "chg_pct": -3.19,
+      "last": 1441.71,
+      "chg_pct": -3.21,
       "history": [
-        1453.04,
         1452.49,
         1456.57,
         1454.45,
@@ -272,16 +271,16 @@
         1452.61,
         1444.46,
         1435.91,
-        1438.72
+        1438.72,
+        1441.71
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.54,
-      "chg_pct": -3.48,
+      "last": 59.52,
+      "chg_pct": -3.53,
       "history": [
-        59.32,
         59.19,
         59.36,
         59.25,
@@ -320,7 +319,8 @@
         59.92,
         59.54,
         59.27,
-        59.54
+        59.54,
+        59.52
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1145,6 +1145,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing \u2018major combat operations\u2019 against Iran",
+      "summary": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+      "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+      "ts": "2026-12-08T07:53:49Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Treasury yields little changed ahead of Fed\u2019s December meeting",
       "summary": "Yields on U.S. Treasurys were little changed on Tuesday.",
       "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
@@ -1163,13 +1170,6 @@
       "summary": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors.",
       "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
       "ts": "2026-12-08T04:48:03Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "China\u2019s November import growth hit five-year high, outpacing exports for second month",
-      "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
-      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-      "ts": "2026-12-08T04:22:53Z"
     },
     {
       "tag": "OPTIONS",
@@ -1221,17 +1221,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47521,
+    "last": 47617,
     "high_24h": 48702,
     "low_24h": 46159,
-    "chg_pct": -0.59
+    "chg_pct": -0.54
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.67,
-    "WTI": 81.49,
+    "DXY": 104.7,
+    "WTI": 81.96,
     "VIX": 23.26,
-    "asof": "2026-12-08T07:46:18Z"
+    "asof": "2026-12-08T08:01:20Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1239,7 +1239,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T07:46:18Z",
+  "board_asof": "2026-12-08T08:01:20Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
