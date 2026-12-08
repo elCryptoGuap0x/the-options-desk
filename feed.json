@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:01:49Z",
+  "generated_at": "2026-12-08T12:16:52Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47837,
-      "chg_pct": 0.55,
+      "last": 47890,
+      "chg_pct": 0.97,
       "history": [
-        47192,
         47157,
         47180,
         46862,
@@ -224,16 +223,16 @@
         47785,
         47879,
         47890,
-        47837
+        47837,
+        47890
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1457.84,
-      "chg_pct": -1.44,
+      "last": 1455.19,
+      "chg_pct": -1.35,
       "history": [
-        1438.61,
         1436.62,
         1436.63,
         1430.99,
@@ -272,16 +271,16 @@
         1455.99,
         1463.85,
         1460.66,
-        1457.84
+        1457.84,
+        1455.19
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.31,
-      "chg_pct": -3.06,
+      "last": 60.22,
+      "chg_pct": -2.63,
       "history": [
-        59.41,
         59.5,
         59.37,
         59.18,
@@ -320,7 +319,8 @@
         60.09,
         60.45,
         60.4,
-        60.31
+        60.31,
+        60.22
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1145,6 +1145,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "summary": "Most of the survey respondents are convinced that the inflation problem\u00a0facing Kevin Warsh and his Fed colleagues\u00a0is broader than just energy.",
+      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "ts": "2026-12-08T12:10:35Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "ts": "2026-12-08T12:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
       "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
       "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
@@ -1156,20 +1170,6 @@
       "summary": "The farm bill would allow rotisserie chickens to be bought with SNAP, which has long had restrictions on hot foods.",
       "url": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
       "ts": "2026-12-08T11:30:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-      "summary": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
-      "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
-      "ts": "2026-12-08T10:10:20Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-      "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
-      "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-      "ts": "2026-12-08T10:00:01Z"
     },
     {
       "tag": "OPTIONS",
@@ -1221,17 +1221,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47837,
+    "last": 47922,
     "high_24h": 48213,
     "low_24h": 46159,
-    "chg_pct": 0.55
+    "chg_pct": 0.97
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.92,
-    "WTI": 82.5,
+    "DXY": 104.89,
+    "WTI": 82.43,
     "VIX": 22.2,
-    "asof": "2026-12-08T12:01:49Z"
+    "asof": "2026-12-08T12:16:52Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1239,7 +1239,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T12:01:49Z",
+  "board_asof": "2026-12-08T12:16:52Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
