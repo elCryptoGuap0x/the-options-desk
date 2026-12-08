@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:01:54Z",
+  "generated_at": "2026-12-08T11:16:42Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47514,
-      "chg_pct": 0.06,
+      "last": 47785,
+      "chg_pct": 0.4,
       "history": [
-        46831,
         46861,
         46813,
         46814,
@@ -224,16 +223,16 @@
         47477,
         47526,
         47364,
-        47514
+        47514,
+        47785
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1449.23,
-      "chg_pct": -2.11,
+      "last": 1455.99,
+      "chg_pct": -1.57,
       "history": [
-        1432.81,
         1432.19,
         1429.85,
         1428.89,
@@ -272,16 +271,16 @@
         1442.36,
         1444.83,
         1441.85,
-        1449.23
+        1449.23,
+        1455.99
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.99,
-      "chg_pct": -3.29,
+      "last": 60.09,
+      "chg_pct": -3.06,
       "history": [
-        58.97,
         59.19,
         59.03,
         59.1,
@@ -320,7 +319,8 @@
         59.98,
         59.89,
         59.71,
-        59.99
+        59.99,
+        60.09
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -365,7 +365,7 @@
         719.66,
         720.48,
         720.35,
-        720.81,
+        720.82,
         720.43,
         721.11,
         721.14
@@ -490,7 +490,7 @@
         271.59,
         271.79,
         271.89,
-        271.68,
+        271.69,
         271.68,
         271.36,
         271.35,
@@ -703,7 +703,7 @@
         129.94,
         130.26,
         130.92,
-        130.82,
+        130.83,
         130.87
       ],
       "status": "watching",
@@ -751,7 +751,7 @@
         254.82,
         255.03,
         254.85,
-        255.31,
+        255.32,
         255.26
       ],
       "status": "watching",
@@ -847,7 +847,7 @@
         288.05,
         288.01,
         287.29,
-        287.77,
+        287.76,
         287.75
       ],
       "status": "watching",
@@ -1145,6 +1145,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+      "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
+      "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+      "ts": "2026-12-08T11:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
       "summary": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
       "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
@@ -1163,13 +1170,6 @@
       "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
       "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
       "ts": "2026-12-08T06:31:53Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-      "summary": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors.",
-      "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
-      "ts": "2026-12-08T04:48:03Z"
     },
     {
       "tag": "OPTIONS",
@@ -1221,17 +1221,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47471,
+    "last": 47785,
     "high_24h": 48213,
     "low_24h": 46159,
-    "chg_pct": -0.26
+    "chg_pct": 0.34
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.79,
-    "WTI": 82.27,
-    "VIX": 22.47,
-    "asof": "2026-12-08T11:01:54Z"
+    "DXY": 104.76,
+    "WTI": 82.46,
+    "VIX": 22.45,
+    "asof": "2026-12-08T11:16:42Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1239,7 +1239,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T11:01:54Z",
+  "board_asof": "2026-12-08T11:16:42Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
