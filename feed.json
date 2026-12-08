@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:46:33Z",
+  "generated_at": "2026-12-08T10:01:36Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47817,
-      "chg_pct": -0.68,
+      "last": 47513,
+      "chg_pct": -1.2,
       "history": [
-        47496,
         47196,
         46917,
         46986,
@@ -224,16 +223,16 @@
         47791,
         47745,
         47936,
-        47817
+        47817,
+        47513
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1451.76,
-      "chg_pct": -3.46,
+      "last": 1443.11,
+      "chg_pct": -3.99,
       "history": [
-        1444.27,
         1438.15,
         1433.69,
         1435.54,
@@ -272,16 +271,16 @@
         1446.65,
         1447.23,
         1453.04,
-        1451.76
+        1451.76,
+        1443.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.26,
-      "chg_pct": -4.0,
+      "last": 60.03,
+      "chg_pct": -4.36,
       "history": [
-        59.24,
         59.23,
         59.09,
         59.0,
@@ -320,7 +319,8 @@
         59.89,
         59.99,
         60.26,
-        60.26
+        60.26,
+        60.03
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -365,7 +365,7 @@
         719.66,
         720.48,
         720.35,
-        720.82,
+        720.81,
         720.43,
         721.11,
         721.14
@@ -490,7 +490,7 @@
         271.59,
         271.79,
         271.89,
-        271.69,
+        271.68,
         271.68,
         271.36,
         271.35,
@@ -703,7 +703,7 @@
         129.94,
         130.26,
         130.92,
-        130.83,
+        130.82,
         130.87
       ],
       "status": "watching",
@@ -751,7 +751,7 @@
         254.82,
         255.03,
         254.85,
-        255.32,
+        255.31,
         255.26
       ],
       "status": "watching",
@@ -847,7 +847,7 @@
         288.05,
         288.01,
         287.29,
-        287.76,
+        287.77,
         287.75
       ],
       "status": "watching",
@@ -1145,6 +1145,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+      "summary": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
+      "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+      "ts": "2026-12-08T09:58:40Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing \u2018major combat operations\u2019 against Iran",
       "summary": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
       "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
@@ -1165,17 +1172,24 @@
       "ts": "2026-12-08T06:31:53Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-      "summary": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors.",
-      "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
-      "ts": "2026-12-08T04:48:03Z"
+      "tag": "OPTIONS",
+      "title": "Nvidia Falls and Market Takes Another Hit",
+      "summary": "Ugly. That\u2019s probably the best word to describe Monday\u2019s session. Nvidia  was once again among the biggest drivers of the selloff, but Tesla and SpaceX certainly did their part after shocking investors when it called off merger talks.",
+      "url": "https://www.cboe.com/insights/posts/nvidia-falls-and-market-takes-another-hit/",
+      "ts": "2026-12-07T05:00:00Z"
     },
     {
       "tag": "OPTIONS",
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+      "ts": "2026-12-07T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
+      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
+      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -1221,17 +1235,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47811,
+    "last": 47530,
     "high_24h": 48213,
     "low_24h": 46159,
-    "chg_pct": -0.68
+    "chg_pct": -1.13
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.81,
-    "WTI": 81.69,
-    "VIX": 21.96,
-    "asof": "2026-12-08T09:46:33Z"
+    "DXY": 104.84,
+    "WTI": 81.84,
+    "VIX": 22.02,
+    "asof": "2026-12-08T10:01:36Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1239,7 +1253,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T09:46:33Z",
+  "board_asof": "2026-12-08T10:01:36Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
