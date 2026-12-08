@@ -903,6 +903,9 @@
   .note-submit:disabled { opacity: 0.5; cursor: default; }
   .note-status { font-family: var(--mono); font-size: 10.5px; color: var(--text-faint); min-height: 14px; }
   .tip-form { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); }
+  .tip-book { margin-top: 6px; }
+  .book-req { display: flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 11.5px; color: var(--text-dim); cursor: pointer; }
+  .book-req input { width: 16px; height: 16px; margin: 0; accent-color: var(--good); }
   .tip-form-title { font-family: var(--mono); font-size: 10.5px; color: var(--text-dim); letter-spacing: 0.04em; }
   select.note-input { appearance: none; -webkit-appearance: none; }
   /* phones zoom into any field under 16px when it's tapped */
@@ -1048,7 +1051,7 @@
             <span class="carousel-tag">Part 1 free</span>
           </div>
           <div class="carousel-title">0DTE: Dumb Traders Exist</div>
-          <div class="carousel-body">Same-day options, explained for the rest of us. Part 1 and the glossary free here; the full book (29 chapters, 50 practice scenarios) is coming to Amazon. Education only.</div>
+          <div class="carousel-body">Same-day options, explained for the rest of us. Part 1 and the glossary free here; the full book (29 chapters, 50 practice scenarios) as PDF + EPUB through the tip jar. Education only.</div>
           <!-- 12/7: Tape Notes became a book (scripts/build_book.py). Full edition: 29 chapters in 8 parts; Parts 6-8 and the scenarios are private (git-ignored). -->
           <div class="tape-notes-toc">
             <div>Part 1 · The basics · free</div>
@@ -1166,12 +1169,13 @@
            product. Worse, this one pointed straight at tape-notes.html
            (issue 00 itself), skipping the hub entirely. Footer is now
            Tip and Feedback only -- the Learn card is the one true link. -->
-      <div class="footer-actions">
+      <div class="footer-actions" id="tip">
         <button class="tip-jar-btn" id="tip-jar-toggle" type="button">🫙 Tip the desk</button>
         <button class="note-btn" id="note-toggle" type="button">✉️ Send a note</button>
       </div>
       <div class="tip-panel" id="tip-panel">
-        <div class="tip-note">Tape is free. Tips are optional and buy nothing — no signals, no access, no "next trade."</div>
+        <div class="tip-note">Tape is free. Tips are optional — no signals, no access, no "next trade."</div>
+        <div class="tip-note tip-book"><b>The full book:</b> Part 1 of <i>0DTE: Dumb Traders Exist</i> is free in Learn. Tip any amount, tick "Send me the full book" below with your email, and the full PDF and EPUB (29 chapters, 50 practice scenarios) are emailed to you once the tip comes in.</div>
         <div class="tip-row">
           <span class="tip-label">SOL</span>
           <span class="tip-addr" id="tip-addr-sol">CMxhzYabaGiuDjx7pv99Y5pucxtSn9HKnmSVqfnkH2Pj</span>
@@ -1190,8 +1194,10 @@
         <!-- 12/8 (user): tippers can leave a note with their tip. Same
              Formspree inbox as "Send a note", subject "Tip jar note". -->
         <form class="note-form tip-form" id="tip-form" action="https://formspree.io/f/mljedajj" method="POST">
-          <div class="tip-form-title">Leave a note with your tip (optional)</div>
+          <div class="tip-form-title">Leave a note with your tip, or ask for the full book</div>
           <input type="hidden" name="_subject" value="Tip jar note">
+          <label class="book-req"><input type="checkbox" name="book_request" value="yes" id="book-req"> Send me the full book (PDF + EPUB)</label>
+          <input class="note-input" type="email" name="email" id="book-email" placeholder="Email (to send the book)" maxlength="120" hidden>
           <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
           <input class="note-input" type="text" name="name" placeholder="Name or handle (optional)" maxlength="80">
           <select class="note-input" name="tipped_via" aria-label="Tipped via">
@@ -1200,7 +1206,7 @@
             <option>ETH</option>
             <option>Cash App</option>
           </select>
-          <textarea class="note-textarea" name="message" placeholder="Your note" rows="3" maxlength="1000" required></textarea>
+          <textarea class="note-textarea" name="message" placeholder="Your note (optional with a book request)" rows="3" maxlength="1000" required></textarea>
           <button class="note-submit" type="submit">Send note</button>
           <div class="note-status"></div>
         </form>
@@ -3117,6 +3123,30 @@
   if (noteToggle && notePanel) {
     noteToggle.addEventListener("click", function () { togglePanel(notePanel); });
   }
+  // 12/8 (user): the full book (PDF + EPUB) is requested through the tip jar.
+  // The book's locked pages link to index.html#tip, which opens the panel.
+  var bookReq = document.getElementById("book-req");
+  var bookEmail = document.getElementById("book-email");
+  var tipForm = document.getElementById("tip-form");
+  if (bookReq && bookEmail && tipForm) {
+    bookReq.addEventListener("change", function () {
+      var on = bookReq.checked;
+      bookEmail.hidden = !on;
+      bookEmail.required = on;
+      tipForm.querySelector("textarea").required = !on;
+      tipForm.querySelector("input[name=_subject]").value = on ? "Tip jar: full book request" : "Tip jar note";
+      tipForm.querySelector(".note-submit").textContent = on ? "Request the book" : "Send note";
+    });
+  }
+  function openFromHash() {
+    if (location.hash === "#tip" && tipPanel) {
+      allPanels.forEach(function (p) { if (p) p.classList.remove("open"); });
+      tipPanel.classList.add("open");
+      setTimeout(function () { tipPanel.scrollIntoView({ block: "start", behavior: "smooth" }); }, 300);
+    }
+  }
+  openFromHash();
+  window.addEventListener("hashchange", openFromHash);
 
   var copyBtns = document.querySelectorAll(".tip-copy");
   for (var i = 0; i < copyBtns.length; i++) {
@@ -3147,8 +3177,14 @@
         body: new FormData(form),
         headers: { "Accept": "application/json" }
       }).then(function (r) {
-        statusEl.textContent = r.ok ? "Sent — thanks." : "Something went wrong. Try again later.";
-        if (r.ok) form.reset();
+        var askedBook = form.querySelector("#book-req") && form.querySelector("#book-req").checked;
+        statusEl.textContent = !r.ok ? "Something went wrong. Try again later."
+          : askedBook ? "Request sent. The book is emailed once your tip comes in." : "Sent — thanks.";
+        if (r.ok) {
+          form.reset();
+          var cb = form.querySelector("#book-req");
+          if (cb) cb.dispatchEvent(new Event("change"));
+        }
       }).catch(function () {
         statusEl.textContent = "Something went wrong. Try again later.";
       }).finally(function () {
