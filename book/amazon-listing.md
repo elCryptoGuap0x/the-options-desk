@@ -19,7 +19,7 @@ if the book is ever listed.
 Same-day options are the fastest-growing corner of the stock market, and most
 people learn them the expensive way.
 
-This book is the cheap way. In twenty-seven short chapters, more than twenty-five
+This book is the cheap way. In twenty-eight short chapters, more than twenty-five
 charts, fifty practice scenarios with answers and a formula sheet, it explains:
 - what you're actually buying when you buy an option, and why one contract means 100 shares
 - why an option can lose money even when you called the direction right

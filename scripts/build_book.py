@@ -70,7 +70,7 @@ except ImportError:
 BOOK_CH = ISSUES + EXTRA_CH
 BOOK_PARTS = PARTS + EXTRA_PARTS
 TOC_MAX = 17  # rows per contents page (the free edition's single page has 17)
-NUM_WORDS = {15: "fifteen", 27: "twenty-seven"}
+NUM_WORDS = {15: "fifteen", 27: "twenty-seven", 28: "twenty-eight"}
 
 ART = re.compile(r'<article class="page(?: on)?">.*?</article>', re.S)
 
@@ -92,6 +92,9 @@ def chapter_pages(it):
         p = re.sub(r"\b([Tt])his issue\b", r"\1his chapter", p)
         p = p.replace("first issue", "first chapter").replace("Terms from this issue", "Terms from this chapter")
         p = p.replace('<article class="page">', f'<article class="page" data-ch="{n}">', 1)
+        # 12/8 (peer review): one disclaimer up front and one at the end, not one per chapter
+        p = re.sub(r'\s*<div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade\. Not advice\.</div>', "", p)
+        p = p.replace(" Not advice.</div>", "</div>")
         out.append(p)
     opener = (f'<article class="page opener" data-ch="{n}" id="ch{n}">\n'
               f'  <p class="kicker">Chapter {n}</p>\n  <div class="ch-num">{n:02d}</div>\n'
@@ -120,7 +123,7 @@ def front(full):
   <h3>Not financial advice</h3>
   <p>This book is for education and entertainment only. It explains how options work; it does not recommend buying or selling any security or using any strategy, and it is not investment, tax or legal advice. The author is not a registered investment adviser or broker-dealer. Options involve substantial risk and are not suitable for every investor; same-day options can lose their entire value within minutes. Before trading options, read <i>Characteristics and Risks of Standardized Options</i>, the options disclosure document published by the Options Clearing Corporation.</p>
   <h3>About the charts and examples</h3>
-  <p>Charts marked “Model” are calculated illustrations, not market data or forecasts. Prices, trades and journal entries marked “Example” are invented. Real-data charts carry their date. Past performance does not guarantee future results.</p>
+  <p>Charts marked “Model” are calculated illustrations, not market data or forecasts. Prices, trades and journal entries marked “Example” are invented. Real-data charts carry their date; Chapter 28 pairs real stock prices with model option prices. Past performance does not guarantee future results.</p>
   <h3>Trademarks</h3>
   <p>SPY, QQQ, SPX, XSP, VIX and VIX1D are trademarks of their respective owners. This book is not affiliated with or endorsed by them, by any exchange or by any broker.</p>
 </article>"""
@@ -133,7 +136,7 @@ def front(full):
   <h2>Who this is for</h2>
   <p>For anyone who has heard about 0DTE (options that expire the same day they're traded) and wants to understand what they are before putting a dollar in. No experience needed: Chapter 1 starts from "what is an option."</p>
   <p>The title is a joke on us. Most people learn 0DTE by losing money first. This book is the explanation we wish we'd read before that.</p>
-  <p>It explains how the instrument works: prices, time, costs, odds. It never says what to trade, when, or how much. There are no setups or signals in here.</p>
+  <p>It explains how the instrument works: prices, time, costs, odds. It never says what to trade or when; there are no setups or signals in here.{" Chapter 28 shows a process for planning, sizing and exiting whatever you decide." if EXTRA_CH else ""}</p>
 {"" if full else FREE_BOX}
 </article>"""
     by_n = {it["n"]: it for it in BOOK_CH}
@@ -196,15 +199,24 @@ def back_cover(full):
 </article>"""
 
 
+ABOUT = """<article class="page" data-ch="99" id="about">
+  <p class="kicker">About the author</p>
+  <h2>The Options Desk</h2>
+  <p>The Options Desk is a pen name. Behind it is a small, independent desk that follows SPY, QQQ and the largest US stocks through every session and writes down what it sees in plain English: where price sits against VWAP and the day's key levels, what broke and what held, and how the session closed.</p>
+  <p>The desk trades same-day options with its own money. It is not a registered investment adviser or broker-dealer, and it doesn't sell trade signals or alerts.</p>
+  <p>This book was planned by the desk and drafted with Claude, an AI model made by Anthropic. The charts were calculated, not drawn by hand, and the rules it describes were checked against current sources as of December 2026.</p>
+</article>"""
+
+
 def back(full):
     if full:
-        return ["""<article class="page" data-ch="99" id="end">
+        return [ABOUT, """<article class="page" data-ch="99" id="end">
   <p class="kicker">The end (for now)</p>
   <h2>That's the book.</h2>
   <p>If you got this far, you know more about same-day options than most people trading them. That's the whole point.</p>
   <p class="fine">Entertainment and education only. Not financial advice. Nothing here is a recommendation to buy or sell anything. Options involve risk and aren't suitable for everyone.</p>
 </article>"""]
-    return [f"""<article class="page" data-ch="99" id="end">
+    return [ABOUT, f"""<article class="page" data-ch="99" id="end">
   <p class="kicker">The end (for now)</p>
   <h2>That's Part 1.</h2>
   <p>You now know what you're buying, how the same-day clock works, what the fill costs and how to read a chain. Chapters 5 to {len(BOOK_CH)} (price and time, spreads, the bell, sizing, who wins and loses{", and much more" if EXTRA_CH else ""}) are in the full book.</p>
@@ -241,7 +253,7 @@ def scenario_pages(k):
   <h2>Scenarios {first} to {last}</h2>
   <p>{len(items)} situations built from the chapters you just read. Each asks what happens, what something costs or what a number means. None of them is a trade to take.</p>
   <p>Pick an answer before you turn the page. The answers, with the reasoning and the chapter to reread, are at the back of the book.</p>
-  <div class="box">The prices are invented, most of them from the book's own model. Education only. Not advice.</div>
+  <div class="box">The prices are invented, most of them from the book's own model.</div>
 </article>"""]
     for num, sc in items:
         ch = "\n".join(f'    <li><b>{L}</b><span>{E(c)}</span></li>' for L, c in zip("ABCD", sc["choices"]))
