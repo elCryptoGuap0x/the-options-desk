@@ -202,9 +202,9 @@ def back_cover(full):
 ABOUT = """<article class="page" data-ch="99" id="about">
   <p class="kicker">About the author</p>
   <h2>The Options Desk</h2>
-  <p>The Options Desk is a pen name. Behind it is a trader who spent several months trading 0DTE options with real money: SPY, QQQ and single stocks such as NVDA and TSLA.</p>
+  <p>The Options Desk is a pen name. The desk spent several months trading 0DTE options with real money: SPY, QQQ and single stocks such as NVDA and TSLA.</p>
   <p>There were real wins and real losses, and more losses than planned. So the desk stepped back to work out why: what the contracts actually cost, what the clock did to them, and which habits turned small mistakes into big ones. This book is what the desk wishes it had read first.</p>
-  <p>The Options Desk is not a registered investment adviser or broker-dealer, and it doesn't sell trade signals or alerts.</p>
+  <p>The desk is not a registered investment adviser or broker-dealer, and it doesn't sell trade signals or alerts.</p>
   <p>This book was written with the help of AI: planned by the desk from its real-world experience and drafted with Claude, an AI model made by Anthropic. The charts were calculated, not drawn by hand, and the rules it describes were checked against current sources as of December 2026.</p>
 </article>"""
 

@@ -129,6 +129,21 @@ dl.glossary dd::after{content:"";display:block;margin-bottom:4.5pt}
 .sec.tight p,.sec.tight li{line-height:1.38;margin-bottom:4.5pt}
 .sec.tight{margin-bottom:10pt}
 .sec.tight .tn-chart{margin:5pt auto 7pt}
+.sec.tighter p,.sec.tighter li{font-size:10.1pt;line-height:1.33;margin-bottom:3.5pt}
+.sec.tighter{margin-bottom:7pt}
+.sec.tighter h2{margin-bottom:4pt}
+.sec.tighter .tn-chart{max-width:3.9in;margin:4pt auto 5pt}
+.sec.tighter table,.sec.tighter .ans p,.sec.tighter ol.choices li{font-size:8.3pt}
+.sec.tighter dl.glossary dt,.sec.tighter dl.glossary dd{font-size:9pt}
+.sec.tighter dl.glossary dd::after{margin-bottom:3pt}
+.sec.tightest p,.sec.tightest li{font-size:9.9pt;line-height:1.3;margin-bottom:3pt}
+.sec.tightest .tn-chart{max-width:3.5in;margin:3pt auto 4pt}
+.sec.tightest .tn-chart figcaption{font-size:7.4pt}
+.sec.tightest{margin-bottom:5pt}
+.sec.chapter.tighter{padding-top:0.6in}
+.sec.chapter.tightest{padding-top:0.3in}
+.sec.tightest dl.glossary{column-count:2;column-gap:14pt}
+.sec.tightest dl.glossary dt,.sec.tightest dl.glossary dd{font-size:8.4pt}
 .tn-chart{background:#fff;border:1px solid #cfd5dc;break-inside:avoid;max-width:4.3in;margin:8pt auto 10pt}
 .tn-title{color:#141414}
 .tn-legend,.tn-legend span{color:#333}
@@ -199,7 +214,11 @@ def tidy_text(inner):
     return "".join(p if p.startswith("<svg") else re.sub(r">([^<]+)<", node, p) for p in parts)
 
 
-def print_html(secs, pages=None, final=False, tight=()):
+LEVELS = ["", " tight", " tight tighter", " tight tighter tightest"]
+
+
+def print_html(secs, pages=None, final=False, level=None):
+    tightness = level or {}
     rows = []
     for label, key, level in toc_entries():
         if level:
@@ -213,8 +232,7 @@ def print_html(secs, pages=None, final=False, tight=()):
     for key, kind, inner in secs:
         if key:
             chap = key
-        if chap in tight:
-            kind += " tight"
+        kind += LEVELS[tightness.get(chap, 0)]
         mark = f'<span class="mk">@@{key}@@</span>' if key else ""
 
         def fig(m):
@@ -286,38 +304,50 @@ def page_fill(pg):
     return (9 * 72 - top - min(ys)) / (9 * 72 - top - bot) if ys else 0
 
 
-def short_endings(pdf, pages):
-    """Contents entries whose last page holds only a line or two (review: near-blank pages)."""
+def endings(pdf, pages):
+    """{key: (pages used, fill of its last page)} for each contents entry."""
     reader = PdfReader(pdf)
     starts = sorted((v, k) for k, v in pages.items())
-    out = set()
-    for (p0, key), (p1, _) in zip(starts, starts[1:]):
-        last = p1 - 1
-        if last > p0 and page_fill(reader.pages[last - 1]) < 0.22:
-            out.add(key)
-    return out
+    return {key: (p1 - p0, page_fill(reader.pages[p1 - 2])) for (p0, key), (p1, _) in zip(starts, starts[1:]) if p1 - 1 > p0}
 
 
 def build_print(secs, figdir):
     out_html, out_pdf = ROOT / "book-print.html", ROOT / "book-print.pdf"
-    tight = set()
-    for _ in range(3):
-        out_html.write_text(print_html(secs, tight=tight))
+    # short chapter endings get set tighter, then tighter still, until their
+    # last page fills or they fold back (review: near-blank pages)
+    # Each entry whose last page is under 40% full is tried at each level; it
+    # keeps the level that uses the fewest pages, then fills its last page most
+    # (chapters start on new pages, so entries don't affect each other).
+    level, tried, done = {}, {}, set()
+    for _ in range(len(LEVELS) + 1):
+        out_html.write_text(print_html(secs, level=level))
         run_node(str(out_html), str(out_pdf), "", "")
         pages = marker_pages(out_pdf)
-        more = short_endings(out_pdf, pages) - tight
-        if not more:
+        bump = False
+        for k, (span, fill) in endings(out_pdf, pages).items():
+            if k in done:
+                continue
+            tried.setdefault(k, {})[level.get(k, 0)] = (span, -fill)
+            if fill < 0.4 and level.get(k, 0) < len(LEVELS) - 1:
+                level[k] = level.get(k, 0) + 1
+                bump = True
+            else:
+                done.add(k)
+        if not bump:
             break
-        tight |= more
-    print(f"[build_book_print] tightened: {sorted(tight) or 'none'}")
-    out_html.write_text(print_html(secs, pages, tight=tight))
+    level = {k: min(t, key=t.get) for k, t in tried.items() if min(t, key=t.get)}
+    out_html.write_text(print_html(secs, level=level))
+    run_node(str(out_html), str(out_pdf), "", "")
+    pages = marker_pages(out_pdf)
+    print(f"[build_book_print] tightened: {dict(sorted(level.items())) or 'none'}")
+    out_html.write_text(print_html(secs, pages, level=level))
     run_node(str(out_html), str(out_pdf), str(figdir), "")
     again = marker_pages(out_pdf)
     if again != pages:
         sys.exit(f"[build_book_print] contents page numbers moved between passes: {pages} vs {again}")
     n_check = len(PdfReader(out_pdf).pages)
     # final pass: same layout, markers not drawn, so they're not in the text layer (review)
-    out_html.write_text(print_html(secs, pages, final=True, tight=tight))
+    out_html.write_text(print_html(secs, pages, final=True, level=level))
     run_node(str(out_html), str(out_pdf), "", "")
     reader = PdfReader(out_pdf)
     left = sum(len(re.findall(r"@@[\w-]+@@", pg.extract_text() or "")) for pg in reader.pages)
