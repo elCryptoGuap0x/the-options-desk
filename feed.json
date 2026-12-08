@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:58:42Z",
+  "generated_at": "2026-12-08T22:13:45Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47412,
-      "chg_pct": -0.61,
+      "last": 47353,
+      "chg_pct": -0.7,
       "history": [
-        46809,
         46689,
         46590,
         46571,
@@ -89,16 +88,16 @@
         47441,
         47471,
         47420,
-        47412
+        47412,
+        47353
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1432.54,
-      "chg_pct": -1.29,
+      "last": 1432.85,
+      "chg_pct": -1.4,
       "history": [
-        1421.75,
         1415.45,
         1414.84,
         1414.8,
@@ -137,16 +136,16 @@
         1432.36,
         1433.2,
         1430.23,
-        1432.54
+        1432.54,
+        1432.85
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.94,
-      "chg_pct": 1.05,
+      "last": 59.83,
+      "chg_pct": 0.9,
       "history": [
-        59.07,
         58.79,
         58.78,
         58.87,
@@ -185,7 +184,8 @@
         59.89,
         60.0,
         59.79,
-        59.94
+        59.94,
+        59.83
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Lululemon says it will exit footwear category, reports declining sales",
+      "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+      "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+      "ts": "2026-12-08T22:01:48Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
       "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
       "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
@@ -1028,13 +1035,6 @@
       "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
       "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
       "ts": "2026-12-08T21:38:30Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Lululemon says it will exit footwear category, reports declining sales",
-      "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
-      "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-      "ts": "2026-12-08T21:36:51Z"
     },
     {
       "tag": "OPTIONS",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47417,
+    "last": 47343,
     "high_24h": 48100,
     "low_24h": 46205,
-    "chg_pct": -0.66
+    "chg_pct": -0.72
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.73,
-    "WTI": 82.3,
+    "DXY": 104.75,
+    "WTI": 82.28,
     "VIX": 21.83,
-    "asof": "2026-12-08T21:58:42Z"
+    "asof": "2026-12-08T22:13:45Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-08T21:58:42Z",
+  "board_asof": "2026-12-08T22:13:45Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
