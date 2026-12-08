@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47453,
-      "chg_pct": 2.2,
+      "last": 47445,
+      "chg_pct": 1.61,
       "history": [
-        47052,
         47019,
         47030,
         47095,
@@ -224,16 +223,16 @@
         47770,
         47768,
         47619,
-        47453
+        47453,
+        47445
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1446.48,
-      "chg_pct": -0.75,
+      "last": 1445.38,
+      "chg_pct": -1.04,
       "history": [
-        1438.58,
         1437.93,
         1438.31,
         1440.79,
@@ -272,16 +271,16 @@
         1454.93,
         1454.0,
         1449.91,
-        1446.48
+        1446.48,
+        1445.38
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.95,
-      "chg_pct": -2.08,
+      "last": 59.91,
+      "chg_pct": -2.15,
       "history": [
-        59.33,
         59.3,
         59.32,
         59.51,
@@ -320,7 +319,8 @@
         60.4,
         60.08,
         59.9,
-        59.95
+        59.95,
+        59.91
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1228,17 +1228,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47453,
+    "last": 47431,
     "high_24h": 48213,
     "low_24h": 46159,
-    "chg_pct": 2.16
+    "chg_pct": 1.61
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.84,
-    "WTI": 82.54,
-    "VIX": 22.25,
-    "asof": "2026-12-08T13:17:09Z"
+    "DXY": 104.87,
+    "WTI": 82.56,
+    "VIX": 22.3,
+    "asof": "2026-12-08T13:32:13Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1246,7 +1246,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T13:17:09Z",
+  "board_asof": "2026-12-08T13:32:13Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
