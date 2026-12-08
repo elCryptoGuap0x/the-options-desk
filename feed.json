@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:31:55Z",
+  "generated_at": "2026-12-08T12:34:57Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47801,
-      "chg_pct": 1.35,
+      "last": 47770,
+      "chg_pct": 1.33,
       "history": [
-        47180,
         46862,
         46671,
         46884,
@@ -224,16 +223,16 @@
         47890,
         47837,
         47890,
-        47801
+        47801,
+        47770
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1454.74,
-      "chg_pct": -0.75,
+      "last": 1454.93,
+      "chg_pct": -0.72,
       "history": [
-        1436.63,
         1430.99,
         1428.3,
         1435.5,
@@ -272,16 +271,16 @@
         1460.66,
         1457.84,
         1455.19,
-        1454.74
+        1454.74,
+        1454.93
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.31,
-      "chg_pct": -2.27,
+      "last": 60.4,
+      "chg_pct": -2.41,
       "history": [
-        59.37,
         59.18,
         59.33,
         59.4,
@@ -320,7 +319,8 @@
         60.4,
         60.31,
         60.22,
-        60.31
+        60.31,
+        60.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -365,7 +365,7 @@
         719.66,
         720.48,
         720.35,
-        720.81,
+        720.82,
         720.43,
         721.11,
         721.14
@@ -490,7 +490,7 @@
         271.59,
         271.79,
         271.89,
-        271.68,
+        271.69,
         271.68,
         271.36,
         271.35,
@@ -703,7 +703,7 @@
         129.94,
         130.26,
         130.92,
-        130.82,
+        130.83,
         130.87
       ],
       "status": "watching",
@@ -751,7 +751,7 @@
         254.82,
         255.03,
         254.85,
-        255.31,
+        255.32,
         255.26
       ],
       "status": "watching",
@@ -847,7 +847,7 @@
         288.05,
         288.01,
         287.29,
-        287.77,
+        287.76,
         287.75
       ],
       "status": "watching",
@@ -1145,6 +1145,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+      "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
+      "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+      "ts": "2026-12-08T12:33:16Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
       "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
       "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
@@ -1156,13 +1163,6 @@
       "summary": "Most of the survey respondents are convinced that the inflation problem\u00a0facing Kevin Warsh and his Fed colleagues\u00a0is broader than just energy.",
       "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
       "ts": "2026-12-08T12:23:41Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-      "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
-      "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-      "ts": "2026-12-08T12:21:07Z"
     },
     {
       "tag": "MARKETS",
@@ -1221,17 +1221,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47823,
+    "last": 47770,
     "high_24h": 48213,
     "low_24h": 46159,
-    "chg_pct": 1.41
+    "chg_pct": 1.33
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.93,
-    "WTI": 82.23,
-    "VIX": 22.2,
-    "asof": "2026-12-08T12:31:55Z"
+    "DXY": 104.92,
+    "WTI": 82.21,
+    "VIX": 22.05,
+    "asof": "2026-12-08T12:34:57Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1239,7 +1239,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T12:31:55Z",
+  "board_asof": "2026-12-08T12:34:57Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
