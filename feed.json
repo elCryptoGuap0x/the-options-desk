@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T13:43:36Z",
+  "generated_at": "2026-12-08T14:09:48Z",
   "session": {
     "day_label": "TUE",
-    "market_state": "OPEN",
-    "next_open": "TOMORROW 8:30 CT",
-    "next_open_iso": "2026-12-09T14:30:00Z",
+    "market_state": "CLOSED",
+    "next_open": "TODAY 8:30 CT",
+    "next_open_iso": "2026-12-08T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
   },
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47579,
-      "chg_pct": 2.01,
+      "last": 47573,
+      "chg_pct": 2.17,
       "history": [
-        47144,
         47294,
         47253,
         47316,
@@ -89,16 +88,16 @@
         47445,
         47659,
         47662,
-        47579
+        47579,
+        47573
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1445.97,
-      "chg_pct": -0.77,
+      "last": 1445.88,
+      "chg_pct": -0.62,
       "history": [
-        1441.37,
         1444.47,
         1444.49,
         1446.54,
@@ -137,16 +136,16 @@
         1445.38,
         1444.31,
         1446.23,
-        1445.97
+        1445.97,
+        1445.88
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.85,
-      "chg_pct": -1.83,
+      "last": 59.79,
+      "chg_pct": -1.84,
       "history": [
-        59.51,
         59.64,
         59.7,
         59.69,
@@ -185,7 +184,8 @@
         59.91,
         59.88,
         60.0,
-        59.85
+        59.85,
+        59.79
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -230,7 +230,7 @@
         719.66,
         720.48,
         720.35,
-        720.82,
+        720.81,
         720.43,
         721.11,
         721.14
@@ -355,7 +355,7 @@
         271.59,
         271.79,
         271.89,
-        271.69,
+        271.68,
         271.68,
         271.36,
         271.35,
@@ -568,7 +568,7 @@
         129.94,
         130.26,
         130.92,
-        130.83,
+        130.82,
         130.87
       ],
       "status": "watching",
@@ -616,7 +616,7 @@
         254.82,
         255.03,
         254.85,
-        255.32,
+        255.31,
         255.26
       ],
       "status": "watching",
@@ -712,7 +712,7 @@
         288.05,
         288.01,
         287.29,
-        287.76,
+        287.77,
         287.75
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Jim Cramer's Top 10 things to watch in the stock market Tuesday",
+      "summary": "Stock futures are bouncing back, and Johnson & Johnson holds an investor day.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+      "ts": "2026-12-08T14:08:42Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Congress eyes first farm bill passage since 2018",
       "summary": "The farm bill would allow rotisserie chickens to be bought with SNAP, which has long had restrictions on hot foods.",
       "url": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
@@ -1028,13 +1035,6 @@
       "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
       "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
       "ts": "2026-12-08T13:44:05Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-      "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
-      "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-      "ts": "2026-12-08T13:37:21Z"
     },
     {
       "tag": "OPTIONS",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47595,
+    "last": 47556,
     "high_24h": 48213,
     "low_24h": 46509,
-    "chg_pct": 2.01
+    "chg_pct": 2.08
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.81,
-    "WTI": 82.17,
-    "VIX": 22.6,
-    "asof": "2026-12-08T14:02:14Z"
+    "DXY": 104.83,
+    "WTI": 82.35,
+    "VIX": 22.66,
+    "asof": "2026-12-08T14:09:48Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1104,7 +1104,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Tuesday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T14:02:14Z",
+  "board_asof": "2026-12-08T14:09:48Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
