@@ -902,6 +902,11 @@
   .note-submit:hover { opacity: 0.9; }
   .note-submit:disabled { opacity: 0.5; cursor: default; }
   .note-status { font-family: var(--mono); font-size: 10.5px; color: var(--text-faint); min-height: 14px; }
+  .tip-form { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); }
+  .tip-form-title { font-family: var(--mono); font-size: 10.5px; color: var(--text-dim); letter-spacing: 0.04em; }
+  select.note-input { appearance: none; -webkit-appearance: none; }
+  /* phones zoom into any field under 16px when it's tapped */
+  @media (max-width: 600px) { .note-input, .note-textarea { font-size: 16px; } }
   /* 12/8: hide the trade record while there are no trades */
   body.no-trades .trades-only { display: none !important; }
   .status-pill.live .dot { background: var(--good); }
@@ -1182,15 +1187,33 @@
           <span class="tip-addr" id="tip-addr-cashapp">$elCryptoGuap0</span>
           <button class="tip-copy" data-copy="cashapp" type="button">Copy</button>
         </div>
+        <!-- 12/8 (user): tippers can leave a note with their tip. Same
+             Formspree inbox as "Send a note", subject "Tip jar note". -->
+        <form class="note-form tip-form" id="tip-form" action="https://formspree.io/f/mljedajj" method="POST">
+          <div class="tip-form-title">Leave a note with your tip (optional)</div>
+          <input type="hidden" name="_subject" value="Tip jar note">
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+          <input class="note-input" type="text" name="name" placeholder="Name or handle (optional)" maxlength="80">
+          <select class="note-input" name="tipped_via" aria-label="Tipped via">
+            <option value="">Tipped via (optional)</option>
+            <option>SOL</option>
+            <option>ETH</option>
+            <option>Cash App</option>
+          </select>
+          <textarea class="note-textarea" name="message" placeholder="Your note" rows="3" maxlength="1000" required></textarea>
+          <button class="note-submit" type="submit">Send note</button>
+          <div class="note-status"></div>
+        </form>
       </div>
       <div class="tip-panel" id="note-panel">
         <div class="tip-note">Feedback on the tape. Not a trade desk. I may not reply.</div>
         <form class="note-form" id="note-form" action="https://formspree.io/f/mljedajj" method="POST">
+          <input type="hidden" name="_subject" value="Site note">
           <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
           <input class="note-input" type="text" name="name" placeholder="Name or handle (optional)">
           <textarea class="note-textarea" name="message" placeholder="Your note" rows="3" required></textarea>
-          <button class="note-submit" id="note-submit-btn" type="submit">Send</button>
-          <div class="note-status" id="note-status"></div>
+          <button class="note-submit" type="submit">Send</button>
+          <div class="note-status"></div>
         </form>
       </div>
     </div>
@@ -3110,10 +3133,11 @@
     });
   }
 
-  var form = document.getElementById("note-form");
-  var statusEl = document.getElementById("note-status");
-  var submitBtn = document.getElementById("note-submit-btn");
-  if (form) {
+  // Both forms (Send a note, and the tip jar's note) post the same way.
+  [document.getElementById("note-form"), document.getElementById("tip-form")].forEach(function (form) {
+    if (!form) return;
+    var statusEl = form.querySelector(".note-status");
+    var submitBtn = form.querySelector(".note-submit");
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       submitBtn.disabled = true;
@@ -3131,7 +3155,7 @@
         submitBtn.disabled = false;
       });
     });
-  }
+  });
 })();
 </script>
 
