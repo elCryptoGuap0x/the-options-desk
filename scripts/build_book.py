@@ -119,7 +119,7 @@ def front(full):
   <p><b>0DTE: Dumb Traders Exist</b><br>Same-day options, explained for the rest of us</p>
   <p>© 2026 The Options Desk. {EDITION}.<br>{RIGHTS_FULL if full else RIGHTS_FREE}</p>
   <h3>Written with AI</h3>
-  <p>This book was written with the help of AI: the text and charts were drafted by Claude, an AI model made by Anthropic, at the direction of The Options Desk, which is responsible for what it says. The experience behind it is real: the desk trades same-day options with real money{", and Chapter 29 comes from its own trading logs" if full else ""}. AI can make mistakes; if you find one, please tell us.</p>
+  <p>This book was written with the help of AI: Claude, an AI model made by Anthropic, drafted the text and charts at the direction of The Options Desk, which is responsible for them. The experience behind it is real-world same-day trading; the examples are invented. AI can make mistakes; please tell us if you find one.</p>
   <h3>Not financial advice</h3>
   <p>This book is for education and entertainment only. It explains how options work; it does not recommend buying or selling any security or using any strategy, and it is not investment, tax or legal advice. The author is not a registered investment adviser or broker-dealer. Options involve substantial risk and are not suitable for every investor; same-day options can lose their entire value within minutes. Before trading options, read <i>Characteristics and Risks of Standardized Options</i>, the options disclosure document published by the Options Clearing Corporation.</p>
   <h3>About the charts and examples</h3>
@@ -203,7 +203,7 @@ ABOUT = """<article class="page" data-ch="99" id="about">
   <p class="kicker">About the author</p>
   <h2>The Options Desk</h2>
   <p>The Options Desk is a pen name. Behind it is a small, independent desk that follows SPY, QQQ and the largest US stocks through every session and writes down what it sees in plain English: where price sits against VWAP and the day's key levels, what broke and what held, and how the session closed.</p>
-  <p>The desk has traded same-day SPY and QQQ options with its own money for months and logged every trade; it never found a proven edge, and says so in Chapter 29. It is not a registered investment adviser or broker-dealer, and it doesn't sell trade signals or alerts.</p>
+  <p>The desk has traded same-day SPY and QQQ options with real money, and the lessons in this book come from that experience. It is not a registered investment adviser or broker-dealer, and it doesn't sell trade signals or alerts.</p>
   <p>This book was written with the help of AI: planned by the desk from its real-world experience and drafted with Claude, an AI model made by Anthropic. The charts were calculated, not drawn by hand, and the rules it describes were checked against current sources as of December 2026.</p>
 </article>"""
 
