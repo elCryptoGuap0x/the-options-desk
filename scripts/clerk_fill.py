@@ -20,8 +20,10 @@ Open interest (oi-DATE.json) is NOT filled: Cboe's delayed-quotes API refuses
 automated requests, so when the clerk doesn't write it the OI panel stays
 hidden rather than showing an old day's numbers.
 
-The clerk's own files always win while they're current. Weekends and days
-with no session bars yet are left alone (the site shows the last session).
+The clerk's own files always win while they're current. Weekends are left
+alone. Premarket (12/8): from the first premarket bar (3:00 CT) until the
+open it fills prior-close, levels (PMH/PML so far) and board-quotes (last
+premarket price per symbol), so the tracker rolls to the new day.
 Never touches lines-*.json or alerts-*.json.
 
 Usage: python3 scripts/clerk_fill.py --state DIR [--now ISO]
@@ -123,8 +125,11 @@ def main():
     if not data:
         log("no Yahoo data -- leaving the clerk's files as they are")
         return
-    if not any(as_rows(v[2], now) for v in data.values()):
-        log("no session bars yet today -- the site keeps showing the last session")
+    session = any(as_rows(v[2], now) for v in data.values())
+    pre_rows = {s: as_rows(v[1], now) for s, v in data.items()}
+    pre_rows = {s: r for s, r in pre_rows.items() if r}
+    if not session and not pre_rows:
+        log("no premarket or session bars yet today -- the site keeps showing the last session")
         return
 
     # prior close
@@ -153,10 +158,23 @@ def main():
                 row["PDC"] = round(prev[-1][4], 2)
             if row:
                 lv[s] = row
-        # premarket isn't over until the open: write PMH/PML only once it is
-        if lv and now.astimezone(CT).time() >= OPEN:
+        # 12/8 premarket mode: before the open PMH/PML are "so far". The
+        # checkout is fresh every run, so the next run recomputes them.
+        if lv:
             p.write_text(json.dumps(lv))
             log(f"wrote {p.name}")
+
+    # premarket prices (12/8, user: "useful even if I don't trade"): the last
+    # finished premarket bar, in the clerk's board-quotes format.
+    if not session:
+        p = state / f"board-quotes-{d}.json"
+        if not read(p):
+            last = max(last_end(r) for r in pre_rows.values()).astimezone(CT)
+            q = {"asof": f"{last.hour % 12 or 12}:{last.minute:02d} {'AM' if last.hour < 12 else 'PM'} CT (premarket 5-minute bars)"}
+            q.update({s: round(float(r[-1][4]), 2) for s, r in pre_rows.items()})
+            p.write_text(json.dumps(q))
+            log(f"wrote {p.name} ({len(pre_rows)} symbols)")
+        return
 
     # session bars
     for name, syms in (("simple", MAIN), ("leader-bars", LEADERS)):

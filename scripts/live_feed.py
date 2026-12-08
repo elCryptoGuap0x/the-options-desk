@@ -245,9 +245,10 @@ def main():
     feed["last_fill_at"] = tickets[-1]["_exit_iso"] if tickets else None
     feed["today_label"] = ct_label(today)
     feed["tenor_calendar"] = "Real trades · agentic account"
-    feed["session_caption"] = (f"Agentic account: {plural(today_n)} closed today." if today_n
+    # 12/8: no trades this week -> no trade captions (the market sections lead)
+    feed["session_caption"] = "" if not week else (f"Agentic account: {plural(today_n)} closed today." if today_n
                                else "Agentic account is live. No closed trades yet today.")
-    feed["closed_caption"] = (f"{now_ct.strftime('%A')}: {plural(today_n)}. Week sits {st['record']}."
+    feed["closed_caption"] = "" if not week else (f"{now_ct.strftime('%A')}: {plural(today_n)}. Week sits {st['record']}."
                               if session["market_state"] != "WEEKEND" else f"Week sits {st['record']}.")
     if a.calendar_config:
         cal = read_calendar(Path(a.calendar_config).parent, today) if Path(a.calendar_config).exists() else None

@@ -166,6 +166,7 @@ def build(state, d):
         }
     return {
         "date": d,
+        "phase": "session" if last_bar else "premarket",
         "asof": asof,
         "tickers": tickers,
         "levels": lv_out,
@@ -192,6 +193,14 @@ def main():
         print("[desk_tracker] no clerk state files -- leaving desk_tracker as is")
         return
     tracker = build(state, d)
+    # a new day with a prior-close file but no prices yet (no bars, no
+    # premarket quotes): keep showing the last session instead of a blank
+    while not tracker["tickers"]:
+        prev = [x for x in set(days_with(state, "prior-close")) | set(days_with(state, "simple")) if x < d]
+        if not prev:
+            break
+        d = max(prev)
+        tracker = build(state, d)
     if a.dry_run:
         print(json.dumps(tracker, indent=2))
         return

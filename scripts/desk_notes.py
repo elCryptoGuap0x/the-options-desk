@@ -24,6 +24,8 @@ A note is written only when something happens:
   breadth  on the hour, 10:00-2:00 CT: how many of the nine leaders sit
            above their VWAP, plus the strongest and weakest on the day
   close    the 3:00 CT close: SPY/QQQ and how many leaders finished green
+  premarket  before the open (12/8): one note, SPY/QQQ vs yesterday's close,
+           the premarket range so far and the biggest leader moves
 A normal day comes to roughly 10-20 notes.
 
 Public rules (CLAUDE.md): no strategy. The clerk's and the user's ALERT
@@ -282,6 +284,42 @@ def build(state, d, now=None):
     return {"date": d, "asof": hm(last_end.astimezone(CT)), "notes": notes}
 
 
+def premarket(state, d):
+    """12/8 (user: "useful even if I don't trade"): before the open, one
+    mechanical note on where SPY, QQQ and the leaders sit against yesterday's
+    close, from the premarket quotes and levels clerk_fill.py writes."""
+    q = load(state, "board-quotes", d) or {}
+    pc = load(state, "prior-close", d) or {}
+    lv = load(state, "levels", d) or {}
+    if not q or not pc or not any(q.get(s) for s in MAIN):
+        return None
+    asof = str(q.get("asof", "")).split(" (")[0]
+    parts, ranges = [], []
+    for s in MAIN:
+        if q.get(s) and pc.get(s):
+            parts.append(f"{s} {float(q[s]):.2f} ({fpct(pct(float(q[s]), float(pc[s])))})")
+        r = lv.get(s) or {}
+        if r.get("PMH") and r.get("PML"):
+            ranges.append(f"{s} {float(r['PML']):.2f}-{float(r['PMH']):.2f}")
+    text = "Premarket: " + ", ".join(parts) + " vs yesterday's close."
+    if ranges:
+        text += " Range so far: " + ", ".join(ranges) + "."
+    chg = sorted((pct(float(q[s]), float(pc[s])), s) for s in LEADERS if q.get(s) and pc.get(s))
+    if chg:
+        up = [f"{s} {fpct(c)}" for c, s in reversed(chg) if c > 0][:2]
+        dn = [f"{s} {fpct(c)}" for c, s in chg if c < 0][:2]
+        bits = []
+        if up:
+            bits.append("up most " + ", ".join(up))
+        if dn:
+            bits.append("down most " + ", ".join(dn))
+        text += f" Leaders: {sum(1 for c, _ in chg if c > 0)} of {len(chg)} green; " + "; ".join(bits) + "."
+    gaps = [pct(float(q[s]), float(pc[s])) for s in MAIN if q.get(s) and pc.get(s)]
+    tone = "neutral" if not gaps else ("good" if min(gaps) > 0 else ("bad" if max(gaps) < 0 else "neutral"))
+    return {"date": d, "phase": "premarket", "asof": asof,
+            "notes": [{"t": asof, "iso": "", "sym": "", "kind": "premarket", "tone": tone, "text": text}]}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--state", required=True)
@@ -299,6 +337,8 @@ def main():
     # newest day that actually has session bars (premarket-only days have none yet)
     d = pick_date(state, today)
     out = build(state, d, now.astimezone(timezone.utc)) if d else None
+    if not out and d == today.isoformat():
+        out = premarket(state, d)
     if not out:
         print("[desk_notes] no session bars yet -- leaving desk_notes as is")
         return

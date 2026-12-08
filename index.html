@@ -902,6 +902,9 @@
   .note-submit:hover { opacity: 0.9; }
   .note-submit:disabled { opacity: 0.5; cursor: default; }
   .note-status { font-family: var(--mono); font-size: 10.5px; color: var(--text-faint); min-height: 14px; }
+  /* 12/8: hide the trade record while there are no trades */
+  body.no-trades .trades-only { display: none !important; }
+  .status-pill.live .dot { background: var(--good); }
 </style>
 
 <div class="wrap">
@@ -976,7 +979,7 @@
        leaders as a compact table, key levels and open interest. -->
   <section class="tracker-section tracker-more" id="tracker-more" hidden>
     <div class="tracker-card leaders-card">
-      <h4>Leaders <span class="ld-sub">vs VWAP · change on the day</span></h4>
+      <h4>Leaders <span class="ld-sub" id="ld-sub">vs VWAP · change on the day</span></h4>
       <div class="ld-list" id="tracker-leaders"></div>
     </div>
     <div class="tracker-pair" id="tracker-levels"></div>
@@ -986,12 +989,12 @@
 
   <!-- 12/4 reorder: the tracker and notes lead (they update all day);
        the real-trade record follows under its own heading. -->
-  <div class="trades-head"><div class="section-title">Real trades</div><div class="tracker-asof">percent of premium only</div></div>
+  <div class="trades-head trades-only"><div class="section-title">Real trades</div><div class="tracker-asof">percent of premium only</div></div>
   <div class="desk-board" id="desk-board"></div>
   <div class="pass-lines" id="pass-lines"></div>
   <div class="fill-clock" id="fill-clock"></div>
 
-  <div class="hero-stats">
+  <div class="hero-stats trades-only">
     <div class="stats" id="stats-row"></div>
     <div class="expectancy" id="expectancy-row"></div>
     <div class="week-compare" id="week-compare"></div>
@@ -1073,7 +1076,7 @@
     </div>
 
     <div class="col-center">
-      <div class="sparkline-wrap">
+      <div class="sparkline-wrap trades-only">
         <div class="sparkline-label" id="sparkline-label">WEEK PATH</div>
         <svg viewBox="0 0 300 60" preserveAspectRatio="none">
           <polyline id="sparkline-prior" fill="none" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="3,3" stroke-linejoin="round" stroke-linecap="round" points="" />
@@ -1081,7 +1084,7 @@
         </svg>
       </div>
 
-      <section>
+      <section class="trades-only">
         <div class="section-title">Recent tickets</div>
         <div class="feed" id="ticket-feed"></div>
       </section>
@@ -1107,7 +1110,7 @@
 
 
 
-  <section class="weeks-section">
+  <section class="weeks-section trades-only">
     <div class="section-title">Weeks</div>
     <div class="weeks-table" id="weeks-table"></div>
   </section>
@@ -1339,11 +1342,10 @@
       return "NEXT OPEN " + (session.next_open || "—");
     }
     var mins = ctMinutesNow();
-    var flattenStart = 14 * 60, flattenEnd = 14 * 60 + 45, closeTime = 15 * 60;
+    var closeTime = 15 * 60;
     if (mins >= closeTime) return "MARKET CLOSED";
-    if (mins >= flattenEnd) return "CLOSING SOON";
-    if (mins >= flattenStart) return "FLATTEN WINDOW — NO NEW ENTRIES";
-    return "NEXT FLATTEN 2:00 CT";
+    if (mins >= closeTime - 15) return "CLOSING SOON";
+    return "CLOSES 3:00 CT";
   }
 
   // Added 9/21, real feedback: nothing distinguished "the loop is
@@ -1512,6 +1514,8 @@
     var cls = function (sym) { return /^[A-Z]{1,6}$/.test(sym) ? " c-" + sym : ""; };
     var num = function (v, d) { return (typeof v === "number") ? v.toFixed(d === undefined ? 2 : d) : "—"; };
     var refName = t.tickers[0].ref_name === "VWAP" ? "its own VWAP" : "the prior close";
+    var ldSub = document.getElementById("ld-sub");
+    if (ldSub) ldSub.textContent = t.tickers[0].ref_name === "VWAP" ? "vs VWAP · change on the day" : "premarket · vs prior close";
     var dayNote = "";
     var today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Chicago" });
     if (t.date && t.date !== today) {
@@ -1582,12 +1586,13 @@
     var text = document.getElementById("status-text");
     pill.classList.remove("open");
     pill.classList.remove("stale");
+    pill.classList.remove("live");
     // 11/30: the past-close check comes first -- after 3:00 CT a feed
     // still saying OPEN is just a session that ended before the next
     // refresh, not a broken desk. And the stale wording is for viewers
     // ("delayed"), not the operator ("check loops").
     if (session.market_state === "OPEN" && isPastOwnClose()) {
-      text.textContent = "FLAT — SESSION OVER";
+      text.textContent = "MARKET CLOSED";
     } else if (session.market_state === "OPEN" && session.position !== "IN TRADE" && isFeedStale(generatedAt)) {
       pill.classList.add("stale");
       text.textContent = "FEED DELAYED";
@@ -1601,7 +1606,9 @@
     } else if (session.market_state === "CLOSED") {
       text.textContent = "MARKET CLOSED";
     } else if (session.market_state === "OPEN") {
-      text.textContent = "FLAT — SCANNING";
+      // 12/8 (user: "useful even if I don't trade"): market wording, not desk wording
+      pill.classList.add("live");
+      text.textContent = "MARKET OPEN";
     } else {
       text.textContent = session.market_state || "—";
     }
@@ -2915,6 +2922,9 @@
   }
 
   function render(data) {
+    // 12/8: with no trades on record the trade sections (stats, week path,
+    // recent tickets, weeks) hide, so the market sections carry the page.
+    document.body.classList.toggle("no-trades", !(data.tickets || []).length);
     lastFillAt = data.last_fill_at || null;
     renderSession(data.session, data.generated_at);
     renderSessionCaption(data.session_caption, data.session, data.closed_caption);

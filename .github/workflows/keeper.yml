@@ -8,7 +8,8 @@ name: Keeper
 #
 # This job writes nothing itself (that would hold the feed-writer group for
 # hours). It stays awake and dispatches:
-#   - market hours (Mon-Fri 8:20-3:05 CT): desk-tape.yml every 10 minutes
+#   - market hours (Mon-Fri 7:00-3:05 CT, premarket included since 12/8):
+#     desk-tape.yml every 10 minutes
 #     (trades, tracker, board, news, macro), then once after the close so
 #     the session flips to CLOSED;
 #   - every other hour, weekends included: tape.yml every 15 minutes
@@ -50,7 +51,7 @@ jobs:
           was_market=0
           while :; do
             hm=$((10#$(ct %H%M))); dow=$(ct %u)
-            if [ "$dow" -le 5 ] && [ "$hm" -ge 820 ] && [ "$hm" -lt 1505 ]; then
+            if [ "$dow" -le 5 ] && [ "$hm" -ge 700 ] && [ "$hm" -lt 1505 ]; then
               echo "$(ct %a\ %H:%M) CT -- market hours: desk tape."
               run desk-tape.yml; was_market=1; wait_s=600
             else
