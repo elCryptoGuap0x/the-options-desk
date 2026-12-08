@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T13:17:09Z",
+  "generated_at": "2026-12-08T13:43:36Z",
   "session": {
     "day_label": "TUE",
-    "market_state": "CLOSED",
-    "next_open": "TODAY 8:30 CT",
-    "next_open_iso": "2026-12-08T14:30:00Z",
+    "market_state": "OPEN",
+    "next_open": "TOMORROW 8:30 CT",
+    "next_open_iso": "2026-12-09T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
   },
@@ -17,7 +17,7 @@
     "avg_loss": "\u2014",
     "net_per_ticket": "\u2014",
     "hold_typ": "\u2014",
-    "prior_week_record": "2-2",
+    "prior_week_record": null,
     "prior_week_net_usd": null,
     "session_pnl_usd": null,
     "today_record": "",
@@ -26,148 +26,13 @@
   "sparkline_cum_pct": [
     0
   ],
-  "prior_week_sparkline_cum_pct": [
-    0,
-    -100.0,
-    -19.3,
-    -116.0,
-    -81.8
-  ],
-  "tickets": [
-    {
-      "day": "Fri 12/4",
-      "sym": "QQQ",
-      "dir": "put",
-      "pct": 34.2,
-      "entry_price": "1.49",
-      "exit_price": "2.00",
-      "entry": "8:38a",
-      "exit": "8:45a",
-      "dur": "6 min",
-      "dte": "0DTE",
-      "thesis": "Bought a QQQ put, held 6 minutes. Real fills, averaged across the position."
-    },
-    {
-      "day": "Thu 12/3",
-      "sym": "QQQ",
-      "dir": "put",
-      "pct": -96.7,
-      "entry_price": "0.30",
-      "exit_price": "0.01",
-      "entry": "10:09a",
-      "exit": "2:45p",
-      "dur": "275 min",
-      "dte": "0DTE",
-      "thesis": "Bought a QQQ put, held 275 minutes. Real fills, averaged across the position."
-    },
-    {
-      "day": "Thu 12/3",
-      "sym": "QQQ",
-      "dir": "call",
-      "pct": 80.7,
-      "entry_price": "0.55",
-      "exit_price": "1.00",
-      "entry": "9:19a",
-      "exit": "9:58a",
-      "dur": "38 min",
-      "dte": "0DTE",
-      "thesis": "Bought a QQQ call, held 38 minutes. Real fills, averaged across the position."
-    },
-    {
-      "day": "Thu 12/3",
-      "sym": "QQQ",
-      "dir": "put",
-      "pct": -100.0,
-      "entry_price": "0.24",
-      "exit_price": "0.00",
-      "entry": "8:30a",
-      "exit": "3:00p",
-      "dur": "389 min",
-      "dte": "0DTE",
-      "thesis": "Bought a QQQ put and held it to expiration; it expired worthless. Real fills, averaged across the position."
-    }
-  ],
+  "prior_week_sparkline_cum_pct": [],
+  "tickets": [],
   "skip_summary": [],
   "scan_log": [],
   "roast": "",
-  "streak_last8": [
-    "L",
-    "W",
-    "L",
-    "W"
-  ],
+  "streak_last8": [],
   "weeks": [
-    {
-      "week_label": "W1",
-      "record": "0-3",
-      "net_usd": -127,
-      "avg_hold": "7 min",
-      "disasters": 2,
-      "product": "live system (ended 10/2)",
-      "locked": true,
-      "week_start": "2026-09-01"
-    },
-    {
-      "week_label": "9/2\u20139/4",
-      "record": "2-6",
-      "net_usd": -79,
-      "avg_hold": "10 min",
-      "disasters": 0,
-      "product": "live system (ended 10/2)",
-      "locked": true,
-      "week_start": "2026-09-02"
-    },
-    {
-      "week_label": "9/8\u20139/11",
-      "record": "1-3",
-      "net_usd": -52,
-      "avg_hold": "43 min",
-      "disasters": 1,
-      "product": "live system (ended 10/2)",
-      "locked": true,
-      "week_start": "2026-09-08"
-    },
-    {
-      "week_label": "9/14\u20139/18",
-      "record": "1-6",
-      "net_usd": -75,
-      "avg_hold": "12 min",
-      "disasters": 0,
-      "product": "live system (ended 10/2)",
-      "locked": true,
-      "week_start": "2026-09-14"
-    },
-    {
-      "week_label": "9/21\u20139/23",
-      "week_start": "2026-09-21",
-      "record": "1-0",
-      "net_usd": 11,
-      "avg_hold": "24 min",
-      "disasters": 0,
-      "product": "live system (ended 10/2)",
-      "locked": true
-    },
-    {
-      "week_label": "9/28\u201310/1",
-      "week_start": "2026-09-28",
-      "record": "1-1",
-      "net_usd": -22,
-      "avg_hold": "29 min",
-      "disasters": 0,
-      "product": "live system (ended 10/2)",
-      "locked": true
-    },
-    {
-      "week_label": "11/30\u201312/4",
-      "week_start": "2026-11-30",
-      "record": "2-2",
-      "net_usd": null,
-      "net_pct_avg": -20.4,
-      "avg_hold": "177 min",
-      "disasters": 2,
-      "product": "agentic account",
-      "locked": true
-    },
     {
       "week_label": "12/7\u2013",
       "week_start": "2026-12-07",
@@ -182,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47445,
-      "chg_pct": 1.61,
+      "last": 47659,
+      "chg_pct": 2.09,
       "history": [
-        47019,
         47030,
         47095,
         47144,
@@ -224,16 +88,16 @@
         47768,
         47619,
         47453,
-        47445
+        47445,
+        47659
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1445.38,
-      "chg_pct": -1.04,
+      "last": 1444.31,
+      "chg_pct": -0.87,
       "history": [
-        1437.93,
         1438.31,
         1440.79,
         1441.37,
@@ -272,16 +136,16 @@
         1454.0,
         1449.91,
         1446.48,
-        1445.38
+        1445.38,
+        1444.31
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.91,
-      "chg_pct": -2.15,
+      "last": 59.88,
+      "chg_pct": -1.79,
       "history": [
-        59.3,
         59.32,
         59.51,
         59.51,
@@ -320,7 +184,8 @@
         60.08,
         59.9,
         59.95,
-        59.91
+        59.91,
+        59.88
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1145,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+      "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
+      "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+      "ts": "2026-12-08T13:37:21Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "2026 farm bill deal would delay SNAP cost shift, allow year-round E15",
       "summary": "The farm bill would allow rotisserie chickens to be bought with SNAP, which has long had restrictions on hot foods.",
       "url": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
@@ -1165,24 +1037,10 @@
       "ts": "2026-12-08T12:37:25Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-      "summary": "Most of the survey respondents are convinced that the inflation problem\u00a0facing Kevin Warsh and his Fed colleagues\u00a0is broader than just energy.",
-      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-      "ts": "2026-12-08T12:35:41Z"
-    },
-    {
       "tag": "OPTIONS",
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
-      "ts": "2026-12-07T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
-      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
-      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -1224,29 +1082,29 @@
     "crypto": "3:01"
   },
   "desk_board": [],
-  "last_fill_at": "2026-12-04T14:45:07Z",
+  "last_fill_at": null,
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47431,
+    "last": 47681,
     "high_24h": 48213,
     "low_24h": 46159,
-    "chg_pct": 1.61
+    "chg_pct": 2.09
   },
   "macro": {
-    "10Y": 5.0,
-    "DXY": 104.87,
-    "WTI": 82.56,
-    "VIX": 22.3,
-    "asof": "2026-12-08T13:32:13Z"
+    "10Y": 5.01,
+    "DXY": 104.84,
+    "WTI": 82.48,
+    "VIX": 22.37,
+    "asof": "2026-12-08T13:43:31Z"
   },
   "pulse": null,
-  "today_label": "Mon 12/7",
+  "today_label": "Tue 12/8",
   "narrative_line": null,
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
-  "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T13:32:13Z",
+  "closed_caption": "Tuesday: 0 trades. Week sits 0-0.",
+  "board_asof": "2026-12-08T13:43:31Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
@@ -1254,7 +1112,7 @@
       {
         "sym": "SPY",
         "price": 721.05,
-        "chg_pct": -0.98,
+        "chg_pct": -0.97,
         "ref": 721.34,
         "ref_name": "VWAP",
         "state": "at"
@@ -1349,28 +1207,16 @@
           "dist": 15.15
         },
         {
-          "key": "PMH",
-          "name": "Premarket high",
-          "px": 729.86,
-          "dist": 8.81
-        },
-        {
           "key": "PDC",
           "name": "Prior close",
-          "px": 728.16,
-          "dist": 7.11
+          "px": 728.14,
+          "dist": 7.09
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 725.66,
-          "dist": 4.61
-        },
-        {
-          "key": "PML",
-          "name": "Premarket low",
-          "px": 724.52,
-          "dist": 3.47
+          "dist": 4.62
         }
       ],
       "QQQ": [
@@ -1381,28 +1227,16 @@
           "dist": 19.82
         },
         {
-          "key": "PMH",
-          "name": "Premarket high",
-          "px": 655.25,
-          "dist": 11.17
-        },
-        {
           "key": "PDC",
           "name": "Prior close",
-          "px": 654.55,
-          "dist": 10.47
+          "px": 654.56,
+          "dist": 10.48
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 652.06,
           "dist": 7.98
-        },
-        {
-          "key": "PML",
-          "name": "Premarket low",
-          "px": 646.36,
-          "dist": 2.28
         }
       ]
     },
@@ -1485,22 +1319,6 @@
         "text": "Open: SPY 724.81 (-0.46%), QQQ 646.80 (-1.18%) vs yesterday's close."
       },
       {
-        "t": "8:45 AM CT",
-        "iso": "2026-12-07T14:45:00Z",
-        "sym": "QQQ",
-        "kind": "level",
-        "tone": "bad",
-        "text": "QQQ lost the premarket low (646.36) and stayed below it for three 5-minute closes."
-      },
-      {
-        "t": "8:45 AM CT",
-        "iso": "2026-12-07T14:45:00Z",
-        "sym": "SPY",
-        "kind": "level",
-        "tone": "bad",
-        "text": "SPY lost the premarket low (724.52) and stayed below it for three 5-minute closes."
-      },
-      {
         "t": "9:10 AM CT",
         "iso": "2026-12-07T15:10:00Z",
         "sym": "QQQ",
@@ -1509,28 +1327,12 @@
         "text": "QQQ made a new high of the day at 648.08."
       },
       {
-        "t": "9:35 AM CT",
-        "iso": "2026-12-07T15:35:00Z",
-        "sym": "QQQ",
-        "kind": "level",
-        "tone": "good",
-        "text": "QQQ broke above the premarket low (646.36) and held it for three 5-minute closes."
-      },
-      {
         "t": "9:50 AM CT",
         "iso": "2026-12-07T15:50:00Z",
         "sym": "SPY",
         "kind": "low",
         "tone": "bad",
         "text": "SPY made a new low of the day at 721.66."
-      },
-      {
-        "t": "9:55 AM CT",
-        "iso": "2026-12-07T15:55:00Z",
-        "sym": "QQQ",
-        "kind": "level",
-        "tone": "bad",
-        "text": "QQQ lost the premarket low (646.36) and stayed below it for three 5-minute closes."
       },
       {
         "t": "10:00 AM CT",
@@ -1610,7 +1412,7 @@
         "sym": "",
         "kind": "close",
         "tone": "bad",
-        "text": "Close: SPY 721.05 (-0.98%), QQQ 644.08 (-1.60%). 5 of 9 leaders finished green."
+        "text": "Close: SPY 721.05 (-0.97%), QQQ 644.08 (-1.60%). 5 of 9 leaders finished green."
       }
     ]
   },
