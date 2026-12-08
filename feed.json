@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47662,
-      "chg_pct": 2.07,
+      "last": 47579,
+      "chg_pct": 2.01,
       "history": [
-        47095,
         47144,
         47294,
         47253,
@@ -89,16 +88,16 @@
         47453,
         47445,
         47659,
-        47662
+        47662,
+        47579
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1446.23,
-      "chg_pct": -0.61,
+      "last": 1445.97,
+      "chg_pct": -0.77,
       "history": [
-        1440.79,
         1441.37,
         1444.47,
         1444.49,
@@ -137,16 +136,16 @@
         1446.48,
         1445.38,
         1444.31,
-        1446.23
+        1446.23,
+        1445.97
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.0,
-      "chg_pct": -1.64,
+      "last": 59.85,
+      "chg_pct": -1.83,
       "history": [
-        59.51,
         59.51,
         59.64,
         59.7,
@@ -185,7 +184,8 @@
         59.95,
         59.91,
         59.88,
-        60.0
+        60.0,
+        59.85
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -230,7 +230,7 @@
         719.66,
         720.48,
         720.35,
-        720.81,
+        720.82,
         720.43,
         721.11,
         721.14
@@ -355,7 +355,7 @@
         271.59,
         271.79,
         271.89,
-        271.68,
+        271.69,
         271.68,
         271.36,
         271.35,
@@ -568,7 +568,7 @@
         129.94,
         130.26,
         130.92,
-        130.82,
+        130.83,
         130.87
       ],
       "status": "watching",
@@ -616,7 +616,7 @@
         254.82,
         255.03,
         254.85,
-        255.31,
+        255.32,
         255.26
       ],
       "status": "watching",
@@ -712,7 +712,7 @@
         288.05,
         288.01,
         287.29,
-        287.77,
+        287.76,
         287.75
       ],
       "status": "watching",
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Congress eyes first farm bill passage since 2018",
+      "summary": "The farm bill would allow rotisserie chickens to be bought with SNAP, which has long had restrictions on hot foods.",
+      "url": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
+      "ts": "2026-12-08T13:51:48Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+      "summary": "The Labor Department issued a final rule aiming to boost uptake of alts like private equity and venture capital in 401(k) plans.",
+      "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+      "ts": "2026-12-08T13:47:26Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Peterson: Why this could be the last boring Fed meeting",
       "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
       "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
@@ -1021,20 +1035,6 @@
       "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
       "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
       "ts": "2026-12-08T13:37:21Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-      "summary": "The S&P 500's annualized total return this year is 7.1% vs. the average this century of 8%.",
-      "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
-      "ts": "2026-12-08T13:35:52Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "2026 farm bill deal would delay SNAP cost shift, allow year-round E15",
-      "summary": "The farm bill would allow rotisserie chickens to be bought with SNAP, which has long had restrictions on hot foods.",
-      "url": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
-      "ts": "2026-12-08T13:13:00Z"
     },
     {
       "tag": "OPTIONS",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47655,
+    "last": 47595,
     "high_24h": 48213,
-    "low_24h": 46159,
-    "chg_pct": 2.07
+    "low_24h": 46509,
+    "chg_pct": 2.01
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.83,
-    "WTI": 82.51,
-    "VIX": 22.5,
-    "asof": "2026-12-08T13:47:13Z"
+    "DXY": 104.81,
+    "WTI": 82.17,
+    "VIX": 22.6,
+    "asof": "2026-12-08T14:02:14Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1104,7 +1104,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Tuesday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T13:47:13Z",
+  "board_asof": "2026-12-08T14:02:14Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
