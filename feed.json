@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:15:33Z",
+  "generated_at": "2026-12-08T02:30:37Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47192,
-      "chg_pct": 0.5,
+      "last": 47157,
+      "chg_pct": 0.4,
       "history": [
-        47355,
         47611,
         48096,
         48117,
@@ -224,16 +223,16 @@
         46861,
         46813,
         46814,
-        47192
+        47192,
+        47157
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1438.61,
-      "chg_pct": -1.15,
+      "last": 1436.62,
+      "chg_pct": -1.37,
       "history": [
-        1450.93,
         1459.96,
         1472.51,
         1470.49,
@@ -272,16 +271,16 @@
         1432.19,
         1429.85,
         1428.89,
-        1438.61
+        1438.61,
+        1436.62
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.41,
-      "chg_pct": -3.42,
+      "last": 59.5,
+      "chg_pct": -3.55,
       "history": [
-        60.05,
         60.35,
         60.89,
         60.56,
@@ -320,7 +319,8 @@
         59.19,
         59.03,
         59.1,
-        59.41
+        59.41,
+        59.5
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1145,6 +1145,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+      "summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+      "ts": "2026-12-08T02:17:56Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+      "summary": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
+      "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+      "ts": "2026-12-08T02:14:58Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
       "summary": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
       "url": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
@@ -1156,20 +1170,6 @@
       "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
       "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
       "ts": "2026-12-08T01:12:37Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
-      "summary": "China's first foreign astronaut mission underscores Beijing's growing space diplomacy as ISS retirement plans reshape access to orbit.",
-      "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
-      "ts": "2026-12-08T00:55:47Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-      "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
-      "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
-      "ts": "2026-12-08T00:07:59Z"
     },
     {
       "tag": "OPTIONS",
@@ -1221,17 +1221,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47183,
+    "last": 47129,
     "high_24h": 48702,
     "low_24h": 46159,
-    "chg_pct": 0.5
+    "chg_pct": 0.4
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.69,
-    "WTI": 81.1,
+    "DXY": 104.72,
+    "WTI": 81.15,
     "VIX": 23.26,
-    "asof": "2026-12-08T02:15:33Z"
+    "asof": "2026-12-08T02:30:37Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1239,7 +1239,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T02:15:33Z",
+  "board_asof": "2026-12-08T02:30:37Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
