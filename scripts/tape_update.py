@@ -66,6 +66,10 @@ def build_session(now):
     main() below refuses to run at all once market_state would be OPEN,
     and this system never holds a position overnight.
     """
+    # 12/8 fix (real bug): callers pass New York time, but the hours below
+    # (830 / 1500) are Central. Read the clock in CT, or the page said OPEN
+    # from 7:30 CT and CLOSED from 2:00 CT.
+    now = now.astimezone(CT)
     weekday = now.weekday()  # 0=Mon .. 6=Sun
     day_label = now.strftime("%a").upper()
     hhmm = now.hour * 100 + now.minute
