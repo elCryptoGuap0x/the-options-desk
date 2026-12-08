@@ -102,7 +102,7 @@ html,body{background:#fff;color:#141414;font-family:"Bitstream Charter","Caladea
 .sec{display:block;background:none;border:0;border-radius:0;padding:0;margin:0 0 15pt;min-height:0}
 .sec.own{break-before:page;break-after:page}
 .sec.new,.sec.chapter{break-before:page}
-.sec.chapter{padding-top:1.4in}
+.sec.chapter{padding-top:0.9in}
 p{font-size:10.6pt;line-height:1.48;color:#1b1b1b;margin:0 0 6.5pt}
 p.fine{font-size:8.6pt;color:#555}
 li{font-size:10.4pt;line-height:1.45;color:#1b1b1b;margin:0 0 4pt}
@@ -122,6 +122,13 @@ th{color:#555}
 dl.glossary dt{font-size:9pt;color:#5e470d}
 dl.glossary dd{font-size:9.6pt;color:#1b1b1b}
 dl.glossary dt,dl.glossary dd{break-inside:avoid}
+dl.glossary dt{display:inline;margin:0;font-family:inherit;font-size:9.6pt;font-weight:700;color:#5e470d}
+dl.glossary dt::after{content:" — ";font-weight:400;color:#6b737c}
+dl.glossary dd{display:inline;margin:0}
+dl.glossary dd::after{content:"";display:block;margin-bottom:4.5pt}
+.sec.tight p,.sec.tight li{line-height:1.38;margin-bottom:4.5pt}
+.sec.tight{margin-bottom:10pt}
+.sec.tight .tn-chart{margin:5pt auto 7pt}
 .tn-chart{background:#fff;border:1px solid #cfd5dc;break-inside:avoid;max-width:4.3in;margin:8pt auto 10pt}
 .tn-title{color:#141414}
 .tn-legend,.tn-legend span{color:#333}
@@ -157,6 +164,8 @@ p.ans-h{font-size:11pt;color:#141414}
 .fx b{color:#141414}
 p.sq{color:#141414}
 .mk{font-size:1px;color:#fff;line-height:0}
+.sym{font-family:"DejaVu Sans",sans-serif;font-size:.92em}
+.nb{white-space:nowrap}
 nav.ptoc{font-size:10pt}
 nav.ptoc .row{display:flex;align-items:baseline;gap:6pt;padding:2.2pt 0}
 nav.ptoc .row b{font-weight:400;flex:none;max-width:85%}
@@ -175,7 +184,22 @@ def page_css():
             + head + PRINT_CSS)
 
 
-def print_html(secs, pages=None):
+SYM = re.compile("[\u2212\u00d7\u2248\u2264\u2265\u2192]")
+
+
+def tidy_text(inner):
+    """Text nodes only: wrap math symbols so they come from a TrueType font
+    that keeps them in the PDF text layer (review: dropped − and ×), and keep
+    hyphenated words on one line (review: "in-/the-money" split)."""
+    def node(m):
+        t = SYM.sub(lambda c: f'<span class="sym">{c.group(0)}</span>', m.group(1))
+        t = re.sub(r"[A-Za-z0-9.$%]+(?:-[A-Za-z0-9.$%]+)+", lambda w: f'<span class="nb">{w.group(0)}</span>', t)
+        return ">" + t + "<"
+    parts = re.split(r"(<svg.*?</svg>)", inner, flags=re.S)
+    return "".join(p if p.startswith("<svg") else re.sub(r">([^<]+)<", node, p) for p in parts)
+
+
+def print_html(secs, pages=None, final=False, tight=()):
     rows = []
     for label, key, level in toc_entries():
         if level:
@@ -185,8 +209,12 @@ def print_html(secs, pages=None):
             rows.append(f'<div class="row"><b>{html.escape(label)}</b><i></i><span>{num}</span></div>')
     toc = ('<section class="sec new" id="toc"><p class="kicker">Contents</p><h2>Contents</h2>'
            f'<nav class="ptoc">{"".join(rows)}</nav></section>')
-    body, n_fig = [], 0
+    body, n_fig, chap = [], 0, ""
     for key, kind, inner in secs:
+        if key:
+            chap = key
+        if chap in tight:
+            kind += " tight"
         mark = f'<span class="mk">@@{key}@@</span>' if key else ""
 
         def fig(m):
@@ -194,11 +222,12 @@ def print_html(secs, pages=None):
             n_fig += 1
             return f'<figure class="tn-chart" id="fig-{n_fig}">'
         inner = re.sub(r'<figure class="tn-chart">', fig, inner)
+        inner = tidy_text(inner)
         body.append(f'<section class="sec {kind}" data-key="{key}">{mark}{inner}</section>')
         if key == "dedication":
             body.append(toc)
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>0DTE: Dumb Traders Exist</title>'
-            f'<style>{page_css()}</style></head><body><div class="book">{"".join(body)}</div></body></html>')
+            f'<style>{page_css()}{".mk{visibility:hidden}" if final else ""}</style></head><body><div class="book">{"".join(body)}</div></body></html>')
 
 
 NODE = r"""
@@ -249,17 +278,51 @@ def marker_pages(pdf):
     return found
 
 
+def page_fill(pg):
+    """Share of the text area used, from the lowest line of text (page numbers aren't stamped yet)."""
+    ys = []
+    pg.extract_text(visitor_text=lambda t, cm, tm, fd, fs: t.strip() and ys.append(tm[5] * cm[3] + cm[5]))
+    top, bot = 0.65 * 72, 0.8 * 72
+    return (9 * 72 - top - min(ys)) / (9 * 72 - top - bot) if ys else 0
+
+
+def short_endings(pdf, pages):
+    """Contents entries whose last page holds only a line or two (review: near-blank pages)."""
+    reader = PdfReader(pdf)
+    starts = sorted((v, k) for k, v in pages.items())
+    out = set()
+    for (p0, key), (p1, _) in zip(starts, starts[1:]):
+        last = p1 - 1
+        if last > p0 and page_fill(reader.pages[last - 1]) < 0.22:
+            out.add(key)
+    return out
+
+
 def build_print(secs, figdir):
     out_html, out_pdf = ROOT / "book-print.html", ROOT / "book-print.pdf"
-    out_html.write_text(print_html(secs))
-    run_node(str(out_html), str(out_pdf), "", "")
-    pages = marker_pages(out_pdf)
-    out_html.write_text(print_html(secs, pages))
+    tight = set()
+    for _ in range(3):
+        out_html.write_text(print_html(secs, tight=tight))
+        run_node(str(out_html), str(out_pdf), "", "")
+        pages = marker_pages(out_pdf)
+        more = short_endings(out_pdf, pages) - tight
+        if not more:
+            break
+        tight |= more
+    print(f"[build_book_print] tightened: {sorted(tight) or 'none'}")
+    out_html.write_text(print_html(secs, pages, tight=tight))
     run_node(str(out_html), str(out_pdf), str(figdir), "")
     again = marker_pages(out_pdf)
     if again != pages:
         sys.exit(f"[build_book_print] contents page numbers moved between passes: {pages} vs {again}")
+    n_check = len(PdfReader(out_pdf).pages)
+    # final pass: same layout, markers not drawn, so they're not in the text layer (review)
+    out_html.write_text(print_html(secs, pages, final=True, tight=tight))
+    run_node(str(out_html), str(out_pdf), "", "")
     reader = PdfReader(out_pdf)
+    left = sum(len(re.findall(r"@@[\w-]+@@", pg.extract_text() or "")) for pg in reader.pages)
+    if len(reader.pages) != n_check or left:
+        sys.exit(f"[build_book_print] final pass changed the layout or kept {left} markers")
     n = len(reader.pages)
     blank = {pages[k] for k in ("title", "rights", "dedication") if k in pages}
     chapter_starts = {v for k, v in pages.items() if re.fullmatch(r"ch\d+", k)}
