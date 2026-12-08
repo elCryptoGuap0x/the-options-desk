@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:45:36Z",
+  "generated_at": "2026-12-08T03:00:38Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47180,
-      "chg_pct": 0.44,
+      "last": 46862,
+      "chg_pct": -0.73,
       "history": [
-        48096,
         48117,
         47903,
         47751,
@@ -224,16 +223,16 @@
         46814,
         47192,
         47157,
-        47180
+        47180,
+        46862
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1436.63,
-      "chg_pct": -1.39,
+      "last": 1430.99,
+      "chg_pct": -2.6,
       "history": [
-        1472.51,
         1470.49,
         1467.39,
         1463.68,
@@ -272,16 +271,16 @@
         1428.89,
         1438.61,
         1436.62,
-        1436.63
+        1436.63,
+        1430.99
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.37,
-      "chg_pct": -3.34,
+      "last": 59.18,
+      "chg_pct": -4.03,
       "history": [
-        60.89,
         60.56,
         60.47,
         60.02,
@@ -320,7 +319,8 @@
         59.1,
         59.41,
         59.5,
-        59.37
+        59.37,
+        59.18
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -365,7 +365,7 @@
         719.66,
         720.48,
         720.35,
-        720.81,
+        720.82,
         720.43,
         721.11,
         721.14
@@ -490,7 +490,7 @@
         271.59,
         271.79,
         271.89,
-        271.68,
+        271.69,
         271.68,
         271.36,
         271.35,
@@ -703,7 +703,7 @@
         129.94,
         130.26,
         130.92,
-        130.82,
+        130.83,
         130.87
       ],
       "status": "watching",
@@ -751,7 +751,7 @@
         254.82,
         255.03,
         254.85,
-        255.31,
+        255.32,
         255.26
       ],
       "status": "watching",
@@ -847,7 +847,7 @@
         288.05,
         288.01,
         287.29,
-        287.77,
+        287.76,
         287.75
       ],
       "status": "watching",
@@ -1145,17 +1145,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "China\u2019s November imports grow at fastest pace in over five years, outpacing exports for second month",
+      "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+      "ts": "2026-12-08T02:50:33Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "U.S. State Department payment system hacked, shut down: NBC",
       "summary": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
       "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
       "ts": "2026-12-08T02:33:29Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-      "summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
-      "ts": "2026-12-08T02:17:56Z"
     },
     {
       "tag": "MARKETS",
@@ -1176,6 +1176,13 @@
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+      "ts": "2026-12-07T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
+      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
+      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -1221,17 +1228,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47180,
+    "last": 46870,
     "high_24h": 48702,
     "low_24h": 46159,
-    "chg_pct": 0.42
+    "chg_pct": -0.76
   },
   "macro": {
     "10Y": 5.0,
     "DXY": 104.72,
-    "WTI": 81.13,
+    "WTI": 81.04,
     "VIX": 23.26,
-    "asof": "2026-12-08T02:45:36Z"
+    "asof": "2026-12-08T03:00:38Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1239,7 +1246,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T02:45:36Z",
+  "board_asof": "2026-12-08T03:00:38Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
