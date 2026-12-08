@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:15:45Z",
+  "generated_at": "2026-12-08T04:30:55Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47030,
-      "chg_pct": -0.23,
+      "last": 47095,
+      "chg_pct": -0.36,
       "history": [
-        47663,
         47813,
         47697,
         47636,
@@ -224,16 +223,16 @@
         46884,
         47052,
         47019,
-        47030
+        47030,
+        47095
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1438.31,
-      "chg_pct": -1.93,
+      "last": 1440.79,
+      "chg_pct": -2.09,
       "history": [
-        1456.95,
         1458.08,
         1454.77,
         1456.58,
@@ -272,16 +271,16 @@
         1435.5,
         1438.58,
         1437.93,
-        1438.31
+        1438.31,
+        1440.79
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.32,
+      "last": 59.51,
       "chg_pct": -3.2,
       "history": [
-        59.72,
         59.77,
         59.56,
         59.67,
@@ -320,7 +319,8 @@
         59.4,
         59.33,
         59.3,
-        59.32
+        59.32,
+        59.51
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -365,7 +365,7 @@
         719.66,
         720.48,
         720.35,
-        720.82,
+        720.81,
         720.43,
         721.11,
         721.14
@@ -490,7 +490,7 @@
         271.59,
         271.79,
         271.89,
-        271.69,
+        271.68,
         271.68,
         271.36,
         271.35,
@@ -703,7 +703,7 @@
         129.94,
         130.26,
         130.92,
-        130.83,
+        130.82,
         130.87
       ],
       "status": "watching",
@@ -751,7 +751,7 @@
         254.82,
         255.03,
         254.85,
-        255.32,
+        255.31,
         255.26
       ],
       "status": "watching",
@@ -847,7 +847,7 @@
         288.05,
         288.01,
         287.29,
-        287.76,
+        287.77,
         287.75
       ],
       "status": "watching",
@@ -1145,6 +1145,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "China\u2019s November import growth hit five-year high, outpacing exports for second month",
+      "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+      "ts": "2026-12-08T04:22:53Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
       "summary": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
       "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
@@ -1156,13 +1163,6 @@
       "summary": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
       "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
       "ts": "2026-12-08T04:02:20Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "China\u2019s November imports grow at fastest pace in over five years, outpacing exports for second month",
-      "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
-      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-      "ts": "2026-12-08T03:33:40Z"
     },
     {
       "tag": "MARKETS",
@@ -1221,17 +1221,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46984,
+    "last": 47095,
     "high_24h": 48702,
     "low_24h": 46159,
-    "chg_pct": -0.26
+    "chg_pct": -0.37
   },
   "macro": {
     "10Y": 5.0,
     "DXY": 104.7,
-    "WTI": 81.25,
+    "WTI": 81.18,
     "VIX": 23.26,
-    "asof": "2026-12-08T04:15:45Z"
+    "asof": "2026-12-08T04:30:55Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1239,7 +1239,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T04:15:45Z",
+  "board_asof": "2026-12-08T04:30:55Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
