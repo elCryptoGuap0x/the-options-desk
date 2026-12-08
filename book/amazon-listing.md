@@ -10,15 +10,17 @@ if the book is ever listed.
 - **Edition:** First edition (December 2026)
 - **Language:** English
 - **Cover:** `book/cover.jpg`, 1600 × 2560 px (Kindle's recommended size)
-- **Manuscript:** `book.pdf` (phone-shaped pages for the free download). A
-  Kindle upload would use an EPUB or a print-size interior; neither is built yet.
+- **Manuscript:** `book-full.pdf`, built by `scripts/build_book.py` +
+  `scripts/build_book_pdf.js` and git-ignored (this repo is public; the site's
+  `book.pdf` is only Part 1 and the glossary). Phone-shaped pages; a Kindle
+  upload would use an EPUB or a print-size interior, neither built yet.
 
 ## Description
 Same-day options are the fastest-growing corner of the stock market, and most
 people learn them the expensive way.
 
-This book is the cheap way. In fifteen short chapters and more than twenty-five
-charts, it explains:
+This book is the cheap way. In twenty-seven short chapters, more than twenty-five
+charts, fifty practice scenarios with answers and a formula sheet, it explains:
 - what you're actually buying when you buy an option, and why one contract means 100 shares
 - why an option can lose money even when you called the direction right
 - what the bid/ask spread quietly costs on contracts that live a few hours
@@ -26,6 +28,10 @@ charts, it explains:
 - what happens at the 3:00 bell: exercise, assignment, settlement and pin risk
 - how losing streaks and position size interact
 - who tends to win and who tends to lose at 0DTE, with the evidence
+- how to read an order ticket, and how stops, brackets and multi-leg orders behave
+- breakevens, the odds hidden in the chain, and the greeks working together
+- SPX vs SPY vs XSP, account rules, the day-trading rule, taxes and wash sales
+- expectancy, position size and risk of ruin, and the habits that cost traders money
 
 No setups. No signals. No guru. Just how the thing works, in plain English, from
 people honest enough to put "dumb traders" on the cover.
@@ -51,7 +57,6 @@ Written with AI assistance. Education and entertainment only; not financial advi
 - The book's copyright page also says so.
 
 ## Price
-KDP doesn't let you set a permanent price of $0. The lowest list price is $0.99. A
-KDP Select book can be free for 5 days in each 90-day period. Amazon may also
-match a lower price it finds elsewhere, such as this site's free PDF, but that
-isn't guaranteed. The site copy and PDF stay free regardless.
+Paid (12/7). The site gives away Part 1 and the glossary as a sample (about 40%
+of the pages). Check KDP Select's exclusivity terms before enrolling: they limit
+how much of the book may be offered elsewhere.
