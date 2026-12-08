@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:00:08Z",
+  "generated_at": "2026-12-08T00:15:13Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47520,
-      "chg_pct": 2.38,
+      "last": 47496,
+      "chg_pct": 2.09,
       "history": [
-        47833,
         47562,
         47341,
         47383,
@@ -224,16 +223,16 @@
         47770,
         47945,
         47740,
-        47520
+        47520,
+        47496
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1444.96,
-      "chg_pct": 0.93,
+      "last": 1444.27,
+      "chg_pct": 0.75,
       "history": [
-        1468.08,
         1458.72,
         1453.88,
         1447.36,
@@ -272,16 +271,16 @@
         1454.99,
         1458.01,
         1452.92,
-        1444.96
+        1444.96,
+        1444.27
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.29,
-      "chg_pct": -3.1,
+      "last": 59.24,
+      "chg_pct": -3.36,
       "history": [
-        60.77,
         60.44,
         60.2,
         60.02,
@@ -320,7 +319,8 @@
         59.37,
         59.51,
         59.47,
-        59.29
+        59.29,
+        59.24
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -365,7 +365,7 @@
         719.66,
         720.48,
         720.35,
-        720.82,
+        720.81,
         720.43,
         721.11,
         721.14
@@ -490,7 +490,7 @@
         271.59,
         271.79,
         271.89,
-        271.69,
+        271.68,
         271.68,
         271.36,
         271.35,
@@ -703,7 +703,7 @@
         129.94,
         130.26,
         130.92,
-        130.83,
+        130.82,
         130.87
       ],
       "status": "watching",
@@ -751,7 +751,7 @@
         254.82,
         255.03,
         254.85,
-        255.32,
+        255.31,
         255.26
       ],
       "status": "watching",
@@ -847,7 +847,7 @@
         288.05,
         288.01,
         287.29,
-        287.76,
+        287.77,
         287.75
       ],
       "status": "watching",
@@ -1145,6 +1145,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+      "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
+      "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+      "ts": "2026-12-08T00:07:59Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+      "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
+      "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+      "ts": "2026-12-08T00:00:31Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
       "summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said.",
       "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
@@ -1158,38 +1172,10 @@
       "ts": "2026-12-07T23:10:17Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-      "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
-      "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
-      "ts": "2026-12-07T23:07:17Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-      "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
-      "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-      "ts": "2026-12-07T22:55:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Nvidia Falls and Market Takes Another Hit",
-      "summary": "Ugly. That\u2019s probably the best word to describe Monday\u2019s session. Nvidia  was once again among the biggest drivers of the selloff, but Tesla and SpaceX certainly did their part after shocking investors when it called off merger talks.",
-      "url": "https://www.cboe.com/insights/posts/nvidia-falls-and-market-takes-another-hit/",
-      "ts": "2026-12-07T05:00:00Z"
-    },
-    {
       "tag": "OPTIONS",
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
-      "ts": "2026-12-07T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
-      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
-      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -1235,17 +1221,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47550,
+    "last": 47496,
     "high_24h": 48702,
     "low_24h": 45875,
-    "chg_pct": 2.4
+    "chg_pct": 2.16
   },
   "macro": {
     "10Y": 5.0,
     "DXY": 104.67,
-    "WTI": 81.13,
+    "WTI": 81.06,
     "VIX": 23.26,
-    "asof": "2026-12-08T00:00:08Z"
+    "asof": "2026-12-08T00:15:13Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1253,7 +1239,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T00:00:08Z",
+  "board_asof": "2026-12-08T00:15:13Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
