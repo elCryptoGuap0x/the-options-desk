@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:00:51Z",
+  "generated_at": "2026-12-08T05:15:50Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47294,
-      "chg_pct": -0.3,
+      "last": 47253,
+      "chg_pct": -0.9,
       "history": [
-        47636,
         47570,
         47621,
         47569,
@@ -224,16 +223,16 @@
         47030,
         47095,
         47144,
-        47294
+        47294,
+        47253
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1444.47,
-      "chg_pct": -2.39,
+      "last": 1444.49,
+      "chg_pct": -3.0,
       "history": [
-        1456.58,
         1456.38,
         1457.97,
         1455.94,
@@ -272,16 +271,16 @@
         1438.31,
         1440.79,
         1441.37,
-        1444.47
+        1444.47,
+        1444.49
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.64,
-      "chg_pct": -3.43,
+      "last": 59.7,
+      "chg_pct": -3.73,
       "history": [
-        59.67,
         59.51,
         59.63,
         59.35,
@@ -320,7 +319,8 @@
         59.32,
         59.51,
         59.51,
-        59.64
+        59.64,
+        59.7
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1177,13 +1177,6 @@
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
       "ts": "2026-12-07T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
-      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
-      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
-      "ts": "2026-12-07T05:00:00Z"
     }
   ],
   "calendar": [
@@ -1228,17 +1221,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47257,
+    "last": 47256,
     "high_24h": 48702,
     "low_24h": 46159,
-    "chg_pct": -0.53
+    "chg_pct": -0.76
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.76,
-    "WTI": 81.17,
+    "DXY": 104.75,
+    "WTI": 81.23,
     "VIX": 23.26,
-    "asof": "2026-12-08T05:00:51Z"
+    "asof": "2026-12-08T05:15:50Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1246,7 +1239,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T05:00:51Z",
+  "board_asof": "2026-12-08T05:15:50Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
