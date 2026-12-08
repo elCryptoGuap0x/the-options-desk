@@ -70,7 +70,7 @@ except ImportError:
 BOOK_CH = ISSUES + EXTRA_CH
 BOOK_PARTS = PARTS + EXTRA_PARTS
 TOC_MAX = 17  # rows per contents page (the free edition's single page has 17)
-NUM_WORDS = {15: "fifteen", 27: "twenty-seven", 28: "twenty-eight"}
+NUM_WORDS = {15: "fifteen", 27: "twenty-seven", 28: "twenty-eight", 29: "twenty-nine"}
 
 ART = re.compile(r'<article class="page(?: on)?">.*?</article>', re.S)
 
@@ -119,7 +119,7 @@ def front(full):
   <p><b>0DTE: Dumb Traders Exist</b><br>Same-day options, explained for the rest of us</p>
   <p>© 2026 The Options Desk. {EDITION}.<br>{RIGHTS_FULL if full else RIGHTS_FREE}</p>
   <h3>Written with AI</h3>
-  <p>This book was written with the help of artificial intelligence. The text and charts were drafted by Claude, an AI model made by Anthropic, at the direction of The Options Desk, which planned the book and is responsible for what it says. AI can make mistakes; if you find one, please tell us so we can fix it in the next edition.</p>
+  <p>This book was written with the help of AI: the text and charts were drafted by Claude, an AI model made by Anthropic, at the direction of The Options Desk, which is responsible for what it says. The experience behind it is real: the desk trades same-day options with real money{", and Chapter 29 comes from its own trading logs" if full else ""}. AI can make mistakes; if you find one, please tell us.</p>
   <h3>Not financial advice</h3>
   <p>This book is for education and entertainment only. It explains how options work; it does not recommend buying or selling any security or using any strategy, and it is not investment, tax or legal advice. The author is not a registered investment adviser or broker-dealer. Options involve substantial risk and are not suitable for every investor; same-day options can lose their entire value within minutes. Before trading options, read <i>Characteristics and Risks of Standardized Options</i>, the options disclosure document published by the Options Clearing Corporation.</p>
   <h3>About the charts and examples</h3>
@@ -182,7 +182,7 @@ def front(full):
 BLURB = [
     "Same-day options are the fastest-growing corner of the stock market, and most people learn them the expensive way.",
     "This book is the cheap way. In __N__ short chapters and more than twenty-five charts, it explains what you're actually buying, why an option can lose money even when you called the direction right, what the bid/ask spread quietly costs, how the expected move is priced, what happens at the 3:00 bell, how losing streaks and position size interact, and who tends to win and lose at 0DTE.",
-    "No setups. No signals. No guru. Just how the thing works, in plain English, from people honest enough to put “dumb traders” on the cover.",
+    "No setups. No signals. No guru. Just how the thing works, in plain English, from a desk that trades it with real money and is honest enough to put “dumb traders” on the cover.",
 ]
 
 
@@ -195,7 +195,7 @@ def back_cover(full):
   <h2>Here today, gone by 3:00.</h2>
 {paras}
   <div class="bc-foot"><span>The Options Desk</span><span>Education · Personal finance</span></div>
-  <p class="fine">Written with AI assistance. Not financial advice.{"" if full else " Part 1 free; the full book is on Amazon."}</p>
+  <p class="fine">Written with the help of AI, from real-world experience trading 0DTE. Not financial advice.{"" if full else " Part 1 free; the full book is on Amazon."}</p>
 </article>"""
 
 
@@ -203,8 +203,8 @@ ABOUT = """<article class="page" data-ch="99" id="about">
   <p class="kicker">About the author</p>
   <h2>The Options Desk</h2>
   <p>The Options Desk is a pen name. Behind it is a small, independent desk that follows SPY, QQQ and the largest US stocks through every session and writes down what it sees in plain English: where price sits against VWAP and the day's key levels, what broke and what held, and how the session closed.</p>
-  <p>The desk trades same-day options with its own money. It is not a registered investment adviser or broker-dealer, and it doesn't sell trade signals or alerts.</p>
-  <p>This book was planned by the desk and drafted with Claude, an AI model made by Anthropic. The charts were calculated, not drawn by hand, and the rules it describes were checked against current sources as of December 2026.</p>
+  <p>The desk has traded same-day SPY and QQQ options with its own money for months and logged every trade; it never found a proven edge, and says so in Chapter 29. It is not a registered investment adviser or broker-dealer, and it doesn't sell trade signals or alerts.</p>
+  <p>This book was written with the help of AI: planned by the desk from its real-world experience and drafted with Claude, an AI model made by Anthropic. The charts were calculated, not drawn by hand, and the rules it describes were checked against current sources as of December 2026.</p>
 </article>"""
 
 
@@ -357,7 +357,7 @@ def locked_pages():
 
 
 GL_ROW = re.compile(r"<dt>(.*?)</dt><dd>(.*?)</dd>", re.S)
-GL_PER_PAGE = 11
+GL_PER_PAGE = 10
 
 
 def glossary_pages():

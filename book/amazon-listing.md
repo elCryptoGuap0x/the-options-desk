@@ -19,7 +19,7 @@ if the book is ever listed.
 Same-day options are the fastest-growing corner of the stock market, and most
 people learn them the expensive way.
 
-This book is the cheap way. In twenty-eight short chapters, more than twenty-five
+This book is the cheap way. In twenty-nine short chapters, more than twenty-five
 charts, fifty practice scenarios with answers and a formula sheet, it explains:
 - what you're actually buying when you buy an option, and why one contract means 100 shares
 - why an option can lose money even when you called the direction right
@@ -36,7 +36,7 @@ charts, fifty practice scenarios with answers and a formula sheet, it explains:
 No setups. No signals. No guru. Just how the thing works, in plain English, from
 people honest enough to put "dumb traders" on the cover.
 
-Written with AI assistance. Education and entertainment only; not financial advice.
+Written with the help of AI, from real-world experience trading 0DTE with real money. Education and entertainment only; not financial advice.
 
 ## Keywords (KDP allows 7)
 1. 0DTE options
