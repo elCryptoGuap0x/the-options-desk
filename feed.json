@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:30:14Z",
+  "generated_at": "2026-12-08T00:45:20Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47196,
-      "chg_pct": 1.58,
+      "last": 46917,
+      "chg_pct": 0.7,
       "history": [
-        47341,
         47383,
         47261,
         47435,
@@ -224,16 +223,16 @@
         47740,
         47520,
         47496,
-        47196
+        47196,
+        46917
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1438.15,
-      "chg_pct": 0.5,
+      "last": 1433.69,
+      "chg_pct": -0.16,
       "history": [
-        1453.88,
         1447.36,
         1443.96,
         1453.99,
@@ -272,16 +271,16 @@
         1452.92,
         1444.96,
         1444.27,
-        1438.15
+        1438.15,
+        1433.69
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.23,
-      "chg_pct": -3.11,
+      "last": 59.09,
+      "chg_pct": -3.6,
       "history": [
-        60.2,
         60.02,
         59.77,
         60.24,
@@ -320,7 +319,8 @@
         59.47,
         59.29,
         59.24,
-        59.23
+        59.23,
+        59.09
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1228,17 +1228,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47196,
+    "last": 46919,
     "high_24h": 48702,
     "low_24h": 45875,
-    "chg_pct": 1.52
+    "chg_pct": 0.85
   },
   "macro": {
     "10Y": 5.0,
     "DXY": 104.67,
-    "WTI": 81.16,
+    "WTI": 81.17,
     "VIX": 23.26,
-    "asof": "2026-12-08T00:30:14Z"
+    "asof": "2026-12-08T00:45:20Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1246,7 +1246,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T00:30:14Z",
+  "board_asof": "2026-12-08T00:45:20Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
