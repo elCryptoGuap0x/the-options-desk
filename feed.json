@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:01:36Z",
+  "generated_at": "2026-12-08T10:16:36Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47513,
-      "chg_pct": -1.2,
+      "last": 47477,
+      "chg_pct": -0.98,
       "history": [
-        47196,
         46917,
         46986,
         46984,
@@ -224,16 +223,16 @@
         47745,
         47936,
         47817,
-        47513
+        47513,
+        47477
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1443.11,
-      "chg_pct": -3.99,
+      "last": 1442.36,
+      "chg_pct": -3.68,
       "history": [
-        1438.15,
         1433.69,
         1435.54,
         1435.6,
@@ -272,16 +271,16 @@
         1447.23,
         1453.04,
         1451.76,
-        1443.11
+        1443.11,
+        1442.36
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.03,
-      "chg_pct": -4.36,
+      "last": 59.98,
+      "chg_pct": -4.41,
       "history": [
-        59.23,
         59.09,
         59.0,
         59.04,
@@ -320,7 +319,8 @@
         59.99,
         60.26,
         60.26,
-        60.03
+        60.03,
+        59.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1148,21 +1148,14 @@
       "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
       "summary": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
       "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
-      "ts": "2026-12-08T09:58:40Z"
+      "ts": "2026-12-08T10:10:20Z"
     },
     {
       "tag": "MARKETS",
-      "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing \u2018major combat operations\u2019 against Iran",
-      "summary": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
-      "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
-      "ts": "2026-12-08T07:53:49Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Treasury yields little changed ahead of Fed\u2019s December meeting",
-      "summary": "Yields on U.S. Treasurys were little changed on Tuesday.",
-      "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
-      "ts": "2026-12-08T07:17:47Z"
+      "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+      "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+      "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+      "ts": "2026-12-08T10:00:01Z"
     },
     {
       "tag": "MARKETS",
@@ -1170,6 +1163,13 @@
       "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
       "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
       "ts": "2026-12-08T06:31:53Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+      "summary": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors.",
+      "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+      "ts": "2026-12-08T04:48:03Z"
     },
     {
       "tag": "OPTIONS",
@@ -1235,17 +1235,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47530,
+    "last": 47470,
     "high_24h": 48213,
     "low_24h": 46159,
-    "chg_pct": -1.13
+    "chg_pct": -0.95
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.84,
-    "WTI": 81.84,
-    "VIX": 22.02,
-    "asof": "2026-12-08T10:01:36Z"
+    "DXY": 104.82,
+    "WTI": 81.92,
+    "VIX": 22.24,
+    "asof": "2026-12-08T10:16:36Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1253,7 +1253,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T10:01:36Z",
+  "board_asof": "2026-12-08T10:16:36Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
