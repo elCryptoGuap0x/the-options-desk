@@ -118,6 +118,7 @@ th{color:#555}
 .lv div{border-bottom-color:#e1e5ea}
 .mock-ticket{border-color:#cfd5dc;background:#f6f7f8;font-size:8.6pt;break-inside:avoid}
 .mock-ticket .mt-val{color:#141414}
+.mock-ticket .mt-lab{white-space:nowrap;padding-right:8pt}
 .term{color:inherit;border-bottom:0}
 dl.glossary dt{font-size:9pt;color:#5e470d}
 dl.glossary dd{font-size:9.6pt;color:#1b1b1b}
@@ -142,8 +143,11 @@ dl.glossary dd::after{content:"";display:block;margin-bottom:4.5pt}
 .sec.tightest{margin-bottom:5pt}
 .sec.chapter.tighter{padding-top:0.6in}
 .sec.chapter.tightest{padding-top:0.3in}
-.sec.tightest dl.glossary{column-count:2;column-gap:14pt}
-.sec.tightest dl.glossary dt,.sec.tightest dl.glossary dd{font-size:8.4pt}
+.sec.tightest h2{font-size:13.5pt}
+.sec.tightest .mock-ticket{font-size:8.2pt;padding-top:4pt;padding-bottom:4pt}
+.sec.tightest .mt-row{padding-top:1.5pt;padding-bottom:1.5pt}
+.sec.tightest td,.sec.tightest th{padding-top:2pt;padding-bottom:2pt}
+.sec.tightest .tn-chart{max-width:3.3in}
 .tn-chart{background:#fff;border:1px solid #cfd5dc;break-inside:avoid;max-width:4.3in;margin:8pt auto 10pt}
 .tn-title{color:#141414}
 .tn-legend,.tn-legend span{color:#333}
@@ -225,7 +229,7 @@ def print_html(secs, pages=None, final=False, level=None):
             rows.append(f'<div class="part">{html.escape(label)}</div>')
         else:
             num = pages.get(key, "") if pages else "000"
-            rows.append(f'<div class="row"><b>{html.escape(label)}</b><i></i><span>{num}</span></div>')
+            rows.append(f'<a class="row" href="#to-{key}"><b>{html.escape(label)}</b><i></i><span>{num}</span></a>')
     toc = ('<section class="sec new" id="toc"><p class="kicker">Contents</p><h2>Contents</h2>'
            f'<nav class="ptoc">{"".join(rows)}</nav></section>')
     body, n_fig, chap = [], 0, ""
@@ -241,7 +245,8 @@ def print_html(secs, pages=None, final=False, level=None):
             return f'<figure class="tn-chart" id="fig-{n_fig}">'
         inner = re.sub(r'<figure class="tn-chart">', fig, inner)
         inner = tidy_text(inner)
-        body.append(f'<section class="sec {kind}" data-key="{key}">{mark}{inner}</section>')
+        sid = f' id="to-{key}"' if key else ""
+        body.append(f'<section class="sec {kind}"{sid} data-key="{key}">{mark}{inner}</section>')
         if key == "dedication":
             body.append(toc)
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>0DTE: Dumb Traders Exist</title>'
@@ -328,7 +333,7 @@ def build_print(secs, figdir):
             if k in done:
                 continue
             tried.setdefault(k, {})[level.get(k, 0)] = (span, -fill)
-            if fill < 0.4 and level.get(k, 0) < len(LEVELS) - 1:
+            if fill < 0.5 and level.get(k, 0) < len(LEVELS) - 1:
                 level[k] = level.get(k, 0) + 1
                 bump = True
             else:
@@ -361,10 +366,19 @@ def build_print(secs, figdir):
     nums.write_text(json.dumps(labels))
     run_node(str(out_html), str(figdir / "unused.pdf"), "", str(nums))
     stamps = PdfReader(str(nums) + ".pdf")
-    w = PdfWriter()
-    for pg, st in zip(reader.pages, stamps.pages):
+    # clone keeps Chromium's internal links from the contents page (review: linked contents)
+    w = PdfWriter(clone_from=reader)
+    for pg, st in zip(w.pages, stamps.pages):
         pg.merge_page(st)
-        w.add_page(pg)
+    # bookmarks (review): parts as parents, entries under them
+    parent = None
+    for label, key, lvl in toc_entries():
+        if lvl:
+            first = next((pages[k] for l2, k, v in toc_entries()[toc_entries().index((label, key, lvl)) + 1:] if not v and k in pages), None)
+            parent = w.add_outline_item(label, first - 1) if first else None
+        elif key in pages:
+            w.add_outline_item(label, pages[key] - 1, parent=parent if not key in ("start", "formulas", "answers", "glossary", "about") else None)
+    w.page_mode = "/UseOutlines"
     w.add_metadata({"/Title": "0DTE: Dumb Traders Exist", "/Author": "The Options Desk", "/Subject": SUB})
     with open(out_pdf, "wb") as f:
         w.write(f)
