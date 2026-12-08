@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:00:16Z",
+  "generated_at": "2026-12-08T01:15:18Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46986,
-      "chg_pct": 1.79,
+      "last": 46984,
+      "chg_pct": 2.02,
       "history": [
-        47261,
         47435,
         47368,
         47202,
@@ -224,16 +223,16 @@
         47496,
         47196,
         46917,
-        46986
+        46986,
+        46984
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1435.54,
-      "chg_pct": 0.44,
+      "last": 1435.6,
+      "chg_pct": 0.63,
       "history": [
-        1443.96,
         1453.99,
         1454.23,
         1451.33,
@@ -272,16 +271,16 @@
         1444.27,
         1438.15,
         1433.69,
-        1435.54
+        1435.54,
+        1435.6
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.0,
-      "chg_pct": -2.92,
+      "last": 59.04,
+      "chg_pct": -2.52,
       "history": [
-        59.77,
         60.24,
         60.2,
         60.02,
@@ -320,7 +319,8 @@
         59.24,
         59.23,
         59.09,
-        59.0
+        59.0,
+        59.04
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -365,7 +365,7 @@
         719.66,
         720.48,
         720.35,
-        720.82,
+        720.81,
         720.43,
         721.11,
         721.14
@@ -490,7 +490,7 @@
         271.59,
         271.79,
         271.89,
-        271.69,
+        271.68,
         271.68,
         271.36,
         271.35,
@@ -703,7 +703,7 @@
         129.94,
         130.26,
         130.92,
-        130.83,
+        130.82,
         130.87
       ],
       "status": "watching",
@@ -751,7 +751,7 @@
         254.82,
         255.03,
         254.85,
-        255.32,
+        255.31,
         255.26
       ],
       "status": "watching",
@@ -847,7 +847,7 @@
         288.05,
         288.01,
         287.29,
-        287.76,
+        287.77,
         287.75
       ],
       "status": "watching",
@@ -1145,6 +1145,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
+      "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
+      "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+      "ts": "2026-12-08T01:12:37Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
       "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
       "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
@@ -1163,13 +1170,6 @@
       "summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said.",
       "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
       "ts": "2026-12-07T23:43:32Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-      "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
-      "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-      "ts": "2026-12-07T23:10:17Z"
     },
     {
       "tag": "OPTIONS",
@@ -1221,17 +1221,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46985,
+    "last": 47005,
     "high_24h": 48702,
-    "low_24h": 45875,
-    "chg_pct": 1.79
+    "low_24h": 46159,
+    "chg_pct": 2.02
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.68,
-    "WTI": 81.14,
+    "DXY": 104.64,
+    "WTI": 80.91,
     "VIX": 23.26,
-    "asof": "2026-12-08T01:00:16Z"
+    "asof": "2026-12-08T01:15:18Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1239,7 +1239,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T01:00:16Z",
+  "board_asof": "2026-12-08T01:15:18Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
