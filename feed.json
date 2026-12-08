@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:13:39Z",
+  "generated_at": "2026-12-08T21:28:39Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47441,
-      "chg_pct": -0.27,
+      "last": 47471,
+      "chg_pct": -0.21,
       "history": [
-        46856,
         46725,
         46814,
         46809,
@@ -89,16 +88,16 @@
         47691,
         47526,
         47401,
-        47441
+        47441,
+        47471
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1432.36,
-      "chg_pct": -1.32,
+      "last": 1433.2,
+      "chg_pct": -1.29,
       "history": [
-        1420.97,
         1417.86,
         1421.38,
         1421.75,
@@ -137,16 +136,16 @@
         1437.76,
         1435.34,
         1431.33,
-        1432.36
+        1432.36,
+        1433.2
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.89,
-      "chg_pct": 0.69,
+      "last": 60.0,
+      "chg_pct": 0.57,
       "history": [
-        59.21,
         58.95,
         59.09,
         59.07,
@@ -185,16 +184,16 @@
         60.0,
         59.93,
         59.85,
-        59.89
+        59.89,
+        60.0
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 724.37,
+      "last": 724.36,
       "chg_pct": 0.45,
       "history": [
-        722.68,
         723.0,
         723.44,
         723.59,
@@ -233,7 +232,8 @@
         724.94,
         724.79,
         724.69,
-        724.37
+        724.35,
+        724.36
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -287,10 +287,9 @@
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 507.55,
-      "chg_pct": 0.62,
+      "last": 507.52,
+      "chg_pct": 0.61,
       "history": [
-        505.43,
         505.66,
         505.86,
         505.89,
@@ -329,7 +328,8 @@
         507.8,
         507.65,
         507.64,
-        507.55
+        507.55,
+        507.52
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -376,17 +376,16 @@
         270.87,
         270.53,
         270.49,
-        270.49,
+        270.47,
         270.47
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 19.78,
-      "chg_pct": -4.17,
+      "last": 19.77,
+      "chg_pct": -4.22,
       "history": [
-        20.03,
         20.01,
         19.96,
         19.99,
@@ -425,7 +424,8 @@
         19.76,
         19.83,
         19.78,
-        19.78
+        19.74,
+        19.77
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+      "summary": "S&P is reviewing Nvidia\u2019s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+      "ts": "2026-12-08T21:17:10Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
       "summary": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
       "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
@@ -1030,17 +1037,17 @@
       "ts": "2026-12-08T20:09:30Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Young people are \u2018hobbymaxxing.\u2019 Financial planners share how much to spend on a new hobby",
-      "summary": "Staring a new hobby can be expensive. A financial planner says gives insights on how much and when to spend big on a new activity.",
-      "url": "https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html",
-      "ts": "2026-12-08T20:00:01Z"
-    },
-    {
       "tag": "OPTIONS",
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+      "ts": "2026-12-07T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
+      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
+      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -1086,17 +1093,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47439,
+    "last": 47475,
     "high_24h": 48100,
     "low_24h": 46205,
-    "chg_pct": -0.39
+    "chg_pct": -0.17
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.73,
-    "WTI": 82.2,
-    "VIX": 21.57,
-    "asof": "2026-12-08T21:13:39Z"
+    "DXY": 104.75,
+    "WTI": 82.33,
+    "VIX": 21.79,
+    "asof": "2026-12-08T21:28:39Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1104,7 +1111,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-08T21:13:39Z",
+  "board_asof": "2026-12-08T21:28:39Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
