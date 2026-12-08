@@ -308,10 +308,17 @@ def answer_pages():
     return out
 
 
+# 12/8 (user): the full PDF + EPUB can be requested through the site's tip
+# jar. Web only: hidden in print, so book.pdf has no tip mention (CLAUDE.md).
+REQUEST = ('<a class="dl req web-only" href="index.html#tip">Get the full book now: '
+           'request the PDF + EPUB through the tip jar</a>')
+
+
 def buy_button():
     if AMAZON_URL:
-        return f'<a class="dl" href="{html.escape(AMAZON_URL)}" target="_blank" rel="noopener">Get the full book on Amazon</a>'
-    return '<span class="dl soon">Full book coming soon on Amazon</span>'
+        return (f'<a class="dl" href="{html.escape(AMAZON_URL)}" target="_blank" rel="noopener">Get the full book on Amazon</a>'
+                f'\n  {REQUEST}')
+    return f'<span class="dl soon print-only">Full book coming soon on Amazon</span>\n  {REQUEST}'
 
 
 def lock_chunks(ns):
@@ -436,6 +443,8 @@ nav.toc a:hover b{color:var(--gold)}
 a.dl{display:block;text-align:center;margin:4px 0 14px;padding:12px;border:1px solid var(--gold);border-radius:10px;color:var(--gold);text-decoration:none;font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px}
 a.dl:hover{background:rgba(201,179,122,.08)}
 a.dl.ghost{border-color:var(--line);color:var(--muted)}
+.print-only{display:none!important}
+a.dl.req{display:block;text-align:center}
 .dl.soon{display:block;text-align:center;margin:4px 0 14px;padding:12px;border:1px dashed var(--line);border-radius:10px;color:var(--muted);font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px}
 svg.lk-ic{width:13px;height:13px;flex:none;fill:none;stroke:var(--dim);stroke-width:1.4}
 svg.lk-ic rect{fill:var(--dim);fill-opacity:.25}
@@ -474,6 +483,8 @@ header.top{gap:14px}
 #where{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .toplinks{display:flex;gap:14px}
 @media print{
+  .web-only{display:none!important}
+  .print-only{display:block!important}
   @page{margin:0}
   html,body{background:var(--bg)}
   header.top,nav.bar{display:none}
