@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:15:38Z",
+  "generated_at": "2026-12-08T03:30:45Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46671,
-      "chg_pct": -0.63,
+      "last": 46884,
+      "chg_pct": 0.09,
       "history": [
-        47903,
         47751,
         47523,
         47510,
@@ -224,16 +223,16 @@
         47157,
         47180,
         46862,
-        46671
+        46671,
+        46884
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1428.3,
-      "chg_pct": -2.42,
+      "last": 1435.5,
+      "chg_pct": -1.92,
       "history": [
-        1467.39,
         1463.68,
         1456.07,
         1453.37,
@@ -272,16 +271,16 @@
         1436.62,
         1436.63,
         1430.99,
-        1428.3
+        1428.3,
+        1435.5
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.33,
-      "chg_pct": -3.41,
+      "last": 59.4,
+      "chg_pct": -3.04,
       "history": [
-        60.47,
         60.02,
         59.61,
         59.46,
@@ -320,7 +319,8 @@
         59.5,
         59.37,
         59.18,
-        59.33
+        59.33,
+        59.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1145,17 +1145,17 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "China\u2019s November imports grow at fastest pace in over five years, outpacing exports for second month",
-      "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
-      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-      "ts": "2026-12-08T03:13:55Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "Australia charges man over alleged China foreign interference",
       "summary": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
       "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-      "ts": "2026-12-08T03:05:00Z"
+      "ts": "2026-12-08T03:23:27Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "China\u2019s November imports grow at fastest pace in over five years, outpacing exports for second month",
+      "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+      "ts": "2026-12-08T03:22:06Z"
     },
     {
       "tag": "MARKETS",
@@ -1221,17 +1221,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46652,
+    "last": 46838,
     "high_24h": 48702,
     "low_24h": 46159,
-    "chg_pct": -0.54
+    "chg_pct": 0.03
   },
   "macro": {
     "10Y": 5.0,
     "DXY": 104.72,
-    "WTI": 81.29,
+    "WTI": 81.2,
     "VIX": 23.26,
-    "asof": "2026-12-08T03:15:38Z"
+    "asof": "2026-12-08T03:30:45Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1239,7 +1239,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T03:15:38Z",
+  "board_asof": "2026-12-08T03:30:45Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
