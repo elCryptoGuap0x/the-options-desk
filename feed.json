@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:28:39Z",
+  "generated_at": "2026-12-08T21:43:41Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47471,
-      "chg_pct": -0.21,
+      "last": 47420,
+      "chg_pct": -0.23,
       "history": [
-        46725,
         46814,
         46809,
         46689,
@@ -89,16 +88,16 @@
         47526,
         47401,
         47441,
-        47471
+        47471,
+        47420
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1433.2,
-      "chg_pct": -1.29,
+      "last": 1430.23,
+      "chg_pct": -1.31,
       "history": [
-        1417.86,
         1421.38,
         1421.75,
         1415.45,
@@ -137,16 +136,16 @@
         1435.34,
         1431.33,
         1432.36,
-        1433.2
+        1433.2,
+        1430.23
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.0,
-      "chg_pct": 0.57,
+      "last": 59.79,
+      "chg_pct": 0.8,
       "history": [
-        58.95,
         59.09,
         59.07,
         58.79,
@@ -185,7 +184,8 @@
         59.93,
         59.85,
         59.89,
-        60.0
+        60.0,
+        59.79
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -335,8 +335,8 @@
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "IWM": {
-      "last": 270.47,
-      "chg_pct": -0.36,
+      "last": 270.49,
+      "chg_pct": -0.35,
       "history": [
         269.55,
         269.6,
@@ -377,7 +377,7 @@
         270.53,
         270.49,
         270.47,
-        270.47
+        270.49
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -959,8 +959,8 @@
       "why": "Not in play."
     },
     "XLE": {
-      "last": 62.67,
-      "chg_pct": 0.29,
+      "last": 62.66,
+      "chg_pct": 0.27,
       "history": [
         62.56,
         62.65,
@@ -1001,7 +1001,7 @@
         62.82,
         62.83,
         62.67,
-        62.67
+        62.66
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -1010,10 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-      "summary": "S&P is reviewing Nvidia\u2019s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-      "ts": "2026-12-08T21:17:10Z"
+      "title": "Congress scrambles to avoid government shutdown looming days away",
+      "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
+      "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+      "ts": "2026-12-08T21:38:30Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Lululemon says it will exit footwear category, reports declining sales",
+      "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+      "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+      "ts": "2026-12-08T21:36:51Z"
     },
     {
       "tag": "MARKETS",
@@ -1030,24 +1037,10 @@
       "ts": "2026-12-08T20:26:50Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-      "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
-      "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
-      "ts": "2026-12-08T20:09:30Z"
-    },
-    {
       "tag": "OPTIONS",
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
-      "ts": "2026-12-07T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
-      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
-      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -1093,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47475,
+    "last": 47417,
     "high_24h": 48100,
     "low_24h": 46205,
-    "chg_pct": -0.17
+    "chg_pct": -0.23
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.75,
-    "WTI": 82.33,
-    "VIX": 21.79,
-    "asof": "2026-12-08T21:28:39Z"
+    "DXY": 104.73,
+    "WTI": 82.31,
+    "VIX": 21.83,
+    "asof": "2026-12-08T21:43:41Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1111,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-08T21:28:39Z",
+  "board_asof": "2026-12-08T21:43:41Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
