@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:46:00Z",
+  "generated_at": "2026-12-08T07:01:10Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47605,
-      "chg_pct": -1.34,
+      "last": 47576,
+      "chg_pct": -1.11,
       "history": [
-        47568,
         47573,
         47528,
         47718,
@@ -224,16 +223,16 @@
         47548,
         47495,
         47578,
-        47605
+        47605,
+        47576
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1453.14,
-      "chg_pct": -2.75,
+      "last": 1452.61,
+      "chg_pct": -2.49,
       "history": [
-        1451.52,
         1451.82,
         1449.45,
         1451.23,
@@ -272,16 +271,16 @@
         1450.34,
         1449.13,
         1451.91,
-        1453.14
+        1453.14,
+        1452.61
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.97,
-      "chg_pct": -3.31,
+      "last": 59.92,
+      "chg_pct": -3.1,
       "history": [
-        59.47,
         59.66,
         59.34,
         59.31,
@@ -320,7 +319,8 @@
         59.9,
         59.81,
         60.03,
-        59.97
+        59.97,
+        59.92
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -365,7 +365,7 @@
         719.66,
         720.48,
         720.35,
-        720.82,
+        720.81,
         720.43,
         721.11,
         721.14
@@ -490,7 +490,7 @@
         271.59,
         271.79,
         271.89,
-        271.69,
+        271.68,
         271.68,
         271.36,
         271.35,
@@ -703,7 +703,7 @@
         129.94,
         130.26,
         130.92,
-        130.83,
+        130.82,
         130.87
       ],
       "status": "watching",
@@ -751,7 +751,7 @@
         254.82,
         255.03,
         254.85,
-        255.32,
+        255.31,
         255.26
       ],
       "status": "watching",
@@ -847,7 +847,7 @@
         288.05,
         288.01,
         287.29,
-        287.76,
+        287.77,
         287.75
       ],
       "status": "watching",
@@ -1173,6 +1173,13 @@
     },
     {
       "tag": "OPTIONS",
+      "title": "Nvidia Falls and Market Takes Another Hit",
+      "summary": "Ugly. That\u2019s probably the best word to describe Monday\u2019s session. Nvidia  was once again among the biggest drivers of the selloff, but Tesla and SpaceX certainly did their part after shocking investors when it called off merger talks.",
+      "url": "https://www.cboe.com/insights/posts/nvidia-falls-and-market-takes-another-hit/",
+      "ts": "2026-12-07T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
@@ -1228,17 +1235,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47598,
+    "last": 47574,
     "high_24h": 48702,
     "low_24h": 46159,
-    "chg_pct": -1.38
+    "chg_pct": -1.07
   },
   "macro": {
     "10Y": 5.0,
     "DXY": 104.68,
-    "WTI": 81.27,
+    "WTI": 81.21,
     "VIX": 23.26,
-    "asof": "2026-12-08T06:46:00Z"
+    "asof": "2026-12-08T07:01:10Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1246,7 +1253,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T06:46:00Z",
+  "board_asof": "2026-12-08T07:01:10Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
