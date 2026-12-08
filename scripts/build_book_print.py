@@ -476,7 +476,8 @@ def build_epub(secs, figdir):
     title_of.update(names)
     title_of["end"] = "The end"
     # nav: parts as nested lists
-    nav_rows, open_part = [], False
+    # front matter listed too (review), so the EPUB contents covers every page
+    nav_rows, open_part = [f'<li><a href="{f["file"]}">{names[f["key"]]}</a></li>' for f in files if f["key"] in names], False
     for label, key, level in toc_entries():
         if level:
             if open_part:
@@ -491,10 +492,12 @@ def build_epub(secs, figdir):
             nav_rows.append(f'<li><a href="{fn}">{html.escape(label)}</a></li>')
     if open_part:
         nav_rows.append("</ol></li>")
+    # Kindle opens at the body-matter landmark: "Before you start", not Chapter 1 (review)
+    start_file = next(f["file"] for f in files if f["key"] == "start")
     nav = page_x("Contents", '<nav epub:type="toc" id="toc"><h1>Contents</h1><ol>' + "".join(nav_rows) + "</ol></nav>"
                  '<nav epub:type="landmarks" hidden="hidden"><ol>'
                  f'<li><a epub:type="toc" href="nav.xhtml">Contents</a></li>'
-                 f'<li><a epub:type="bodymatter" href="{next(f["file"] for f in files if f["key"] == "ch1")}">Chapter 1</a></li>'
+                 f'<li><a epub:type="bodymatter" href="{start_file}">Before you start</a></li>'
                  "</ol></nav>")
     book_id = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "the-options-desk/0dte-dumb-traders-exist/1"))
     navpoints = "".join(
@@ -537,7 +540,9 @@ def build_epub(secs, figdir):
                f'<dc:creator>The Options Desk</dc:creator><dc:language>en</dc:language>'
                f'<dc:description>{html.escape(SUB)}</dc:description><dc:rights>© 2026 The Options Desk. All rights reserved.</dc:rights>'
                '<meta property="dcterms:modified">2026-12-08T00:00:00Z</meta><meta name="cover" content="cover-img"/>'
-               f'</metadata><manifest>{"".join(items)}</manifest><spine toc="ncx">{"".join(spine)}</spine></package>')
+               f'</metadata><manifest>{"".join(items)}</manifest><spine toc="ncx">{"".join(spine)}</spine>'
+               f'<guide><reference type="cover" title="Cover" href="cover.xhtml"/><reference type="toc" title="Contents" href="nav.xhtml"/>'
+               f'<reference type="text" title="Before you start" href="{start_file}"/></guide></package>')
         z.writestr("OEBPS/content.opf", opf)
     print(f"[build_book_print] wrote book.epub ({len(files)} sections, {len(used)} chart images)")
 
