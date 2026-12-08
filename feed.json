@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:30:55Z",
+  "generated_at": "2026-12-08T04:45:58Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -182,10 +182,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47095,
-      "chg_pct": -0.36,
+      "last": 47144,
+      "chg_pct": -0.42,
       "history": [
-        47813,
         47697,
         47636,
         47570,
@@ -224,16 +223,16 @@
         47052,
         47019,
         47030,
-        47095
+        47095,
+        47144
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1440.79,
-      "chg_pct": -2.09,
+      "last": 1441.37,
+      "chg_pct": -2.07,
       "history": [
-        1458.08,
         1454.77,
         1456.58,
         1456.38,
@@ -272,16 +271,16 @@
         1438.58,
         1437.93,
         1438.31,
-        1440.79
+        1440.79,
+        1441.37
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 59.51,
-      "chg_pct": -3.2,
+      "chg_pct": -3.08,
       "history": [
-        59.77,
         59.56,
         59.67,
         59.51,
@@ -320,6 +319,7 @@
         59.33,
         59.3,
         59.32,
+        59.51,
         59.51
       ],
       "status": "tracked",
@@ -1221,17 +1221,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47095,
+    "last": 47144,
     "high_24h": 48702,
     "low_24h": 46159,
-    "chg_pct": -0.37
+    "chg_pct": -0.42
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.7,
-    "WTI": 81.18,
+    "DXY": 104.73,
+    "WTI": 81.24,
     "VIX": 23.26,
-    "asof": "2026-12-08T04:30:55Z"
+    "asof": "2026-12-08T04:45:58Z"
   },
   "pulse": null,
   "today_label": "Mon 12/7",
@@ -1239,7 +1239,7 @@
   "session_caption": "Agentic account is live. No closed trades yet today.",
   "delayed_pass_lines": [],
   "closed_caption": "Monday: 0 trades. Week sits 0-0.",
-  "board_asof": "2026-12-08T04:30:55Z",
+  "board_asof": "2026-12-08T04:45:58Z",
   "desk_tracker": {
     "date": "2026-12-07",
     "asof": "3:00 PM CT (5-minute bars)",
