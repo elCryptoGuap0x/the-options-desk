@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chapter 3 · The fill is a tax · Dumb Traders Exist</title>
+  <link rel="stylesheet" href="tape-notes.css" />
+  <link rel="stylesheet" href="tape-notes-charts.css" />
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a href="book.html#contents" style="color:inherit;text-decoration:none">Dumb Traders Exist</a><span>Chapter 3 of 15 · Free</span></header>
+<div class="stage">
+
+<article class="page on">
+  <p class="kicker">Tape Notes · 03</p>
+  <h1>The fill is a tax</h1>
+  <p>Every trade has a hidden cost before the stock moves at all: the gap between the price you can buy at and the price you can sell at. On contracts that live a few hours, that gap is a big share of the whole price.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
+</article>
+
+<article class="page">
+  <p class="kicker">01 · Four prices</p>
+  <h2>Bid, ask, mid, last</h2>
+  <div class="lv">
+    <div><span><b>Bid</b> 1.40</span><span>the most anyone will pay you right now</span></div>
+    <div><span><b>Ask</b> 1.42</span><span>the least anyone will sell to you for</span></div>
+    <div><span><b>Mid</b> 1.41</span><span>halfway between; not a price anyone has to honor</span></div>
+    <div><span><b>Last</b> 1.50</span><span>the last trade; can be minutes old</span></div>
+  </div>
+  <p>You buy at (or near) the ask and sell at (or near) the bid. The difference is the <span class="term">spread</span>. Apps often value your position at the mid or last, which can look better than what you could actually sell for.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">02 · The round trip</p>
+  <h2>You pay the spread twice</h2>
+  <!--chart:tax--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Lost to the spread on a round trip</span><span class="ex-tag">Example · invented quotes</span></div><svg viewBox="0 0 360 150" role="img" aria-label="Bar chart: a penny-wide spread costs 1.4%, a 20-cent spread 12.5%, a 5-cent spread on a 10-cent option 50%."><text x="172.0" y="139" text-anchor="middle" class="ax">0%</text><text x="224.7" y="139" text-anchor="middle" class="ax">20%</text><text x="277.3" y="139" text-anchor="middle" class="ax">40%</text><text x="330.0" y="139" text-anchor="middle" class="ax">60%</text><line x1="172.0" x2="172.0" y1="8" y2="124" stroke="#24303c"/><line x1="224.7" x2="224.7" y1="8" y2="124" stroke="#24303c"/><line x1="277.3" x2="277.3" y1="8" y2="124" stroke="#24303c"/><line x1="330.0" x2="330.0" y1="8" y2="124" stroke="#24303c"/><rect x="172.0" y="17.7" width="3.7" height="21.3" rx="2" fill="#c4912a"><title>Index, penny-wide: 1.40 / 1.42: 1.4% lost to the spread</title></rect><text x="166" y="32.3" text-anchor="end" class="lb" fill="#d5dde6">Index, penny-wide: 1.40 / 1.42</text><text x="180.7" y="32.3" class="ax">1.4%</text><rect x="172.0" y="56.3" width="32.9" height="21.3" rx="2" fill="#c4912a"><title>Wider: 1.40 / 1.60: 12.5% lost to the spread</title></rect><text x="166" y="71.0" text-anchor="end" class="lb" fill="#d5dde6">Wider: 1.40 / 1.60</text><text x="209.9" y="71.0" class="ax">12.5%</text><rect x="172.0" y="95.0" width="131.7" height="21.3" rx="2" fill="#c4912a"><title>Thin cheap strike: 0.05 / 0.10: 50.0% lost to the spread</title></rect><text x="166" y="109.6" text-anchor="end" class="lb" fill="#d5dde6">Thin cheap strike: 0.05 / 0.10</text><text x="308.7" y="109.6" class="ax">50.0%</text></svg><figcaption>Buy at the ask, sell straight back at the bid, nothing else changes: this is the loss, as a percent of what you paid. The contract has to gain that much before you are even.</figcaption></figure><!--/chart-->
+  <p>Buy at the ask and sell straight back at the bid, with nothing else changing: you lose the spread. As a share of what you paid, that's small on a busy index contract with a penny-wide quote and large on a cheap or thinly traded one.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">03 · Size</p>
+  <h2>How many contracts a quote is good for</h2>
+  <p>Quotes come with <span class="term">size</span>: how many contracts are offered at that bid or ask. “1.40 × 50” means 50 contracts at 1.40. If the size is 1, the quote may vanish after one small order, and the next price can be noticeably worse.</p>
+  <div class="lv">
+    <div><span>1.40 × 50 / 1.42 × 60</span><span>deep: many contracts at those prices</span></div>
+    <div><span>1.40 × 1 / 1.42 × 1</span><span>thin: one contract each side</span></div>
+  </div>
+</article>
+
+<article class="page">
+  <p class="kicker">04 · Order types</p>
+  <h2>Limit and market orders</h2>
+  <ul>
+    <li>A <span class="term">limit order</span> sets the worst price you'll accept. It may not fill if the market moves away.</li>
+    <li>A <span class="term">market order</span> fills right away at whatever price is available, which on a thin or fast-moving contract can be well past the quote you saw.</li>
+    <li>Fast markets can move the quote in seconds, so a limit at the old price may sit unfilled while the price walks away.</li>
+  </ul>
+</article>
+
+<article class="page">
+  <p class="kicker">05 · Getting out</p>
+  <h2>Exit prices can be worse than entry prices</h2>
+  <p>The bid you saw when you bought isn't promised later. When a same-day contract is falling, buyers step back, sizes shrink, and the spread can widen exactly when you want to sell.</p>
+  <p>Stop orders on options trigger on the option's own quote, which can jump around more than the stock does.</p>
+  <a class="next" href="tape-notes-04.html">Next: Chapter 4 · Reading an options chain →</a>
+</article>
+
+<article class="page">
+  <p class="kicker">Glossary · Chapter 3</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Bid / ask</dt><dd>Best price to sell at / buy at, right now.</dd>
+    <dt>Spread</dt><dd>Ask minus bid: a cost paid on the way in and the way out.</dd>
+    <dt>Size</dt><dd>How many contracts are available at a quoted price.</dd>
+    <dt>Limit order</dt><dd>An order with a worst acceptable price.</dd>
+    <dt>Market order</dt><dd>An order that fills immediately at whatever is available.</dd>
+  </dl>
+</article>
+
+</div>
+<nav class="bar">
+  <button id="prev" type="button" aria-label="Previous page">&larr;</button>
+  <div class="dots" id="dots"></div>
+  <span class="pg" id="pg">1 / 7</span>
+  <button id="next" type="button" aria-label="Next page">&rarr;</button>
+</nav>
+</div>
+<script>
+const pages=[...document.querySelectorAll("article.page")];
+const dots=document.getElementById("dots"),pg=document.getElementById("pg"),prev=document.getElementById("prev"),next=document.getElementById("next");
+let i=0; pages.forEach(()=>dots.appendChild(document.createElement("i")));
+function show(n){i=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,k)=>p.classList.toggle("on",k===i));[...dots.children].forEach((d,k)=>d.classList.toggle("on",k===i));pg.textContent=(i+1)+" / "+pages.length;prev.disabled=i===0;next.disabled=i===pages.length-1;window.scrollTo(0,0);}
+prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();show(i+1)}if(e.key==="ArrowLeft")show(i-1)});
+let x0=null,y0=null;const st=document.querySelector(".stage");
+st.addEventListener("touchstart",e=>{if(e.target.closest("svg"))return;x0=e.changedTouches[0].screenX;y0=e.changedTouches[0].screenY},{passive:true});
+st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].screenX-x0,dy=e.changedTouches[0].screenY-y0;if(Math.abs(dx)>Math.abs(dy)){if(dx<-40)show(i+1);if(dx>40)show(i-1)}x0=null});
+show(0);
+</script>
+<script src="tape-notes-charts.js"></script>
+</body>
+</html>

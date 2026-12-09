@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>0DTE: Dumb Traders Exist</title>
+  <meta name="description" content="Same-day options, explained for the rest of us. Part 1 free from The Options Desk; the full book is on Amazon. Education only, not advice." />
+  <link rel="stylesheet" href="tape-notes.css" />
+  <link rel="stylesheet" href="tape-notes-charts.css" />
+  <style>
+.page.cover{padding:0;overflow:hidden;border:0;background:#0a0f15;min-height:0}
+.cover-img{display:block;width:100%;height:auto}
+.titlepage{text-align:center;padding-top:110px}
+.tp-big{font-size:72px;line-height:1;letter-spacing:-.02em}
+.tp-acr{font-size:21px;margin:10px 0 18px}.tp-acr b{color:var(--gold);font-weight:500}
+.tp-sub{font-style:italic;color:var(--muted)}
+.tp-rule{width:48px;height:1px;background:var(--gold);margin:40px auto 16px}
+.tp-by{font-family:ui-sans-serif,system-ui,sans-serif;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink)}
+.copyright p{font-size:12.5px;line-height:1.45;color:var(--muted)}
+.copyright p b{color:var(--ink);font-weight:600}
+.copyright p.kicker{font-size:10px;line-height:1.2;color:var(--gold);margin-bottom:12px}
+.copyright h3{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:14px 0 4px;font-weight:600}
+.dedication{display:flex;flex-direction:column;justify-content:center;text-align:center;font-style:italic}
+article.page.dedication.on{display:flex}
+.dedication p{font-size:18px}
+.backcover{background:linear-gradient(180deg,#141c26,#0d141c)}
+.backcover h2{font-size:24px}
+.backcover p{font-size:14.5px}
+.bc-foot{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px;margin-top:16px;font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.cover .big{font-size:78px;line-height:1;letter-spacing:-.02em;margin:18px 0 6px}
+.cover .dte{display:flex;justify-content:center;gap:10px;font-size:22px;margin-bottom:22px}
+.cover .dte b{color:var(--gold);font-weight:500}
+.cover-art{width:100%;max-width:300px;margin:6px auto 18px;display:block}
+.cover .sub{font-size:16px;color:var(--muted);font-style:italic;margin-bottom:26px}
+.opener{text-align:left;padding-top:120px}
+.ch-num{font-size:84px;line-height:1;color:#24303c;margin:4px 0 14px}
+.ch-blurb{color:var(--muted)}
+nav.toc{display:flex;flex-direction:column;margin:6px 0 14px}
+nav.toc a{display:flex;gap:12px;align-items:baseline;padding:5px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+nav.toc a span{font-family:ui-sans-serif,system-ui,sans-serif;font-size:11px;color:var(--gold);min-width:20px}
+nav.toc a b{font-weight:500;font-size:15px}
+nav.toc .part{font-family:ui-sans-serif,system-ui,sans-serif;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:12px 0 2px}
+nav.toc .part:first-child{margin-top:0}
+nav.toc a:hover b{color:var(--gold)}
+a.dl{display:block;text-align:center;margin:4px 0 14px;padding:12px;border:1px solid var(--gold);border-radius:10px;color:var(--gold);text-decoration:none;font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px}
+a.dl:hover{background:rgba(201,179,122,.08)}
+a.dl.ghost{border-color:var(--line);color:var(--muted)}
+.print-only{display:none!important}
+a.dl.req{display:block;text-align:center}
+.dl.soon{display:block;text-align:center;margin:4px 0 14px;padding:12px;border:1px dashed var(--line);border-radius:10px;color:var(--muted);font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px}
+svg.lk-ic{width:13px;height:13px;flex:none;fill:none;stroke:var(--dim);stroke-width:1.4}
+svg.lk-ic rect{fill:var(--dim);fill-opacity:.25}
+nav.toc a.locked b{color:var(--muted)}
+nav.toc a.locked svg{margin-left:auto}
+.lk-list{display:flex;flex-direction:column;margin:6px 0 16px}
+.lk{display:flex;gap:12px;align-items:flex-start;padding:9px 2px;border-bottom:1px solid var(--line)}
+.lk>span{font-family:ui-sans-serif,system-ui,sans-serif;font-size:11px;color:var(--gold);min-width:20px;padding-top:3px}
+.lk>div{flex:1}
+.lk b{font-weight:500;font-size:15px}
+.lk p{margin:2px 0 0;font-size:13px;line-height:1.4;color:var(--muted)}
+.lk svg{margin-top:4px}
+.scen h2{margin-bottom:8px}
+p.sq{font-weight:600;color:var(--ink)}
+ol.choices{list-style:none;padding:0;margin:8px 0 14px}
+ol.choices li{display:flex;gap:12px;align-items:baseline;padding:8px 2px;border-bottom:1px solid var(--line)}
+ol.choices li b{font-family:ui-sans-serif,system-ui,sans-serif;font-size:12px;color:var(--gold);min-width:14px}
+h3.fx-h{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:14px 0 4px;font-weight:600}
+.fx{display:grid;grid-template-columns:1fr 1.15fr;gap:2px 10px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.35}
+.fx span{color:var(--muted)}.fx b{font-weight:500;color:var(--ink)}
+.fx i{grid-column:2;font-style:normal;font-size:11px;color:var(--dim)}
+.ans{border-bottom:1px solid var(--line);padding:4px 0 10px;margin-bottom:8px}
+.ans:last-child{border-bottom:0}
+.ans p{font-size:14px;line-height:1.45}
+p.ans-h{font-size:16px;color:var(--ink);margin-bottom:2px}
+p.ans-h span{font-family:ui-sans-serif,system-ui,sans-serif;font-size:11px;color:var(--gold);margin-right:10px}
+p.ans-h b{float:right;font-family:ui-sans-serif,system-ui,sans-serif;color:var(--gold);font-weight:600}
+p.ans-c{font-style:italic;color:var(--muted);margin-top:0}
+p.ans-ref{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.gl-ch{font-family:ui-sans-serif,system-ui,sans-serif;font-size:9.5px;letter-spacing:.08em;color:var(--dim);font-weight:400;margin-left:6px}
+p.fine a{color:var(--muted)}
+.prog{flex:1;height:4px;background:#2a3542;border-radius:2px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--gold);width:0}
+header.top a{color:inherit;text-decoration:none;white-space:nowrap}
+header.top{gap:14px}
+#where{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.toplinks{display:flex;gap:14px}
+@media print{
+  .web-only{display:none!important}
+  .print-only{display:block!important}
+  @page{margin:0}
+  html,body{background:var(--bg)}
+  header.top,nav.bar{display:none}
+  .wrap{max-width:none;min-height:0}
+  .stage{padding:14px 16px}
+  article.page,article.page.cover{display:block !important;break-after:page;break-inside:avoid;min-height:0;border:0;background:transparent}
+  article.page:last-child{break-after:auto}
+  .opener{padding-top:160px}
+  article.page.dedication{display:flex !important;min-height:600px}
+  .page.cover{padding:0 !important}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a href="#contents" id="toc-link">Dumb Traders Exist</a><span id="where"></span></header>
+<div class="stage">
+<article class="page cover" data-ch="0">
+  <img class="cover-img" src="book/cover.jpg" alt="Cover: 0DTE: Dumb Traders Exist. Same-day options, explained for the rest of us. The Options Desk, first edition." />
+</article>
+
+<article class="page titlepage" data-ch="0">
+  <div class="tp-big">0DTE</div>
+  <div class="tp-acr"><span><b>D</b>umb</span> <span><b>T</b>raders</span> <span><b>E</b>xist</span></div>
+  <p class="tp-sub">Same-day options, explained for the rest of us</p>
+  <div class="tp-rule"></div>
+  <p class="tp-by">The Options Desk</p>
+  <p class="fine">First edition · December 2026</p>
+</article>
+
+<article class="page copyright" data-ch="0">
+  <p class="kicker">Copyright and disclosures</p>
+  <p><b>0DTE: Dumb Traders Exist</b><br>Same-day options, explained for the rest of us</p>
+  <p>© 2026 The Options Desk. First edition · December 2026.<br>Free sample: Part 1 (Chapters 1 to 4) and the glossary. Free to read and to share, unchanged, with credit. The full book is sold on Amazon.</p>
+  <h3>Written with AI</h3>
+  <p>This book was written with the help of AI: Claude, an AI model made by Anthropic, drafted the text and charts at the direction of The Options Desk, which is responsible for them. The experience behind it is real: several months of trading 0DTE options on SPY, QQQ and single stocks, with real wins and losses (see About the author). The examples are invented. AI can make mistakes; please tell us if you find one.</p>
+  <h3>Not financial advice</h3>
+  <p>This book is for education and entertainment only. It explains how options work; it does not recommend buying or selling any security or using any strategy, and it is not investment, tax or legal advice. The author is not a registered investment adviser or broker-dealer. Options involve substantial risk and are not suitable for every investor; same-day options can lose their entire value within minutes. Before trading options, read <i>Characteristics and Risks of Standardized Options</i>, the options disclosure document published by the Options Clearing Corporation.</p>
+  <h3>About the charts and examples</h3>
+  <p>Charts marked “Model” are calculated illustrations, not market data or forecasts. Prices, trades and journal entries marked “Example” are invented. Real-data charts carry their date; Chapter 28 pairs real stock prices with model option prices. Past performance does not guarantee future results.</p>
+  <h3>Trademarks</h3>
+  <p>SPY, QQQ, SPX, XSP, VIX and VIX1D are trademarks of their respective owners. This book is not affiliated with or endorsed by them, by any exchange or by any broker.</p>
+</article>
+
+<article class="page dedication" data-ch="0">
+  <p>For everyone who bought the lottery ticket at 2:55.</p>
+  <p class="fine">We've all been there.</p>
+</article>
+
+<article class="page" data-ch="0">
+  <p class="kicker">Before you start</p>
+  <h2>Who this is for</h2>
+  <p>For anyone who has heard about 0DTE (options that expire the same day they're traded) and wants to understand what they are before putting a dollar in. No experience needed: Chapter 1 starts from "what is an option."</p>
+  <p>The title is a joke on us. Most people learn 0DTE by losing money first. This book is the explanation we wish we'd read before that.</p>
+  <p>It explains how the instrument works: prices, time, costs, odds. It never says what to trade or when; there are no setups or signals in here. Chapter 28 shows a process for planning, sizing and exiting whatever you decide.</p>
+  <div class="box"><b>Free sample:</b> Part 1 (Chapters 1 to 4) and the glossary of every term in the book. The full book, all 29 chapters, is on Amazon.</div>
+</article>
+
+<article class="page" data-ch="0" id="contents">
+  <p class="kicker">Contents · 1 of 3</p>
+  <h2>29 chapters</h2>
+  <nav class="toc">
+    <div class="part">Part 1 · The basics</div>
+    <a href="#ch1" data-go="ch1"><span>01</span><b>What you bought</b></a>
+    <a href="#ch2" data-go="ch2"><span>02</span><b>The 0DTE clock</b></a>
+    <a href="#ch3" data-go="ch3"><span>03</span><b>The fill is a tax</b></a>
+    <a href="#ch4" data-go="ch4"><span>04</span><b>Reading an options chain</b></a>
+    <div class="part">Part 2 · Price and time</div>
+    <a class="locked" href="#locked-p2" data-go="locked-p2"><span>05</span><b>Two clocks</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p2" data-go="locked-p2"><span>06</span><b>The expected move</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p2" data-go="locked-p2"><span>07</span><b>Event days</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <div class="part">Part 3 · Structures and the bell</div>
+    <a class="locked" href="#locked-p3" data-go="locked-p3"><span>08</span><b>Spreads</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p3" data-go="locked-p3"><span>09</span><b>Exercise, assignment and settlement</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <div class="part">Part 4 · Your own trades</div>
+    <a class="locked" href="#locked-p4" data-go="locked-p4"><span>10</span><b>Reading a loser</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p4" data-go="locked-p4"><span>11</span><b>Sizing and losing streaks</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p4" data-go="locked-p4"><span>12</span><b>Keeping a journal</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+
+  </nav>
+</article>
+
+<article class="page" data-ch="0">
+  <p class="kicker">Contents · 2 of 3</p>
+  <nav class="toc">
+    <div class="part">Part 5 · The market and the odds</div>
+    <a class="locked" href="#locked-p5" data-go="locked-p5"><span>13</span><b>Key intraday levels</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p5" data-go="locked-p5"><span>14</span><b>Dealer hedging and gamma</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p5" data-go="locked-p5"><span>15</span><b>Who wins and who loses</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <div class="part">Part 6 · The practical desk</div>
+    <a class="locked" href="#locked-p6" data-go="locked-p6"><span>16</span><b>Your first trade, step by step</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p6" data-go="locked-p6"><span>17</span><b>Orders in depth</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p6" data-go="locked-p6"><span>18</span><b>The shape of a session</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p6-2" data-go="locked-p6-2"><span>19</span><b>Breakeven and probability</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p6-2" data-go="locked-p6-2"><span>20</span><b>The greeks together</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p6-2" data-go="locked-p6-2"><span>21</span><b>More structures</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+
+  </nav>
+</article>
+
+<article class="page" data-ch="0">
+  <p class="kicker">Contents · 3 of 3</p>
+  <nav class="toc">
+    <div class="part">Part 7 · Rules, money and the mind</div>
+    <a class="locked" href="#locked-p7" data-go="locked-p7"><span>22</span><b>SPX, SPY, XSP, QQQ, IWM</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p7" data-go="locked-p7"><span>23</span><b>Accounts and rules</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p7" data-go="locked-p7"><span>24</span><b>Taxes and records</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p7-2" data-go="locked-p7-2"><span>25</span><b>Expectancy and risk of ruin</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p7-2" data-go="locked-p7-2"><span>26</span><b>The trader&#x27;s brain</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p7-2" data-go="locked-p7-2"><span>27</span><b>When things break</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <div class="part">Part 8 · Putting it together</div>
+    <a class="locked" href="#locked-p8" data-go="locked-p8"><span>28</span><b>A process, not a signal</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <a class="locked" href="#locked-p8" data-go="locked-p8"><span>29</span><b>Lessons for newcomers</b><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></a>
+    <div class="part">After</div>
+    <a href="#glossary" data-go="glossary"><span>··</span><b>Glossary</b></a>
+    <a href="#end" data-go="end"><span>··</span><b>The end and the PDF</b></a>
+  </nav>
+</article>
+
+<article class="page opener" data-ch="1" id="ch1">
+  <p class="kicker">Chapter 1</p>
+  <div class="ch-num">01</div>
+  <h1>What you bought</h1>
+  <p class="ch-blurb">Start here. What an option is: calls and puts, the strike, expiry, the premium, why one contract means 100 shares, opening and closing a trade, and the most you can lose.</p>
+</article>
+
+<article class="page" data-ch="1">
+  <p class="kicker">Chapter 1 · Start</p>
+  <h1>What you bought</h1>
+  <p>An option is a contract tied to a stock or fund. It is not a cheaper share of that stock: it has its own price, its own deadline, and it can go to zero while the stock barely moves.</p>
+  <p>This is the first chapter. It assumes you have never traded an option.</p>
+</article>
+
+<article class="page" data-ch="1">
+  <p class="kicker">01 · The idea</p>
+  <h2>A contract about a price, with a deadline</h2>
+  <p>An option gives its buyer the right, but not the obligation, to buy or sell 100 shares of something at a set price, the <span class="term">strike</span>, until a set date, the <span class="term">expiration</span>.</p>
+  <p>A <span class="term">call</span> is the right to <b>buy</b> at the strike. A <span class="term">put</span> is the right to <b>sell</b> at the strike. The thing the option is about (SPY, QQQ, a stock) is the <span class="term">underlying</span>.</p>
+  <div class="lv">
+    <div><span><b>Call</b>, 600 strike</span><span>the right to buy at 600</span></div>
+    <div><span><b>Put</b>, 600 strike</span><span>the right to sell at 600</span></div>
+    <div><span>Expiration</span><span>the date the right ends</span></div>
+  </div>
+</article>
+
+<article class="page" data-ch="1">
+  <p class="kicker">02 · Which way</p>
+  <h2>Calls want up, puts want down</h2>
+  <!--chart:callput--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Call vs put at expiration</span><span class="ex-tag">Model · at expiry</span></div><div class="tn-pair"><div><div class="tn-sub">Long 600 call</div><svg viewBox="0 0 175 190" role="img" aria-label="Long 600 call profit and loss at expiry"><line x1="30" x2="167" y1="160.0" y2="160.0" stroke="#24303c" stroke-width="1"/><text x="25" y="163.5" text-anchor="end" class="ax">-10</text><line x1="30" x2="167" y1="123.5" y2="123.5" stroke="#24303c" stroke-width="1"/><text x="25" y="127.0" text-anchor="end" class="ax">-5</text><line x1="30" x2="167" y1="87.0" y2="87.0" stroke="#24303c" stroke-width="1"/><text x="25" y="90.5" text-anchor="end" class="ax">0</text><line x1="30" x2="167" y1="50.5" y2="50.5" stroke="#24303c" stroke-width="1"/><text x="25" y="54.0" text-anchor="end" class="ax">+5</text><line x1="30" x2="167" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="25" y="17.5" text-anchor="end" class="ax">+10</text><text x="30.0" y="175" text-anchor="middle" class="ax">590</text><text x="98.5" y="175" text-anchor="middle" class="ax">600</text><text x="167.0" y="175" text-anchor="middle" class="ax">610</text><path d="M30.0,87.0 L30.0,87.0 L31.7,87.0 L33.4,87.0 L35.1,87.0 L36.9,87.0 L38.6,87.0 L40.3,87.0 L42.0,87.0 L43.7,87.0 L45.4,87.0 L47.1,87.0 L48.8,87.0 L50.5,87.0 L52.3,87.0 L54.0,87.0 L55.7,87.0 L57.4,87.0 L59.1,87.0 L60.8,87.0 L62.5,87.0 L64.2,87.0 L66.0,87.0 L67.7,87.0 L69.4,87.0 L71.1,87.0 L72.8,87.0 L74.5,87.0 L76.2,87.0 L77.9,87.0 L79.7,87.0 L81.4,87.0 L83.1,87.0 L84.8,87.0 L86.5,87.0 L88.2,87.0 L89.9,87.0 L91.7,87.0 L93.4,87.0 L95.1,87.0 L96.8,87.0 L98.5,87.0 L100.2,87.0 L101.9,87.0 L103.6,87.0 L105.4,87.0 L107.1,87.0 L108.8,87.0 L110.5,87.0 L112.2,87.0 L113.9,85.2 L115.6,83.3 L117.3,81.5 L119.0,79.7 L120.8,77.9 L122.5,76.1 L124.2,74.2 L125.9,72.4 L127.6,70.6 L129.3,68.8 L131.0,66.9 L132.8,65.1 L134.5,63.3 L136.2,61.4 L137.9,59.6 L139.6,57.8 L141.3,56.0 L143.0,54.2 L144.7,52.3 L146.4,50.5 L148.2,48.7 L149.9,46.8 L151.6,45.0 L153.3,43.2 L155.0,41.4 L156.7,39.6 L158.4,37.7 L160.2,35.9 L161.9,34.1 L163.6,32.2 L165.3,30.4 L167.0,28.6 L167.0,87.0 Z" fill="#3a8f5c" fill-opacity="0.22" stroke="none"/><path d="M30.0,87.0 L30.0,101.6 L31.7,101.6 L33.4,101.6 L35.1,101.6 L36.9,101.6 L38.6,101.6 L40.3,101.6 L42.0,101.6 L43.7,101.6 L45.4,101.6 L47.1,101.6 L48.8,101.6 L50.5,101.6 L52.3,101.6 L54.0,101.6 L55.7,101.6 L57.4,101.6 L59.1,101.6 L60.8,101.6 L62.5,101.6 L64.2,101.6 L66.0,101.6 L67.7,101.6 L69.4,101.6 L71.1,101.6 L72.8,101.6 L74.5,101.6 L76.2,101.6 L77.9,101.6 L79.7,101.6 L81.4,101.6 L83.1,101.6 L84.8,101.6 L86.5,101.6 L88.2,101.6 L89.9,101.6 L91.7,101.6 L93.4,101.6 L95.1,101.6 L96.8,101.6 L98.5,101.6 L100.2,99.8 L101.9,98.0 L103.6,96.1 L105.4,94.3 L107.1,92.5 L108.8,90.7 L110.5,88.8 L112.2,87.0 L113.9,87.0 L115.6,87.0 L117.3,87.0 L119.0,87.0 L120.8,87.0 L122.5,87.0 L124.2,87.0 L125.9,87.0 L127.6,87.0 L129.3,87.0 L131.0,87.0 L132.8,87.0 L134.5,87.0 L136.2,87.0 L137.9,87.0 L139.6,87.0 L141.3,87.0 L143.0,87.0 L144.7,87.0 L146.4,87.0 L148.2,87.0 L149.9,87.0 L151.6,87.0 L153.3,87.0 L155.0,87.0 L156.7,87.0 L158.4,87.0 L160.2,87.0 L161.9,87.0 L163.6,87.0 L165.3,87.0 L167.0,87.0 L167.0,87.0 Z" fill="#a4483f" fill-opacity="0.22" stroke="none"/><line x1="30" x2="167" y1="87.0" y2="87.0" stroke="#8b9aab" stroke-width="1"/><path d="M30.0,101.6 L31.7,101.6 L33.4,101.6 L35.1,101.6 L36.9,101.6 L38.6,101.6 L40.3,101.6 L42.0,101.6 L43.7,101.6 L45.4,101.6 L47.1,101.6 L48.8,101.6 L50.5,101.6 L52.3,101.6 L54.0,101.6 L55.7,101.6 L57.4,101.6 L59.1,101.6 L60.8,101.6 L62.5,101.6 L64.2,101.6 L66.0,101.6 L67.7,101.6 L69.4,101.6 L71.1,101.6 L72.8,101.6 L74.5,101.6 L76.2,101.6 L77.9,101.6 L79.7,101.6 L81.4,101.6 L83.1,101.6 L84.8,101.6 L86.5,101.6 L88.2,101.6 L89.9,101.6 L91.7,101.6 L93.4,101.6 L95.1,101.6 L96.8,101.6 L98.5,101.6 L100.2,99.8 L101.9,98.0 L103.6,96.1 L105.4,94.3 L107.1,92.5 L108.8,90.7 L110.5,88.8 L112.2,87.0 L113.9,85.2 L115.6,83.3 L117.3,81.5 L119.0,79.7 L120.8,77.9 L122.5,76.1 L124.2,74.2 L125.9,72.4 L127.6,70.6 L129.3,68.8 L131.0,66.9 L132.8,65.1 L134.5,63.3 L136.2,61.4 L137.9,59.6 L139.6,57.8 L141.3,56.0 L143.0,54.2 L144.7,52.3 L146.4,50.5 L148.2,48.7 L149.9,46.8 L151.6,45.0 L153.3,43.2 L155.0,41.4 L156.7,39.6 L158.4,37.7 L160.2,35.9 L161.9,34.1 L163.6,32.2 L165.3,30.4 L167.0,28.6" fill="none" stroke="#4a8be0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="163.6" y="21.3" text-anchor="end" class="lb" fill="#d5dde6">profit</text></svg><script type="application/json" class="tn-data">{"x": ["590", "590.5", "591", "591.5", "592", "592.5", "593", "593.5", "594", "594.5", "595", "595.5", "596", "596.5", "597", "597.5", "598", "598.5", "599", "599.5", "600", "600.5", "601", "601.5", "602", "602.5", "603", "603.5", "604", "604.5", "605", "605.5", "606", "606.5", "607", "607.5", "608", "608.5", "609", "609.5", "610"], "xname": "SPY at 3:00", "series": [{"name": "P/L per share", "color": "#4a8be0", "fmt": "$+", "v": [-2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -1.5, -1.0, -0.5, 0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0]}], "px": [30.0, 167.0], "py": [14, 160]}</script></div><div><div class="tn-sub">Long 600 put</div><svg viewBox="0 0 175 190" role="img" aria-label="Long 600 put profit and loss at expiry"><line x1="30" x2="167" y1="160.0" y2="160.0" stroke="#24303c" stroke-width="1"/><text x="25" y="163.5" text-anchor="end" class="ax">-10</text><line x1="30" x2="167" y1="123.5" y2="123.5" stroke="#24303c" stroke-width="1"/><text x="25" y="127.0" text-anchor="end" class="ax">-5</text><line x1="30" x2="167" y1="87.0" y2="87.0" stroke="#24303c" stroke-width="1"/><text x="25" y="90.5" text-anchor="end" class="ax">0</text><line x1="30" x2="167" y1="50.5" y2="50.5" stroke="#24303c" stroke-width="1"/><text x="25" y="54.0" text-anchor="end" class="ax">+5</text><line x1="30" x2="167" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="25" y="17.5" text-anchor="end" class="ax">+10</text><text x="30.0" y="175" text-anchor="middle" class="ax">590</text><text x="98.5" y="175" text-anchor="middle" class="ax">600</text><text x="167.0" y="175" text-anchor="middle" class="ax">610</text><path d="M30.0,87.0 L30.0,28.6 L31.7,30.4 L33.4,32.2 L35.1,34.1 L36.9,35.9 L38.6,37.7 L40.3,39.6 L42.0,41.4 L43.7,43.2 L45.4,45.0 L47.1,46.8 L48.8,48.7 L50.5,50.5 L52.3,52.3 L54.0,54.2 L55.7,56.0 L57.4,57.8 L59.1,59.6 L60.8,61.4 L62.5,63.3 L64.2,65.1 L66.0,66.9 L67.7,68.8 L69.4,70.6 L71.1,72.4 L72.8,74.2 L74.5,76.1 L76.2,77.9 L77.9,79.7 L79.7,81.5 L81.4,83.3 L83.1,85.2 L84.8,87.0 L86.5,87.0 L88.2,87.0 L89.9,87.0 L91.7,87.0 L93.4,87.0 L95.1,87.0 L96.8,87.0 L98.5,87.0 L100.2,87.0 L101.9,87.0 L103.6,87.0 L105.4,87.0 L107.1,87.0 L108.8,87.0 L110.5,87.0 L112.2,87.0 L113.9,87.0 L115.6,87.0 L117.3,87.0 L119.0,87.0 L120.8,87.0 L122.5,87.0 L124.2,87.0 L125.9,87.0 L127.6,87.0 L129.3,87.0 L131.0,87.0 L132.8,87.0 L134.5,87.0 L136.2,87.0 L137.9,87.0 L139.6,87.0 L141.3,87.0 L143.0,87.0 L144.7,87.0 L146.4,87.0 L148.2,87.0 L149.9,87.0 L151.6,87.0 L153.3,87.0 L155.0,87.0 L156.7,87.0 L158.4,87.0 L160.2,87.0 L161.9,87.0 L163.6,87.0 L165.3,87.0 L167.0,87.0 L167.0,87.0 Z" fill="#3a8f5c" fill-opacity="0.22" stroke="none"/><path d="M30.0,87.0 L30.0,87.0 L31.7,87.0 L33.4,87.0 L35.1,87.0 L36.9,87.0 L38.6,87.0 L40.3,87.0 L42.0,87.0 L43.7,87.0 L45.4,87.0 L47.1,87.0 L48.8,87.0 L50.5,87.0 L52.3,87.0 L54.0,87.0 L55.7,87.0 L57.4,87.0 L59.1,87.0 L60.8,87.0 L62.5,87.0 L64.2,87.0 L66.0,87.0 L67.7,87.0 L69.4,87.0 L71.1,87.0 L72.8,87.0 L74.5,87.0 L76.2,87.0 L77.9,87.0 L79.7,87.0 L81.4,87.0 L83.1,87.0 L84.8,87.0 L86.5,88.8 L88.2,90.7 L89.9,92.5 L91.7,94.3 L93.4,96.1 L95.1,98.0 L96.8,99.8 L98.5,101.6 L100.2,101.6 L101.9,101.6 L103.6,101.6 L105.4,101.6 L107.1,101.6 L108.8,101.6 L110.5,101.6 L112.2,101.6 L113.9,101.6 L115.6,101.6 L117.3,101.6 L119.0,101.6 L120.8,101.6 L122.5,101.6 L124.2,101.6 L125.9,101.6 L127.6,101.6 L129.3,101.6 L131.0,101.6 L132.8,101.6 L134.5,101.6 L136.2,101.6 L137.9,101.6 L139.6,101.6 L141.3,101.6 L143.0,101.6 L144.7,101.6 L146.4,101.6 L148.2,101.6 L149.9,101.6 L151.6,101.6 L153.3,101.6 L155.0,101.6 L156.7,101.6 L158.4,101.6 L160.2,101.6 L161.9,101.6 L163.6,101.6 L165.3,101.6 L167.0,101.6 L167.0,87.0 Z" fill="#a4483f" fill-opacity="0.22" stroke="none"/><line x1="30" x2="167" y1="87.0" y2="87.0" stroke="#8b9aab" stroke-width="1"/><path d="M30.0,28.6 L31.7,30.4 L33.4,32.2 L35.1,34.1 L36.9,35.9 L38.6,37.7 L40.3,39.6 L42.0,41.4 L43.7,43.2 L45.4,45.0 L47.1,46.8 L48.8,48.7 L50.5,50.5 L52.3,52.3 L54.0,54.2 L55.7,56.0 L57.4,57.8 L59.1,59.6 L60.8,61.4 L62.5,63.3 L64.2,65.1 L66.0,66.9 L67.7,68.8 L69.4,70.6 L71.1,72.4 L72.8,74.2 L74.5,76.1 L76.2,77.9 L77.9,79.7 L79.7,81.5 L81.4,83.3 L83.1,85.2 L84.8,87.0 L86.5,88.8 L88.2,90.7 L89.9,92.5 L91.7,94.3 L93.4,96.1 L95.1,98.0 L96.8,99.8 L98.5,101.6 L100.2,101.6 L101.9,101.6 L103.6,101.6 L105.4,101.6 L107.1,101.6 L108.8,101.6 L110.5,101.6 L112.2,101.6 L113.9,101.6 L115.6,101.6 L117.3,101.6 L119.0,101.6 L120.8,101.6 L122.5,101.6 L124.2,101.6 L125.9,101.6 L127.6,101.6 L129.3,101.6 L131.0,101.6 L132.8,101.6 L134.5,101.6 L136.2,101.6 L137.9,101.6 L139.6,101.6 L141.3,101.6 L143.0,101.6 L144.7,101.6 L146.4,101.6 L148.2,101.6 L149.9,101.6 L151.6,101.6 L153.3,101.6 L155.0,101.6 L156.7,101.6 L158.4,101.6 L160.2,101.6 L161.9,101.6 L163.6,101.6 L165.3,101.6 L167.0,101.6" fill="none" stroke="#4a8be0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="33.4" y="21.3" text-anchor="start" class="lb" fill="#d5dde6">profit</text></svg><script type="application/json" class="tn-data">{"x": ["590", "590.5", "591", "591.5", "592", "592.5", "593", "593.5", "594", "594.5", "595", "595.5", "596", "596.5", "597", "597.5", "598", "598.5", "599", "599.5", "600", "600.5", "601", "601.5", "602", "602.5", "603", "603.5", "604", "604.5", "605", "605.5", "606", "606.5", "607", "607.5", "608", "608.5", "609", "609.5", "610"], "xname": "SPY at 3:00", "series": [{"name": "P/L per share", "color": "#4a8be0", "fmt": "$+", "v": [8.0, 7.5, 7.0, 6.5, 6.0, 5.5, 5.0, 4.5, 4.0, 3.5, 3.0, 2.5, 2.0, 1.5, 1.0, 0.5, 0.0, -0.5, -1.0, -1.5, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0]}], "px": [30.0, 167.0], "py": [14, 160]}</script></div></div><figcaption>Bought for $2.00 a share each, held to expiration. The call pays when SPY finishes above 602, the put below 598. In between, both lose some or all of the $2.00.</figcaption></figure><!--/chart-->
+  <p>If SPY ends above 600, the right to buy at 600 is worth something: you could buy below the market. If SPY ends below 600, the right to sell at 600 is worth something. Whichever side ends up worthless expires at zero.</p>
+  <div class="box"><b>Yield:</b> the payoff only counts the price at expiry. Before then the option also carries time value, which Chapter 2 covers.</div>
+</article>
+
+<article class="page" data-ch="1">
+  <p class="kicker">03 · The premium</p>
+  <h2>What you pay, and the 100-share multiplier</h2>
+  <!--chart:multiplier--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Reading an option price</span><span class="ex-tag">Infographic</span></div><svg viewBox="0 0 360 176" role="img" aria-label="A $2.00 premium times 100 shares is $200 per contract; three contracts put $600 at risk."><rect x="4.0" y="4" width="174.0" height="80" rx="8" fill="#1a222b" stroke="#24303c" stroke-width="1"/><text x="91.0" y="38" text-anchor="middle" fill="#d5dde6" style="font-family:Georgia,serif;font-size:24px">$2.00</text><text x="91.0" y="58" text-anchor="middle" class="lb" fill="#d5dde6">premium on the screen</text><text x="91.0" y="73" text-anchor="middle" class="ax">per share</text><rect x="182.0" y="4" width="174.0" height="80" rx="8" fill="#1a222b" stroke="#24303c" stroke-width="1"/><text x="269.0" y="38" text-anchor="middle" fill="#d5dde6" style="font-family:Georgia,serif;font-size:24px">× 100</text><text x="269.0" y="58" text-anchor="middle" class="lb" fill="#d5dde6">shares per contract</text><text x="269.0" y="73" text-anchor="middle" class="ax">standard contract</text><rect x="4.0" y="90" width="174.0" height="80" rx="8" fill="#1a222b" stroke="#c4912a" stroke-width="2"/><text x="91.0" y="124" text-anchor="middle" fill="#d5dde6" style="font-family:Georgia,serif;font-size:24px">= $200</text><text x="91.0" y="144" text-anchor="middle" class="lb" fill="#d5dde6">cost of one contract</text><text x="91.0" y="159" text-anchor="middle" class="ax">plus fees</text><rect x="182.0" y="90" width="174.0" height="80" rx="8" fill="#1a222b" stroke="#24303c" stroke-width="1"/><text x="269.0" y="124" text-anchor="middle" fill="#d5dde6" style="font-family:Georgia,serif;font-size:24px">× 3</text><text x="269.0" y="144" text-anchor="middle" class="lb" fill="#d5dde6">contracts</text><text x="269.0" y="159" text-anchor="middle" class="ax">= $600 at risk</text></svg><figcaption>Quotes are per share. One contract is 100 shares, so multiply by 100 for the real cost, and by the number of contracts for the most a buyer can lose.</figcaption></figure><!--/chart-->
+  <p>The price of an option is its <span class="term">premium</span>, quoted per share. One standard contract covers 100 shares, so a premium of $2.00 costs $200 per contract, plus any fees.</p>
+  <p>Every price on an options screen is per share. Multiply by 100 for what actually leaves the account.</p>
+</article>
+
+<article class="page" data-ch="1">
+  <p class="kicker">04 · Strike and price</p>
+  <h2>In, at, or out of the money</h2>
+  <!--chart:moneyness--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Strikes below the price vs above it</span><span class="ex-tag">Example · invented numbers</span></div><svg viewBox="0 0 360 118" role="img" aria-label="Strike ladder: strikes below 600 are in the money for calls and out for puts; strikes above 600 the reverse."><line x1="12.0" x2="348.0" y1="44.0" y2="44.0" stroke="#8b9aab" stroke-width="1"/><rect x="12.0" y="20.0" width="168.0" height="48.0" fill="#3a8f5c" fill-opacity="0.14"/><rect x="180.0" y="20.0" width="168.0" height="48.0" fill="#a4483f" fill-opacity="0.12"/><line x1="60.0" x2="60.0" y1="39.0" y2="49.0" stroke="#8b9aab" stroke-width="1.5"/><text x="60.0" y="81.6" text-anchor="middle" class="ax" fill="#8b9aab">590</text><line x1="120.0" x2="120.0" y1="39.0" y2="49.0" stroke="#8b9aab" stroke-width="1.5"/><text x="120.0" y="81.6" text-anchor="middle" class="ax" fill="#8b9aab">595</text><line x1="180.0" x2="180.0" y1="39.0" y2="49.0" stroke="#8b9aab" stroke-width="1.5"/><text x="180.0" y="81.6" text-anchor="middle" class="ax" fill="#8b9aab">600</text><line x1="240.0" x2="240.0" y1="39.0" y2="49.0" stroke="#8b9aab" stroke-width="1.5"/><text x="240.0" y="81.6" text-anchor="middle" class="ax" fill="#8b9aab">605</text><line x1="300.0" x2="300.0" y1="39.0" y2="49.0" stroke="#8b9aab" stroke-width="1.5"/><text x="300.0" y="81.6" text-anchor="middle" class="ax" fill="#8b9aab">610</text><line x1="180.0" x2="180.0" y1="12.0" y2="72.0" stroke="#c4912a" stroke-width="2"/><text x="180.0" y="11.0" text-anchor="middle" class="lb" fill="#d5dde6">SPY 600</text><text x="96.0" y="35.2" text-anchor="middle" class="lb" fill="#d5dde6">calls here: in the money</text><text x="96.0" y="59.2" text-anchor="middle" class="lb" fill="#8b9aab">puts here: out of the money</text><text x="264.0" y="35.2" text-anchor="middle" class="lb" fill="#8b9aab">calls here: out of the money</text><text x="264.0" y="59.2" text-anchor="middle" class="lb" fill="#d5dde6">puts here: in the money</text></svg><figcaption>The strike nearest the price (600) is at the money for both.</figcaption></figure><!--/chart-->
+  <p>A call is <span class="term">in the money</span> (ITM) when the stock is above its strike; a put when the stock is below it. The strike closest to the current price is <span class="term">at the money</span> (ATM). The rest are <span class="term">out of the money</span> (OTM): they have no value yet beyond time and possibility.</p>
+</article>
+
+<article class="page" data-ch="1">
+  <p class="kicker">05 · Opening and closing</p>
+  <h2>Four kinds of order</h2>
+  <div class="lv">
+    <div><span><b>Buy to open</b></span><span>you buy a contract and now own it</span></div>
+    <div><span><b>Sell to close</b></span><span>you sell it back and are out</span></div>
+    <div><span><b>Sell to open</b></span><span>you sell (write) a contract you don't own</span></div>
+    <div><span><b>Buy to close</b></span><span>you buy it back to end that obligation</span></div>
+  </div>
+  <p>Most beginners buy to open and sell to close: they buy a call or put, then sell it later, hopefully for more. Almost nobody who buys an option actually uses it to buy or sell shares; they sell the contract itself.</p>
+  <p>Selling to open is called <span class="term">writing</span> an option. The writer collects the premium and takes on the obligation; Chapter 2 shows why that can lose far more than the premium.</p>
+</article>
+
+<article class="page" data-ch="1">
+  <p class="kicker">06 · What you can lose</p>
+  <h2>In dollars, not percent</h2>
+  <p>When you buy a call or put, the most you can lose is what you paid: premium × 100 × number of contracts, plus fees. A $2.00 contract bought 3 times can lose at most $600.</p>
+  <p>That loss is common. A contract that finishes out of the money at expiry is worth nothing: −100%.</p>
+  <p>If you hold an in-the-money contract to the very end, it can be exercised into 100 shares per contract. One SPY call at a 600 strike becomes about $60,000 of SPY. Brokers often sell such positions before the close if the account can't cover that.</p>
+  <div class="box"><b>Yield:</b> buyers can lose up to 100% of what they paid. Writers who don't hedge can lose much more.</div>
+</article>
+
+<article class="page" data-ch="1">
+  <p class="kicker">07 · Before your first trade</p>
+  <h2>What brokers require</h2>
+  <ul>
+    <li><b>Approval.</b> Brokers grant options <span class="term">trading levels</span>. Buying calls and puts is usually a lower level than spreads, and selling uncovered options is the highest.</li>
+    <li><b>The day-trading rule.</b> For years, four or more day trades in five business days made a US margin account a <span class="term">pattern day trader</span> account, which needed $25,000. On June 4, 2026 FINRA replaced that rule with <span class="term">intraday margin</span> standards: no day-trade count and no $25,000 minimum. Brokers have until October 20, 2027 to switch, so some still apply the old rule; check yours.</li>
+    <li><b>Cash accounts</b> were never subject to it, but you can only trade with settled cash; option trades settle the next business day.</li>
+  </ul>
+  <p>Chapter 2 is where the 0DTE part starts: what changes when the expiration is today.</p>
+</article>
+
+<article class="page" data-ch="1">
+  <p class="kicker">Glossary · Chapter 1</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Strike</dt><dd>The price the option lets you buy at (call) or sell at (put).</dd>
+    <dt>Expiration</dt><dd>The date the option stops existing.</dd>
+    <dt>Call / put</dt><dd>The right to buy / to sell 100 shares at the strike.</dd>
+    <dt>Underlying</dt><dd>The stock or fund the option is about.</dd>
+    <dt>Premium</dt><dd>The option's price, per share. ×100 for one contract.</dd>
+    <dt>In / at / out of the money</dt><dd>Whether the option would be worth anything if it expired right now.</dd>
+    <dt>Writing</dt><dd>Selling an option you don't own (sell to open).</dd>
+    <dt>Trading levels</dt><dd>Your broker's permission tiers for options.</dd>
+    <dt>Pattern day trader</dt><dd>The old US rule: 4+ day trades in 5 business days in a margin account required $25,000. Replaced June 4, 2026; brokers may phase in until Oct 20, 2027.</dd>
+    <dt>Intraday margin</dt><dd>The standard that replaced the pattern day trader rule in 2026: margin is checked during the day, not by counting day trades.</dd>
+  </dl>
+</article>
+
+<article class="page opener" data-ch="2" id="ch2">
+  <p class="kicker">Chapter 2</p>
+  <div class="ch-num">02</div>
+  <h1>The 0DTE clock</h1>
+  <p class="ch-blurb">What changes when the option expires today: intrinsic and extrinsic value, what happens at the bell, delta and gamma, time decay, implied volatility, and buyer vs. seller risk.</p>
+</article>
+
+<article class="page" data-ch="2">
+  <p class="kicker">Chapter 2 · Start</p>
+  <h1>The 0DTE clock</h1>
+  <p>“0DTE” means zero days to expiration: an option bought on the day it expires. SPY and QQQ list a new expiration every weekday, so every session has its own same-day contracts.</p>
+  <p>Everything from Chapter 1 still applies. What changes is speed: the contract has hours to live, not weeks.</p>
+</article>
+
+<article class="page" data-ch="2">
+  <p class="kicker">01 · One session</p>
+  <h2>From the open to the bell</h2>
+  <!--chart:life--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">The life of a same-day trade</span><span class="ex-tag">Infographic</span></div><svg viewBox="0 0 360 376" role="img" aria-label="Timeline of a same-day option trade"><circle cx="26" cy="28" r="16" fill="#1c242e" stroke="#c4912a" stroke-width="2"/><text x="26" y="32" text-anchor="middle" class="ax" fill="#d5dde6">8:30</text><line x1="26" x2="26" y1="46" y2="82" stroke="#24303c" stroke-width="2"/><text x="54" y="26" class="lb" fill="#d5dde6" style="font-size:14px">Market opens</text><text x="54" y="44" class="ax">a new set of same-day contracts</text><circle cx="26" cy="102" r="16" fill="#1c242e" stroke="#c4912a" stroke-width="2"/><text x="26" y="106" text-anchor="middle" class="ax" fill="#d5dde6">Entry</text><line x1="26" x2="26" y1="120" y2="156" stroke="#24303c" stroke-width="2"/><text x="54" y="100" class="lb" fill="#d5dde6" style="font-size:14px">Buy at the ask</text><text x="54" y="118" class="ax">pay the spread once</text><circle cx="26" cy="176" r="16" fill="#1c242e" stroke="#c4912a" stroke-width="2"/><text x="26" y="180" text-anchor="middle" class="ax" fill="#d5dde6">Hold</text><line x1="26" x2="26" y1="194" y2="230" stroke="#24303c" stroke-width="2"/><text x="54" y="174" class="lb" fill="#d5dde6" style="font-size:14px">Two clocks run</text><text x="54" y="192" class="ax">price moves, time decays</text><circle cx="26" cy="250" r="16" fill="#1c242e" stroke="#c4912a" stroke-width="2"/><text x="26" y="254" text-anchor="middle" class="ax" fill="#d5dde6">Exit</text><line x1="26" x2="26" y1="268" y2="304" stroke="#24303c" stroke-width="2"/><text x="54" y="248" class="lb" fill="#d5dde6" style="font-size:14px">Sell at the bid</text><text x="54" y="266" class="ax">pay the spread again</text><circle cx="26" cy="324" r="16" fill="#1c242e" stroke="#c4912a" stroke-width="2"/><text x="26" y="328" text-anchor="middle" class="ax" fill="#d5dde6">3:00</text><text x="54" y="322" class="lb" fill="#d5dde6" style="font-size:14px">Expiry</text><text x="54" y="340" class="ax">worth intrinsic value or nothing</text></svg><figcaption>Every 0DTE trade passes through these five steps, in this order.</figcaption></figure><!--/chart-->
+  <p>A same-day SPY or QQQ contract trades for about six and a half hours, until the 3:00 PM CT close. At that moment it is worth only how far it is in the money, or nothing.</p>
+</article>
+
+<article class="page" data-ch="2">
+  <p class="kicker">02 · Two kinds of value</p>
+  <h2>Intrinsic and extrinsic</h2>
+  <p>Premium = <span class="term">intrinsic value</span> + <span class="term">extrinsic value</span>. A 590 call with SPY at 600 is $10 in the money: that's intrinsic. Anything it costs above $10 is extrinsic, the price of time and uncertainty.</p>
+  <!--chart:split--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">What the premium is made of, at 10:00 CT</span><span class="ex-tag">Model · illustrative</span></div><div class="tn-legend"><span><i style="background:#4a8be0"></i>Intrinsic</span><span><i style="background:#c4912a"></i>Extrinsic</span></div><svg viewBox="0 0 360 150" role="img" aria-label="Stacked bars: the 590 call is mostly intrinsic value, the 600 and 608 calls are all extrinsic."><text x="94.0" y="139" text-anchor="middle" class="ax">$0</text><text x="178.0" y="139" text-anchor="middle" class="ax">$4</text><text x="262.0" y="139" text-anchor="middle" class="ax">$8</text><text x="346.0" y="139" text-anchor="middle" class="ax">$12</text><line x1="94.0" x2="94.0" y1="8" y2="124" stroke="#24303c"/><line x1="178.0" x2="178.0" y1="8" y2="124" stroke="#24303c"/><line x1="262.0" x2="262.0" y1="8" y2="124" stroke="#24303c"/><line x1="346.0" x2="346.0" y1="8" y2="124" stroke="#24303c"/><rect x="94.0" y="17.7" width="209.0" height="21.3" rx="2" fill="#4a8be0"><title>Intrinsic $10.00</title></rect><rect x="305.0" y="17.7" width="2.0" height="21.3" rx="2" fill="#c4912a"><title>Extrinsic $0.04</title></rect><text x="88" y="32.3" text-anchor="end" class="lb" fill="#d5dde6">590 call (in)</text><text x="309.8" y="32.3" class="ax">$10.04</text><rect x="94.0" y="56.3" width="41.7" height="21.3" rx="2" fill="#c4912a"><title>Extrinsic $1.98</title></rect><text x="88" y="71.0" text-anchor="end" class="lb" fill="#d5dde6">600 call (at)</text><text x="140.7" y="71.0" class="ax">$1.98</text><rect x="94.0" y="95.0" width="2.5" height="21.3" rx="2" fill="#c4912a"><title>Extrinsic $0.12</title></rect><text x="88" y="109.6" text-anchor="end" class="lb" fill="#d5dde6">608 call (out)</text><text x="101.5" y="109.6" class="ax">$0.12</text></svg><figcaption>With SPY at 600 and five hours left. Blue is intrinsic (how far in the money), gold is extrinsic (time and uncertainty). The out-of-the-money call is all extrinsic, so by 3:00 it has to go to zero unless the stock moves.</figcaption></figure><!--/chart-->
+  <div class="box"><b>Yield:</b> at expiration, extrinsic value is always zero. On a 0DTE contract it has to disappear within hours.</div>
+</article>
+
+<article class="page" data-ch="2">
+  <p class="kicker">03 · At the bell</p>
+  <h2>What happens at 3:00 CT</h2>
+  <ul>
+    <li><b>Out of the money:</b> expires worthless. The buyer loses the whole premium.</li>
+    <li><b>In the money:</b> worth its intrinsic value, and can be exercised into shares (Chapter 1, section 06; the details are in Chapter 9).</li>
+    <li><b>Right at the strike:</b> a few cents decide between worth something and worth nothing.</li>
+  </ul>
+  <!--chart:payoff--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Long 600 call at expiry, bought for $2.00</span><span class="ex-tag">Model · illustrative</span></div><svg viewBox="0 0 360 190" role="img" aria-label="Long 600 call profit and loss at expiry"><line x1="30" x2="352" y1="160.0" y2="160.0" stroke="#24303c" stroke-width="1"/><text x="25" y="163.5" text-anchor="end" class="ax">-10</text><line x1="30" x2="352" y1="123.5" y2="123.5" stroke="#24303c" stroke-width="1"/><text x="25" y="127.0" text-anchor="end" class="ax">-5</text><line x1="30" x2="352" y1="87.0" y2="87.0" stroke="#24303c" stroke-width="1"/><text x="25" y="90.5" text-anchor="end" class="ax">0</text><line x1="30" x2="352" y1="50.5" y2="50.5" stroke="#24303c" stroke-width="1"/><text x="25" y="54.0" text-anchor="end" class="ax">+5</text><line x1="30" x2="352" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="25" y="17.5" text-anchor="end" class="ax">+10</text><text x="30.0" y="175" text-anchor="middle" class="ax">590</text><text x="191.0" y="175" text-anchor="middle" class="ax">600</text><text x="352.0" y="175" text-anchor="middle" class="ax">610</text><path d="M30.0,87.0 L30.0,87.0 L34.0,87.0 L38.0,87.0 L42.1,87.0 L46.1,87.0 L50.1,87.0 L54.1,87.0 L58.2,87.0 L62.2,87.0 L66.2,87.0 L70.2,87.0 L74.3,87.0 L78.3,87.0 L82.3,87.0 L86.3,87.0 L90.4,87.0 L94.4,87.0 L98.4,87.0 L102.5,87.0 L106.5,87.0 L110.5,87.0 L114.5,87.0 L118.6,87.0 L122.6,87.0 L126.6,87.0 L130.6,87.0 L134.7,87.0 L138.7,87.0 L142.7,87.0 L146.7,87.0 L150.8,87.0 L154.8,87.0 L158.8,87.0 L162.8,87.0 L166.8,87.0 L170.9,87.0 L174.9,87.0 L178.9,87.0 L182.9,87.0 L187.0,87.0 L191.0,87.0 L195.0,87.0 L199.1,87.0 L203.1,87.0 L207.1,87.0 L211.1,87.0 L215.1,87.0 L219.2,87.0 L223.2,87.0 L227.2,85.2 L231.2,83.3 L235.3,81.5 L239.3,79.7 L243.3,77.9 L247.4,76.1 L251.4,74.2 L255.4,72.4 L259.4,70.6 L263.4,68.8 L267.5,66.9 L271.5,65.1 L275.5,63.3 L279.6,61.4 L283.6,59.6 L287.6,57.8 L291.6,56.0 L295.6,54.2 L299.7,52.3 L303.7,50.5 L307.7,48.7 L311.8,46.8 L315.8,45.0 L319.8,43.2 L323.8,41.4 L327.9,39.6 L331.9,37.7 L335.9,35.9 L339.9,34.1 L343.9,32.2 L348.0,30.4 L352.0,28.6 L352.0,87.0 Z" fill="#3a8f5c" fill-opacity="0.22" stroke="none"/><path d="M30.0,87.0 L30.0,101.6 L34.0,101.6 L38.0,101.6 L42.1,101.6 L46.1,101.6 L50.1,101.6 L54.1,101.6 L58.2,101.6 L62.2,101.6 L66.2,101.6 L70.2,101.6 L74.3,101.6 L78.3,101.6 L82.3,101.6 L86.3,101.6 L90.4,101.6 L94.4,101.6 L98.4,101.6 L102.5,101.6 L106.5,101.6 L110.5,101.6 L114.5,101.6 L118.6,101.6 L122.6,101.6 L126.6,101.6 L130.6,101.6 L134.7,101.6 L138.7,101.6 L142.7,101.6 L146.7,101.6 L150.8,101.6 L154.8,101.6 L158.8,101.6 L162.8,101.6 L166.8,101.6 L170.9,101.6 L174.9,101.6 L178.9,101.6 L182.9,101.6 L187.0,101.6 L191.0,101.6 L195.0,99.8 L199.1,98.0 L203.1,96.1 L207.1,94.3 L211.1,92.5 L215.1,90.7 L219.2,88.8 L223.2,87.0 L227.2,87.0 L231.2,87.0 L235.3,87.0 L239.3,87.0 L243.3,87.0 L247.4,87.0 L251.4,87.0 L255.4,87.0 L259.4,87.0 L263.4,87.0 L267.5,87.0 L271.5,87.0 L275.5,87.0 L279.6,87.0 L283.6,87.0 L287.6,87.0 L291.6,87.0 L295.6,87.0 L299.7,87.0 L303.7,87.0 L307.7,87.0 L311.8,87.0 L315.8,87.0 L319.8,87.0 L323.8,87.0 L327.9,87.0 L331.9,87.0 L335.9,87.0 L339.9,87.0 L343.9,87.0 L348.0,87.0 L352.0,87.0 L352.0,87.0 Z" fill="#a4483f" fill-opacity="0.22" stroke="none"/><line x1="30" x2="352" y1="87.0" y2="87.0" stroke="#8b9aab" stroke-width="1"/><path d="M30.0,101.6 L34.0,101.6 L38.0,101.6 L42.1,101.6 L46.1,101.6 L50.1,101.6 L54.1,101.6 L58.2,101.6 L62.2,101.6 L66.2,101.6 L70.2,101.6 L74.3,101.6 L78.3,101.6 L82.3,101.6 L86.3,101.6 L90.4,101.6 L94.4,101.6 L98.4,101.6 L102.5,101.6 L106.5,101.6 L110.5,101.6 L114.5,101.6 L118.6,101.6 L122.6,101.6 L126.6,101.6 L130.6,101.6 L134.7,101.6 L138.7,101.6 L142.7,101.6 L146.7,101.6 L150.8,101.6 L154.8,101.6 L158.8,101.6 L162.8,101.6 L166.8,101.6 L170.9,101.6 L174.9,101.6 L178.9,101.6 L182.9,101.6 L187.0,101.6 L191.0,101.6 L195.0,99.8 L199.1,98.0 L203.1,96.1 L207.1,94.3 L211.1,92.5 L215.1,90.7 L219.2,88.8 L223.2,87.0 L227.2,85.2 L231.2,83.3 L235.3,81.5 L239.3,79.7 L243.3,77.9 L247.4,76.1 L251.4,74.2 L255.4,72.4 L259.4,70.6 L263.4,68.8 L267.5,66.9 L271.5,65.1 L275.5,63.3 L279.6,61.4 L283.6,59.6 L287.6,57.8 L291.6,56.0 L295.6,54.2 L299.7,52.3 L303.7,50.5 L307.7,48.7 L311.8,46.8 L315.8,45.0 L319.8,43.2 L323.8,41.4 L327.9,39.6 L331.9,37.7 L335.9,35.9 L339.9,34.1 L343.9,32.2 L348.0,30.4 L352.0,28.6" fill="none" stroke="#4a8be0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="223.2" cy="87.0" r="4" fill="#4a8be0" stroke="#141a21" stroke-width="2"/><text x="229.6" y="79.0" text-anchor="start" class="lb" fill="#d5dde6">breakeven 602</text><text x="94.4" y="117.6" text-anchor="middle" class="lb" fill="#8b9aab">max loss: the $2.00 paid</text><text x="343.9" y="21.3" text-anchor="end" class="lb" fill="#d5dde6">profit</text></svg><script type="application/json" class="tn-data">{"x": ["590", "590.5", "591", "591.5", "592", "592.5", "593", "593.5", "594", "594.5", "595", "595.5", "596", "596.5", "597", "597.5", "598", "598.5", "599", "599.5", "600", "600.5", "601", "601.5", "602", "602.5", "603", "603.5", "604", "604.5", "605", "605.5", "606", "606.5", "607", "607.5", "608", "608.5", "609", "609.5", "610"], "xname": "SPY at 3:00", "series": [{"name": "P/L per share", "color": "#4a8be0", "fmt": "$+", "v": [-2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -1.5, -1.0, -0.5, 0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0]}], "px": [30.0, 352.0], "py": [14, 160]}</script><figcaption></figcaption></figure><!--/chart-->
+</article>
+
+<article class="page" data-ch="2">
+  <p class="kicker">04 · Delta and gamma</p>
+  <h2>Why small moves cause big swings</h2>
+  <p><span class="term">Delta</span> is roughly how much the premium moves for each $1 the stock moves. At the money it's about 0.50; deep in the money near 1.00; far out of the money near 0.</p>
+  <p><span class="term">Gamma</span> is how fast delta changes. With minutes left, the gap between “in” and “out” is tiny, so delta can jump from 0.2 to 0.8 on a small move.</p>
+  <!--chart:delta--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Delta of a 600 call: the same strike, three times of day</span><span class="ex-tag">Model · illustrative</span></div><div class="tn-legend"><span><i style="background:#4a8be0"></i>6.5 hours left</span><span><i style="background:#c4912a"></i>1 hour left</span><span><i style="background:#a070dc"></i>10 minutes left</span></div><svg viewBox="0 0 360 210" role="img" aria-label="Delta versus SPY price; with 10 minutes left the curve is nearly a vertical step at 600."><line x1="40" x2="346" y1="180.0" y2="180.0" stroke="#24303c" stroke-width="1"/><text x="35" y="183.5" text-anchor="end" class="ax">0.00</text><line x1="40" x2="346" y1="138.5" y2="138.5" stroke="#24303c" stroke-width="1"/><text x="35" y="142.0" text-anchor="end" class="ax">0.25</text><line x1="40" x2="346" y1="97.0" y2="97.0" stroke="#24303c" stroke-width="1"/><text x="35" y="100.5" text-anchor="end" class="ax">0.50</text><line x1="40" x2="346" y1="55.5" y2="55.5" stroke="#24303c" stroke-width="1"/><text x="35" y="59.0" text-anchor="end" class="ax">0.75</text><line x1="40" x2="346" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="35" y="17.5" text-anchor="end" class="ax">1.00</text><text x="40.0" y="195" text-anchor="middle" class="ax">594</text><text x="116.5" y="195" text-anchor="middle" class="ax">597</text><text x="193.0" y="195" text-anchor="middle" class="ax">600</text><text x="269.5" y="195" text-anchor="middle" class="ax">603</text><text x="346.0" y="195" text-anchor="middle" class="ax">606</text><path d="M40.0,156.0 L42.6,155.3 L45.1,154.6 L47.6,153.9 L50.2,153.2 L52.8,152.4 L55.3,151.7 L57.9,150.9 L60.4,150.2 L62.9,149.4 L65.5,148.6 L68.1,147.8 L70.6,147.0 L73.1,146.1 L75.7,145.3 L78.2,144.4 L80.8,143.6 L83.4,142.7 L85.9,141.8 L88.4,140.9 L91.0,140.0 L93.6,139.1 L96.1,138.1 L98.6,137.2 L101.2,136.2 L103.8,135.3 L106.3,134.3 L108.9,133.3 L111.4,132.3 L113.9,131.3 L116.5,130.3 L119.1,129.3 L121.6,128.2 L124.1,127.2 L126.7,126.1 L129.2,125.1 L131.8,124.0 L134.4,122.9 L136.9,121.8 L139.4,120.7 L142.0,119.6 L144.6,118.5 L147.1,117.4 L149.6,116.3 L152.2,115.2 L154.8,114.0 L157.3,112.9 L159.9,111.8 L162.4,110.6 L164.9,109.5 L167.5,108.3 L170.1,107.2 L172.6,106.0 L175.1,104.9 L177.7,103.7 L180.2,102.5 L182.8,101.4 L185.4,100.2 L187.9,99.0 L190.4,97.9 L193.0,96.7 L195.6,95.5 L198.1,94.4 L200.6,93.2 L203.2,92.0 L205.8,90.9 L208.3,89.7 L210.9,88.5 L213.4,87.4 L215.9,86.2 L218.5,85.1 L221.1,83.9 L223.6,82.8 L226.1,81.7 L228.7,80.5 L231.2,79.4 L233.8,78.3 L236.4,77.2 L238.9,76.1 L241.4,75.0 L244.0,73.9 L246.6,72.8 L249.1,71.7 L251.6,70.6 L254.2,69.5 L256.8,68.5 L259.3,67.4 L261.9,66.4 L264.4,65.4 L266.9,64.3 L269.5,63.3 L272.1,62.3 L274.6,61.3 L277.1,60.3 L279.7,59.4 L282.2,58.4 L284.8,57.5 L287.4,56.5 L289.9,55.6 L292.4,54.7 L295.0,53.8 L297.6,52.9 L300.1,52.0 L302.6,51.1 L305.2,50.2 L307.8,49.4 L310.3,48.5 L312.9,47.7 L315.4,46.9 L317.9,46.1 L320.5,45.3 L323.1,44.5 L325.6,43.8 L328.1,43.0 L330.7,42.3 L333.2,41.5 L335.8,40.8 L338.4,40.1 L340.9,39.4 L343.4,38.8 L346.0,38.1" fill="none" stroke="#4a8be0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M40.0,179.4 L42.6,179.4 L45.1,179.3 L47.6,179.2 L50.2,179.0 L52.8,178.9 L55.3,178.8 L57.9,178.6 L60.4,178.4 L62.9,178.2 L65.5,178.0 L68.1,177.8 L70.6,177.5 L73.1,177.2 L75.7,176.8 L78.2,176.5 L80.8,176.1 L83.4,175.6 L85.9,175.2 L88.4,174.6 L91.0,174.1 L93.6,173.5 L96.1,172.8 L98.6,172.1 L101.2,171.3 L103.8,170.5 L106.3,169.6 L108.9,168.6 L111.4,167.6 L113.9,166.5 L116.5,165.3 L119.1,164.1 L121.6,162.8 L124.1,161.4 L126.7,159.9 L129.2,158.4 L131.8,156.7 L134.4,155.0 L136.9,153.2 L139.4,151.4 L142.0,149.4 L144.6,147.4 L147.1,145.3 L149.6,143.1 L152.2,140.8 L154.8,138.4 L157.3,136.0 L159.9,133.6 L162.4,131.0 L164.9,128.4 L167.5,125.7 L170.1,123.0 L172.6,120.2 L175.1,117.4 L177.7,114.5 L180.2,111.7 L182.8,108.7 L185.4,105.8 L187.9,102.8 L190.4,99.9 L193.0,96.9 L195.6,93.9 L198.1,90.9 L200.6,88.0 L203.2,85.0 L205.8,82.1 L208.3,79.2 L210.9,76.4 L213.4,73.6 L215.9,70.8 L218.5,68.1 L221.1,65.4 L223.6,62.8 L226.1,60.3 L228.7,57.8 L231.2,55.4 L233.8,53.1 L236.4,50.9 L238.9,48.7 L241.4,46.6 L244.0,44.6 L246.6,42.6 L249.1,40.8 L251.6,39.0 L254.2,37.3 L256.8,35.7 L259.3,34.1 L261.9,32.7 L264.4,31.3 L266.9,30.0 L269.5,28.8 L272.1,27.6 L274.6,26.5 L277.1,25.5 L279.7,24.5 L282.2,23.6 L284.8,22.8 L287.4,22.0 L289.9,21.3 L292.4,20.7 L295.0,20.0 L297.6,19.5 L300.1,18.9 L302.6,18.5 L305.2,18.0 L307.8,17.6 L310.3,17.2 L312.9,16.9 L315.4,16.6 L317.9,16.3 L320.5,16.1 L323.1,15.8 L325.6,15.6 L328.1,15.5 L330.7,15.3 L333.2,15.1 L335.8,15.0 L338.4,14.9 L340.9,14.8 L343.4,14.7 L346.0,14.6" fill="none" stroke="#c4912a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M40.0,180.0 L42.6,180.0 L45.1,180.0 L47.6,180.0 L50.2,180.0 L52.8,180.0 L55.3,180.0 L57.9,180.0 L60.4,180.0 L62.9,180.0 L65.5,180.0 L68.1,180.0 L70.6,180.0 L73.1,180.0 L75.7,180.0 L78.2,180.0 L80.8,180.0 L83.4,180.0 L85.9,180.0 L88.4,180.0 L91.0,180.0 L93.6,180.0 L96.1,180.0 L98.6,180.0 L101.2,180.0 L103.8,180.0 L106.3,180.0 L108.9,180.0 L111.4,180.0 L113.9,179.9 L116.5,179.9 L119.1,179.9 L121.6,179.8 L124.1,179.8 L126.7,179.7 L129.2,179.5 L131.8,179.3 L134.4,179.1 L136.9,178.7 L139.4,178.3 L142.0,177.7 L144.6,177.0 L147.1,176.1 L149.6,174.9 L152.2,173.5 L154.8,171.8 L157.3,169.8 L159.9,167.4 L162.4,164.6 L164.9,161.3 L167.5,157.5 L170.1,153.3 L172.6,148.6 L175.1,143.4 L177.7,137.8 L180.2,131.7 L182.8,125.2 L185.4,118.5 L187.9,111.4 L190.4,104.2 L193.0,96.9 L195.6,89.7 L198.1,82.5 L200.6,75.5 L203.2,68.7 L205.8,62.3 L208.3,56.2 L210.9,50.6 L213.4,45.4 L215.9,40.7 L218.5,36.5 L221.1,32.7 L223.6,29.5 L226.1,26.6 L228.7,24.2 L231.2,22.2 L233.8,20.5 L236.4,19.1 L238.9,18.0 L241.4,17.0 L244.0,16.3 L246.6,15.7 L249.1,15.3 L251.6,14.9 L254.2,14.7 L256.8,14.5 L259.3,14.4 L261.9,14.2 L264.4,14.2 L266.9,14.1 L269.5,14.1 L272.1,14.1 L274.6,14.0 L277.1,14.0 L279.7,14.0 L282.2,14.0 L284.8,14.0 L287.4,14.0 L289.9,14.0 L292.4,14.0 L295.0,14.0 L297.6,14.0 L300.1,14.0 L302.6,14.0 L305.2,14.0 L307.8,14.0 L310.3,14.0 L312.9,14.0 L315.4,14.0 L317.9,14.0 L320.5,14.0 L323.1,14.0 L325.6,14.0 L328.1,14.0 L330.7,14.0 L333.2,14.0 L335.8,14.0 L338.4,14.0 L340.9,14.0 L343.4,14.0 L346.0,14.0" fill="none" stroke="#a070dc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><script type="application/json" class="tn-data">{"x": ["594.0", "594.4", "594.8", "595.2", "595.6", "596.0", "596.4", "596.8", "597.2", "597.6", "598.0", "598.4", "598.8", "599.2", "599.6", "600.0", "600.4", "600.8", "601.2", "601.6", "602.0", "602.4", "602.8", "603.2", "603.6", "604.0", "604.4", "604.8", "605.2", "605.6", "606.0"], "xname": "SPY", "series": [{"name": "6.5 hours left", "color": "#4a8be0", "fmt": "", "v": [0.14, 0.16, 0.18, 0.2, 0.22, 0.24, 0.26, 0.29, 0.31, 0.34, 0.36, 0.39, 0.42, 0.45, 0.47, 0.5, 0.53, 0.56, 0.59, 0.61, 0.64, 0.67, 0.69, 0.71, 0.74, 0.76, 0.78, 0.8, 0.82, 0.84, 0.85]}, {"name": "1 hour left", "color": "#c4912a", "fmt": "", "v": [0.0, 0.01, 0.01, 0.02, 0.02, 0.04, 0.05, 0.07, 0.1, 0.14, 0.18, 0.24, 0.3, 0.36, 0.43, 0.5, 0.57, 0.64, 0.71, 0.76, 0.82, 0.86, 0.9, 0.92, 0.95, 0.96, 0.98, 0.98, 0.99, 0.99, 1.0]}, {"name": "10 minutes left", "color": "#a070dc", "fmt": "", "v": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.01, 0.04, 0.09, 0.19, 0.33, 0.5, 0.67, 0.81, 0.91, 0.96, 0.99, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]}], "px": [40.0, 346.0], "py": [14, 180]}</script><figcaption>Delta is how much the premium moves per $1 in SPY. With hours left it changes gently. With minutes left it jumps from near 0 to near 1 across a dollar or two: that steepness is gamma.</figcaption></figure><!--/chart-->
+</article>
+
+<article class="page" data-ch="2">
+  <p class="kicker">05 · Theta</p>
+  <h2>Time decay speeds up into the close</h2>
+  <p><span class="term">Theta</span> is how much value an option loses as time passes, all else equal. For a same-day contract, all of its extrinsic value must reach zero by 3:00, so the decay is slow in the morning and steep in the last hour.</p>
+  <!--chart:decay--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Value of an at-the-money 0DTE call if the stock never moves</span><span class="ex-tag">Model · illustrative</span></div><svg viewBox="0 0 360 210" role="img" aria-label="Premium of a 600 call with the stock pinned at 600 falls from about 2.26 at the open to 0 at 3:00, slowly at first and fastest in the last hour."><line x1="40" x2="346" y1="180.0" y2="180.0" stroke="#24303c" stroke-width="1"/><text x="35" y="183.5" text-anchor="end" class="ax">$0</text><line x1="40" x2="346" y1="146.8" y2="146.8" stroke="#24303c" stroke-width="1"/><text x="35" y="150.3" text-anchor="end" class="ax">$0.50</text><line x1="40" x2="346" y1="113.6" y2="113.6" stroke="#24303c" stroke-width="1"/><text x="35" y="117.1" text-anchor="end" class="ax">$1.00</text><line x1="40" x2="346" y1="80.4" y2="80.4" stroke="#24303c" stroke-width="1"/><text x="35" y="83.9" text-anchor="end" class="ax">$1.50</text><line x1="40" x2="346" y1="47.2" y2="47.2" stroke="#24303c" stroke-width="1"/><text x="35" y="50.7" text-anchor="end" class="ax">$2.00</text><line x1="40" x2="346" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="35" y="17.5" text-anchor="end" class="ax">$2.50</text><text x="40.0" y="195" text-anchor="middle" class="ax">8:30</text><text x="110.6" y="195" text-anchor="middle" class="ax">10:00</text><text x="204.8" y="195" text-anchor="middle" class="ax">12:00</text><text x="298.9" y="195" text-anchor="middle" class="ax">2:00</text><text x="346.0" y="195" text-anchor="middle" class="ax">3:00</text><path d="M40.0,180.0 L40.0,29.8 L42.4,30.4 L44.7,31.0 L47.1,31.6 L49.4,32.1 L51.8,32.7 L54.1,33.3 L56.5,33.9 L58.8,34.5 L61.2,35.1 L63.5,35.7 L65.9,36.3 L68.2,36.9 L70.6,37.5 L73.0,38.1 L75.3,38.7 L77.7,39.4 L80.0,40.0 L82.4,40.6 L84.7,41.2 L87.1,41.9 L89.4,42.5 L91.8,43.1 L94.1,43.7 L96.5,44.4 L98.8,45.0 L101.2,45.7 L103.6,46.3 L105.9,47.0 L108.3,47.6 L110.6,48.3 L113.0,48.9 L115.3,49.6 L117.7,50.3 L120.0,50.9 L122.4,51.6 L124.7,52.3 L127.1,53.0 L129.4,53.7 L131.8,54.3 L134.2,55.0 L136.5,55.7 L138.9,56.4 L141.2,57.1 L143.6,57.8 L145.9,58.6 L148.3,59.3 L150.6,60.0 L153.0,60.7 L155.3,61.5 L157.7,62.2 L160.0,62.9 L162.4,63.7 L164.8,64.4 L167.1,65.2 L169.5,65.9 L171.8,66.7 L174.2,67.5 L176.5,68.2 L178.9,69.0 L181.2,69.8 L183.6,70.6 L185.9,71.4 L188.3,72.2 L190.6,73.0 L193.0,73.8 L195.4,74.6 L197.7,75.5 L200.1,76.3 L202.4,77.1 L204.8,78.0 L207.1,78.8 L209.5,79.7 L211.8,80.6 L214.2,81.4 L216.5,82.3 L218.9,83.2 L221.2,84.1 L223.6,85.0 L226.0,85.9 L228.3,86.9 L230.7,87.8 L233.0,88.7 L235.4,89.7 L237.7,90.7 L240.1,91.6 L242.4,92.6 L244.8,93.6 L247.1,94.6 L249.5,95.7 L251.8,96.7 L254.2,97.7 L256.6,98.8 L258.9,99.9 L261.3,101.0 L263.6,102.1 L266.0,103.2 L268.3,104.3 L270.7,105.5 L273.0,106.7 L275.4,107.9 L277.7,109.1 L280.1,110.3 L282.4,111.6 L284.8,112.8 L287.2,114.1 L289.5,115.5 L291.9,116.8 L294.2,118.2 L296.6,119.6 L298.9,121.1 L301.3,122.6 L303.6,124.1 L306.0,125.7 L308.3,127.3 L310.7,129.0 L313.0,130.7 L315.4,132.5 L317.8,134.4 L320.1,136.3 L322.5,138.3 L324.8,140.5 L327.2,142.7 L329.5,145.2 L331.9,147.7 L334.2,150.5 L336.6,153.7 L338.9,157.2 L341.3,161.4 L343.6,166.8 L346.0,180.0 L346.0,180.0 Z" fill="#c4912a" fill-opacity="0.1" stroke="none"/><path d="M40.0,29.8 L42.4,30.4 L44.7,31.0 L47.1,31.6 L49.4,32.1 L51.8,32.7 L54.1,33.3 L56.5,33.9 L58.8,34.5 L61.2,35.1 L63.5,35.7 L65.9,36.3 L68.2,36.9 L70.6,37.5 L73.0,38.1 L75.3,38.7 L77.7,39.4 L80.0,40.0 L82.4,40.6 L84.7,41.2 L87.1,41.9 L89.4,42.5 L91.8,43.1 L94.1,43.7 L96.5,44.4 L98.8,45.0 L101.2,45.7 L103.6,46.3 L105.9,47.0 L108.3,47.6 L110.6,48.3 L113.0,48.9 L115.3,49.6 L117.7,50.3 L120.0,50.9 L122.4,51.6 L124.7,52.3 L127.1,53.0 L129.4,53.7 L131.8,54.3 L134.2,55.0 L136.5,55.7 L138.9,56.4 L141.2,57.1 L143.6,57.8 L145.9,58.6 L148.3,59.3 L150.6,60.0 L153.0,60.7 L155.3,61.5 L157.7,62.2 L160.0,62.9 L162.4,63.7 L164.8,64.4 L167.1,65.2 L169.5,65.9 L171.8,66.7 L174.2,67.5 L176.5,68.2 L178.9,69.0 L181.2,69.8 L183.6,70.6 L185.9,71.4 L188.3,72.2 L190.6,73.0 L193.0,73.8 L195.4,74.6 L197.7,75.5 L200.1,76.3 L202.4,77.1 L204.8,78.0 L207.1,78.8 L209.5,79.7 L211.8,80.6 L214.2,81.4 L216.5,82.3 L218.9,83.2 L221.2,84.1 L223.6,85.0 L226.0,85.9 L228.3,86.9 L230.7,87.8 L233.0,88.7 L235.4,89.7 L237.7,90.7 L240.1,91.6 L242.4,92.6 L244.8,93.6 L247.1,94.6 L249.5,95.7 L251.8,96.7 L254.2,97.7 L256.6,98.8 L258.9,99.9 L261.3,101.0 L263.6,102.1 L266.0,103.2 L268.3,104.3 L270.7,105.5 L273.0,106.7 L275.4,107.9 L277.7,109.1 L280.1,110.3 L282.4,111.6 L284.8,112.8 L287.2,114.1 L289.5,115.5 L291.9,116.8 L294.2,118.2 L296.6,119.6 L298.9,121.1 L301.3,122.6 L303.6,124.1 L306.0,125.7 L308.3,127.3 L310.7,129.0 L313.0,130.7 L315.4,132.5 L317.8,134.4 L320.1,136.3 L322.5,138.3 L324.8,140.5 L327.2,142.7 L329.5,145.2 L331.9,147.7 L334.2,150.5 L336.6,153.7 L338.9,157.2 L341.3,161.4 L343.6,166.8 L346.0,180.0" fill="none" stroke="#c4912a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="40.0" cy="29.8" r="4" fill="#c4912a" stroke="#141a21" stroke-width="2"/><text x="45.6" y="21.8" text-anchor="start" class="lb" fill="#d5dde6">$2.26 at the open</text><circle cx="204.8" cy="78.0" r="4" fill="#c4912a" stroke="#141a21" stroke-width="2"/><text x="204.8" y="69.0" text-anchor="middle" class="lb" fill="#d5dde6">$1.54 at noon</text><circle cx="298.9" cy="121.1" r="4" fill="#c4912a" stroke="#141a21" stroke-width="2"/><text x="298.9" y="112.1" text-anchor="end" class="lb" fill="#d5dde6">$0.89 at 2:00</text></svg><script type="application/json" class="tn-data">{"x": ["8:30", "8:36", "8:42", "8:48", "8:54", "9:00", "9:06", "9:12", "9:18", "9:24", "9:30", "9:36", "9:42", "9:48", "9:54", "10:00", "10:06", "10:12", "10:18", "10:24", "10:30", "10:36", "10:42", "10:48", "10:54", "11:00", "11:06", "11:12", "11:18", "11:24", "11:30", "11:36", "11:42", "11:48", "11:54", "12:00", "12:06", "12:12", "12:18", "12:24", "12:30", "12:36", "12:42", "12:48", "12:54", "1:00", "1:06", "1:12", "1:18", "1:24", "1:30", "1:36", "1:42", "1:48", "1:54", "2:00", "2:06", "2:12", "2:18", "2:24", "2:30", "2:36", "2:42", "2:48", "2:54", "3:00"], "series": [{"name": "600 call", "color": "#c4912a", "fmt": "$", "v": [2.26, 2.24, 2.23, 2.21, 2.19, 2.17, 2.15, 2.14, 2.12, 2.1, 2.08, 2.06, 2.04, 2.02, 2.0, 1.98, 1.96, 1.94, 1.92, 1.9, 1.88, 1.86, 1.84, 1.82, 1.8, 1.77, 1.75, 1.73, 1.71, 1.68, 1.66, 1.64, 1.61, 1.59, 1.56, 1.54, 1.51, 1.48, 1.46, 1.43, 1.4, 1.37, 1.35, 1.32, 1.29, 1.25, 1.22, 1.19, 1.16, 1.12, 1.09, 1.05, 1.01, 0.97, 0.93, 0.89, 0.84, 0.79, 0.74, 0.69, 0.63, 0.56, 0.49, 0.4, 0.28, 0]}], "px": [40.0, 346.0], "py": [14, 180]}</script><figcaption>Stock pinned at 600 all day, 600-strike call, 15% implied volatility. Half the value is still there at noon; most of it disappears after 2:00.</figcaption></figure><!--/chart-->
+</article>
+
+<article class="page" data-ch="2">
+  <p class="kicker">06 · Implied volatility</p>
+  <h2>The price of uncertainty</h2>
+  <p><span class="term">Implied volatility</span> (IV) is how big a move the market is pricing in. Before scheduled news (a Fed decision, inflation data) it rises, and options get more expensive. Once the news is out it usually drops: the <span class="term">IV crush</span>.</p>
+  <!--chart:iv--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">The same 600 call, priced on three different mornings</span><span class="ex-tag">Model · illustrative</span></div><svg viewBox="0 0 360 150" role="img" aria-label="Bar chart of an at-the-money call's premium at 12%, 25% and 14% implied volatility."><text x="140.0" y="139" text-anchor="middle" class="ax">$0</text><text x="185.0" y="139" text-anchor="middle" class="ax">$1</text><text x="230.0" y="139" text-anchor="middle" class="ax">$2</text><text x="275.0" y="139" text-anchor="middle" class="ax">$3</text><text x="320.0" y="139" text-anchor="middle" class="ax">$4</text><line x1="140.0" x2="140.0" y1="8" y2="124" stroke="#24303c"/><line x1="185.0" x2="185.0" y1="8" y2="124" stroke="#24303c"/><line x1="230.0" x2="230.0" y1="8" y2="124" stroke="#24303c"/><line x1="275.0" x2="275.0" y1="8" y2="124" stroke="#24303c"/><line x1="320.0" x2="320.0" y1="8" y2="124" stroke="#24303c"/><rect x="140.0" y="17.7" width="81.4" height="21.3" rx="2" fill="#c4912a"><title>Quiet day, 12% IV: $1.81</title></rect><text x="134" y="32.3" text-anchor="end" class="lb" fill="#d5dde6">Quiet day, 12% IV</text><text x="226.4" y="32.3" class="ax">$1.81</text><rect x="140.0" y="56.3" width="169.6" height="21.3" rx="2" fill="#c4912a"><title>Event morning, 25% IV: $3.77</title></rect><text x="134" y="71.0" text-anchor="end" class="lb" fill="#d5dde6">Event morning, 25% IV</text><text x="314.6" y="71.0" class="ax">$3.77</text><rect x="140.0" y="95.0" width="83.3" height="21.3" rx="2" fill="#c4912a"><title>After the news, 14% IV: $1.85</title></rect><text x="134" y="109.6" text-anchor="end" class="lb" fill="#d5dde6">After the news, 14% IV</text><text x="228.3" y="109.6" class="ax">$1.85</text></svg><figcaption>SPY at 600 each time. On an event morning the same contract costs about twice as much. Once the news is out (here 10:00 CT, volatility back to 14%), the price can drop sharply even if SPY hasn't moved: the IV crush.</figcaption></figure><!--/chart-->
+</article>
+
+<article class="page" data-ch="2">
+  <p class="kicker">07 · Cheap contracts</p>
+  <h2>Why out-of-the-money options cost pennies</h2>
+  <p>A far out-of-the-money contract is cheap because it will most likely expire worthless. The model below shows the chance of each call finishing in the money; the price under each bar is what the market charges for that chance.</p>
+  <!--chart:otm--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Cheaper strikes, smaller chances</span><span class="ex-tag">Model · illustrative</span></div><svg viewBox="0 0 360 200" role="img" aria-label="Model chance to finish in the money falls from 50% at the 600 strike to about 2% at 610."><line x1="34" x2="346" y1="156.0" y2="156.0" stroke="#24303c" stroke-width="1"/><text x="29" y="159.5" text-anchor="end" class="ax">0%</text><line x1="34" x2="346" y1="108.7" y2="108.7" stroke="#24303c" stroke-width="1"/><text x="29" y="112.2" text-anchor="end" class="ax">20%</text><line x1="34" x2="346" y1="61.3" y2="61.3" stroke="#24303c" stroke-width="1"/><text x="29" y="64.8" text-anchor="end" class="ax">40%</text><line x1="34" x2="346" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="29" y="17.5" text-anchor="end" class="ax">60%</text><rect x="43.9" y="38.1" width="32.2" height="117.9" rx="3" fill="#4a8be0"><title>600 call: $1.98, model chance to finish in the money 50%</title></rect><text x="60.0" y="33.1" text-anchor="middle" class="ax">50%</text><text x="60.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">600</text><text x="60.0" y="184" text-anchor="middle" class="ax">$1.98</text><rect x="95.9" y="74.9" width="32.2" height="81.1" rx="3" fill="#4a8be0"><title>602 call: $1.15, model chance to finish in the money 34%</title></rect><text x="112.0" y="69.9" text-anchor="middle" class="ax">34%</text><text x="112.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">602</text><text x="112.0" y="184" text-anchor="middle" class="ax">$1.15</text><rect x="147.9" y="106.3" width="32.2" height="49.7" rx="3" fill="#4a8be0"><title>604 call: $0.60, model chance to finish in the money 21%</title></rect><text x="164.0" y="101.3" text-anchor="middle" class="ax">21%</text><text x="164.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">604</text><text x="164.0" y="184" text-anchor="middle" class="ax">$0.60</text><rect x="199.9" y="129.0" width="32.2" height="27.0" rx="3" fill="#4a8be0"><title>606 call: $0.28, model chance to finish in the money 11%</title></rect><text x="216.0" y="124.0" text-anchor="middle" class="ax">11%</text><text x="216.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">606</text><text x="216.0" y="184" text-anchor="middle" class="ax">$0.28</text><rect x="251.9" y="143.1" width="32.2" height="12.9" rx="3" fill="#4a8be0"><title>608 call: $0.12, model chance to finish in the money 5%</title></rect><text x="268.0" y="138.1" text-anchor="middle" class="ax">5%</text><text x="268.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">608</text><text x="268.0" y="184" text-anchor="middle" class="ax">$0.12</text><rect x="303.9" y="150.6" width="32.2" height="5.4" rx="3" fill="#4a8be0"><title>610 call: $0.04, model chance to finish in the money 2%</title></rect><text x="320.0" y="145.6" text-anchor="middle" class="ax">2%</text><text x="320.0" y="170" text-anchor="middle" class="lb" fill="#d5dde6">610</text><text x="320.0" y="184" text-anchor="middle" class="ax">$0.04</text></svg><figcaption>Calls at 10:00 CT with SPY at 600. Bars: the model's chance the call finishes in the money at 3:00. Under each strike: its price. The $0.04 contract is cheap because about 98 times in 100 it expires worthless.</figcaption></figure><!--/chart-->
+  <div class="box"><b>Yield:</b> a low price is not low risk. A $0.04 contract loses 100% as easily as a $4 one.</div>
+</article>
+
+<article class="page" data-ch="2">
+  <p class="kicker">08 · Buyer vs. writer</p>
+  <h2>Defined risk and undefined risk</h2>
+  <!--chart:buysell--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Buyer vs writer of the 600 call</span><span class="ex-tag">Model · at expiry</span></div><div class="tn-pair"><div><div class="tn-sub">Long 600 call</div><svg viewBox="0 0 175 190" role="img" aria-label="Long 600 call profit and loss at expiry"><line x1="30" x2="167" y1="160.0" y2="160.0" stroke="#24303c" stroke-width="1"/><text x="25" y="163.5" text-anchor="end" class="ax">-10</text><line x1="30" x2="167" y1="123.5" y2="123.5" stroke="#24303c" stroke-width="1"/><text x="25" y="127.0" text-anchor="end" class="ax">-5</text><line x1="30" x2="167" y1="87.0" y2="87.0" stroke="#24303c" stroke-width="1"/><text x="25" y="90.5" text-anchor="end" class="ax">0</text><line x1="30" x2="167" y1="50.5" y2="50.5" stroke="#24303c" stroke-width="1"/><text x="25" y="54.0" text-anchor="end" class="ax">+5</text><line x1="30" x2="167" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="25" y="17.5" text-anchor="end" class="ax">+10</text><text x="30.0" y="175" text-anchor="middle" class="ax">590</text><text x="98.5" y="175" text-anchor="middle" class="ax">600</text><text x="167.0" y="175" text-anchor="middle" class="ax">610</text><path d="M30.0,87.0 L30.0,87.0 L31.7,87.0 L33.4,87.0 L35.1,87.0 L36.9,87.0 L38.6,87.0 L40.3,87.0 L42.0,87.0 L43.7,87.0 L45.4,87.0 L47.1,87.0 L48.8,87.0 L50.5,87.0 L52.3,87.0 L54.0,87.0 L55.7,87.0 L57.4,87.0 L59.1,87.0 L60.8,87.0 L62.5,87.0 L64.2,87.0 L66.0,87.0 L67.7,87.0 L69.4,87.0 L71.1,87.0 L72.8,87.0 L74.5,87.0 L76.2,87.0 L77.9,87.0 L79.7,87.0 L81.4,87.0 L83.1,87.0 L84.8,87.0 L86.5,87.0 L88.2,87.0 L89.9,87.0 L91.7,87.0 L93.4,87.0 L95.1,87.0 L96.8,87.0 L98.5,87.0 L100.2,87.0 L101.9,87.0 L103.6,87.0 L105.4,87.0 L107.1,87.0 L108.8,87.0 L110.5,87.0 L112.2,87.0 L113.9,85.2 L115.6,83.3 L117.3,81.5 L119.0,79.7 L120.8,77.9 L122.5,76.1 L124.2,74.2 L125.9,72.4 L127.6,70.6 L129.3,68.8 L131.0,66.9 L132.8,65.1 L134.5,63.3 L136.2,61.4 L137.9,59.6 L139.6,57.8 L141.3,56.0 L143.0,54.2 L144.7,52.3 L146.4,50.5 L148.2,48.7 L149.9,46.8 L151.6,45.0 L153.3,43.2 L155.0,41.4 L156.7,39.6 L158.4,37.7 L160.2,35.9 L161.9,34.1 L163.6,32.2 L165.3,30.4 L167.0,28.6 L167.0,87.0 Z" fill="#3a8f5c" fill-opacity="0.22" stroke="none"/><path d="M30.0,87.0 L30.0,101.6 L31.7,101.6 L33.4,101.6 L35.1,101.6 L36.9,101.6 L38.6,101.6 L40.3,101.6 L42.0,101.6 L43.7,101.6 L45.4,101.6 L47.1,101.6 L48.8,101.6 L50.5,101.6 L52.3,101.6 L54.0,101.6 L55.7,101.6 L57.4,101.6 L59.1,101.6 L60.8,101.6 L62.5,101.6 L64.2,101.6 L66.0,101.6 L67.7,101.6 L69.4,101.6 L71.1,101.6 L72.8,101.6 L74.5,101.6 L76.2,101.6 L77.9,101.6 L79.7,101.6 L81.4,101.6 L83.1,101.6 L84.8,101.6 L86.5,101.6 L88.2,101.6 L89.9,101.6 L91.7,101.6 L93.4,101.6 L95.1,101.6 L96.8,101.6 L98.5,101.6 L100.2,99.8 L101.9,98.0 L103.6,96.1 L105.4,94.3 L107.1,92.5 L108.8,90.7 L110.5,88.8 L112.2,87.0 L113.9,87.0 L115.6,87.0 L117.3,87.0 L119.0,87.0 L120.8,87.0 L122.5,87.0 L124.2,87.0 L125.9,87.0 L127.6,87.0 L129.3,87.0 L131.0,87.0 L132.8,87.0 L134.5,87.0 L136.2,87.0 L137.9,87.0 L139.6,87.0 L141.3,87.0 L143.0,87.0 L144.7,87.0 L146.4,87.0 L148.2,87.0 L149.9,87.0 L151.6,87.0 L153.3,87.0 L155.0,87.0 L156.7,87.0 L158.4,87.0 L160.2,87.0 L161.9,87.0 L163.6,87.0 L165.3,87.0 L167.0,87.0 L167.0,87.0 Z" fill="#a4483f" fill-opacity="0.22" stroke="none"/><line x1="30" x2="167" y1="87.0" y2="87.0" stroke="#8b9aab" stroke-width="1"/><path d="M30.0,101.6 L31.7,101.6 L33.4,101.6 L35.1,101.6 L36.9,101.6 L38.6,101.6 L40.3,101.6 L42.0,101.6 L43.7,101.6 L45.4,101.6 L47.1,101.6 L48.8,101.6 L50.5,101.6 L52.3,101.6 L54.0,101.6 L55.7,101.6 L57.4,101.6 L59.1,101.6 L60.8,101.6 L62.5,101.6 L64.2,101.6 L66.0,101.6 L67.7,101.6 L69.4,101.6 L71.1,101.6 L72.8,101.6 L74.5,101.6 L76.2,101.6 L77.9,101.6 L79.7,101.6 L81.4,101.6 L83.1,101.6 L84.8,101.6 L86.5,101.6 L88.2,101.6 L89.9,101.6 L91.7,101.6 L93.4,101.6 L95.1,101.6 L96.8,101.6 L98.5,101.6 L100.2,99.8 L101.9,98.0 L103.6,96.1 L105.4,94.3 L107.1,92.5 L108.8,90.7 L110.5,88.8 L112.2,87.0 L113.9,85.2 L115.6,83.3 L117.3,81.5 L119.0,79.7 L120.8,77.9 L122.5,76.1 L124.2,74.2 L125.9,72.4 L127.6,70.6 L129.3,68.8 L131.0,66.9 L132.8,65.1 L134.5,63.3 L136.2,61.4 L137.9,59.6 L139.6,57.8 L141.3,56.0 L143.0,54.2 L144.7,52.3 L146.4,50.5 L148.2,48.7 L149.9,46.8 L151.6,45.0 L153.3,43.2 L155.0,41.4 L156.7,39.6 L158.4,37.7 L160.2,35.9 L161.9,34.1 L163.6,32.2 L165.3,30.4 L167.0,28.6" fill="none" stroke="#4a8be0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="163.6" y="21.3" text-anchor="end" class="lb" fill="#d5dde6">profit</text></svg><script type="application/json" class="tn-data">{"x": ["590", "590.5", "591", "591.5", "592", "592.5", "593", "593.5", "594", "594.5", "595", "595.5", "596", "596.5", "597", "597.5", "598", "598.5", "599", "599.5", "600", "600.5", "601", "601.5", "602", "602.5", "603", "603.5", "604", "604.5", "605", "605.5", "606", "606.5", "607", "607.5", "608", "608.5", "609", "609.5", "610"], "xname": "SPY at 3:00", "series": [{"name": "P/L per share", "color": "#4a8be0", "fmt": "$+", "v": [-2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -1.5, -1.0, -0.5, 0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0]}], "px": [30.0, 167.0], "py": [14, 160]}</script></div><div><div class="tn-sub">Short 600 call</div><svg viewBox="0 0 175 190" role="img" aria-label="Short 600 call profit and loss at expiry"><line x1="30" x2="167" y1="160.0" y2="160.0" stroke="#24303c" stroke-width="1"/><text x="25" y="163.5" text-anchor="end" class="ax">-10</text><line x1="30" x2="167" y1="123.5" y2="123.5" stroke="#24303c" stroke-width="1"/><text x="25" y="127.0" text-anchor="end" class="ax">-5</text><line x1="30" x2="167" y1="87.0" y2="87.0" stroke="#24303c" stroke-width="1"/><text x="25" y="90.5" text-anchor="end" class="ax">0</text><line x1="30" x2="167" y1="50.5" y2="50.5" stroke="#24303c" stroke-width="1"/><text x="25" y="54.0" text-anchor="end" class="ax">+5</text><line x1="30" x2="167" y1="14.0" y2="14.0" stroke="#24303c" stroke-width="1"/><text x="25" y="17.5" text-anchor="end" class="ax">+10</text><text x="30.0" y="175" text-anchor="middle" class="ax">590</text><text x="98.5" y="175" text-anchor="middle" class="ax">600</text><text x="167.0" y="175" text-anchor="middle" class="ax">610</text><path d="M30.0,87.0 L30.0,72.4 L31.7,72.4 L33.4,72.4 L35.1,72.4 L36.9,72.4 L38.6,72.4 L40.3,72.4 L42.0,72.4 L43.7,72.4 L45.4,72.4 L47.1,72.4 L48.8,72.4 L50.5,72.4 L52.3,72.4 L54.0,72.4 L55.7,72.4 L57.4,72.4 L59.1,72.4 L60.8,72.4 L62.5,72.4 L64.2,72.4 L66.0,72.4 L67.7,72.4 L69.4,72.4 L71.1,72.4 L72.8,72.4 L74.5,72.4 L76.2,72.4 L77.9,72.4 L79.7,72.4 L81.4,72.4 L83.1,72.4 L84.8,72.4 L86.5,72.4 L88.2,72.4 L89.9,72.4 L91.7,72.4 L93.4,72.4 L95.1,72.4 L96.8,72.4 L98.5,72.4 L100.2,74.2 L101.9,76.1 L103.6,77.9 L105.4,79.7 L107.1,81.5 L108.8,83.3 L110.5,85.2 L112.2,87.0 L113.9,87.0 L115.6,87.0 L117.3,87.0 L119.0,87.0 L120.8,87.0 L122.5,87.0 L124.2,87.0 L125.9,87.0 L127.6,87.0 L129.3,87.0 L131.0,87.0 L132.8,87.0 L134.5,87.0 L136.2,87.0 L137.9,87.0 L139.6,87.0 L141.3,87.0 L143.0,87.0 L144.7,87.0 L146.4,87.0 L148.2,87.0 L149.9,87.0 L151.6,87.0 L153.3,87.0 L155.0,87.0 L156.7,87.0 L158.4,87.0 L160.2,87.0 L161.9,87.0 L163.6,87.0 L165.3,87.0 L167.0,87.0 L167.0,87.0 Z" fill="#3a8f5c" fill-opacity="0.22" stroke="none"/><path d="M30.0,87.0 L30.0,87.0 L31.7,87.0 L33.4,87.0 L35.1,87.0 L36.9,87.0 L38.6,87.0 L40.3,87.0 L42.0,87.0 L43.7,87.0 L45.4,87.0 L47.1,87.0 L48.8,87.0 L50.5,87.0 L52.3,87.0 L54.0,87.0 L55.7,87.0 L57.4,87.0 L59.1,87.0 L60.8,87.0 L62.5,87.0 L64.2,87.0 L66.0,87.0 L67.7,87.0 L69.4,87.0 L71.1,87.0 L72.8,87.0 L74.5,87.0 L76.2,87.0 L77.9,87.0 L79.7,87.0 L81.4,87.0 L83.1,87.0 L84.8,87.0 L86.5,87.0 L88.2,87.0 L89.9,87.0 L91.7,87.0 L93.4,87.0 L95.1,87.0 L96.8,87.0 L98.5,87.0 L100.2,87.0 L101.9,87.0 L103.6,87.0 L105.4,87.0 L107.1,87.0 L108.8,87.0 L110.5,87.0 L112.2,87.0 L113.9,88.8 L115.6,90.7 L117.3,92.5 L119.0,94.3 L120.8,96.1 L122.5,98.0 L124.2,99.8 L125.9,101.6 L127.6,103.4 L129.3,105.2 L131.0,107.1 L132.8,108.9 L134.5,110.7 L136.2,112.5 L137.9,114.4 L139.6,116.2 L141.3,118.0 L143.0,119.8 L144.7,121.7 L146.4,123.5 L148.2,125.3 L149.9,127.2 L151.6,129.0 L153.3,130.8 L155.0,132.6 L156.7,134.4 L158.4,136.3 L160.2,138.1 L161.9,139.9 L163.6,141.8 L165.3,143.6 L167.0,145.4 L167.0,87.0 Z" fill="#a4483f" fill-opacity="0.22" stroke="none"/><line x1="30" x2="167" y1="87.0" y2="87.0" stroke="#8b9aab" stroke-width="1"/><path d="M30.0,72.4 L31.7,72.4 L33.4,72.4 L35.1,72.4 L36.9,72.4 L38.6,72.4 L40.3,72.4 L42.0,72.4 L43.7,72.4 L45.4,72.4 L47.1,72.4 L48.8,72.4 L50.5,72.4 L52.3,72.4 L54.0,72.4 L55.7,72.4 L57.4,72.4 L59.1,72.4 L60.8,72.4 L62.5,72.4 L64.2,72.4 L66.0,72.4 L67.7,72.4 L69.4,72.4 L71.1,72.4 L72.8,72.4 L74.5,72.4 L76.2,72.4 L77.9,72.4 L79.7,72.4 L81.4,72.4 L83.1,72.4 L84.8,72.4 L86.5,72.4 L88.2,72.4 L89.9,72.4 L91.7,72.4 L93.4,72.4 L95.1,72.4 L96.8,72.4 L98.5,72.4 L100.2,74.2 L101.9,76.1 L103.6,77.9 L105.4,79.7 L107.1,81.5 L108.8,83.3 L110.5,85.2 L112.2,87.0 L113.9,88.8 L115.6,90.7 L117.3,92.5 L119.0,94.3 L120.8,96.1 L122.5,98.0 L124.2,99.8 L125.9,101.6 L127.6,103.4 L129.3,105.2 L131.0,107.1 L132.8,108.9 L134.5,110.7 L136.2,112.5 L137.9,114.4 L139.6,116.2 L141.3,118.0 L143.0,119.8 L144.7,121.7 L146.4,123.5 L148.2,125.3 L149.9,127.2 L151.6,129.0 L153.3,130.8 L155.0,132.6 L156.7,134.4 L158.4,136.3 L160.2,138.1 L161.9,139.9 L163.6,141.8 L165.3,143.6 L167.0,145.4" fill="none" stroke="#4a8be0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="33.4" y="152.7" text-anchor="start" class="lb" fill="#d5dde6">loss</text></svg><script type="application/json" class="tn-data">{"x": ["590", "590.5", "591", "591.5", "592", "592.5", "593", "593.5", "594", "594.5", "595", "595.5", "596", "596.5", "597", "597.5", "598", "598.5", "599", "599.5", "600", "600.5", "601", "601.5", "602", "602.5", "603", "603.5", "604", "604.5", "605", "605.5", "606", "606.5", "607", "607.5", "608", "608.5", "609", "609.5", "610"], "xname": "SPY at 3:00", "series": [{"name": "P/L per share", "color": "#4a8be0", "fmt": "$+", "v": [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 1.5, 1.0, 0.5, -0.0, -0.5, -1.0, -1.5, -2.0, -2.5, -3.0, -3.5, -4.0, -4.5, -5.0, -5.5, -6.0, -6.5, -7.0, -7.5, -8.0]}], "px": [30.0, 167.0], "py": [14, 160]}</script></div></div><figcaption>Same contract, opposite sides. The buyer's loss stops at the $2.00 paid; the writer's keeps growing as SPY rises.</figcaption></figure><!--/chart-->
+  <p>The buyer's loss stops at the premium. The writer of an uncovered call collects the premium but loses more for every dollar the stock rises above the strike.</p>
+</article>
+
+<article class="page" data-ch="2">
+  <p class="kicker">Glossary · Chapter 2</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>0DTE</dt><dd>Zero days to expiration: the option expires today.</dd>
+    <dt>Intrinsic value</dt><dd>How far in the money an option is right now.</dd>
+    <dt>Extrinsic value</dt><dd>The rest of the premium: time and uncertainty. Zero at expiration.</dd>
+    <dt>Delta</dt><dd>About how much the premium moves per $1 in the stock.</dd>
+    <dt>Gamma</dt><dd>How fast delta changes. Highest near the strike on expiration day.</dd>
+    <dt>Theta</dt><dd>Value lost to the passing of time.</dd>
+    <dt>Implied volatility</dt><dd>The size of move the market is pricing in.</dd>
+    <dt>IV crush</dt><dd>The drop in implied volatility after scheduled news.</dd>
+  </dl>
+</article>
+
+<article class="page opener" data-ch="3" id="ch3">
+  <p class="kicker">Chapter 3</p>
+  <div class="ch-num">03</div>
+  <h1>The fill is a tax</h1>
+  <p class="ch-blurb">Bid, ask, mid and last; why the spread is a cost you pay going in and again going out; what “size” on a quote means; limit vs. market orders.</p>
+</article>
+
+<article class="page" data-ch="3">
+  <p class="kicker">Chapter 3 · Start</p>
+  <h1>The fill is a tax</h1>
+  <p>Every trade has a hidden cost before the stock moves at all: the gap between the price you can buy at and the price you can sell at. On contracts that live a few hours, that gap is a big share of the whole price.</p>
+</article>
+
+<article class="page" data-ch="3">
+  <p class="kicker">01 · Four prices</p>
+  <h2>Bid, ask, mid, last</h2>
+  <div class="lv">
+    <div><span><b>Bid</b> 1.40</span><span>the most anyone will pay you right now</span></div>
+    <div><span><b>Ask</b> 1.42</span><span>the least anyone will sell to you for</span></div>
+    <div><span><b>Mid</b> 1.41</span><span>halfway between; not a price anyone has to honor</span></div>
+    <div><span><b>Last</b> 1.50</span><span>the last trade; can be minutes old</span></div>
+  </div>
+  <p>You buy at (or near) the ask and sell at (or near) the bid. The difference is the <span class="term">spread</span>. Apps often value your position at the mid or last, which can look better than what you could actually sell for.</p>
+</article>
+
+<article class="page" data-ch="3">
+  <p class="kicker">02 · The round trip</p>
+  <h2>You pay the spread twice</h2>
+  <!--chart:tax--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">Lost to the spread on a round trip</span><span class="ex-tag">Example · invented quotes</span></div><svg viewBox="0 0 360 150" role="img" aria-label="Bar chart: a penny-wide spread costs 1.4%, a 20-cent spread 12.5%, a 5-cent spread on a 10-cent option 50%."><text x="172.0" y="139" text-anchor="middle" class="ax">0%</text><text x="224.7" y="139" text-anchor="middle" class="ax">20%</text><text x="277.3" y="139" text-anchor="middle" class="ax">40%</text><text x="330.0" y="139" text-anchor="middle" class="ax">60%</text><line x1="172.0" x2="172.0" y1="8" y2="124" stroke="#24303c"/><line x1="224.7" x2="224.7" y1="8" y2="124" stroke="#24303c"/><line x1="277.3" x2="277.3" y1="8" y2="124" stroke="#24303c"/><line x1="330.0" x2="330.0" y1="8" y2="124" stroke="#24303c"/><rect x="172.0" y="17.7" width="3.7" height="21.3" rx="2" fill="#c4912a"><title>Index, penny-wide: 1.40 / 1.42: 1.4% lost to the spread</title></rect><text x="166" y="32.3" text-anchor="end" class="lb" fill="#d5dde6">Index, penny-wide: 1.40 / 1.42</text><text x="180.7" y="32.3" class="ax">1.4%</text><rect x="172.0" y="56.3" width="32.9" height="21.3" rx="2" fill="#c4912a"><title>Wider: 1.40 / 1.60: 12.5% lost to the spread</title></rect><text x="166" y="71.0" text-anchor="end" class="lb" fill="#d5dde6">Wider: 1.40 / 1.60</text><text x="209.9" y="71.0" class="ax">12.5%</text><rect x="172.0" y="95.0" width="131.7" height="21.3" rx="2" fill="#c4912a"><title>Thin cheap strike: 0.05 / 0.10: 50.0% lost to the spread</title></rect><text x="166" y="109.6" text-anchor="end" class="lb" fill="#d5dde6">Thin cheap strike: 0.05 / 0.10</text><text x="308.7" y="109.6" class="ax">50.0%</text></svg><figcaption>Buy at the ask, sell straight back at the bid, nothing else changes: this is the loss, as a percent of what you paid. The contract has to gain that much before you are even.</figcaption></figure><!--/chart-->
+  <p>Buy at the ask and sell straight back at the bid, with nothing else changing: you lose the spread. As a share of what you paid, that's small on a busy index contract with a penny-wide quote and large on a cheap or thinly traded one.</p>
+</article>
+
+<article class="page" data-ch="3">
+  <p class="kicker">03 · Size</p>
+  <h2>How many contracts a quote is good for</h2>
+  <p>Quotes come with <span class="term">size</span>: how many contracts are offered at that bid or ask. “1.40 × 50” means 50 contracts at 1.40. If the size is 1, the quote may vanish after one small order, and the next price can be noticeably worse.</p>
+  <div class="lv">
+    <div><span>1.40 × 50 / 1.42 × 60</span><span>deep: many contracts at those prices</span></div>
+    <div><span>1.40 × 1 / 1.42 × 1</span><span>thin: one contract each side</span></div>
+  </div>
+</article>
+
+<article class="page" data-ch="3">
+  <p class="kicker">04 · Order types</p>
+  <h2>Limit and market orders</h2>
+  <ul>
+    <li>A <span class="term">limit order</span> sets the worst price you'll accept. It may not fill if the market moves away.</li>
+    <li>A <span class="term">market order</span> fills right away at whatever price is available, which on a thin or fast-moving contract can be well past the quote you saw.</li>
+    <li>Fast markets can move the quote in seconds, so a limit at the old price may sit unfilled while the price walks away.</li>
+  </ul>
+</article>
+
+<article class="page" data-ch="3">
+  <p class="kicker">05 · Getting out</p>
+  <h2>Exit prices can be worse than entry prices</h2>
+  <p>The bid you saw when you bought isn't promised later. When a same-day contract is falling, buyers step back, sizes shrink, and the spread can widen exactly when you want to sell.</p>
+  <p>Stop orders on options trigger on the option's own quote, which can jump around more than the stock does.</p>
+</article>
+
+<article class="page" data-ch="3">
+  <p class="kicker">Glossary · Chapter 3</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Bid / ask</dt><dd>Best price to sell at / buy at, right now.</dd>
+    <dt>Spread</dt><dd>Ask minus bid: a cost paid on the way in and the way out.</dd>
+    <dt>Size</dt><dd>How many contracts are available at a quoted price.</dd>
+    <dt>Limit order</dt><dd>An order with a worst acceptable price.</dd>
+    <dt>Market order</dt><dd>An order that fills immediately at whatever is available.</dd>
+  </dl>
+</article>
+
+<article class="page opener" data-ch="4" id="ch4">
+  <p class="kicker">Chapter 4</p>
+  <div class="ch-num">04</div>
+  <h1>Reading an options chain</h1>
+  <p class="ch-blurb">The menu every broker shows: strikes, expirations, bid and ask, volume vs. open interest, and the greeks columns.</p>
+</article>
+
+<article class="page" data-ch="4">
+  <p class="kicker">Chapter 4 · Start</p>
+  <h1>Reading an options chain</h1>
+  <p>An <span class="term">options chain</span> is the menu: every strike and expiration for one stock or fund, with prices. It looks like a wall of numbers. This chapter goes through it one column at a time.</p>
+</article>
+
+<article class="page" data-ch="4">
+  <p class="kicker">01 · The layout</p>
+  <h2>Strikes down the middle</h2>
+  <!--chart:chain--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">A same-day SPY chain at the open</span><span class="ex-tag">Model · invented quotes</span></div><svg viewBox="0 0 360 202" role="img" aria-label="A model options chain for SPY at 600: strikes 597 to 603 down the middle, call bid, ask and delta on the left, put bid, ask and delta on the right. In-the-money strikes are shaded."><text x="72" y="12" text-anchor="middle" class="lb" fill="#4a8be0">CALLS</text><text x="288" y="12" text-anchor="middle" class="lb" fill="#c4912a">PUTS</text><text x="26" y="30" text-anchor="middle" class="ax">Bid</text><text x="74" y="30" text-anchor="middle" class="ax">Ask</text><text x="118" y="30" text-anchor="middle" class="ax">Delta</text><text x="180" y="30" text-anchor="middle" class="ax">Strike</text><text x="242" y="30" text-anchor="middle" class="ax">Bid</text><text x="290" y="30" text-anchor="middle" class="ax">Ask</text><text x="334" y="30" text-anchor="middle" class="ax">Delta</text><rect x="2" y="40" width="158" height="20" rx="3" fill="#4a8be0" fill-opacity="0.12"/><text x="26" y="54" text-anchor="middle" class="lb" fill="#d5dde6">4.06</text><text x="74" y="54" text-anchor="middle" class="lb" fill="#d5dde6">4.08</text><text x="118" y="54" text-anchor="middle" class="lb" fill="#8b9aab">0.70</text><text x="180" y="54" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">597</text><text x="242" y="54" text-anchor="middle" class="lb" fill="#d5dde6">1.06</text><text x="290" y="54" text-anchor="middle" class="lb" fill="#d5dde6">1.08</text><text x="334" y="54" text-anchor="middle" class="lb" fill="#8b9aab">-0.30</text><rect x="2" y="62" width="158" height="20" rx="3" fill="#4a8be0" fill-opacity="0.12"/><text x="26" y="76" text-anchor="middle" class="lb" fill="#d5dde6">3.39</text><text x="74" y="76" text-anchor="middle" class="lb" fill="#d5dde6">3.41</text><text x="118" y="76" text-anchor="middle" class="lb" fill="#8b9aab">0.64</text><text x="180" y="76" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">598</text><text x="242" y="76" text-anchor="middle" class="lb" fill="#d5dde6">1.39</text><text x="290" y="76" text-anchor="middle" class="lb" fill="#d5dde6">1.41</text><text x="334" y="76" text-anchor="middle" class="lb" fill="#8b9aab">-0.36</text><rect x="2" y="84" width="158" height="20" rx="3" fill="#4a8be0" fill-opacity="0.12"/><text x="26" y="98" text-anchor="middle" class="lb" fill="#d5dde6">2.79</text><text x="74" y="98" text-anchor="middle" class="lb" fill="#d5dde6">2.81</text><text x="118" y="98" text-anchor="middle" class="lb" fill="#8b9aab">0.57</text><text x="180" y="98" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">599</text><text x="242" y="98" text-anchor="middle" class="lb" fill="#d5dde6">1.79</text><text x="290" y="98" text-anchor="middle" class="lb" fill="#d5dde6">1.81</text><text x="334" y="98" text-anchor="middle" class="lb" fill="#8b9aab">-0.43</text><rect x="2" y="106" width="356" height="20" rx="3" fill="none" stroke="#8b9aab" stroke-dasharray="3,3"/><text x="26" y="120" text-anchor="middle" class="lb" fill="#d5dde6">2.25</text><text x="74" y="120" text-anchor="middle" class="lb" fill="#d5dde6">2.27</text><text x="118" y="120" text-anchor="middle" class="lb" fill="#8b9aab">0.50</text><text x="180" y="120" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">600</text><text x="242" y="120" text-anchor="middle" class="lb" fill="#d5dde6">2.25</text><text x="290" y="120" text-anchor="middle" class="lb" fill="#d5dde6">2.27</text><text x="334" y="120" text-anchor="middle" class="lb" fill="#8b9aab">-0.50</text><rect x="200" y="128" width="158" height="20" rx="3" fill="#c4912a" fill-opacity="0.12"/><text x="26" y="142" text-anchor="middle" class="lb" fill="#d5dde6">1.79</text><text x="74" y="142" text-anchor="middle" class="lb" fill="#d5dde6">1.81</text><text x="118" y="142" text-anchor="middle" class="lb" fill="#8b9aab">0.43</text><text x="180" y="142" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">601</text><text x="242" y="142" text-anchor="middle" class="lb" fill="#d5dde6">2.79</text><text x="290" y="142" text-anchor="middle" class="lb" fill="#d5dde6">2.81</text><text x="334" y="142" text-anchor="middle" class="lb" fill="#8b9aab">-0.57</text><rect x="200" y="150" width="158" height="20" rx="3" fill="#c4912a" fill-opacity="0.12"/><text x="26" y="164" text-anchor="middle" class="lb" fill="#d5dde6">1.39</text><text x="74" y="164" text-anchor="middle" class="lb" fill="#d5dde6">1.41</text><text x="118" y="164" text-anchor="middle" class="lb" fill="#8b9aab">0.36</text><text x="180" y="164" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">602</text><text x="242" y="164" text-anchor="middle" class="lb" fill="#d5dde6">3.39</text><text x="290" y="164" text-anchor="middle" class="lb" fill="#d5dde6">3.41</text><text x="334" y="164" text-anchor="middle" class="lb" fill="#8b9aab">-0.64</text><rect x="200" y="172" width="158" height="20" rx="3" fill="#c4912a" fill-opacity="0.12"/><text x="26" y="186" text-anchor="middle" class="lb" fill="#d5dde6">1.07</text><text x="74" y="186" text-anchor="middle" class="lb" fill="#d5dde6">1.09</text><text x="118" y="186" text-anchor="middle" class="lb" fill="#8b9aab">0.30</text><text x="180" y="186" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">603</text><text x="242" y="186" text-anchor="middle" class="lb" fill="#d5dde6">4.07</text><text x="290" y="186" text-anchor="middle" class="lb" fill="#d5dde6">4.09</text><text x="334" y="186" text-anchor="middle" class="lb" fill="#8b9aab">-0.70</text></svg><figcaption>SPY at 600 (dashed row). Shaded: in the money (calls below 600, puts above). Prices from the book's model with an invented 2-cent spread; a real chain adds volume, open interest and more columns.</figcaption></figure><!--/chart-->
+  <p>Each row is a strike. Calls are on one side and puts on the other; many phone apps show one side at a time with a toggle. In-the-money strikes are often shaded, so the boundary between shaded and unshaded is roughly where the stock is trading.</p>
+</article>
+
+<article class="page" data-ch="4">
+  <p class="kicker">02 · Expirations</p>
+  <h2>The row of dates across the top</h2>
+  <p>Above the strikes is a list of expiration dates. SPY and QQQ have one every weekday; the nearest is today's, the same-day (0DTE) contracts.</p>
+  <p>The same strike costs more the further away its expiration, because it carries more time value (Chapter 2). In the book's model, with SPY at 600:</p>
+  <div class="lv">
+    <div><span>600 call, expires today</span><span>$2.26 at the open</span></div>
+    <div><span>600 call, expires tomorrow</span><span>$3.20</span></div>
+    <div><span>600 call, expires in a week</span><span>$5.06</span></div>
+  </div>
+  <p>Notice the price doesn't double when the time doubles. Time value grows with the square root of the time left, so the last hours are the cheapest and fastest to disappear.</p>
+</article>
+
+<article class="page" data-ch="4">
+  <p class="kicker">03 · Price columns</p>
+  <h2>Bid, ask, last and change</h2>
+  <p>Bid, ask and last work as in Chapter 3. The <span class="term">change</span> column compares the last price with the previous session's close.</p>
+  <p>For a contract that expires today, a big negative change can simply be a night's time decay: yesterday the same contract had a day and a half to live. It isn't necessarily news.</p>
+</article>
+
+<article class="page" data-ch="4">
+  <p class="kicker">04 · Volume and open interest</p>
+  <h2>Today's trading vs. what's still open</h2>
+  <div class="lv">
+    <div><span><b>Volume</b></span><span>contracts traded so far today</span></div>
+    <div><span><b>Open interest</b></span><span>contracts still open as of last night's count</span></div>
+  </div>
+  <p>On same-day contracts, volume is often many times the open interest, because most of today's trades open and close within the session and are never counted overnight.</p>
+  <p>Neither number says who bought and who sold. A strike with heavy volume had a lot of trading, in both directions.</p>
+  <div class="box"><b>Yield:</b> busy doesn't mean bullish or bearish. Every contract traded has a buyer and a seller.</div>
+</article>
+
+<article class="page" data-ch="4">
+  <p class="kicker">05 · The greeks columns</p>
+  <h2>Model estimates, not quotes</h2>
+  <div class="lv">
+    <div><span><b>IV</b></span><span>implied volatility: the move the price assumes (Chapter 2)</span></div>
+    <div><span><b>Delta</b></span><span>about how much the option moves per $1 in the stock</span></div>
+    <div><span><b>Gamma</b></span><span>how fast delta changes</span></div>
+    <div><span><b>Theta</b></span><span>value lost per day if nothing else changes</span></div>
+    <div><span><b><span class="term">Vega</span></b></span><span>value change per 1-point change in IV</span></div>
+  </div>
+  <p>These are calculated by the broker's model from the option's price, so two apps can show slightly different numbers for the same contract. Theta is quoted per day, which is awkward for a contract with a few hours left: it all happens today.</p>
+</article>
+
+<article class="page" data-ch="4">
+  <p class="kicker">Glossary · Chapter 4</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Options chain</dt><dd>The table of every strike and expiration with prices.</dd>
+    <dt>Change</dt><dd>Last price vs. the previous session's close.</dd>
+    <dt>Volume</dt><dd>Contracts traded today.</dd>
+    <dt>Open interest</dt><dd>Contracts still open, counted overnight.</dd>
+    <dt>Vega</dt><dd>How much an option's value changes when implied volatility moves 1 point.</dd>
+  </dl>
+</article>
+
+<article class="page locked-part" data-ch="L" id="locked-p2">
+  <p class="kicker">Part 2 · Price and time · In the full book</p>
+  <h2>Part 1 ends here</h2>
+  <p>That's the end of the free part. The rest of the book is in the full edition; the glossary at the back still covers every term in all 29 chapters.</p>
+  <p class='fine'>The full book also has 50 scenarios with answers and reasoning, and a formula sheet.</p>
+  <div class="lk-list">
+    <div class="lk"><span>05</span><div><b>Two clocks</b><p>Why the stock can move the way you expected and the option can still lose: size, speed and path, with a worked example.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>06</span><div><b>The expected move</b><p>The forecast hidden in option prices: the straddle, how often the market beats it, VIX and VIX1D, and implied vs. realized volatility.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>07</span><div><b>Event days</b><p>CPI, jobs and the Fed: why scheduled news raises same-day premium, and what happens to it the moment the news is out.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+  </div>
+  <span class="dl soon print-only">Full book coming soon on Amazon</span>
+  <a class="dl req web-only" href="index.html#tip">Get the full book now: request the PDF + EPUB through the tip jar</a>
+</article>
+
+<article class="page locked-part" data-ch="L" id="locked-p3">
+  <p class="kicker">Part 3 · Structures and the bell · In the full book</p>
+  <h2>Structures and the bell</h2>
+  <div class="lk-list">
+    <div class="lk"><span>08</span><div><b>Spreads</b><p>Two options at once: how a vertical spread fixes both the most you can lose and the most you can make, and the writer's version.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>09</span><div><b>Exercise, assignment and settlement</b><p>What happens to an option still open at the end of its last day: SPY's shares vs. SPX's cash, automatic exercise, and pin risk after the bell.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+  </div>
+  <span class="dl soon print-only">Full book coming soon on Amazon</span>
+  <a class="dl req web-only" href="index.html#tip">Get the full book now: request the PDF + EPUB through the tip jar</a>
+</article>
+
+<article class="page locked-part" data-ch="L" id="locked-p4">
+  <p class="kicker">Part 4 · Your own trades · In the full book</p>
+  <h2>Your own trades</h2>
+  <div class="lk-list">
+    <div class="lk"><span>10</span><div><b>Reading a loser</b><p>How to tell what actually caused a losing trade: the stock went the other way, time ran out, the spread, or the timing of the entry.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>11</span><div><b>Sizing and losing streaks</b><p>Why the amount risked per trade matters more than any single result: how long losing streaks get, and how losses compound.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>12</span><div><b>Keeping a journal</b><p>Turning a pile of trades into something you can learn from: what to record, writing the plan first, and tagging causes.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+  </div>
+  <span class="dl soon print-only">Full book coming soon on Amazon</span>
+  <a class="dl req web-only" href="index.html#tip">Get the full book now: request the PDF + EPUB through the tip jar</a>
+</article>
+
+<article class="page locked-part" data-ch="L" id="locked-p5">
+  <p class="kicker">Part 5 · The market and the odds · In the full book</p>
+  <h2>The market and the odds</h2>
+  <div class="lk-list">
+    <div class="lk"><span>13</span><div><b>Key intraday levels</b><p>VWAP, prior-day and premarket highs and lows, what “held” and “poked” mean, open interest, and breadth.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>14</span><div><b>Dealer hedging and gamma</b><p>What market makers do with the options they sell, why their hedging can push or calm a move, and the limits of “gamma exposure” numbers.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>15</span><div><b>Who wins and who loses</b><p>The honest odds: why option buyers tend to overpay, how costs weigh on short-lived contracts, what research on retail 0DTE trading found, and what 0DTE does offer.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+  </div>
+  <span class="dl soon print-only">Full book coming soon on Amazon</span>
+  <a class="dl req web-only" href="index.html#tip">Get the full book now: request the PDF + EPUB through the tip jar</a>
+</article>
+
+<article class="page locked-part" data-ch="L" id="locked-p6">
+  <p class="kicker">Part 6 · The practical desk · In the full book · 1 of 2</p>
+  <h2>The practical desk</h2>
+  <div class="lk-list">
+    <div class="lk"><span>16</span><div><b>Your first trade, step by step</b><p>The order ticket line by line: picking the contract, pricing a limit order, the review screen, the fill, getting out, and reading the record afterwards.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>17</span><div><b>Orders in depth</b><p>Time in force, stop and stop-limit orders on options, brackets and one-cancels-other, multi-leg orders, where an order is routed, and fast markets.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>18</span><div><b>The shape of a session</b><p>How a trading day unfolds: the open, the midday lull, scheduled releases, the last hour and the closing auction, and where the time decay falls.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+  </div>
+  <span class="dl soon print-only">Full book coming soon on Amazon</span>
+  <a class="dl req web-only" href="index.html#tip">Get the full book now: request the PDF + EPUB through the tip jar</a>
+</article>
+
+<article class="page locked-part" data-ch="L" id="locked-p6-2">
+  <p class="kicker">Part 6 · The practical desk · In the full book · 2 of 2</p>
+  <h2>The practical desk</h2>
+  <div class="lk-list">
+    <div class="lk"><span>19</span><div><b>Breakeven and probability</b><p>Where a same-day option starts to pay, what delta says about the odds, why finishing in the money isn't the same as making money, and what the odds come from.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>20</span><div><b>The greeks together</b><p>One same-day call followed through a whole session: how delta, gamma, time decay and implied volatility each move its price, theta by the hour instead of by the day, charm (delta drifting as the bell nears), and how to split a change into its parts.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>21</span><div><b>More structures</b><p>Straddles, strangles, iron condors and butterflies: what each costs, its most it can make and lose, its breakevens, and how it behaves on the same-day clock.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+  </div>
+  <span class="dl soon print-only">Full book coming soon on Amazon</span>
+  <a class="dl req web-only" href="index.html#tip">Get the full book now: request the PDF + EPUB through the tip jar</a>
+</article>
+
+<article class="page locked-part" data-ch="L" id="locked-p7">
+  <p class="kicker">Part 7 · Rules, money and the mind · In the full book · 1 of 2</p>
+  <h2>Rules, money and the mind</h2>
+  <div class="lk-list">
+    <div class="lk"><span>22</span><div><b>SPX, SPY, XSP, QQQ, IWM</b><p>The same-day products side by side: size, settlement, exercise style, AM and PM settlement, trading hours, dividends and tax treatment.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>23</span><div><b>Accounts and rules</b><p>Cash and margin accounts, settlement and good-faith violations, the day-trading rule and its 2026 replacement, approval levels, and the rules brokers apply on expiration day.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>24</span><div><b>Taxes and records</b><p>How US taxes treat same-day option gains and losses: short-term gains, Section 1256's 60/40 rule, wash sales, the loss limit, the 1099-B, and keeping records.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+  </div>
+  <span class="dl soon print-only">Full book coming soon on Amazon</span>
+  <a class="dl req web-only" href="index.html#tip">Get the full book now: request the PDF + EPUB through the tip jar</a>
+</article>
+
+<article class="page locked-part" data-ch="L" id="locked-p7-2">
+  <p class="kicker">Part 7 · Rules, money and the mind · In the full book · 2 of 2</p>
+  <h2>Rules, money and the mind</h2>
+  <div class="lk-list">
+    <div class="lk"><span>25</span><div><b>Expectancy and risk of ruin</b><p>The arithmetic of many trades: expectancy, the win rate needed to break even, what costs do to an edge, and why bet size decides whether an edge survives.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>26</span><div><b>The trader&#x27;s brain</b><p>The well-studied habits that cost traders money: loss aversion, selling winners and holding losers, revenge trading, the lottery-ticket pull, overconfidence and streak thinking.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>27</span><div><b>When things break</b><p>The edge cases: early assignment around dividends, trading halts, market-wide circuit breakers, outages, adjusted contracts and settlement surprises.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+  </div>
+  <span class="dl soon print-only">Full book coming soon on Amazon</span>
+  <a class="dl req web-only" href="index.html#tip">Get the full book now: request the PDF + EPUB through the tip jar</a>
+</article>
+
+<article class="page locked-part" data-ch="L" id="locked-p8">
+  <p class="kicker">Part 8 · Putting it together · In the full book</p>
+  <h2>Putting it together</h2>
+  <div class="lk-list">
+    <div class="lk"><span>28</span><div><b>A process, not a signal</b><p>The part beginners ask for, without the tips: daily limits, a pre-trade checklist, choosing a strike, sizing, writing three exits before the entry, two worked examples on a real day, and the review.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+    <div class="lk"><span>29</span><div><b>Lessons for newcomers</b><p>Five lessons the rest of the book only touches on: the break-even math, what the spread costs, what stops really cost, a weekly limit that means stop, and how not to fool yourself when testing an idea. Every example is invented.</p></div><svg class="lk-ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></div>
+  </div>
+  <span class="dl soon print-only">Full book coming soon on Amazon</span>
+  <a class="dl req web-only" href="index.html#tip">Get the full book now: request the PDF + EPUB through the tip jar</a>
+</article>
+
+<article class="page" data-ch="G" id="glossary">
+  <p class="kicker">Glossary · 1 of 13</p>
+  <h2>Every term in the book</h2>
+  <dl class="glossary">
+    <dt>0DTE <span class="gl-ch">Ch 2</span></dt><dd>Zero days to expiration: the option expires today.</dd>
+    <dt>1099-B <span class="gl-ch">Ch 24</span></dt><dd>The broker's yearly report of sales.</dd>
+    <dt>Adjusted option <span class="gl-ch">Ch 27</span></dt><dd>A contract whose deliverable changed after a corporate action.</dd>
+    <dt>AM settlement <span class="gl-ch">Ch 22</span></dt><dd>Settling on a value calculated from the next morning's opening prices.</dd>
+    <dt>American / European <span class="gl-ch">Ch 9</span></dt><dd>Exercisable any day / only at expiration.</dd>
+    <dt>Approval level <span class="gl-ch">Ch 23</span></dt><dd>A broker's permission tier for options strategies.</dd>
+    <dt>Assignment <span class="gl-ch">Ch 9</span></dt><dd>Being required to deliver on an option you wrote.</dd>
+    <dt>Attribution <span class="gl-ch">Ch 20</span></dt><dd>Splitting a price change into delta, gamma, time and volatility parts.</dd>
+    <dt>Bid / ask <span class="gl-ch">Ch 3</span></dt><dd>Best price to sell at / buy at, right now.</dd>
+    <dt>Bracket <span class="gl-ch">Ch 17</span></dt><dd>An opening order with an OCO pair of exits attached.</dd>
+  </dl>
+</article>
+
+<article class="page" data-ch="G">
+  <p class="kicker">Glossary · 2 of 13</p>
+  <dl class="glossary">
+    <dt>Breadth <span class="gl-ch">Ch 13</span></dt><dd>How many names share a move.</dd>
+    <dt>Breakeven <span class="gl-ch">Ch 19</span></dt><dd>The price where a position stops losing at expiration: strike ± premium.</dd>
+    <dt>Breakeven win rate <span class="gl-ch">Ch 25</span></dt><dd>The win rate at which expectancy is zero.</dd>
+    <dt>Butterfly <span class="gl-ch">Ch 21</span></dt><dd>Three strikes, bought-sold-sold-bought: pays most at the middle strike.</dd>
+    <dt>Call / put <span class="gl-ch">Ch 1</span></dt><dd>The right to buy / to sell 100 shares at the strike.</dd>
+    <dt>Cancel/replace <span class="gl-ch">Ch 16</span></dt><dd>Changing a working order's price or size.</dd>
+    <dt>Carryforward <span class="gl-ch">Ch 24</span></dt><dd>Losses beyond the yearly limit, used in later years.</dd>
+    <dt>Cash account <span class="gl-ch">Ch 23</span></dt><dd>An account where everything is paid in full with cash on hand.</dd>
+    <dt>Cash settlement <span class="gl-ch">Ch 9</span></dt><dd>Paid in cash instead of shares.</dd>
+    <dt>Cause tag <span class="gl-ch">Ch 12</span></dt><dd>A label for the main reason a trade lost.</dd>
+  </dl>
+</article>
+
+<article class="page" data-ch="G">
+  <p class="kicker">Glossary · 3 of 13</p>
+  <dl class="glossary">
+    <dt>Change <span class="gl-ch">Ch 4</span></dt><dd>Last price vs. the previous session's close.</dd>
+    <dt>Charm <span class="gl-ch">Ch 20</span></dt><dd>How delta changes as time passes with the stock unchanged. Near expiry it pushes calls toward 0 or 1, puts toward 0 or −1.</dd>
+    <dt>Circuit breaker <span class="gl-ch">Ch 27</span></dt><dd>A market-wide trading halt after a large fall in the S&P 500.</dd>
+    <dt>Closing auction <span class="gl-ch">Ch 18</span></dt><dd>The end-of-day auction that sets a stock's closing price.</dd>
+    <dt>Cost basis <span class="gl-ch">Ch 24</span></dt><dd>What a position cost, for tax purposes.</dd>
+    <dt>CPI <span class="gl-ch">Ch 7</span></dt><dd>Consumer Price Index, the monthly inflation report.</dd>
+    <dt>Daily loss limit <span class="gl-ch">Ch 28</span></dt><dd>A set loss after which trading stops for the day.</dd>
+    <dt>Debit / credit <span class="gl-ch">Ch 8</span></dt><dd>Paid to open / received to open.</dd>
+    <dt>Delta <span class="gl-ch">Ch 2</span></dt><dd>About how much the premium moves per $1 in the stock.</dd>
+    <dt>Disposition effect <span class="gl-ch">Ch 26</span></dt><dd>Selling winners too soon and holding losers too long.</dd>
+  </dl>
+</article>
+
+<article class="page" data-ch="G">
+  <p class="kicker">Glossary · 4 of 13</p>
+  <dl class="glossary">
+    <dt>Drawdown <span class="gl-ch">Ch 11</span></dt><dd>A fall from the account's high point.</dd>
+    <dt>Ex-dividend date <span class="gl-ch">Ch 27</span></dt><dd>The first day a buyer of the shares no longer gets the next dividend.</dd>
+    <dt>Exercise <span class="gl-ch">Ch 9</span></dt><dd>Using an option's right to buy or sell the shares.</dd>
+    <dt>Expectancy <span class="gl-ch">Ch 25</span></dt><dd>The average result per trade over many trades.</dd>
+    <dt>Expected move <span class="gl-ch">Ch 6</span></dt><dd>The size of move the straddle's price implies.</dd>
+    <dt>Expiration <span class="gl-ch">Ch 1</span></dt><dd>The date the option stops existing.</dd>
+    <dt>Extrinsic value <span class="gl-ch">Ch 2</span></dt><dd>The rest of the premium: time and uncertainty. Zero at expiration.</dd>
+    <dt>Fat tails <span class="gl-ch">Ch 19</span></dt><dd>Big moves happening more often than the bell curve predicts.</dd>
+    <dt>FOMC <span class="gl-ch">Ch 7</span></dt><dd>The Fed committee that sets interest rates.</dd>
+    <dt>Freeriding <span class="gl-ch">Ch 23</span></dt><dd>Paying for a purchase with the proceeds of selling it.</dd>
+  </dl>
+</article>
+
+<article class="page" data-ch="G">
+  <p class="kicker">Glossary · 5 of 13</p>
+  <dl class="glossary">
+    <dt>Gambler’s fallacy <span class="gl-ch">Ch 26</span></dt><dd>Believing an outcome is "due" after a streak.</dd>
+    <dt>Gamma <span class="gl-ch">Ch 2</span></dt><dd>How fast delta changes. Highest near the strike on expiration day.</dd>
+    <dt>Gamma exposure (GEX) <span class="gl-ch">Ch 14</span></dt><dd>An estimate of how much dealer hedges change as price moves.</dd>
+    <dt>Gap <span class="gl-ch">Ch 13</span></dt><dd>Opening above or below the prior close.</dd>
+    <dt>Good-faith violation <span class="gl-ch">Ch 23</span></dt><dd>Selling a purchase made with unsettled cash before that cash settled.</dd>
+    <dt>Hedge <span class="gl-ch">Ch 14</span></dt><dd>A position held to offset another position's risk.</dd>
+    <dt>Holdout <span class="gl-ch">Ch 29</span></dt><dd>Data kept aside and not used to tune a rule, used only to check it.</dd>
+    <dt>Imbalance <span class="gl-ch">Ch 18</span></dt><dd>More shares waiting to buy than sell at the close, or the reverse.</dd>
+    <dt>Implied volatility <span class="gl-ch">Ch 2</span></dt><dd>The size of move the market is pricing in.</dd>
+    <dt>In / at / out of the money <span class="gl-ch">Ch 1</span></dt><dd>Whether the option would be worth anything if it expired right now.</dd>
+  </dl>
+</article>
+
+<article class="page" data-ch="G">
+  <p class="kicker">Glossary · 6 of 13</p>
+  <dl class="glossary">
+    <dt>Intraday margin <span class="gl-ch">Ch 1</span></dt><dd>The standard that replaced the pattern day trader rule in 2026: margin is checked during the day, not by counting day trades.</dd>
+    <dt>Intrinsic value <span class="gl-ch">Ch 2</span></dt><dd>How far in the money an option is right now.</dd>
+    <dt>Invalidation <span class="gl-ch">Ch 28</span></dt><dd>What the stock would do that proves the opinion wrong; the plan's “wrong if.”</dd>
+    <dt>Iron condor <span class="gl-ch">Ch 21</span></dt><dd>A put credit spread and a call credit spread together.</dd>
+    <dt>IV crush <span class="gl-ch">Ch 2, 7</span></dt><dd>The drop in implied volatility after scheduled news.</dd>
+    <dt>Journal <span class="gl-ch">Ch 12</span></dt><dd>A record of each trade, the plan before it and what happened.</dd>
+    <dt>Kelly fraction <span class="gl-ch">Ch 25</span></dt><dd>The bet size that maximizes long-run growth for a known edge.</dd>
+    <dt>Leg <span class="gl-ch">Ch 8</span></dt><dd>One option within a multi-option trade.</dd>
+    <dt>Legging <span class="gl-ch">Ch 17</span></dt><dd>Entering a multi-leg position one leg at a time.</dd>
+    <dt>Limit order <span class="gl-ch">Ch 3</span></dt><dd>An order with a worst acceptable price.</dd>
+  </dl>
+</article>
+
+<article class="page" data-ch="G">
+  <p class="kicker">Glossary · 7 of 13</p>
+  <dl class="glossary">
+    <dt>Limit up-limit down <span class="gl-ch">Ch 27</span></dt><dd>Rules that pause trading when a price moves outside its band.</dd>
+    <dt>Long / short volatility <span class="gl-ch">Ch 21</span></dt><dd>Positions that gain from more / less movement than priced.</dd>
+    <dt>Losing streak <span class="gl-ch">Ch 11</span></dt><dd>Losers in a row.</dd>
+    <dt>Loss aversion <span class="gl-ch">Ch 26</span></dt><dd>Losses feeling bigger than equal gains.</dd>
+    <dt>Lunch lull <span class="gl-ch">Ch 18</span></dt><dd>The quieter middle of the session.</dd>
+    <dt>Margin account <span class="gl-ch">Ch 23</span></dt><dd>An account where the broker can lend money and allow short sales.</dd>
+    <dt>Mark <span class="gl-ch">Ch 16</span></dt><dd>The price a broker uses to value a position, often the mid.</dd>
+    <dt>Market maker <span class="gl-ch">Ch 14</span></dt><dd>A firm that quotes bids and asks and fills orders.</dd>
+    <dt>Market order <span class="gl-ch">Ch 3</span></dt><dd>An order that fills immediately at whatever is available.</dd>
+    <dt>Multiple comparisons <span class="gl-ch">Ch 29</span></dt><dd>Trying many versions of an idea, which makes a lucky winner likely.</dd>
+  </dl>
+</article>
+
+<article class="page" data-ch="G">
+  <p class="kicker">Glossary · 8 of 13</p>
+  <dl class="glossary">
+    <dt>Multiplier <span class="gl-ch">Ch 22</span></dt><dd>The number that turns an option's quoted price into dollars: 100 for these.</dd>
+    <dt>NBBO <span class="gl-ch">Ch 17</span></dt><dd>The best bid and best offer across all exchanges.</dd>
+    <dt>One-cancels-other (OCO) <span class="gl-ch">Ch 17</span></dt><dd>Two orders where one filling cancels the other.</dd>
+    <dt>Open interest <span class="gl-ch">Ch 4, 13</span></dt><dd>Contracts still open, counted overnight.</dd>
+    <dt>Options chain <span class="gl-ch">Ch 4</span></dt><dd>The table of every strike and expiration with prices.</dd>
+    <dt>Overconfidence <span class="gl-ch">Ch 26</span></dt><dd>Trusting your own judgment more than the evidence supports.</dd>
+    <dt>Paper trading <span class="gl-ch">Ch 16</span></dt><dd>Practice trading with pretend money and real quotes.</dd>
+    <dt>Partial fill <span class="gl-ch">Ch 16</span></dt><dd>Only part of an order's quantity filled so far.</dd>
+    <dt>Pattern day trader <span class="gl-ch">Ch 1</span></dt><dd>The old US rule: 4+ day trades in 5 business days in a margin account required $25,000. Replaced June 4, 2026; brokers may phase in until Oct 20, 2027.</dd>
+    <dt>Payment for order flow <span class="gl-ch">Ch 17</span></dt><dd>What a market maker pays a broker for routing orders to it.</dd>
+  </dl>
+</article>
+
+<article class="page" data-ch="G">
+  <p class="kicker">Glossary · 9 of 13</p>
+  <dl class="glossary">
+    <dt>Pin risk <span class="gl-ch">Ch 9</span></dt><dd>Not knowing whether an option near its strike will be exercised.</dd>
+    <dt>Placebo test <span class="gl-ch">Ch 29</span></dt><dd>Running a rule on fake inputs to see whether the real version is any better.</dd>
+    <dt>Plan-followed rate <span class="gl-ch">Ch 28</span></dt><dd>The share of trades that followed their written plan.</dd>
+    <dt>PM settlement <span class="gl-ch">Ch 22</span></dt><dd>Settling on the closing value.</dd>
+    <dt>Position size <span class="gl-ch">Ch 11</span></dt><dd>How much of the account a trade puts at risk.</dd>
+    <dt>Pre-registration <span class="gl-ch">Ch 29</span></dt><dd>Writing a test's rule and numbers down before seeing results.</dd>
+    <dt>Premarket high / low <span class="gl-ch">Ch 13</span></dt><dd>The extremes of trading before the 8:30 CT open.</dd>
+    <dt>Premium <span class="gl-ch">Ch 1</span></dt><dd>The option's price, per share. ×100 for one contract.</dd>
+    <dt>Premium stop <span class="gl-ch">Ch 28</span></dt><dd>Getting out when the option falls to a set price. Fills can be worse than the stop.</dd>
+    <dt>Price improvement <span class="gl-ch">Ch 17</span></dt><dd>A fill better than the NBBO.</dd>
+  </dl>
+</article>
+
+<article class="page" data-ch="G">
+  <p class="kicker">Glossary · 10 of 13</p>
+  <dl class="glossary">
+    <dt>Prior close <span class="gl-ch">Ch 13</span></dt><dd>Yesterday's last regular-session price.</dd>
+    <dt>Quote noise <span class="gl-ch">Ch 5</span></dt><dd>An option's price moving a lot while the stock barely moves.</dd>
+    <dt>Realized volatility <span class="gl-ch">Ch 6</span></dt><dd>How much the price actually moved.</dd>
+    <dt>Risk of ruin <span class="gl-ch">Ch 25</span></dt><dd>The chance of losing enough to stop trading.</dd>
+    <dt>Risk-neutral probability <span class="gl-ch">Ch 19</span></dt><dd>A chance worked backwards from option prices, not a forecast.</dd>
+    <dt>Sample size <span class="gl-ch">Ch 10</span></dt><dd>How many results you're judging from. Small samples mislead.</dd>
+    <dt>Section 1256 contract <span class="gl-ch">Ch 22</span></dt><dd>US tax category for broad index options and futures: 60/40 treatment.</dd>
+    <dt>Short-term gain <span class="gl-ch">Ch 24</span></dt><dd>A gain on something held a year or less, taxed like ordinary income.</dd>
+    <dt>Size <span class="gl-ch">Ch 3</span></dt><dd>How many contracts are available at a quoted price.</dd>
+    <dt>Slippage <span class="gl-ch">Ch 29</span></dt><dd>The gap between the price you expected and the price you got.</dd>
+  </dl>
+</article>
+
+<article class="page" data-ch="G">
+  <p class="kicker">Glossary · 11 of 13</p>
+  <dl class="glossary">
+    <dt>Spread <span class="gl-ch">Ch 3, 8</span></dt><dd>Ask minus bid: a cost paid on the way in and the way out.</dd>
+    <dt>Stop order <span class="gl-ch">Ch 17</span></dt><dd>Becomes a market order once a trigger price is reached.</dd>
+    <dt>Stop-limit <span class="gl-ch">Ch 17</span></dt><dd>Becomes a limit order once a trigger price is reached.</dd>
+    <dt>Straddle <span class="gl-ch">Ch 6</span></dt><dd>An at-the-money call and put on the same strike and expiration.</dd>
+    <dt>Strangle <span class="gl-ch">Ch 21</span></dt><dd>A call and a put at different out-of-the-money strikes.</dd>
+    <dt>Strike <span class="gl-ch">Ch 1</span></dt><dd>The price the option lets you buy at (call) or sell at (put).</dd>
+    <dt>Sunk cost <span class="gl-ch">Ch 26</span></dt><dd>Money already spent, which doesn't change what something is worth now.</dd>
+    <dt>Theta <span class="gl-ch">Ch 2</span></dt><dd>Value lost to the passing of time.</dd>
+    <dt>Tilt <span class="gl-ch">Ch 26</span></dt><dd>Trading emotionally after a loss, usually bigger and faster.</dd>
+    <dt>Time cutoff <span class="gl-ch">Ch 28</span></dt><dd>A clock time the plan is out by, win or lose.</dd>
+  </dl>
+</article>
+
+<article class="page" data-ch="G">
+  <p class="kicker">Glossary · 12 of 13</p>
+  <dl class="glossary">
+    <dt>Time decay <span class="gl-ch">Ch 5</span></dt><dd>See theta, Chapter 2.</dd>
+    <dt>Time in force <span class="gl-ch">Ch 17</span></dt><dd>How long an order stays working.</dd>
+    <dt>Trading levels <span class="gl-ch">Ch 1</span></dt><dd>Your broker's permission tiers for options.</dd>
+    <dt>U-shape <span class="gl-ch">Ch 18</span></dt><dd>Volume heavy at the open and close, lighter midday.</dd>
+    <dt>Underlying <span class="gl-ch">Ch 1</span></dt><dd>The stock or fund the option is about.</dd>
+    <dt>Vega <span class="gl-ch">Ch 4, 20</span></dt><dd>How much an option's value changes when implied volatility moves 1 point.</dd>
+    <dt>Vertical spread <span class="gl-ch">Ch 8</span></dt><dd>Same expiration, different strikes, one bought and one sold.</dd>
+    <dt>VIX <span class="gl-ch">Ch 6</span></dt><dd>Cboe's 30-day implied volatility index for the S&P 500.</dd>
+    <dt>VIX1D <span class="gl-ch">Ch 6</span></dt><dd>Cboe's one-day version of the VIX.</dd>
+    <dt>Volatility drag <span class="gl-ch">Ch 25</span></dt><dd>Equal gains and losses leaving you behind; grows with size.</dd>
+  </dl>
+</article>
+
+<article class="page" data-ch="G">
+  <p class="kicker">Glossary · 13 of 13</p>
+  <dl class="glossary">
+    <dt>Volatility risk premium <span class="gl-ch">Ch 15</span></dt><dd>The tendency for implied volatility to exceed the volatility that actually follows.</dd>
+    <dt>Volume <span class="gl-ch">Ch 4</span></dt><dd>Contracts traded today.</dd>
+    <dt>VWAP <span class="gl-ch">Ch 13</span></dt><dd>Volume-weighted average price of the session so far.</dd>
+    <dt>Wash sale <span class="gl-ch">Ch 24</span></dt><dd>A loss set aside because a substantially identical position was bought within 30 days.</dd>
+    <dt>Weekly loss limit <span class="gl-ch">Ch 28</span></dt><dd>A set loss after which trading stops until the next week.</dd>
+    <dt>Width <span class="gl-ch">Ch 8</span></dt><dd>The distance between the two strikes.</dd>
+    <dt>Writing <span class="gl-ch">Ch 1</span></dt><dd>Selling an option you don't own (sell to open).</dd>
+    <dt>Zero-sum <span class="gl-ch">Ch 15</span></dt><dd>One side's gain equals the other side's loss, before costs.</dd>
+  </dl>
+</article>
+
+<article class="page" data-ch="99" id="about">
+  <p class="kicker">About the author</p>
+  <h2>The Options Desk</h2>
+  <p>The Options Desk is a pen name. The desk spent several months trading 0DTE options with real money: SPY, QQQ and single stocks such as NVDA and TSLA.</p>
+  <p>There were real wins and real losses, and more losses than planned. So the desk stepped back to work out why: what the contracts actually cost, what the clock did to them, and which habits turned small mistakes into big ones. This book is what the desk wishes it had read first.</p>
+  <p>The desk is not a registered investment adviser or broker-dealer, and it doesn't sell trade signals or alerts.</p>
+  <p>This book was written with the help of AI: planned by the desk from its real-world experience and drafted with Claude, an AI model made by Anthropic. The charts were calculated, not drawn by hand, and the rules it describes were checked against current sources as of December 2026.</p>
+</article>
+
+<article class="page" data-ch="99" id="end">
+  <p class="kicker">The end (for now)</p>
+  <h2>That's Part 1.</h2>
+  <p>You now know what you're buying, how the same-day clock works, what the fill costs and how to read a chain. Chapters 5 to 29 (price and time, spreads, the bell, sizing, who wins and loses, and much more) are in the full book.</p>
+  <span class="dl soon print-only">Full book coming soon on Amazon</span>
+  <a class="dl req web-only" href="index.html#tip">Get the full book now: request the PDF + EPUB through the tip jar</a>
+  <a class="dl ghost" href="book.pdf" download>Download Part 1 as a PDF</a>
+  <p class="fine">Part 1 is free to share with anyone who's about to learn 0DTE the expensive way.</p>
+  <p class="fine">Entertainment and education only. Not financial advice. Nothing here is a recommendation to buy or sell anything. Options involve risk and aren't suitable for everyone.</p>
+  <p class="fine"><a href="index.html">Back to The Options Desk</a></p>
+</article>
+
+<article class="page backcover" data-ch="99" id="back">
+  <p class="kicker">0DTE: Dumb Traders Exist</p>
+  <h2>Here today, gone by 3:00.</h2>
+  <p>Same-day options are the fastest-growing corner of the stock market, and most people learn them the expensive way.</p>
+  <p>This book is the cheap way. In twenty-nine short chapters and more than twenty-five charts, it explains what you're actually buying, why an option can lose money even when you called the direction right, what the bid/ask spread quietly costs, how the expected move is priced, what happens at the 3:00 bell, how losing streaks and position size interact, and who tends to win and lose at 0DTE.</p>
+  <p>Fifty scenarios with answers let you check yourself as you go, and a formula sheet keeps the math in one place.</p>
+  <p>No setups. No signals. No guru. Just how the thing works, in plain English, from a desk that trades it with real money and is honest enough to put “dumb traders” on the cover.</p>
+  <div class="bc-foot"><span>The Options Desk</span><span>Education · Personal finance</span></div>
+  <p class="fine">Written with the help of AI, from real-world experience trading 0DTE. Not financial advice. Part 1 free; the full book is on Amazon.</p>
+</article>
+</div>
+<nav class="bar">
+  <button id="prev" type="button" aria-label="Previous page">&larr;</button>
+  <div class="prog"><i id="prog"></i></div>
+  <span class="pg" id="pg"></span>
+  <button id="next" type="button" aria-label="Next page">&rarr;</button>
+</nav>
+</div>
+<script>
+const pages=[...document.querySelectorAll("article.page")];
+const TITLES={"0": "", "99": "The end", "G": "Glossary", "L": "In the full book", "Q": "Check yourself", "F": "Formula sheet", "A": "Answers", "1": "Ch 1 \u00b7 What you bought", "2": "Ch 2 \u00b7 The 0DTE clock", "3": "Ch 3 \u00b7 The fill is a tax", "4": "Ch 4 \u00b7 Reading an options chain", "5": "Ch 5 \u00b7 Two clocks", "6": "Ch 6 \u00b7 The expected move", "7": "Ch 7 \u00b7 Event days", "8": "Ch 8 \u00b7 Spreads", "9": "Ch 9 \u00b7 Exercise, assignment and settlement", "10": "Ch 10 \u00b7 Reading a loser", "11": "Ch 11 \u00b7 Sizing and losing streaks", "12": "Ch 12 \u00b7 Keeping a journal", "13": "Ch 13 \u00b7 Key intraday levels", "14": "Ch 14 \u00b7 Dealer hedging and gamma", "15": "Ch 15 \u00b7 Who wins and who loses", "16": "Ch 16 \u00b7 Your first trade, step by step", "17": "Ch 17 \u00b7 Orders in depth", "18": "Ch 18 \u00b7 The shape of a session", "19": "Ch 19 \u00b7 Breakeven and probability", "20": "Ch 20 \u00b7 The greeks together", "21": "Ch 21 \u00b7 More structures", "22": "Ch 22 \u00b7 SPX, SPY, XSP, QQQ, IWM", "23": "Ch 23 \u00b7 Accounts and rules", "24": "Ch 24 \u00b7 Taxes and records", "25": "Ch 25 \u00b7 Expectancy and risk of ruin", "26": "Ch 26 \u00b7 The trader's brain", "27": "Ch 27 \u00b7 When things break", "28": "Ch 28 \u00b7 A process, not a signal", "29": "Ch 29 \u00b7 Lessons for newcomers"};
+const pg=document.getElementById("pg"),prev=document.getElementById("prev"),next=document.getElementById("next"),prog=document.getElementById("prog"),where=document.getElementById("where");
+let i=0;
+function save(){try{localStorage.setItem("dte-book-free-page",String(i))}catch(e){}}
+function show(n,noSave){i=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,k)=>p.classList.toggle("on",k===i));
+  pg.textContent=(i+1)+" / "+pages.length;prog.style.width=(100*(i+1)/pages.length)+"%";prev.disabled=i===0;next.disabled=i===pages.length-1;
+  const ch=pages[i].dataset.ch;where.textContent=TITLES[ch]||"";
+  history.replaceState(null,"","#p"+(i+1));window.scrollTo(0,0);if(!noSave)save();}
+function go(id){const k=pages.findIndex(p=>p.id===id);if(k>=0)show(k)}
+prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);
+document.querySelectorAll("[data-go]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();go(a.dataset.go)}));
+document.getElementById("toc-link").addEventListener("click",e=>{e.preventDefault();go("contents")});
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();show(i+1)}if(e.key==="ArrowLeft")show(i-1)});
+let x0=null,y0=null;const st=document.querySelector(".stage");
+st.addEventListener("touchstart",e=>{if(e.target.closest("svg"))return;x0=e.changedTouches[0].screenX;y0=e.changedTouches[0].screenY},{passive:true});
+st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].screenX-x0,dy=e.changedTouches[0].screenY-y0;if(Math.abs(dx)>Math.abs(dy)){if(dx<-40)show(i+1);if(dx>40)show(i-1)}x0=null});
+let start=0;const m=location.hash.match(/^#p(\d+)$/);
+if(m)start=+m[1]-1;else if(location.hash.length>1){const k=pages.findIndex(p=>p.id===location.hash.slice(1));if(k>=0)start=k}
+else{try{start=+(localStorage.getItem("dte-book-free-page")||0)||0}catch(e){}}
+show(start,true);
+window.addEventListener("hashchange",()=>{const h=location.hash.slice(1),m=h.match(/^p(\d+)$/);if(m)show(+m[1]-1);else go(h)});
+</script>
+<script src="tape-notes-charts.js"></script>
+</body>
+</html>

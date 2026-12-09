@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chapter 4 · Reading an options chain · Dumb Traders Exist</title>
+  <link rel="stylesheet" href="tape-notes.css" />
+  <link rel="stylesheet" href="tape-notes-charts.css" />
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a href="book.html#contents" style="color:inherit;text-decoration:none">Dumb Traders Exist</a><span>Chapter 4 of 15 · Free</span></header>
+<div class="stage">
+
+<article class="page on">
+  <p class="kicker">Tape Notes · 04</p>
+  <h1>Reading an options chain</h1>
+  <p>An <span class="term">options chain</span> is the menu: every strike and expiration for one stock or fund, with prices. It looks like a wall of numbers. This chapter goes through it one column at a time.</p>
+  <div class="box"><b>Job:</b> Education only: how the instrument works, not what to trade. Not advice.</div>
+</article>
+
+<article class="page">
+  <p class="kicker">01 · The layout</p>
+  <h2>Strikes down the middle</h2>
+  <!--chart:chain--><figure class="tn-chart"><div class="tn-head"><span class="tn-title">A same-day SPY chain at the open</span><span class="ex-tag">Model · invented quotes</span></div><svg viewBox="0 0 360 202" role="img" aria-label="A model options chain for SPY at 600: strikes 597 to 603 down the middle, call bid, ask and delta on the left, put bid, ask and delta on the right. In-the-money strikes are shaded."><text x="72" y="12" text-anchor="middle" class="lb" fill="#4a8be0">CALLS</text><text x="288" y="12" text-anchor="middle" class="lb" fill="#c4912a">PUTS</text><text x="26" y="30" text-anchor="middle" class="ax">Bid</text><text x="74" y="30" text-anchor="middle" class="ax">Ask</text><text x="118" y="30" text-anchor="middle" class="ax">Delta</text><text x="180" y="30" text-anchor="middle" class="ax">Strike</text><text x="242" y="30" text-anchor="middle" class="ax">Bid</text><text x="290" y="30" text-anchor="middle" class="ax">Ask</text><text x="334" y="30" text-anchor="middle" class="ax">Delta</text><rect x="2" y="40" width="158" height="20" rx="3" fill="#4a8be0" fill-opacity="0.12"/><text x="26" y="54" text-anchor="middle" class="lb" fill="#d5dde6">4.06</text><text x="74" y="54" text-anchor="middle" class="lb" fill="#d5dde6">4.08</text><text x="118" y="54" text-anchor="middle" class="lb" fill="#8b9aab">0.70</text><text x="180" y="54" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">597</text><text x="242" y="54" text-anchor="middle" class="lb" fill="#d5dde6">1.06</text><text x="290" y="54" text-anchor="middle" class="lb" fill="#d5dde6">1.08</text><text x="334" y="54" text-anchor="middle" class="lb" fill="#8b9aab">-0.30</text><rect x="2" y="62" width="158" height="20" rx="3" fill="#4a8be0" fill-opacity="0.12"/><text x="26" y="76" text-anchor="middle" class="lb" fill="#d5dde6">3.39</text><text x="74" y="76" text-anchor="middle" class="lb" fill="#d5dde6">3.41</text><text x="118" y="76" text-anchor="middle" class="lb" fill="#8b9aab">0.64</text><text x="180" y="76" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">598</text><text x="242" y="76" text-anchor="middle" class="lb" fill="#d5dde6">1.39</text><text x="290" y="76" text-anchor="middle" class="lb" fill="#d5dde6">1.41</text><text x="334" y="76" text-anchor="middle" class="lb" fill="#8b9aab">-0.36</text><rect x="2" y="84" width="158" height="20" rx="3" fill="#4a8be0" fill-opacity="0.12"/><text x="26" y="98" text-anchor="middle" class="lb" fill="#d5dde6">2.79</text><text x="74" y="98" text-anchor="middle" class="lb" fill="#d5dde6">2.81</text><text x="118" y="98" text-anchor="middle" class="lb" fill="#8b9aab">0.57</text><text x="180" y="98" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">599</text><text x="242" y="98" text-anchor="middle" class="lb" fill="#d5dde6">1.79</text><text x="290" y="98" text-anchor="middle" class="lb" fill="#d5dde6">1.81</text><text x="334" y="98" text-anchor="middle" class="lb" fill="#8b9aab">-0.43</text><rect x="2" y="106" width="356" height="20" rx="3" fill="none" stroke="#8b9aab" stroke-dasharray="3,3"/><text x="26" y="120" text-anchor="middle" class="lb" fill="#d5dde6">2.25</text><text x="74" y="120" text-anchor="middle" class="lb" fill="#d5dde6">2.27</text><text x="118" y="120" text-anchor="middle" class="lb" fill="#8b9aab">0.50</text><text x="180" y="120" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">600</text><text x="242" y="120" text-anchor="middle" class="lb" fill="#d5dde6">2.25</text><text x="290" y="120" text-anchor="middle" class="lb" fill="#d5dde6">2.27</text><text x="334" y="120" text-anchor="middle" class="lb" fill="#8b9aab">-0.50</text><rect x="200" y="128" width="158" height="20" rx="3" fill="#c4912a" fill-opacity="0.12"/><text x="26" y="142" text-anchor="middle" class="lb" fill="#d5dde6">1.79</text><text x="74" y="142" text-anchor="middle" class="lb" fill="#d5dde6">1.81</text><text x="118" y="142" text-anchor="middle" class="lb" fill="#8b9aab">0.43</text><text x="180" y="142" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">601</text><text x="242" y="142" text-anchor="middle" class="lb" fill="#d5dde6">2.79</text><text x="290" y="142" text-anchor="middle" class="lb" fill="#d5dde6">2.81</text><text x="334" y="142" text-anchor="middle" class="lb" fill="#8b9aab">-0.57</text><rect x="200" y="150" width="158" height="20" rx="3" fill="#c4912a" fill-opacity="0.12"/><text x="26" y="164" text-anchor="middle" class="lb" fill="#d5dde6">1.39</text><text x="74" y="164" text-anchor="middle" class="lb" fill="#d5dde6">1.41</text><text x="118" y="164" text-anchor="middle" class="lb" fill="#8b9aab">0.36</text><text x="180" y="164" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">602</text><text x="242" y="164" text-anchor="middle" class="lb" fill="#d5dde6">3.39</text><text x="290" y="164" text-anchor="middle" class="lb" fill="#d5dde6">3.41</text><text x="334" y="164" text-anchor="middle" class="lb" fill="#8b9aab">-0.64</text><rect x="200" y="172" width="158" height="20" rx="3" fill="#c4912a" fill-opacity="0.12"/><text x="26" y="186" text-anchor="middle" class="lb" fill="#d5dde6">1.07</text><text x="74" y="186" text-anchor="middle" class="lb" fill="#d5dde6">1.09</text><text x="118" y="186" text-anchor="middle" class="lb" fill="#8b9aab">0.30</text><text x="180" y="186" text-anchor="middle" class="lb" fill="#d5dde6" style="font-weight:600">603</text><text x="242" y="186" text-anchor="middle" class="lb" fill="#d5dde6">4.07</text><text x="290" y="186" text-anchor="middle" class="lb" fill="#d5dde6">4.09</text><text x="334" y="186" text-anchor="middle" class="lb" fill="#8b9aab">-0.70</text></svg><figcaption>SPY at 600 (dashed row). Shaded: in the money (calls below 600, puts above). Prices from the book's model with an invented 2-cent spread; a real chain adds volume, open interest and more columns.</figcaption></figure><!--/chart-->
+  <p>Each row is a strike. Calls are on one side and puts on the other; many phone apps show one side at a time with a toggle. In-the-money strikes are often shaded, so the boundary between shaded and unshaded is roughly where the stock is trading.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">02 · Expirations</p>
+  <h2>The row of dates across the top</h2>
+  <p>Above the strikes is a list of expiration dates. SPY and QQQ have one every weekday; the nearest is today's, the same-day (0DTE) contracts.</p>
+  <p>The same strike costs more the further away its expiration, because it carries more time value (Chapter 2). In the book's model, with SPY at 600:</p>
+  <div class="lv">
+    <div><span>600 call, expires today</span><span>$2.26 at the open</span></div>
+    <div><span>600 call, expires tomorrow</span><span>$3.20</span></div>
+    <div><span>600 call, expires in a week</span><span>$5.06</span></div>
+  </div>
+  <p>Notice the price doesn't double when the time doubles. Time value grows with the square root of the time left, so the last hours are the cheapest and fastest to disappear.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">03 · Price columns</p>
+  <h2>Bid, ask, last and change</h2>
+  <p>Bid, ask and last work as in Chapter 3. The <span class="term">change</span> column compares the last price with the previous session's close.</p>
+  <p>For a contract that expires today, a big negative change can simply be a night's time decay: yesterday the same contract had a day and a half to live. It isn't necessarily news.</p>
+</article>
+
+<article class="page">
+  <p class="kicker">04 · Volume and open interest</p>
+  <h2>Today's trading vs. what's still open</h2>
+  <div class="lv">
+    <div><span><b>Volume</b></span><span>contracts traded so far today</span></div>
+    <div><span><b>Open interest</b></span><span>contracts still open as of last night's count</span></div>
+  </div>
+  <p>On same-day contracts, volume is often many times the open interest, because most of today's trades open and close within the session and are never counted overnight.</p>
+  <p>Neither number says who bought and who sold. A strike with heavy volume had a lot of trading, in both directions.</p>
+  <div class="box"><b>Yield:</b> busy doesn't mean bullish or bearish. Every contract traded has a buyer and a seller.</div>
+</article>
+
+<article class="page">
+  <p class="kicker">05 · The greeks columns</p>
+  <h2>Model estimates, not quotes</h2>
+  <div class="lv">
+    <div><span><b>IV</b></span><span>implied volatility: the move the price assumes (Chapter 2)</span></div>
+    <div><span><b>Delta</b></span><span>about how much the option moves per $1 in the stock</span></div>
+    <div><span><b>Gamma</b></span><span>how fast delta changes</span></div>
+    <div><span><b>Theta</b></span><span>value lost per day if nothing else changes</span></div>
+    <div><span><b><span class="term">Vega</span></b></span><span>value change per 1-point change in IV</span></div>
+  </div>
+  <p>These are calculated by the broker's model from the option's price, so two apps can show slightly different numbers for the same contract. Theta is quoted per day, which is awkward for a contract with a few hours left: it all happens today.</p>
+  <a class="next" href="tape-notes-05.html">Next: Chapter 5 · Two clocks →</a>
+</article>
+
+<article class="page">
+  <p class="kicker">Glossary · Chapter 4</p>
+  <h2>Terms from this chapter</h2>
+  <dl class="glossary">
+    <dt>Options chain</dt><dd>The table of every strike and expiration with prices.</dd>
+    <dt>Change</dt><dd>Last price vs. the previous session's close.</dd>
+    <dt>Volume</dt><dd>Contracts traded today.</dd>
+    <dt>Open interest</dt><dd>Contracts still open, counted overnight.</dd>
+    <dt>Vega</dt><dd>How much an option's value changes when implied volatility moves 1 point.</dd>
+  </dl>
+</article>
+
+</div>
+<nav class="bar">
+  <button id="prev" type="button" aria-label="Previous page">&larr;</button>
+  <div class="dots" id="dots"></div>
+  <span class="pg" id="pg">1 / 7</span>
+  <button id="next" type="button" aria-label="Next page">&rarr;</button>
+</nav>
+</div>
+<script>
+const pages=[...document.querySelectorAll("article.page")];
+const dots=document.getElementById("dots"),pg=document.getElementById("pg"),prev=document.getElementById("prev"),next=document.getElementById("next");
+let i=0; pages.forEach(()=>dots.appendChild(document.createElement("i")));
+function show(n){i=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,k)=>p.classList.toggle("on",k===i));[...dots.children].forEach((d,k)=>d.classList.toggle("on",k===i));pg.textContent=(i+1)+" / "+pages.length;prev.disabled=i===0;next.disabled=i===pages.length-1;window.scrollTo(0,0);}
+prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();show(i+1)}if(e.key==="ArrowLeft")show(i-1)});
+let x0=null,y0=null;const st=document.querySelector(".stage");
+st.addEventListener("touchstart",e=>{if(e.target.closest("svg"))return;x0=e.changedTouches[0].screenX;y0=e.changedTouches[0].screenY},{passive:true});
+st.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].screenX-x0,dy=e.changedTouches[0].screenY-y0;if(Math.abs(dx)>Math.abs(dy)){if(dx<-40)show(i+1);if(dx>40)show(i-1)}x0=null});
+show(0);
+</script>
+<script src="tape-notes-charts.js"></script>
+</body>
+</html>
