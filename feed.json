@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:44:24Z",
+  "generated_at": "2026-12-09T01:59:23Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47425,
-      "chg_pct": 1.2,
+      "last": 47650,
+      "chg_pct": 1.73,
       "history": [
-        46888,
         47645,
         47330,
         47388,
@@ -89,16 +88,16 @@
         47421,
         47419,
         47413,
-        47425
+        47425,
+        47650
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1426.31,
-      "chg_pct": -0.43,
+      "last": 1432.72,
+      "chg_pct": 0.24,
       "history": [
-        1426.95,
         1443.35,
         1433.03,
         1432.32,
@@ -137,16 +136,16 @@
         1430.55,
         1427.79,
         1427.95,
-        1426.31
+        1426.31,
+        1432.72
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.73,
-      "chg_pct": 0.87,
+      "last": 59.95,
+      "chg_pct": 1.44,
       "history": [
-        60.2,
         60.82,
         60.71,
         60.7,
@@ -185,7 +184,8 @@
         59.88,
         59.84,
         59.84,
-        59.73
+        59.73,
+        59.95
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1013,7 +1013,7 @@
       "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
       "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
       "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-      "ts": "2026-12-09T01:26:03Z"
+      "ts": "2026-12-09T01:48:55Z"
     },
     {
       "tag": "MARKETS",
@@ -1093,17 +1093,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47393,
+    "last": 47649,
     "high_24h": 48100,
     "low_24h": 46205,
-    "chg_pct": 1.24
+    "chg_pct": 1.73
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.76,
-    "WTI": 82.4,
+    "DXY": 104.74,
+    "WTI": 82.31,
     "VIX": 21.83,
-    "asof": "2026-12-09T01:44:24Z"
+    "asof": "2026-12-09T01:59:23Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1111,7 +1111,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T01:44:24Z",
+  "board_asof": "2026-12-09T01:59:23Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
