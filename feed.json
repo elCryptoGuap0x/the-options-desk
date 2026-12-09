@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:45:04Z",
+  "generated_at": "2026-12-09T07:00:05Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47518,
-      "chg_pct": -0.2,
+      "last": 47609,
+      "chg_pct": 0.07,
       "history": [
-        47441,
         47471,
         47420,
         47412,
@@ -89,16 +88,16 @@
         47551,
         47563,
         47611,
-        47518
+        47518,
+        47609
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1416.22,
-      "chg_pct": -2.54,
+      "last": 1416.86,
+      "chg_pct": -2.46,
       "history": [
-        1432.36,
         1433.2,
         1430.23,
         1432.54,
@@ -137,16 +136,16 @@
         1419.46,
         1419.54,
         1419.45,
-        1416.22
+        1416.22,
+        1416.86
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.45,
-      "chg_pct": -0.87,
+      "last": 59.52,
+      "chg_pct": -0.68,
       "history": [
-        59.89,
         60.0,
         59.79,
         59.94,
@@ -185,7 +184,8 @@
         59.55,
         59.68,
         59.62,
-        59.45
+        59.45,
+        59.52
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1038,6 +1038,13 @@
     },
     {
       "tag": "OPTIONS",
+      "title": "Nvidia Falls and Market Takes Another Hit",
+      "summary": "Ugly. That\u2019s probably the best word to describe Monday\u2019s session. Nvidia  was once again among the biggest drivers of the selloff, but Tesla and SpaceX certainly did their part after shocking investors when it called off merger talks.",
+      "url": "https://www.cboe.com/insights/posts/nvidia-falls-and-market-takes-another-hit/",
+      "ts": "2026-12-07T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
@@ -1093,17 +1100,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47519,
+    "last": 47605,
     "high_24h": 48100,
     "low_24h": 46205,
-    "chg_pct": -0.21
+    "chg_pct": 0.1
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.81,
-    "WTI": 82.1,
+    "DXY": 104.85,
+    "WTI": 81.96,
     "VIX": 21.83,
-    "asof": "2026-12-09T06:45:04Z"
+    "asof": "2026-12-09T07:00:05Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1111,7 +1118,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T06:45:04Z",
+  "board_asof": "2026-12-09T07:00:05Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
