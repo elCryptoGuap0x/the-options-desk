@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:44:34Z",
+  "generated_at": "2026-12-09T03:59:35Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47148,
-      "chg_pct": 0.22,
+      "last": 47394,
+      "chg_pct": 0.78,
       "history": [
-        47654,
         47648,
         47485,
         47710,
@@ -89,16 +88,16 @@
         47088,
         47043,
         46852,
-        47148
+        47148,
+        47394
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1413.52,
-      "chg_pct": -1.73,
+      "last": 1421.17,
+      "chg_pct": -1.17,
       "history": [
-        1441.51,
         1440.44,
         1436.63,
         1439.91,
@@ -137,16 +136,16 @@
         1414.88,
         1414.63,
         1404.9,
-        1413.52
+        1413.52,
+        1421.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.23,
-      "chg_pct": -0.22,
+      "last": 59.54,
+      "chg_pct": 0.39,
       "history": [
-        60.48,
         60.53,
         60.19,
         60.29,
@@ -185,7 +184,8 @@
         59.12,
         59.13,
         58.93,
-        59.23
+        59.23,
+        59.54
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -213,7 +213,7 @@
         724.35,
         724.42,
         724.75,
-        724.62,
+        724.63,
         724.3,
         723.55,
         724.14,
@@ -424,7 +424,7 @@
         19.76,
         19.83,
         19.78,
-        19.73,
+        19.74,
         19.77
       ],
       "status": "no setup",
@@ -443,7 +443,7 @@
         352.46,
         352.22,
         352.16,
-        352.35,
+        352.36,
         352.14,
         352.11,
         352.52,
@@ -500,7 +500,7 @@
         473.57,
         474.35,
         473.77,
-        475.33,
+        475.3,
         475.83,
         475.68,
         475.39,
@@ -593,7 +593,7 @@
         260.09,
         260.12,
         259.74,
-        259.83,
+        259.84,
         259.83,
         259.8,
         259.98,
@@ -873,7 +873,7 @@
         26.91,
         26.9,
         26.82,
-        26.8,
+        26.81,
         26.84,
         26.85,
         26.9,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+      "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "ts": "2026-12-09T03:58:35Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
       "summary": "Multiple Megaspeed executives were reportedly in contact with China\u2019s top spy agency as U.S. prosecutors brought chip-diversion charges.",
       "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
@@ -1028,20 +1035,6 @@
       "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
       "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
       "ts": "2026-12-09T03:14:59Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-      "summary": "Natalie Harp\u2019s email to Fed governors conveying Trump\u2019s views on interest rates shows the president escalating efforts to influence the central bank.",
-      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "ts": "2026-12-09T03:01:08Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Nvidia Falls and Market Takes Another Hit",
-      "summary": "Ugly. That\u2019s probably the best word to describe Monday\u2019s session. Nvidia  was once again among the biggest drivers of the selloff, but Tesla and SpaceX certainly did their part after shocking investors when it called off merger talks.",
-      "url": "https://www.cboe.com/insights/posts/nvidia-falls-and-market-takes-another-hit/",
-      "ts": "2026-12-07T05:00:00Z"
     },
     {
       "tag": "OPTIONS",
@@ -1100,17 +1093,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47114,
+    "last": 47394,
     "high_24h": 48100,
     "low_24h": 46205,
-    "chg_pct": 0.13
+    "chg_pct": 0.78
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.72,
-    "WTI": 82.32,
+    "DXY": 104.75,
+    "WTI": 82.44,
     "VIX": 21.83,
-    "asof": "2026-12-09T03:44:34Z"
+    "asof": "2026-12-09T03:59:35Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1118,7 +1111,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T03:44:34Z",
+  "board_asof": "2026-12-09T03:59:35Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
