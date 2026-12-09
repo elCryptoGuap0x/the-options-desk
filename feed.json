@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:42:25Z",
+  "generated_at": "2026-12-09T23:57:24Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50559,
-      "chg_pct": 6.51,
+      "last": 50471,
+      "chg_pct": 6.83,
       "history": [
-        50634,
         50682,
         50750,
         50715,
@@ -89,16 +88,16 @@
         50420,
         50296,
         50344,
-        50559
+        50559,
+        50471
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1512.35,
-      "chg_pct": 5.43,
+      "last": 1510.34,
+      "chg_pct": 5.85,
       "history": [
-        1510.65,
         1513.1,
         1512.99,
         1509.93,
@@ -137,16 +136,16 @@
         1511.62,
         1507.72,
         1508.58,
-        1512.35
+        1512.35,
+        1510.34
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.33,
-      "chg_pct": 3.79,
+      "last": 62.4,
+      "chg_pct": 4.58,
       "history": [
-        62.23,
         62.25,
         62.31,
         62.14,
@@ -185,7 +184,8 @@
         62.33,
         62.11,
         62.05,
-        62.33
+        62.33,
+        62.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         507.0,
         505.04,
         503.86,
-        503.06,
+        503.07,
         502.86,
         502.82,
         502.9,
@@ -519,7 +519,7 @@
         455.39,
         456.64,
         456.22,
-        457.1,
+        457.03,
         457.85,
         457.89
       ],
@@ -568,7 +568,7 @@
         130.38,
         130.01,
         130.65,
-        132.89,
+        132.96,
         132.82
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         350.8,
         350.46,
         350.23,
-        349.0,
+        349.02,
         349.02
       ],
       "status": "watching",
@@ -1013,7 +1013,14 @@
       "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
       "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
       "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-      "ts": "2026-12-09T23:40:32Z"
+      "ts": "2026-12-09T23:53:13Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Baseball super-agent Scott Boras: It's good business when major market teams acquire star players",
+      "summary": "Baseball agent Scott Boras told CNBC Sport the economic realities of MLB should lead to a league where the best players gravitate to the big-market teams.",
+      "url": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+      "ts": "2026-12-09T23:44:08Z"
     },
     {
       "tag": "MARKETS",
@@ -1028,13 +1035,6 @@
       "summary": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.",
       "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
       "ts": "2026-12-09T23:24:09Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
-      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "ts": "2026-12-09T23:12:12Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50549,
+    "last": 50471,
     "high_24h": 50990,
     "low_24h": 46850,
-    "chg_pct": 6.51
+    "chg_pct": 6.85
   },
   "macro": {
     "10Y": 4.94,
     "DXY": 104.58,
-    "WTI": 82.29,
+    "WTI": 82.32,
     "VIX": 20.73,
-    "asof": "2026-12-09T23:42:25Z"
+    "asof": "2026-12-09T23:57:24Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T23:42:25Z",
+  "board_asof": "2026-12-09T23:57:24Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
