@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:59:39Z",
+  "generated_at": "2026-12-09T03:14:30Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47088,
-      "chg_pct": 0.48,
+      "last": 47043,
+      "chg_pct": 0.79,
       "history": [
-        47525,
         47526,
         47592,
         47654,
@@ -89,16 +88,16 @@
         47533,
         47367,
         47149,
-        47088
+        47088,
+        47043
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1414.88,
-      "chg_pct": -1.1,
+      "last": 1414.63,
+      "chg_pct": -0.98,
       "history": [
-        1437.95,
         1437.46,
         1438.95,
         1441.51,
@@ -137,16 +136,16 @@
         1430.05,
         1425.27,
         1418.01,
-        1414.88
+        1414.88,
+        1414.63
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.12,
-      "chg_pct": -0.1,
+      "last": 59.13,
+      "chg_pct": -0.35,
       "history": [
-        60.99,
         60.73,
         60.67,
         60.48,
@@ -185,7 +184,8 @@
         59.8,
         59.6,
         59.29,
-        59.12
+        59.12,
+        59.13
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -213,7 +213,7 @@
         724.35,
         724.42,
         724.75,
-        724.62,
+        724.63,
         724.3,
         723.55,
         724.14,
@@ -424,7 +424,7 @@
         19.76,
         19.83,
         19.78,
-        19.73,
+        19.74,
         19.77
       ],
       "status": "no setup",
@@ -443,7 +443,7 @@
         352.46,
         352.22,
         352.16,
-        352.35,
+        352.36,
         352.14,
         352.11,
         352.52,
@@ -500,7 +500,7 @@
         473.57,
         474.35,
         473.77,
-        475.33,
+        475.3,
         475.83,
         475.68,
         475.39,
@@ -593,7 +593,7 @@
         260.09,
         260.12,
         259.74,
-        259.83,
+        259.84,
         259.83,
         259.8,
         259.98,
@@ -873,7 +873,7 @@
         26.91,
         26.9,
         26.82,
-        26.8,
+        26.81,
         26.84,
         26.85,
         26.9,
@@ -1010,10 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts",
+      "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+      "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+      "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+      "ts": "2026-12-09T03:14:09Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
       "summary": "Natalie Harp\u2019s email to Fed governors conveying Trump\u2019s views on interest rates shows the president escalating efforts to influence the central bank.",
       "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "ts": "2026-12-09T02:57:24Z"
+      "ts": "2026-12-09T03:01:08Z"
     },
     {
       "tag": "MARKETS",
@@ -1021,13 +1028,6 @@
       "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
       "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
       "ts": "2026-12-09T02:19:47Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "China consumer inflation slows to four-month low in November as energy price boost loses steam",
-      "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
-      "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
-      "ts": "2026-12-09T01:50:33Z"
     },
     {
       "tag": "MARKETS",
@@ -1041,6 +1041,13 @@
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+      "ts": "2026-12-07T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
+      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
+      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -1086,17 +1093,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47083,
+    "last": 46985,
     "high_24h": 48100,
     "low_24h": 46205,
-    "chg_pct": 0.48
+    "chg_pct": 0.7
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.73,
-    "WTI": 82.09,
+    "DXY": 104.69,
+    "WTI": 81.95,
     "VIX": 21.83,
-    "asof": "2026-12-09T02:59:39Z"
+    "asof": "2026-12-09T03:14:30Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1104,7 +1111,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T02:59:39Z",
+  "board_asof": "2026-12-09T03:14:30Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
