@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:00:54Z",
+  "generated_at": "2026-12-09T12:15:58Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48567,
-      "chg_pct": 1.54,
+      "last": 48629,
+      "chg_pct": 1.43,
       "history": [
-        47533,
         47367,
         47149,
         47088,
@@ -89,16 +88,16 @@
         48539,
         48583,
         48563,
-        48567
+        48567,
+        48629
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1442.37,
-      "chg_pct": -1.04,
+      "last": 1443.21,
+      "chg_pct": -0.89,
       "history": [
-        1430.05,
         1425.27,
         1418.01,
         1414.88,
@@ -137,16 +136,16 @@
         1447.44,
         1447.28,
         1445.13,
-        1442.37
+        1442.37,
+        1443.21
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 60.75,
-      "chg_pct": 0.76,
+      "chg_pct": 0.81,
       "history": [
-        59.8,
         59.6,
         59.29,
         59.12,
@@ -185,6 +184,7 @@
         60.5,
         60.74,
         60.82,
+        60.75,
         60.75
       ],
       "status": "tracked",
@@ -213,7 +213,7 @@
         724.35,
         724.42,
         724.75,
-        724.63,
+        724.62,
         724.3,
         723.55,
         724.14,
@@ -424,7 +424,7 @@
         19.76,
         19.83,
         19.78,
-        19.74,
+        19.73,
         19.77
       ],
       "status": "no setup",
@@ -443,7 +443,7 @@
         352.46,
         352.22,
         352.16,
-        352.36,
+        352.35,
         352.14,
         352.11,
         352.52,
@@ -500,7 +500,7 @@
         473.57,
         474.35,
         473.77,
-        475.3,
+        475.33,
         475.83,
         475.68,
         475.39,
@@ -593,7 +593,7 @@
         260.09,
         260.12,
         259.74,
-        259.84,
+        259.83,
         259.83,
         259.8,
         259.98,
@@ -873,7 +873,7 @@
         26.91,
         26.9,
         26.82,
-        26.81,
+        26.8,
         26.84,
         26.85,
         26.9,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "The AI industry\u2019s era of \u2018tremendous self-policing\u2019 is over",
+      "summary": "In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.",
+      "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
+      "ts": "2026-12-09T12:00:02Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
       "summary": "Mortgage rates moved higher again last week, but demand held steady. Refinance demand did rise week-to-week, but is still around a historically low level.",
       "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
@@ -1028,13 +1035,6 @@
       "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
       "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
       "ts": "2026-12-09T11:06:49Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Children with galactosemia saw gains from a potential treatment that fell short of FDA approval. Now they can't access it",
-      "summary": "Families found hope in a rare disease treatment. But after the FDA rejected the drug over trial concerns, families lost access to it.",
-      "url": "https://www.cnbc.com/2026/12/09/families-found-hope-in-a-rare-disease-drug-now-they-cant-access-it.html",
-      "ts": "2026-12-09T11:00:01Z"
     },
     {
       "tag": "OPTIONS",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48567,
+    "last": 48629,
     "high_24h": 48974,
     "low_24h": 46205,
-    "chg_pct": 1.54
+    "chg_pct": 1.43
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.73,
-    "WTI": 82.37,
-    "VIX": 22.83,
-    "asof": "2026-12-09T12:00:54Z"
+    "DXY": 104.71,
+    "WTI": 82.31,
+    "VIX": 22.7,
+    "asof": "2026-12-09T12:15:58Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T12:00:54Z",
+  "board_asof": "2026-12-09T12:15:58Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
