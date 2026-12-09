@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:29:12Z",
+  "generated_at": "2026-12-09T00:44:17Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47456,
-      "chg_pct": 0.56,
+      "last": 47508,
+      "chg_pct": 1.24,
       "history": [
-        46349,
         46453,
         46745,
         46897,
@@ -89,16 +88,16 @@
         47508,
         47224,
         47390,
-        47456
+        47456,
+        47508
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1433.18,
-      "chg_pct": -0.41,
+      "last": 1434.14,
+      "chg_pct": -0.04,
       "history": [
-        1410.04,
         1411.49,
         1417.76,
         1422.8,
@@ -137,16 +136,16 @@
         1436.03,
         1426.87,
         1430.83,
-        1433.18
+        1433.18,
+        1434.14
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.93,
-      "chg_pct": 1.18,
+      "last": 60.01,
+      "chg_pct": 1.56,
       "history": [
-        59.08,
         59.14,
         59.44,
         59.76,
@@ -185,7 +184,8 @@
         60.09,
         59.67,
         59.85,
-        59.93
+        59.93,
+        60.01
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1038,9 +1038,23 @@
     },
     {
       "tag": "OPTIONS",
+      "title": "Nvidia Falls and Market Takes Another Hit",
+      "summary": "Ugly. That\u2019s probably the best word to describe Monday\u2019s session. Nvidia  was once again among the biggest drivers of the selloff, but Tesla and SpaceX certainly did their part after shocking investors when it called off merger talks.",
+      "url": "https://www.cboe.com/insights/posts/nvidia-falls-and-market-takes-another-hit/",
+      "ts": "2026-12-07T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+      "ts": "2026-12-07T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
+      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
+      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -1086,17 +1100,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47453,
+    "last": 47523,
     "high_24h": 48100,
     "low_24h": 46205,
-    "chg_pct": 0.56
+    "chg_pct": 1.24
   },
   "macro": {
     "10Y": 5.0,
     "DXY": 104.75,
-    "WTI": 82.14,
+    "WTI": 82.09,
     "VIX": 21.83,
-    "asof": "2026-12-09T00:14:00Z"
+    "asof": "2026-12-09T00:44:17Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1104,7 +1118,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T00:29:12Z",
+  "board_asof": "2026-12-09T00:44:17Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
