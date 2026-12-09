@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:02:07Z",
+  "generated_at": "2026-12-09T21:12:08Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50143,
-      "chg_pct": 5.76,
+      "last": 50180,
+      "chg_pct": 5.78,
       "history": [
-        49715,
         50315,
         50557,
         50604,
@@ -89,16 +88,16 @@
         49648,
         49742,
         49851,
-        50143
+        50143,
+        50180
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1503.23,
-      "chg_pct": 4.98,
+      "last": 1509.38,
+      "chg_pct": 5.38,
       "history": [
-        1487.35,
         1515.82,
         1520.37,
         1528.29,
@@ -137,16 +136,16 @@
         1483.9,
         1486.77,
         1493.03,
-        1503.23
+        1503.23,
+        1509.38
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.93,
-      "chg_pct": 3.45,
+      "last": 61.98,
+      "chg_pct": 3.44,
       "history": [
-        61.99,
         62.81,
         62.9,
         62.93,
@@ -185,7 +184,8 @@
         61.08,
         61.19,
         61.55,
-        61.93
+        61.93,
+        61.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -230,7 +230,7 @@
         717.0,
         718.12,
         720.5,
-        721.01,
+        721.03,
         722.61,
         724.63,
         724.69
@@ -239,8 +239,8 @@
       "why": "On the list. No ticket."
     },
     "QQQ": {
-      "last": 653.78,
-      "chg_pct": 0.62,
+      "last": 653.69,
+      "chg_pct": 0.61,
       "history": [
         650.75,
         650.52,
@@ -281,7 +281,7 @@
         648.28,
         649.87,
         653.81,
-        653.78
+        653.69
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -326,7 +326,7 @@
         503.27,
         503.97,
         505.38,
-        506.05,
+        506.07,
         507.2,
         507.54,
         507.68
@@ -375,7 +375,7 @@
         269.95,
         270.83,
         271.05,
-        271.98,
+        271.99,
         272.47,
         272.48
       ],
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+      "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+      "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+      "ts": "2026-12-09T21:02:07Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "How Lowe's plans to gain more market share in a slow housing market",
       "summary": "Lowe's said at its investor day on Wednesday that it's aiming to grow regardless of the slow housing market.",
       "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
@@ -1028,13 +1035,6 @@
       "summary": "The Trump administration has been working closely with acting President Delcy Rodriguez, a senior insider in the authoritarian Maduro regime.",
       "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
       "ts": "2026-12-09T20:26:38Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
-      "summary": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
-      "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-      "ts": "2026-12-09T20:15:16Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50143,
+    "last": 50180,
     "high_24h": 50990,
     "low_24h": 46850,
-    "chg_pct": 5.74
+    "chg_pct": 5.81
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.62,
-    "WTI": 82.08,
-    "VIX": 21.52,
-    "asof": "2026-12-09T21:02:07Z"
+    "DXY": 104.6,
+    "WTI": 82.28,
+    "VIX": 21.08,
+    "asof": "2026-12-09T21:12:08Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T21:02:07Z",
+  "board_asof": "2026-12-09T21:12:08Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
