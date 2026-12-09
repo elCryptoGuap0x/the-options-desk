@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:14:16Z",
+  "generated_at": "2026-12-09T01:29:18Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47419,
-      "chg_pct": 0.92,
+      "last": 47413,
+      "chg_pct": 1.26,
       "history": [
-        46897,
         46778,
         46888,
         47645,
@@ -89,16 +88,16 @@
         47456,
         47508,
         47421,
-        47419
+        47419,
+        47413
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1427.79,
-      "chg_pct": -0.54,
+      "last": 1427.95,
+      "chg_pct": -0.33,
       "history": [
-        1422.8,
         1420.6,
         1426.95,
         1443.35,
@@ -137,16 +136,16 @@
         1433.18,
         1434.14,
         1430.55,
-        1427.79
+        1427.79,
+        1427.95
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 59.84,
-      "chg_pct": 1.38,
+      "chg_pct": 1.49,
       "history": [
-        59.76,
         59.73,
         60.2,
         60.82,
@@ -185,6 +184,7 @@
         59.93,
         60.01,
         59.88,
+        59.84,
         59.84
       ],
       "status": "tracked",
@@ -1010,10 +1010,10 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed rate verdict",
-      "summary": "",
+      "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
+      "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
       "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-      "ts": "2026-12-09T01:06:26Z"
+      "ts": "2026-12-09T01:26:03Z"
     },
     {
       "tag": "MARKETS",
@@ -1024,17 +1024,17 @@
     },
     {
       "tag": "MARKETS",
+      "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+      "summary": "The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.",
+      "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+      "ts": "2026-12-09T00:43:18Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
       "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
       "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
       "ts": "2026-12-09T00:23:14Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-      "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
-      "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
-      "ts": "2026-12-08T23:58:53Z"
     },
     {
       "tag": "OPTIONS",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47416,
+    "last": 47412,
     "high_24h": 48100,
     "low_24h": 46205,
-    "chg_pct": 0.93
+    "chg_pct": 1.26
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.76,
-    "WTI": 82.04,
+    "DXY": 104.75,
+    "WTI": 82.08,
     "VIX": 21.83,
-    "asof": "2026-12-09T01:14:16Z"
+    "asof": "2026-12-09T01:29:18Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T01:14:16Z",
+  "board_asof": "2026-12-09T01:29:18Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
