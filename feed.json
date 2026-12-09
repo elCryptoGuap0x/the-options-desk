@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:01:05Z",
+  "generated_at": "2026-12-09T13:11:07Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49630,
-      "chg_pct": 4.24,
+      "last": 49818,
+      "chg_pct": 4.78,
       "history": [
-        47043,
         46852,
         47148,
         47394,
@@ -89,16 +88,16 @@
         48629,
         48782,
         49379,
-        49630
+        49630,
+        49818
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1472.47,
-      "chg_pct": 1.57,
+      "last": 1479.25,
+      "chg_pct": 2.08,
       "history": [
-        1414.63,
         1404.9,
         1413.52,
         1421.17,
@@ -137,16 +136,16 @@
         1443.21,
         1448.94,
         1464.2,
-        1472.47
+        1472.47,
+        1479.25
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.84,
-      "chg_pct": 3.24,
+      "last": 61.96,
+      "chg_pct": 3.08,
       "history": [
-        59.13,
         58.93,
         59.23,
         59.54,
@@ -185,7 +184,8 @@
         60.75,
         61.08,
         61.79,
-        61.84
+        61.84,
+        61.96
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -213,7 +213,7 @@
         724.35,
         724.42,
         724.75,
-        724.63,
+        724.62,
         724.3,
         723.55,
         724.14,
@@ -424,7 +424,7 @@
         19.76,
         19.83,
         19.78,
-        19.74,
+        19.73,
         19.77
       ],
       "status": "no setup",
@@ -443,7 +443,7 @@
         352.46,
         352.22,
         352.16,
-        352.36,
+        352.35,
         352.14,
         352.11,
         352.52,
@@ -500,7 +500,7 @@
         473.57,
         474.35,
         473.77,
-        475.3,
+        475.33,
         475.83,
         475.68,
         475.39,
@@ -593,7 +593,7 @@
         260.09,
         260.12,
         259.74,
-        259.84,
+        259.83,
         259.83,
         259.8,
         259.98,
@@ -873,7 +873,7 @@
         26.91,
         26.9,
         26.82,
-        26.81,
+        26.8,
         26.84,
         26.85,
         26.9,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+      "summary": "Natalie Harp\u2019s email to Fed governors conveying Trump\u2019s views on interest rates shows the president escalating efforts to influence the central bank.",
+      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "ts": "2026-12-09T13:10:34Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
       "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
       "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
@@ -1024,17 +1031,17 @@
     },
     {
       "tag": "MARKETS",
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-      "summary": "Natalie Harp\u2019s email to Fed governors conveying Trump\u2019s views on interest rates shows the president escalating efforts to influence the central bank.",
-      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "ts": "2026-12-09T12:52:38Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "Lululemon says it will exit footwear category, reports declining sales",
       "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
       "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
       "ts": "2026-12-09T12:51:21Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Nvidia Falls and Market Takes Another Hit",
+      "summary": "Ugly. That\u2019s probably the best word to describe Monday\u2019s session. Nvidia  was once again among the biggest drivers of the selloff, but Tesla and SpaceX certainly did their part after shocking investors when it called off merger talks.",
+      "url": "https://www.cboe.com/insights/posts/nvidia-falls-and-market-takes-another-hit/",
+      "ts": "2026-12-07T05:00:00Z"
     },
     {
       "tag": "OPTIONS",
@@ -1088,17 +1095,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49613,
-    "high_24h": 48974,
+    "last": 49815,
+    "high_24h": 49701,
     "low_24h": 46205,
-    "chg_pct": 4.14
+    "chg_pct": 4.75
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.69,
-    "WTI": 82.47,
-    "VIX": 22.28,
-    "asof": "2026-12-09T13:01:05Z"
+    "DXY": 104.62,
+    "WTI": 82.49,
+    "VIX": 22.3,
+    "asof": "2026-12-09T13:11:07Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1106,39 +1113,39 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T13:01:05Z",
+  "board_asof": "2026-12-09T13:11:07Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "premarket",
-    "asof": "7:00 AM CT (premarket)",
+    "asof": "7:10 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 721.77,
-        "chg_pct": -0.36,
+        "price": 723.16,
+        "chg_pct": -0.16,
         "ref": 724.35,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "QQQ",
-        "price": 645.69,
-        "chg_pct": -0.61,
+        "price": 647.6,
+        "chg_pct": -0.32,
         "ref": 649.66,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "NVDA",
-        "price": 131.5,
-        "chg_pct": 1.37,
+        "price": 132.87,
+        "chg_pct": 2.43,
         "ref": 129.72,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 353.0,
+        "price": 352.99,
         "chg_pct": -0.29,
         "ref": 354.03,
         "ref_name": "prior close",
@@ -1146,59 +1153,59 @@
       },
       {
         "sym": "MSFT",
-        "price": 464.6,
-        "chg_pct": -2.56,
+        "price": 465.4,
+        "chg_pct": -2.4,
         "ref": 476.82,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AMZN",
-        "price": 257.97,
-        "chg_pct": -0.48,
+        "price": 258.72,
+        "chg_pct": -0.19,
         "ref": 259.21,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "META",
-        "price": 655.0,
-        "chg_pct": -0.81,
+        "price": 656.29,
+        "chg_pct": -0.62,
         "ref": 660.37,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "GOOGL",
-        "price": 283.51,
-        "chg_pct": -0.35,
+        "price": 284.14,
+        "chg_pct": -0.13,
         "ref": 284.52,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AVGO",
-        "price": 308.95,
-        "chg_pct": -1.0,
+        "price": 311.18,
+        "chg_pct": -0.29,
         "ref": 312.07,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "TSLA",
-        "price": 358.9,
-        "chg_pct": -1.56,
+        "price": 360.44,
+        "chg_pct": -1.13,
         "ref": 364.57,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 421.32,
-        "chg_pct": -0.36,
-        "ref": 422.86,
+        "price": 424.24,
+        "chg_pct": 0.32,
+        "ref": 422.89,
         "ref_name": "prior close",
-        "state": "below"
+        "state": "above"
       }
     ],
     "levels": {
@@ -1207,31 +1214,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 725.82,
-          "dist": 4.05
+          "dist": 2.66
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 724.35,
-          "dist": 2.58
+          "dist": 1.19
         },
         {
           "key": "PMH",
           "name": "Premarket high",
-          "px": 722.49,
-          "dist": 0.72
+          "px": 723.23,
+          "dist": 0.07
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 719.66,
-          "dist": -2.11
+          "dist": -3.5
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 719.36,
-          "dist": -2.41
+          "dist": -3.8
         }
       ],
       "QQQ": [
@@ -1239,31 +1246,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 652.18,
-          "dist": 6.49
+          "dist": 4.58
+        },
+        {
+          "key": "PMH",
+          "name": "Premarket high",
+          "px": 650.22,
+          "dist": 2.62
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 649.66,
-          "dist": 3.97
-        },
-        {
-          "key": "PMH",
-          "name": "Premarket high",
-          "px": 647.11,
-          "dist": 1.42
+          "dist": 2.06
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 643.97,
-          "dist": -1.72
+          "dist": -3.63
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 642.38,
-          "dist": -3.31
+          "dist": -5.22
         }
       ]
     },
@@ -1273,15 +1280,15 @@
   "desk_notes": {
     "date": "2026-12-09",
     "phase": "premarket",
-    "asof": "7:00 AM CT",
+    "asof": "7:10 AM CT",
     "notes": [
       {
-        "t": "7:00 AM CT",
+        "t": "7:10 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "bad",
-        "text": "Premarket: SPY 721.77 (-0.36%), QQQ 645.69 (-0.61%) vs yesterday's close. Range so far: SPY 719.66-722.49, QQQ 642.38-647.11. Leaders: 1 of 9 green; up most NVDA +1.37%; down most MSFT -2.56%, TSLA -1.56%."
+        "text": "Premarket: SPY 723.16 (-0.16%), QQQ 647.60 (-0.32%) vs yesterday's close. Range so far: SPY 719.66-723.23, QQQ 642.38-650.22. Leaders: 2 of 9 green; up most NVDA +2.43%, SMH +0.32%; down most MSFT -2.40%, TSLA -1.13%."
       }
     ]
   },
