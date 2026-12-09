@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:59:16Z",
+  "generated_at": "2026-12-09T01:14:16Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47421,
+      "last": 47419,
       "chg_pct": 0.92,
       "history": [
-        46745,
         46897,
         46778,
         46888,
@@ -89,16 +88,16 @@
         47390,
         47456,
         47508,
-        47421
+        47421,
+        47419
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1430.55,
-      "chg_pct": -0.34,
+      "last": 1427.79,
+      "chg_pct": -0.54,
       "history": [
-        1417.76,
         1422.8,
         1420.6,
         1426.95,
@@ -137,16 +136,16 @@
         1430.83,
         1433.18,
         1434.14,
-        1430.55
+        1430.55,
+        1427.79
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.88,
-      "chg_pct": 1.49,
+      "last": 59.84,
+      "chg_pct": 1.38,
       "history": [
-        59.44,
         59.76,
         59.73,
         60.2,
@@ -185,7 +184,8 @@
         59.85,
         59.93,
         60.01,
-        59.88
+        59.88,
+        59.84
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed rate verdict",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+      "ts": "2026-12-09T01:06:26Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
       "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
       "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
@@ -1030,24 +1037,10 @@
       "ts": "2026-12-08T23:58:53Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Lululemon says it will exit footwear category, reports declining sales",
-      "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
-      "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-      "ts": "2026-12-08T23:19:51Z"
-    },
-    {
       "tag": "OPTIONS",
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
-      "ts": "2026-12-07T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
-      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
-      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -1093,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47422,
+    "last": 47416,
     "high_24h": 48100,
     "low_24h": 46205,
     "chg_pct": 0.93
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.78,
-    "WTI": 82.11,
+    "DXY": 104.76,
+    "WTI": 82.04,
     "VIX": 21.83,
-    "asof": "2026-12-09T00:59:16Z"
+    "asof": "2026-12-09T01:14:16Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1111,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T00:59:16Z",
+  "board_asof": "2026-12-09T01:14:16Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
