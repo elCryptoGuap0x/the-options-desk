@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:14:30Z",
+  "generated_at": "2026-12-09T03:29:33Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47043,
-      "chg_pct": 0.79,
+      "last": 46852,
+      "chg_pct": -0.07,
       "history": [
-        47526,
         47592,
         47654,
         47648,
@@ -89,16 +88,16 @@
         47367,
         47149,
         47088,
-        47043
+        47043,
+        46852
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1414.63,
-      "chg_pct": -0.98,
+      "last": 1404.9,
+      "chg_pct": -2.13,
       "history": [
-        1437.46,
         1438.95,
         1441.51,
         1440.44,
@@ -137,16 +136,16 @@
         1425.27,
         1418.01,
         1414.88,
-        1414.63
+        1414.63,
+        1404.9
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.13,
-      "chg_pct": -0.35,
+      "last": 58.93,
+      "chg_pct": -0.79,
       "history": [
-        60.73,
         60.67,
         60.48,
         60.53,
@@ -185,7 +184,8 @@
         59.6,
         59.29,
         59.12,
-        59.13
+        59.13,
+        58.93
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "ts": "2026-12-09T03:22:14Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
       "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
       "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
-      "ts": "2026-12-09T03:14:09Z"
+      "ts": "2026-12-09T03:14:59Z"
     },
     {
       "tag": "MARKETS",
@@ -1028,13 +1035,6 @@
       "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
       "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
       "ts": "2026-12-09T02:19:47Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-      "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
-      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-      "ts": "2026-12-09T00:45:54Z"
     },
     {
       "tag": "OPTIONS",
@@ -1093,17 +1093,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46985,
+    "last": 46873,
     "high_24h": 48100,
     "low_24h": 46205,
-    "chg_pct": 0.7
+    "chg_pct": -0.07
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.69,
-    "WTI": 81.95,
+    "DXY": 104.71,
+    "WTI": 82.09,
     "VIX": 21.83,
-    "asof": "2026-12-09T03:14:30Z"
+    "asof": "2026-12-09T03:29:33Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1111,7 +1111,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T03:14:30Z",
+  "board_asof": "2026-12-09T03:29:33Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
