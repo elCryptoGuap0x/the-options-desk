@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:29:33Z",
+  "generated_at": "2026-12-09T03:44:34Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46852,
-      "chg_pct": -0.07,
+      "last": 47148,
+      "chg_pct": 0.22,
       "history": [
-        47592,
         47654,
         47648,
         47485,
@@ -89,16 +88,16 @@
         47149,
         47088,
         47043,
-        46852
+        46852,
+        47148
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1404.9,
-      "chg_pct": -2.13,
+      "last": 1413.52,
+      "chg_pct": -1.73,
       "history": [
-        1438.95,
         1441.51,
         1440.44,
         1436.63,
@@ -137,16 +136,16 @@
         1418.01,
         1414.88,
         1414.63,
-        1404.9
+        1404.9,
+        1413.52
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.93,
-      "chg_pct": -0.79,
+      "last": 59.23,
+      "chg_pct": -0.22,
       "history": [
-        60.67,
         60.48,
         60.53,
         60.19,
@@ -185,7 +184,8 @@
         59.29,
         59.12,
         59.13,
-        58.93
+        58.93,
+        59.23
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -213,7 +213,7 @@
         724.35,
         724.42,
         724.75,
-        724.63,
+        724.62,
         724.3,
         723.55,
         724.14,
@@ -424,7 +424,7 @@
         19.76,
         19.83,
         19.78,
-        19.74,
+        19.73,
         19.77
       ],
       "status": "no setup",
@@ -443,7 +443,7 @@
         352.46,
         352.22,
         352.16,
-        352.36,
+        352.35,
         352.14,
         352.11,
         352.52,
@@ -500,7 +500,7 @@
         473.57,
         474.35,
         473.77,
-        475.3,
+        475.33,
         475.83,
         475.68,
         475.39,
@@ -593,7 +593,7 @@
         260.09,
         260.12,
         259.74,
-        259.84,
+        259.83,
         259.83,
         259.8,
         259.98,
@@ -873,7 +873,7 @@
         26.91,
         26.9,
         26.82,
-        26.81,
+        26.8,
         26.84,
         26.85,
         26.9,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+      "summary": "Multiple Megaspeed executives were reportedly in contact with China\u2019s top spy agency as U.S. prosecutors brought chip-diversion charges.",
+      "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+      "ts": "2026-12-09T03:29:16Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
       "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
       "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
@@ -1030,11 +1037,11 @@
       "ts": "2026-12-09T03:01:08Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
-      "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-      "ts": "2026-12-09T02:19:47Z"
+      "tag": "OPTIONS",
+      "title": "Nvidia Falls and Market Takes Another Hit",
+      "summary": "Ugly. That\u2019s probably the best word to describe Monday\u2019s session. Nvidia  was once again among the biggest drivers of the selloff, but Tesla and SpaceX certainly did their part after shocking investors when it called off merger talks.",
+      "url": "https://www.cboe.com/insights/posts/nvidia-falls-and-market-takes-another-hit/",
+      "ts": "2026-12-07T05:00:00Z"
     },
     {
       "tag": "OPTIONS",
@@ -1093,17 +1100,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46873,
+    "last": 47114,
     "high_24h": 48100,
     "low_24h": 46205,
-    "chg_pct": -0.07
+    "chg_pct": 0.13
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.71,
-    "WTI": 82.09,
+    "DXY": 104.72,
+    "WTI": 82.32,
     "VIX": 21.83,
-    "asof": "2026-12-09T03:29:33Z"
+    "asof": "2026-12-09T03:44:34Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1111,7 +1118,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T03:29:33Z",
+  "board_asof": "2026-12-09T03:44:34Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
