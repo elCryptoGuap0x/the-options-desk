@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:12:08Z",
+  "generated_at": "2026-12-09T21:27:08Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50180,
-      "chg_pct": 5.78,
+      "last": 50171,
+      "chg_pct": 5.69,
       "history": [
-        50315,
         50557,
         50604,
         50451,
@@ -89,16 +88,16 @@
         49742,
         49851,
         50143,
-        50180
+        50180,
+        50171
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1509.38,
-      "chg_pct": 5.38,
+      "last": 1507.49,
+      "chg_pct": 5.18,
       "history": [
-        1515.82,
         1520.37,
         1528.29,
         1523.32,
@@ -137,16 +136,16 @@
         1486.77,
         1493.03,
         1503.23,
-        1509.38
+        1509.38,
+        1507.49
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.98,
-      "chg_pct": 3.44,
+      "last": 61.9,
+      "chg_pct": 3.17,
       "history": [
-        62.81,
         62.9,
         62.93,
         62.51,
@@ -185,13 +184,14 @@
         61.19,
         61.55,
         61.93,
-        61.98
+        61.98,
+        61.9
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 724.69,
+      "last": 724.75,
       "chg_pct": 0.05,
       "history": [
         722.97,
@@ -233,7 +233,7 @@
         721.03,
         722.61,
         724.63,
-        724.69
+        724.75
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -287,8 +287,8 @@
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 507.68,
-      "chg_pct": 0.03,
+      "last": 507.6,
+      "chg_pct": 0.02,
       "history": [
         506.7,
         506.53,
@@ -329,7 +329,7 @@
         506.07,
         507.2,
         507.54,
-        507.68
+        507.6
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -376,17 +376,16 @@
         270.83,
         271.05,
         271.99,
-        272.47,
+        272.45,
         272.48
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 19.27,
-      "chg_pct": -2.55,
+      "last": 19.26,
+      "chg_pct": -2.58,
       "history": [
-        19.42,
         19.44,
         19.48,
         19.49,
@@ -425,6 +424,7 @@
         19.64,
         19.56,
         19.45,
+        19.27,
         19.26
       ],
       "status": "no setup",
@@ -959,10 +959,9 @@
       "why": "Not in play."
     },
     "XLE": {
-      "last": 62.81,
-      "chg_pct": 0.24,
+      "last": 62.82,
+      "chg_pct": 0.26,
       "history": [
-        62.75,
         62.71,
         62.74,
         62.76,
@@ -1001,13 +1000,28 @@
         62.52,
         62.69,
         62.85,
-        62.81
+        62.79,
+        62.82
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     }
   },
   "news": [
+    {
+      "tag": "MARKETS",
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "ts": "2026-12-09T21:26:42Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
+      "summary": "Trump, a major tariff proponent, has imposed multiple import duties on Canada, one of the U.S.'s top trading partners and closest allies.",
+      "url": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
+      "ts": "2026-12-09T21:17:47Z"
+    },
     {
       "tag": "MARKETS",
       "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
@@ -1017,24 +1031,10 @@
     },
     {
       "tag": "MARKETS",
-      "title": "How Lowe's plans to gain more market share in a slow housing market",
-      "summary": "Lowe's said at its investor day on Wednesday that it's aiming to grow regardless of the slow housing market.",
-      "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
-      "ts": "2026-12-09T20:48:20Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
-      "summary": "For example trades in the S&P 500, Adobe, Nvidia, and other tech names, watch today's Options Action LIVE at 1:30 P.M. CT.",
-      "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
-      "ts": "2026-12-09T20:29:48Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-      "summary": "The Trump administration has been working closely with acting President Delcy Rodriguez, a senior insider in the authoritarian Maduro regime.",
-      "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-      "ts": "2026-12-09T20:26:38Z"
+      "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
+      "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+      "ts": "2026-12-09T20:57:44Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50180,
+    "last": 50171,
     "high_24h": 50990,
     "low_24h": 46850,
-    "chg_pct": 5.81
+    "chg_pct": 5.69
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.6,
-    "WTI": 82.28,
-    "VIX": 21.08,
-    "asof": "2026-12-09T21:12:08Z"
+    "DXY": 104.61,
+    "WTI": 82.32,
+    "VIX": 20.76,
+    "asof": "2026-12-09T21:27:08Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T21:12:08Z",
+  "board_asof": "2026-12-09T21:27:08Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
