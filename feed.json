@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:00:45Z",
+  "generated_at": "2026-12-09T11:15:38Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48573,
-      "chg_pct": 2.23,
+      "last": 48539,
+      "chg_pct": 1.59,
       "history": [
-        47419,
         47413,
         47425,
         47650,
@@ -89,16 +88,16 @@
         48384,
         48671,
         48569,
-        48573
+        48573,
+        48539
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1447.01,
-      "chg_pct": -0.16,
+      "last": 1447.44,
+      "chg_pct": -0.58,
       "history": [
-        1427.79,
         1427.95,
         1426.31,
         1432.72,
@@ -137,16 +136,16 @@
         1438.74,
         1447.76,
         1445.05,
-        1447.01
+        1447.01,
+        1447.44
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.54,
-      "chg_pct": 0.91,
+      "last": 60.5,
+      "chg_pct": 0.7,
       "history": [
-        59.84,
         59.84,
         59.73,
         59.95,
@@ -185,7 +184,8 @@
         60.25,
         60.67,
         60.42,
-        60.54
+        60.54,
+        60.5
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -213,7 +213,7 @@
         724.35,
         724.42,
         724.75,
-        724.62,
+        724.63,
         724.3,
         723.55,
         724.14,
@@ -424,7 +424,7 @@
         19.76,
         19.83,
         19.78,
-        19.73,
+        19.74,
         19.77
       ],
       "status": "no setup",
@@ -443,7 +443,7 @@
         352.46,
         352.22,
         352.16,
-        352.35,
+        352.36,
         352.14,
         352.11,
         352.52,
@@ -500,7 +500,7 @@
         473.57,
         474.35,
         473.77,
-        475.33,
+        475.3,
         475.83,
         475.68,
         475.39,
@@ -593,7 +593,7 @@
         260.09,
         260.12,
         259.74,
-        259.83,
+        259.84,
         259.83,
         259.8,
         259.98,
@@ -873,7 +873,7 @@
         26.91,
         26.9,
         26.82,
-        26.8,
+        26.81,
         26.84,
         26.85,
         26.9,
@@ -1010,37 +1010,51 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-      "summary": "Moody\u2019s recently lowered its outlook on Stellantis\u2019 bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
-      "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
-      "ts": "2026-12-09T10:48:36Z"
+      "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+      "summary": "French bond yields swung as David Lisnard gained in 2027 election polls and investors watched France\u2019s budget fight and no-confidence risk.",
+      "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+      "ts": "2026-12-09T11:08:17Z"
     },
     {
       "tag": "MARKETS",
       "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
       "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
       "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
-      "ts": "2026-12-09T10:33:14Z"
+      "ts": "2026-12-09T11:06:49Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Volkswagen offers \u2018sprint\u2019 bonus of around $54,000 to speed up voluntary job cuts",
-      "summary": "The offer is part of a push to cut costs in Germany as Volkswagen faces fierce competition from Chinese carmakers and high production and energy costs.",
-      "url": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
-      "ts": "2026-12-09T10:27:38Z"
+      "title": "Children with galactosemia saw gains from a potential treatment that fell short of FDA approval. Now they can't access it",
+      "summary": "Families found hope in a rare disease treatment. But after the FDA rejected the drug over trial concerns, families lost access to it.",
+      "url": "https://www.cnbc.com/2026/12/09/families-found-hope-in-a-rare-disease-drug-now-they-cant-access-it.html",
+      "ts": "2026-12-09T11:00:01Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
-      "summary": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
-      "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-      "ts": "2026-12-09T08:47:51Z"
+      "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+      "summary": "Moody\u2019s recently lowered its outlook on Stellantis\u2019 bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
+      "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+      "ts": "2026-12-09T10:48:36Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Nvidia Falls and Market Takes Another Hit",
+      "summary": "Ugly. That\u2019s probably the best word to describe Monday\u2019s session. Nvidia  was once again among the biggest drivers of the selloff, but Tesla and SpaceX certainly did their part after shocking investors when it called off merger talks.",
+      "url": "https://www.cboe.com/insights/posts/nvidia-falls-and-market-takes-another-hit/",
+      "ts": "2026-12-07T05:00:00Z"
     },
     {
       "tag": "OPTIONS",
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+      "ts": "2026-12-07T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
+      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
+      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -1086,17 +1100,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48573,
-    "high_24h": 48533,
+    "last": 48539,
+    "high_24h": 48974,
     "low_24h": 46205,
-    "chg_pct": 2.27
+    "chg_pct": 1.59
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.78,
-    "WTI": 81.94,
-    "VIX": 22.92,
-    "asof": "2026-12-09T11:00:45Z"
+    "DXY": 104.76,
+    "WTI": 82.05,
+    "VIX": 22.67,
+    "asof": "2026-12-09T11:15:38Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1104,7 +1118,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T11:00:45Z",
+  "board_asof": "2026-12-09T11:15:38Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
