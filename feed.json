@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:27:08Z",
+  "generated_at": "2026-12-09T21:42:13Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50171,
-      "chg_pct": 5.69,
+      "last": 50196,
+      "chg_pct": 5.85,
       "history": [
-        50557,
         50604,
         50451,
         50738,
@@ -89,16 +88,16 @@
         49851,
         50143,
         50180,
-        50171
+        50171,
+        50196
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1507.49,
-      "chg_pct": 5.18,
+      "last": 1510.04,
+      "chg_pct": 5.58,
       "history": [
-        1520.37,
         1528.29,
         1523.32,
         1527.56,
@@ -137,16 +136,16 @@
         1493.03,
         1503.23,
         1509.38,
-        1507.49
+        1507.49,
+        1510.04
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.9,
-      "chg_pct": 3.17,
+      "last": 62.18,
+      "chg_pct": 4.05,
       "history": [
-        62.9,
         62.93,
         62.51,
         62.59,
@@ -185,7 +184,8 @@
         61.55,
         61.93,
         61.98,
-        61.9
+        61.9,
+        62.18
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         507.0,
         505.04,
         503.86,
-        503.07,
+        503.06,
         502.86,
         502.82,
         502.9,
@@ -335,8 +335,8 @@
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "IWM": {
-      "last": 272.48,
-      "chg_pct": 0.74,
+      "last": 272.44,
+      "chg_pct": 0.72,
       "history": [
         271.14,
         271.14,
@@ -377,7 +377,7 @@
         271.05,
         271.99,
         272.45,
-        272.48
+        272.44
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -519,7 +519,7 @@
         455.39,
         456.64,
         456.22,
-        457.03,
+        457.1,
         457.85,
         457.89
       ],
@@ -568,7 +568,7 @@
         130.38,
         130.01,
         130.65,
-        132.96,
+        132.89,
         132.82
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         350.8,
         350.46,
         350.23,
-        349.02,
+        349.0,
         349.02
       ],
       "status": "watching",
@@ -1010,31 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+      "summary": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
+      "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+      "ts": "2026-12-09T21:40:03Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+      "ts": "2026-12-09T21:38:45Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
       "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
       "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "ts": "2026-12-09T21:26:42Z"
+      "ts": "2026-12-09T21:38:39Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
-      "summary": "Trump, a major tariff proponent, has imposed multiple import duties on Canada, one of the U.S.'s top trading partners and closest allies.",
-      "url": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
-      "ts": "2026-12-09T21:17:47Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-      "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
-      "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
-      "ts": "2026-12-09T21:02:07Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
-      "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-      "ts": "2026-12-09T20:57:44Z"
+      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "summary": "Legislators and auto executives have said the ban is needed for national security reasons and to protect the American market from unfair business practices by China.",
+      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "ts": "2026-12-09T21:32:30Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50171,
+    "last": 50196,
     "high_24h": 50990,
     "low_24h": 46850,
-    "chg_pct": 5.69
+    "chg_pct": 5.85
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.61,
-    "WTI": 82.32,
-    "VIX": 20.76,
-    "asof": "2026-12-09T21:27:08Z"
+    "DXY": 104.6,
+    "WTI": 82.29,
+    "VIX": 20.73,
+    "asof": "2026-12-09T21:42:13Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T21:27:08Z",
+  "board_asof": "2026-12-09T21:42:13Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
