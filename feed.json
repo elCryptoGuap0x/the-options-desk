@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:12:21Z",
+  "generated_at": "2026-12-09T23:27:21Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50296,
-      "chg_pct": 5.97,
+      "last": 50344,
+      "chg_pct": 6.35,
       "history": [
-        50636,
         50666,
         50634,
         50682,
@@ -89,16 +88,16 @@
         50262,
         50251,
         50420,
-        50296
+        50296,
+        50344
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1507.72,
-      "chg_pct": 5.28,
+      "last": 1508.58,
+      "chg_pct": 5.4,
       "history": [
-        1526.55,
         1521.93,
         1510.65,
         1513.1,
@@ -137,16 +136,16 @@
         1508.16,
         1508.25,
         1511.62,
-        1507.72
+        1507.72,
+        1508.58
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.11,
-      "chg_pct": 3.69,
+      "last": 62.05,
+      "chg_pct": 3.59,
       "history": [
-        62.55,
         62.4,
         62.23,
         62.25,
@@ -185,7 +184,8 @@
         62.14,
         62.2,
         62.33,
-        62.11
+        62.11,
+        62.05
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         507.0,
         505.04,
         503.86,
-        503.06,
+        503.07,
         502.86,
         502.82,
         502.9,
@@ -519,7 +519,7 @@
         455.39,
         456.64,
         456.22,
-        457.1,
+        457.03,
         457.85,
         457.89
       ],
@@ -568,7 +568,7 @@
         130.38,
         130.01,
         130.65,
-        132.89,
+        132.96,
         132.82
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         350.8,
         350.46,
         350.23,
-        349.0,
+        349.02,
         349.02
       ],
       "status": "watching",
@@ -1010,31 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "House advances bill to curb congressional stock trading, with few legislative days left",
+      "summary": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market.",
+      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+      "ts": "2026-12-09T23:24:29Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "summary": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.",
+      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "ts": "2026-12-09T23:24:09Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "ts": "2026-12-09T23:12:12Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
       "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
       "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
       "ts": "2026-12-09T23:08:58Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "House advances bill to curb congressional stock trading, with few legislative days left",
-      "summary": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market.",
-      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-      "ts": "2026-12-09T23:07:43Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
-      "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
-      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-      "ts": "2026-12-09T22:59:12Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-      "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
-      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-      "ts": "2026-12-09T22:35:23Z"
     },
     {
       "tag": "FED",
@@ -1052,17 +1052,17 @@
     },
     {
       "tag": "OPTIONS",
+      "title": "No Surprise on Rate Hike, Plenty on What\u2019s Ahead",
+      "summary": "There were no surprises on the Federal Reserve\u2019s decision to raise interest rates by a quarter point today, but policymakers threw a bit of a curveball on where they might be headed in 2027. The Fed\u2019s outlook was more hawkish than anticipat",
+      "url": "https://www.cboe.com/insights/posts/no-surprise-on-rate-hike-plenty-on-whats-ahead/",
+      "ts": "2026-12-09T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
       "title": "Stocks Rise Ahead of Fed Decision",
       "summary": "The market is typically in wait-and-see mode ahead of a Federal Reserve rate decision. This time, with tomorrow\u2019s quarter-point hike already considered a done deal, according to the CME FedWatch tool, traders found some reasons to buy today",
       "url": "https://www.cboe.com/insights/posts/stocks-rise-ahead-of-fed-decision/",
       "ts": "2026-12-08T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Nvidia Falls and Market Takes Another Hit",
-      "summary": "Ugly. That\u2019s probably the best word to describe Monday\u2019s session. Nvidia  was once again among the biggest drivers of the selloff, but Tesla and SpaceX certainly did their part after shocking investors when it called off merger talks.",
-      "url": "https://www.cboe.com/insights/posts/nvidia-falls-and-market-takes-another-hit/",
-      "ts": "2026-12-07T05:00:00Z"
     }
   ],
   "calendar": [
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50298,
+    "last": 50338,
     "high_24h": 50990,
     "low_24h": 46850,
-    "chg_pct": 6.0
+    "chg_pct": 6.35
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.57,
-    "WTI": 82.25,
+    "DXY": 104.58,
+    "WTI": 82.28,
     "VIX": 20.73,
-    "asof": "2026-12-09T23:12:21Z"
+    "asof": "2026-12-09T23:27:21Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T23:12:21Z",
+  "board_asof": "2026-12-09T23:27:21Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
