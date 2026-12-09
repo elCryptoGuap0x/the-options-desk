@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:31:20Z",
+  "generated_at": "2026-12-09T13:41:12Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49672,
-      "chg_pct": 4.71,
+      "last": 49746,
+      "chg_pct": 4.57,
       "history": [
-        47394,
         47481,
         47352,
         47415,
@@ -89,16 +88,16 @@
         49630,
         49818,
         49601,
-        49672
+        49672,
+        49746
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1473.87,
-      "chg_pct": 2.0,
+      "last": 1479.46,
+      "chg_pct": 2.61,
       "history": [
-        1421.17,
         1422.57,
         1417.08,
         1419.96,
@@ -137,16 +136,16 @@
         1472.47,
         1479.25,
         1473.32,
-        1473.87
+        1473.87,
+        1479.46
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.29,
-      "chg_pct": 3.92,
+      "last": 62.45,
+      "chg_pct": 4.34,
       "history": [
-        59.54,
         59.63,
         59.45,
         59.5,
@@ -185,7 +184,8 @@
         61.84,
         61.96,
         62.02,
-        62.29
+        62.29,
+        62.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1038,9 +1038,23 @@
     },
     {
       "tag": "OPTIONS",
+      "title": "Nvidia Falls and Market Takes Another Hit",
+      "summary": "Ugly. That\u2019s probably the best word to describe Monday\u2019s session. Nvidia  was once again among the biggest drivers of the selloff, but Tesla and SpaceX certainly did their part after shocking investors when it called off merger talks.",
+      "url": "https://www.cboe.com/insights/posts/nvidia-falls-and-market-takes-another-hit/",
+      "ts": "2026-12-07T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+      "ts": "2026-12-07T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
+      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
+      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -1081,17 +1095,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49659,
+    "last": 49746,
     "high_24h": 49701,
     "low_24h": 46205,
-    "chg_pct": 4.7
+    "chg_pct": 4.72
   },
   "macro": {
-    "10Y": 5.0,
+    "10Y": 4.98,
     "DXY": 104.63,
-    "WTI": 82.34,
-    "VIX": 22.02,
-    "asof": "2026-12-09T13:31:20Z"
+    "WTI": 82.54,
+    "VIX": 21.98,
+    "asof": "2026-12-09T13:41:12Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1099,16 +1113,16 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T13:31:20Z",
+  "board_asof": "2026-12-09T13:41:12Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "premarket",
-    "asof": "7:30 AM CT (premarket)",
+    "asof": "7:40 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 722.52,
-        "chg_pct": -0.25,
+        "price": 722.75,
+        "chg_pct": -0.22,
         "ref": 724.35,
         "ref_name": "prior close",
         "state": "below"
@@ -1123,75 +1137,75 @@
       },
       {
         "sym": "NVDA",
-        "price": 132.1,
-        "chg_pct": 1.83,
+        "price": 131.81,
+        "chg_pct": 1.61,
         "ref": 129.72,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 353.18,
-        "chg_pct": -0.24,
+        "price": 353.37,
+        "chg_pct": -0.19,
         "ref": 354.03,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "MSFT",
-        "price": 463.11,
-        "chg_pct": -2.88,
+        "price": 462.72,
+        "chg_pct": -2.96,
         "ref": 476.82,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AMZN",
-        "price": 258.74,
-        "chg_pct": -0.18,
+        "price": 258.71,
+        "chg_pct": -0.19,
         "ref": 259.21,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "META",
-        "price": 656.04,
-        "chg_pct": -0.66,
+        "price": 657.14,
+        "chg_pct": -0.49,
         "ref": 660.37,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "GOOGL",
-        "price": 284.1,
-        "chg_pct": -0.15,
+        "price": 284.41,
+        "chg_pct": -0.04,
         "ref": 284.52,
         "ref_name": "prior close",
-        "state": "below"
+        "state": "at"
       },
       {
         "sym": "AVGO",
-        "price": 309.75,
-        "chg_pct": -0.74,
+        "price": 309.97,
+        "chg_pct": -0.67,
         "ref": 312.07,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "TSLA",
-        "price": 359.32,
-        "chg_pct": -1.44,
+        "price": 359.36,
+        "chg_pct": -1.43,
         "ref": 364.57,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 423.23,
-        "chg_pct": 0.08,
+        "price": 422.3,
+        "chg_pct": -0.14,
         "ref": 422.89,
         "ref_name": "prior close",
-        "state": "above"
+        "state": "below"
       }
     ],
     "levels": {
@@ -1200,31 +1214,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 725.82,
-          "dist": 3.3
+          "dist": 3.07
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 724.35,
-          "dist": 1.83
+          "dist": 1.6
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 723.23,
-          "dist": 0.71
+          "dist": 0.48
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 719.66,
-          "dist": -2.86
+          "dist": -3.09
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 719.36,
-          "dist": -3.16
+          "dist": -3.39
         }
       ],
       "QQQ": [
@@ -1266,15 +1280,15 @@
   "desk_notes": {
     "date": "2026-12-09",
     "phase": "premarket",
-    "asof": "7:30 AM CT",
+    "asof": "7:40 AM CT",
     "notes": [
       {
-        "t": "7:30 AM CT",
+        "t": "7:40 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "bad",
-        "text": "Premarket: SPY 722.52 (-0.25%), QQQ 646.56 (-0.48%) vs yesterday's close. Range so far: SPY 719.66-723.23, QQQ 642.38-650.22. Leaders: 2 of 9 green; up most NVDA +1.83%, SMH +0.08%; down most MSFT -2.88%, TSLA -1.44%."
+        "text": "Premarket: SPY 722.75 (-0.22%), QQQ 646.56 (-0.48%) vs yesterday's close. Range so far: SPY 719.66-723.23, QQQ 642.38-650.22. Leaders: 1 of 9 green; up most NVDA +1.61%; down most MSFT -2.96%, TSLA -1.43%."
       }
     ]
   },
