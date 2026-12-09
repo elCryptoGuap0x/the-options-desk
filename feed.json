@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:27:17Z",
+  "generated_at": "2026-12-09T22:42:17Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50262,
-      "chg_pct": 6.08,
+      "last": 50251,
+      "chg_pct": 5.78,
       "history": [
-        50796,
         50608,
         50514,
         50636,
@@ -89,16 +88,16 @@
         50196,
         49968,
         50134,
-        50262
+        50262,
+        50251
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1508.16,
-      "chg_pct": 5.27,
+      "last": 1508.25,
+      "chg_pct": 5.13,
       "history": [
-        1538.8,
         1529.15,
         1526.88,
         1526.55,
@@ -137,16 +136,16 @@
         1510.04,
         1502.41,
         1504.95,
-        1508.16
+        1508.16,
+        1508.25
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.14,
-      "chg_pct": 3.98,
+      "last": 62.2,
+      "chg_pct": 3.84,
       "history": [
-        62.84,
         62.7,
         62.8,
         62.55,
@@ -185,7 +184,8 @@
         62.18,
         61.99,
         61.98,
-        62.14
+        62.14,
+        62.2
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         507.0,
         505.04,
         503.86,
-        503.06,
+        503.07,
         502.86,
         502.82,
         502.9,
@@ -519,7 +519,7 @@
         455.39,
         456.64,
         456.22,
-        457.1,
+        457.03,
         457.85,
         457.89
       ],
@@ -568,7 +568,7 @@
         130.38,
         130.01,
         130.65,
-        132.89,
+        132.96,
         132.82
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         350.8,
         350.46,
         350.23,
-        349.0,
+        349.02,
         349.02
       ],
       "status": "watching",
@@ -1013,28 +1013,28 @@
       "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
       "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
       "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-      "ts": "2026-12-09T22:25:19Z"
+      "ts": "2026-12-09T22:39:36Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
-      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "ts": "2026-12-09T22:22:56Z"
+      "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+      "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "ts": "2026-12-09T22:35:23Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-      "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
-      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-      "ts": "2026-12-09T22:10:57Z"
+      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "summary": "Legislators and auto executives have said the ban is needed for national security reasons and to protect the American market from unfair business practices by China.",
+      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "ts": "2026-12-09T22:31:30Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Congressional stock trading bans with GOP support up for House votes",
-      "summary": "Congressional Republicans are racing to pass legislation to curb members of Congress and other government officials from profiting off the stock market.",
-      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-      "ts": "2026-12-09T22:04:49Z"
+      "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
+      "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+      "ts": "2026-12-09T22:31:06Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50262,
+    "last": 50251,
     "high_24h": 50990,
     "low_24h": 46850,
-    "chg_pct": 6.08
+    "chg_pct": 5.76
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.61,
+    "DXY": 104.57,
     "WTI": 82.35,
     "VIX": 20.73,
-    "asof": "2026-12-09T22:27:17Z"
+    "asof": "2026-12-09T22:42:17Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T22:27:17Z",
+  "board_asof": "2026-12-09T22:42:17Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
