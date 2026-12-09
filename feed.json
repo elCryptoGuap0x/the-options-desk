@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:42:13Z",
+  "generated_at": "2026-12-09T21:57:26Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50196,
-      "chg_pct": 5.85,
+      "last": 49968,
+      "chg_pct": 5.38,
       "history": [
-        50604,
         50451,
         50738,
         50796,
@@ -89,16 +88,16 @@
         50143,
         50180,
         50171,
-        50196
+        50196,
+        49968
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1510.04,
-      "chg_pct": 5.58,
+      "last": 1502.41,
+      "chg_pct": 4.86,
       "history": [
-        1528.29,
         1523.32,
         1527.56,
         1538.8,
@@ -137,16 +136,16 @@
         1503.23,
         1509.38,
         1507.49,
-        1510.04
+        1510.04,
+        1502.41
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.18,
-      "chg_pct": 4.05,
+      "last": 61.99,
+      "chg_pct": 3.41,
       "history": [
-        62.93,
         62.51,
         62.59,
         62.84,
@@ -185,7 +184,8 @@
         61.93,
         61.98,
         61.9,
-        62.18
+        62.18,
+        61.99
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,31 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "summary": "Legislators and auto executives have said the ban is needed for national security reasons and to protect the American market from unfair business practices by China.",
+      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "ts": "2026-12-09T21:54:43Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Nvidia files delayed 10-Q report after missing last week\u2019s deadline",
+      "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "ts": "2026-12-09T21:51:33Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "ts": "2026-12-09T21:42:42Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
       "summary": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
       "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
       "ts": "2026-12-09T21:40:03Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-      "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
-      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-      "ts": "2026-12-09T21:38:45Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
-      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "ts": "2026-12-09T21:38:39Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-      "summary": "Legislators and auto executives have said the ban is needed for national security reasons and to protect the American market from unfair business practices by China.",
-      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-      "ts": "2026-12-09T21:32:30Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50196,
+    "last": 49968,
     "high_24h": 50990,
     "low_24h": 46850,
-    "chg_pct": 5.85
+    "chg_pct": 5.35
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.6,
-    "WTI": 82.29,
+    "DXY": 104.58,
+    "WTI": 82.4,
     "VIX": 20.73,
-    "asof": "2026-12-09T21:42:13Z"
+    "asof": "2026-12-09T21:57:26Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T21:42:13Z",
+  "board_asof": "2026-12-09T21:57:26Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
