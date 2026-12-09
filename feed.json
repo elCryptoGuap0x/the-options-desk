@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:00:32Z",
+  "generated_at": "2026-12-09T09:15:22Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48481,
-      "chg_pct": 1.46,
+      "last": 48406,
+      "chg_pct": 1.41,
       "history": [
-        47343,
         47483,
         47508,
         47224,
@@ -89,16 +88,16 @@
         48081,
         47986,
         48311,
-        48481
+        48481,
+        48406
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1443.08,
-      "chg_pct": -0.26,
+      "last": 1441.84,
+      "chg_pct": -0.46,
       "history": [
-        1431.33,
         1434.78,
         1436.03,
         1426.87,
@@ -137,16 +136,16 @@
         1431.64,
         1433.03,
         1441.16,
-        1443.08
+        1443.08,
+        1441.84
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.46,
-      "chg_pct": 0.94,
+      "last": 60.42,
+      "chg_pct": 0.76,
       "history": [
-        59.9,
         60.06,
         60.09,
         59.67,
@@ -185,7 +184,8 @@
         60.01,
         59.95,
         60.35,
-        60.46
+        60.46,
+        60.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -213,7 +213,7 @@
         724.35,
         724.42,
         724.75,
-        724.62,
+        724.63,
         724.3,
         723.55,
         724.14,
@@ -424,7 +424,7 @@
         19.76,
         19.83,
         19.78,
-        19.73,
+        19.74,
         19.77
       ],
       "status": "no setup",
@@ -443,7 +443,7 @@
         352.46,
         352.22,
         352.16,
-        352.35,
+        352.36,
         352.14,
         352.11,
         352.52,
@@ -500,7 +500,7 @@
         473.57,
         474.35,
         473.77,
-        475.33,
+        475.3,
         475.83,
         475.68,
         475.39,
@@ -593,7 +593,7 @@
         260.09,
         260.12,
         259.74,
-        259.83,
+        259.84,
         259.83,
         259.8,
         259.98,
@@ -873,7 +873,7 @@
         26.91,
         26.9,
         26.82,
-        26.8,
+        26.81,
         26.84,
         26.85,
         26.9,
@@ -1042,6 +1042,13 @@
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
       "ts": "2026-12-07T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
+      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
+      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
+      "ts": "2026-12-07T05:00:00Z"
     }
   ],
   "calendar": [
@@ -1086,17 +1093,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48457,
-    "high_24h": 48432,
+    "last": 48430,
+    "high_24h": 48520,
     "low_24h": 46205,
-    "chg_pct": 1.42
+    "chg_pct": 1.41
   },
   "macro": {
     "10Y": 5.0,
     "DXY": 104.77,
-    "WTI": 82.48,
-    "VIX": 22.71,
-    "asof": "2026-12-09T09:00:32Z"
+    "WTI": 82.21,
+    "VIX": 22.59,
+    "asof": "2026-12-09T09:15:22Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1104,7 +1111,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T09:00:32Z",
+  "board_asof": "2026-12-09T09:15:22Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
