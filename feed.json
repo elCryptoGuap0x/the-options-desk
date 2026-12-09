@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:57:19Z",
+  "generated_at": "2026-12-09T23:12:21Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50420,
-      "chg_pct": 6.15,
+      "last": 50296,
+      "chg_pct": 5.97,
       "history": [
-        50514,
         50636,
         50666,
         50634,
@@ -89,16 +88,16 @@
         50134,
         50262,
         50251,
-        50420
+        50420,
+        50296
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1511.62,
-      "chg_pct": 5.43,
+      "last": 1507.72,
+      "chg_pct": 5.28,
       "history": [
-        1526.88,
         1526.55,
         1521.93,
         1510.65,
@@ -137,16 +136,16 @@
         1504.95,
         1508.16,
         1508.25,
-        1511.62
+        1511.62,
+        1507.72
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.33,
-      "chg_pct": 3.96,
+      "last": 62.11,
+      "chg_pct": 3.69,
       "history": [
-        62.8,
         62.55,
         62.4,
         62.23,
@@ -185,7 +184,8 @@
         61.98,
         62.14,
         62.2,
-        62.33
+        62.33,
+        62.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1013,7 +1013,21 @@
       "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
       "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
       "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-      "ts": "2026-12-09T22:54:22Z"
+      "ts": "2026-12-09T23:08:58Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "House advances bill to curb congressional stock trading, with few legislative days left",
+      "summary": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market.",
+      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+      "ts": "2026-12-09T23:07:43Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
+      "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "ts": "2026-12-09T22:59:12Z"
     },
     {
       "tag": "MARKETS",
@@ -1021,20 +1035,6 @@
       "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
       "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
       "ts": "2026-12-09T22:35:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-      "summary": "Legislators and auto executives have said the ban is needed for national security reasons and to protect the American market from unfair business practices by China.",
-      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-      "ts": "2026-12-09T22:31:30Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
-      "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-      "ts": "2026-12-09T22:31:06Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50401,
+    "last": 50298,
     "high_24h": 50990,
     "low_24h": 46850,
-    "chg_pct": 6.15
+    "chg_pct": 6.0
   },
   "macro": {
     "10Y": 4.94,
     "DXY": 104.57,
-    "WTI": 82.35,
+    "WTI": 82.25,
     "VIX": 20.73,
-    "asof": "2026-12-09T22:42:17Z"
+    "asof": "2026-12-09T23:12:21Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T22:57:19Z",
+  "board_asof": "2026-12-09T23:12:21Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
