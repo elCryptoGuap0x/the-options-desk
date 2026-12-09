@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:11:15Z",
+  "generated_at": "2026-12-09T14:20:15Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49706,
-      "chg_pct": 4.37,
+      "last": 49469,
+      "chg_pct": 4.01,
       "history": [
-        47482,
         47489,
         47592,
         47604,
@@ -89,16 +88,16 @@
         49746,
         49688,
         49636,
-        49706
+        49706,
+        49469
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1478.06,
-      "chg_pct": 2.08,
+      "last": 1475.49,
+      "chg_pct": 1.97,
       "history": [
-        1421.01,
         1419.99,
         1421.51,
         1420.69,
@@ -137,16 +136,16 @@
         1479.46,
         1477.19,
         1474.82,
-        1478.06
+        1478.06,
+        1475.49
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.12,
-      "chg_pct": 3.83,
+      "last": 62.0,
+      "chg_pct": 3.7,
       "history": [
-        59.56,
         59.39,
         59.57,
         59.54,
@@ -185,7 +184,8 @@
         62.45,
         62.26,
         62.14,
-        62.12
+        62.12,
+        62.0
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -213,7 +213,7 @@
         724.35,
         724.42,
         724.75,
-        724.63,
+        724.62,
         724.3,
         723.55,
         724.14,
@@ -424,7 +424,7 @@
         19.76,
         19.83,
         19.78,
-        19.74,
+        19.73,
         19.77
       ],
       "status": "no setup",
@@ -443,7 +443,7 @@
         352.46,
         352.22,
         352.16,
-        352.36,
+        352.35,
         352.14,
         352.11,
         352.52,
@@ -500,7 +500,7 @@
         473.57,
         474.35,
         473.77,
-        475.3,
+        475.33,
         475.83,
         475.68,
         475.39,
@@ -593,7 +593,7 @@
         260.09,
         260.12,
         259.74,
-        259.84,
+        259.83,
         259.83,
         259.8,
         259.98,
@@ -873,7 +873,7 @@
         26.91,
         26.9,
         26.82,
-        26.81,
+        26.8,
         26.84,
         26.85,
         26.9,
@@ -1010,44 +1010,37 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+      "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "ts": "2026-12-09T14:14:55Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
+      "summary": "Iran ordered a nationwide shutdown to contain a flu surge and conserve fuel as war damage strained gas supplies ahead of peak winter demand.",
+      "url": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
+      "ts": "2026-12-09T14:06:17Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
+      "summary": "Baseball agent Scott Boras told CNBC Sport the economic realities of MLB should lead to a league where the best players gravitate to the big-market teams.",
+      "url": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+      "ts": "2026-12-09T14:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "The AI industry\u2019s era of \u2018tremendous self-policing\u2019 is over",
       "summary": "In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.",
       "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
       "ts": "2026-12-09T13:53:08Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
-      "summary": "It's Fed Day, and we need to talk about encryption standards.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/09/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-      "ts": "2026-12-09T13:49:41Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-      "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
-      "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-      "ts": "2026-12-09T13:41:58Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
-      "summary": "From fiscal consolidation at home to a retreat from military aggression abroad, potential new leader Gadi Eisenkot's ambitions may clash with political reality.",
-      "url": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
-      "ts": "2026-12-09T13:26:27Z"
-    },
-    {
       "tag": "OPTIONS",
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
-      "ts": "2026-12-07T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
-      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
-      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -1088,17 +1081,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49706,
+    "last": 49448,
     "high_24h": 49843,
     "low_24h": 46205,
-    "chg_pct": 4.41
+    "chg_pct": 3.98
   },
   "macro": {
     "10Y": 4.98,
-    "DXY": 104.59,
-    "WTI": 82.78,
-    "VIX": 21.9,
-    "asof": "2026-12-09T14:11:15Z"
+    "DXY": 104.63,
+    "WTI": 82.99,
+    "VIX": 21.91,
+    "asof": "2026-12-09T14:20:15Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1106,97 +1099,97 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T14:11:15Z",
+  "board_asof": "2026-12-09T14:20:15Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "premarket",
-    "asof": "8:10 AM CT (premarket)",
+    "asof": "8:20 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 723.05,
-        "chg_pct": -0.18,
+        "price": 723.6,
+        "chg_pct": -0.1,
         "ref": 724.35,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "QQQ",
-        "price": 647.32,
-        "chg_pct": -0.36,
+        "price": 648.21,
+        "chg_pct": -0.22,
         "ref": 649.66,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "NVDA",
-        "price": 132.17,
-        "chg_pct": 1.89,
+        "price": 132.05,
+        "chg_pct": 1.8,
         "ref": 129.72,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 353.06,
-        "chg_pct": -0.27,
+        "price": 353.31,
+        "chg_pct": -0.2,
         "ref": 354.03,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "MSFT",
-        "price": 463.55,
-        "chg_pct": -2.78,
+        "price": 463.76,
+        "chg_pct": -2.74,
         "ref": 476.82,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AMZN",
-        "price": 258.91,
-        "chg_pct": -0.12,
+        "price": 259.48,
+        "chg_pct": 0.1,
         "ref": 259.21,
         "ref_name": "prior close",
-        "state": "below"
+        "state": "above"
       },
       {
         "sym": "META",
-        "price": 656.4,
-        "chg_pct": -0.6,
+        "price": 658.98,
+        "chg_pct": -0.21,
         "ref": 660.37,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "GOOGL",
-        "price": 284.6,
-        "chg_pct": 0.03,
+        "price": 285.06,
+        "chg_pct": 0.19,
         "ref": 284.52,
         "ref_name": "prior close",
-        "state": "at"
+        "state": "above"
       },
       {
         "sym": "AVGO",
-        "price": 312.35,
-        "chg_pct": 0.09,
+        "price": 312.8,
+        "chg_pct": 0.23,
         "ref": 312.07,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 360.55,
-        "chg_pct": -1.1,
+        "price": 361.28,
+        "chg_pct": -0.9,
         "ref": 364.57,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 423.49,
-        "chg_pct": 0.15,
-        "ref": 422.86,
+        "price": 424.69,
+        "chg_pct": 0.43,
+        "ref": 422.89,
         "ref_name": "prior close",
         "state": "above"
       }
@@ -1207,31 +1200,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 725.82,
-          "dist": 2.77
+          "dist": 2.22
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 724.35,
-          "dist": 1.3
+          "dist": 0.75
         },
         {
           "key": "PMH",
           "name": "Premarket high",
-          "px": 723.68,
-          "dist": 0.63
+          "px": 723.98,
+          "dist": 0.38
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 719.66,
-          "dist": -3.39
+          "dist": -3.94
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 719.36,
-          "dist": -3.69
+          "dist": -4.24
         }
       ],
       "QQQ": [
@@ -1239,31 +1232,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 652.18,
-          "dist": 4.86
+          "dist": 3.97
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 650.22,
-          "dist": 2.9
+          "dist": 2.01
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 649.66,
-          "dist": 2.34
+          "dist": 1.45
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 643.97,
-          "dist": -3.35
+          "dist": -4.24
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 642.38,
-          "dist": -4.94
+          "dist": -5.83
         }
       ]
     },
@@ -1336,15 +1329,15 @@
   "desk_notes": {
     "date": "2026-12-09",
     "phase": "premarket",
-    "asof": "8:10 AM CT",
+    "asof": "8:20 AM CT",
     "notes": [
       {
-        "t": "8:10 AM CT",
+        "t": "8:20 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "bad",
-        "text": "Premarket: SPY 723.05 (-0.18%), QQQ 647.32 (-0.36%) vs yesterday's close. Range so far: SPY 719.66-723.68, QQQ 642.38-650.22. Leaders: 4 of 9 green; up most NVDA +1.89%, SMH +0.15%; down most MSFT -2.78%, TSLA -1.10%."
+        "text": "Premarket: SPY 723.60 (-0.10%), QQQ 648.21 (-0.22%) vs yesterday's close. Range so far: SPY 719.66-723.98, QQQ 642.38-650.22. Leaders: 5 of 9 green; up most NVDA +1.80%, SMH +0.43%; down most MSFT -2.74%, TSLA -0.90%."
       }
     ]
   },
