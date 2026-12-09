@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:12:16Z",
+  "generated_at": "2026-12-09T22:27:17Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50134,
-      "chg_pct": 5.9,
+      "last": 50262,
+      "chg_pct": 6.08,
       "history": [
-        50738,
         50796,
         50608,
         50514,
@@ -89,16 +88,16 @@
         50171,
         50196,
         49968,
-        50134
+        50134,
+        50262
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1504.95,
-      "chg_pct": 5.05,
+      "last": 1508.16,
+      "chg_pct": 5.27,
       "history": [
-        1527.56,
         1538.8,
         1529.15,
         1526.88,
@@ -137,16 +136,16 @@
         1507.49,
         1510.04,
         1502.41,
-        1504.95
+        1504.95,
+        1508.16
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.98,
-      "chg_pct": 3.53,
+      "last": 62.14,
+      "chg_pct": 3.98,
       "history": [
-        62.59,
         62.84,
         62.7,
         62.8,
@@ -185,7 +184,8 @@
         61.9,
         62.18,
         61.99,
-        61.98
+        61.98,
+        62.14
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Nvidia files delayed 10-Q report after missing last week\u2019s deadline",
+      "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
       "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
       "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-      "ts": "2026-12-09T22:11:32Z"
+      "ts": "2026-12-09T22:25:19Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "ts": "2026-12-09T22:22:56Z"
     },
     {
       "tag": "MARKETS",
@@ -1024,17 +1031,10 @@
     },
     {
       "tag": "MARKETS",
-      "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
-      "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
-      "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-      "ts": "2026-12-09T22:01:47Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "How Lowe's plans to gain more market share in a slow housing market",
-      "summary": "Lowe's said at its investor day on Wednesday that it's aiming to grow regardless of the slow housing market.",
-      "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
-      "ts": "2026-12-09T22:00:43Z"
+      "title": "Congressional stock trading bans with GOP support up for House votes",
+      "summary": "Congressional Republicans are racing to pass legislation to curb members of Congress and other government officials from profiting off the stock market.",
+      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+      "ts": "2026-12-09T22:04:49Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50134,
+    "last": 50262,
     "high_24h": 50990,
     "low_24h": 46850,
-    "chg_pct": 5.9
+    "chg_pct": 6.08
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.59,
+    "DXY": 104.61,
     "WTI": 82.35,
     "VIX": 20.73,
-    "asof": "2026-12-09T22:12:16Z"
+    "asof": "2026-12-09T22:27:17Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T22:12:16Z",
+  "board_asof": "2026-12-09T22:27:17Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
