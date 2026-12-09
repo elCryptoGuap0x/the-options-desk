@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:15:00Z",
+  "generated_at": "2026-12-09T06:30:03Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47563,
-      "chg_pct": 0.15,
+      "last": 47611,
+      "chg_pct": 0.08,
       "history": [
-        47526,
         47401,
         47441,
         47471,
@@ -89,16 +88,16 @@
         47592,
         47604,
         47551,
-        47563
+        47563,
+        47611
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1419.54,
-      "chg_pct": -2.03,
+      "last": 1419.45,
+      "chg_pct": -2.28,
       "history": [
-        1435.34,
         1431.33,
         1432.36,
         1433.2,
@@ -137,16 +136,16 @@
         1421.51,
         1420.69,
         1419.46,
-        1419.54
+        1419.54,
+        1419.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.68,
-      "chg_pct": -0.2,
+      "last": 59.62,
+      "chg_pct": -0.68,
       "history": [
-        59.93,
         59.85,
         59.89,
         60.0,
@@ -185,7 +184,8 @@
         59.57,
         59.54,
         59.55,
-        59.68
+        59.68,
+        59.62
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -213,7 +213,7 @@
         724.35,
         724.42,
         724.75,
-        724.62,
+        724.63,
         724.3,
         723.55,
         724.14,
@@ -424,7 +424,7 @@
         19.76,
         19.83,
         19.78,
-        19.73,
+        19.74,
         19.77
       ],
       "status": "no setup",
@@ -443,7 +443,7 @@
         352.46,
         352.22,
         352.16,
-        352.35,
+        352.36,
         352.14,
         352.11,
         352.52,
@@ -500,7 +500,7 @@
         473.57,
         474.35,
         473.77,
-        475.33,
+        475.3,
         475.83,
         475.68,
         475.39,
@@ -593,7 +593,7 @@
         260.09,
         260.12,
         259.74,
-        259.83,
+        259.84,
         259.83,
         259.8,
         259.98,
@@ -873,7 +873,7 @@
         26.91,
         26.9,
         26.82,
-        26.8,
+        26.81,
         26.84,
         26.85,
         26.9,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+      "summary": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+      "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+      "ts": "2026-12-09T06:24:15Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
       "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
       "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
@@ -1028,13 +1035,6 @@
       "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
       "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
       "ts": "2026-12-09T04:59:38Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
-      "summary": "Multiple Megaspeed executives were reportedly in contact with China\u2019s top spy agency as U.S. prosecutors brought chip-diversion charges.",
-      "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
-      "ts": "2026-12-09T04:12:45Z"
     },
     {
       "tag": "OPTIONS",
@@ -1100,17 +1100,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47563,
+    "last": 47603,
     "high_24h": 48100,
     "low_24h": 46205,
-    "chg_pct": 0.15
+    "chg_pct": 0.08
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.78,
-    "WTI": 82.21,
+    "DXY": 104.77,
+    "WTI": 82.1,
     "VIX": 21.83,
-    "asof": "2026-12-09T06:15:00Z"
+    "asof": "2026-12-09T06:30:03Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1118,7 +1118,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T06:15:00Z",
+  "board_asof": "2026-12-09T06:30:03Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
