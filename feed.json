@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:45:36Z",
+  "generated_at": "2026-12-09T11:00:45Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48569,
-      "chg_pct": 2.55,
+      "last": 48573,
+      "chg_pct": 2.23,
       "history": [
-        47421,
         47419,
         47413,
         47425,
@@ -89,16 +88,16 @@
         48143,
         48384,
         48671,
-        48569
+        48569,
+        48573
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1445.05,
-      "chg_pct": 0.25,
+      "last": 1447.01,
+      "chg_pct": -0.16,
       "history": [
-        1430.55,
         1427.79,
         1427.95,
         1426.31,
@@ -137,16 +136,16 @@
         1435.59,
         1438.74,
         1447.76,
-        1445.05
+        1445.05,
+        1447.01
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.42,
-      "chg_pct": 1.23,
+      "last": 60.54,
+      "chg_pct": 0.91,
       "history": [
-        59.88,
         59.84,
         59.84,
         59.73,
@@ -185,7 +184,8 @@
         60.14,
         60.25,
         60.67,
-        60.42
+        60.42,
+        60.54
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+      "summary": "Moody\u2019s recently lowered its outlook on Stellantis\u2019 bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
+      "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+      "ts": "2026-12-09T10:48:36Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
       "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
       "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
@@ -1021,13 +1028,6 @@
       "summary": "The offer is part of a push to cut costs in Germany as Volkswagen faces fierce competition from Chinese carmakers and high production and energy costs.",
       "url": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
       "ts": "2026-12-09T10:27:38Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-      "summary": "Moody\u2019s recently lowered its outlook on Stellantis\u2019 bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
-      "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
-      "ts": "2026-12-09T08:49:21Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48648,
+    "last": 48573,
     "high_24h": 48533,
     "low_24h": 46205,
-    "chg_pct": 2.55
+    "chg_pct": 2.27
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.74,
-    "WTI": 82.1,
-    "VIX": 22.93,
-    "asof": "2026-12-09T10:45:36Z"
+    "DXY": 104.78,
+    "WTI": 81.94,
+    "VIX": 22.92,
+    "asof": "2026-12-09T11:00:45Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T10:45:36Z",
+  "board_asof": "2026-12-09T11:00:45Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
