@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:45:27Z",
+  "generated_at": "2026-12-09T10:00:32Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48178,
-      "chg_pct": 0.77,
+      "last": 48143,
+      "chg_pct": 1.33,
       "history": [
-        47224,
         47390,
         47456,
         47508,
@@ -89,16 +88,16 @@
         48481,
         48406,
         48234,
-        48178
+        48178,
+        48143
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1436.69,
-      "chg_pct": -1.03,
+      "last": 1435.59,
+      "chg_pct": -0.52,
       "history": [
-        1426.87,
         1430.83,
         1433.18,
         1434.14,
@@ -137,16 +136,16 @@
         1443.08,
         1441.84,
         1437.14,
-        1436.69
+        1436.69,
+        1435.59
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 60.14,
-      "chg_pct": -0.15,
+      "chg_pct": 0.18,
       "history": [
-        59.67,
         59.85,
         59.93,
         60.01,
@@ -185,6 +184,7 @@
         60.46,
         60.42,
         60.15,
+        60.14,
         60.14
       ],
       "status": "tracked",
@@ -213,7 +213,7 @@
         724.35,
         724.42,
         724.75,
-        724.63,
+        724.62,
         724.3,
         723.55,
         724.14,
@@ -424,7 +424,7 @@
         19.76,
         19.83,
         19.78,
-        19.74,
+        19.73,
         19.77
       ],
       "status": "no setup",
@@ -443,7 +443,7 @@
         352.46,
         352.22,
         352.16,
-        352.36,
+        352.35,
         352.14,
         352.11,
         352.52,
@@ -500,7 +500,7 @@
         473.57,
         474.35,
         473.77,
-        475.3,
+        475.33,
         475.83,
         475.68,
         475.39,
@@ -593,7 +593,7 @@
         260.09,
         260.12,
         259.74,
-        259.84,
+        259.83,
         259.83,
         259.8,
         259.98,
@@ -873,7 +873,7 @@
         26.91,
         26.9,
         26.82,
-        26.81,
+        26.8,
         26.84,
         26.85,
         26.9,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+      "summary": "Treasury yields fell on Wednesday as investors await the Federal Reserve's final interest rate decision of 2026 later in the session.",
+      "url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
+      "ts": "2026-12-09T09:48:57Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
       "summary": "Moody\u2019s recently lowered its outlook on Stellantis\u2019 bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
       "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
@@ -1030,24 +1037,10 @@
       "ts": "2026-12-09T08:47:35Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-      "summary": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
-      "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
-      "ts": "2026-12-09T06:24:15Z"
-    },
-    {
       "tag": "OPTIONS",
       "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
       "summary": "Interest rate volatility was mixed last week following the NFP miss and ahead of this week\u2019s Fed decision. Learn more in this week\u2019s Macro Volatility Digest.",
       "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
-      "ts": "2026-12-07T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
-      "summary": "Beads of Courage is a non-profit that partners with hospitals across the U.S. to support children and families facing serious illnesses. Cboe is a program funding partner of Beads of Courage and helped create its first bell bead. Children r",
-      "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients/",
       "ts": "2026-12-07T05:00:00Z"
     }
   ],
@@ -1093,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48178,
+    "last": 48140,
     "high_24h": 48520,
     "low_24h": 46205,
-    "chg_pct": 0.78
+    "chg_pct": 1.29
   },
   "macro": {
     "10Y": 5.0,
-    "DXY": 104.78,
-    "WTI": 82.12,
-    "VIX": 22.92,
-    "asof": "2026-12-09T09:45:27Z"
+    "DXY": 104.75,
+    "WTI": 81.95,
+    "VIX": 22.98,
+    "asof": "2026-12-09T10:00:32Z"
   },
   "pulse": null,
   "today_label": "Tue 12/8",
@@ -1111,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-09T09:45:27Z",
+  "board_asof": "2026-12-09T10:00:32Z",
   "desk_tracker": {
     "date": "2026-12-08",
     "phase": "session",
