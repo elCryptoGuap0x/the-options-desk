@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:51:08Z",
+  "generated_at": "2026-12-10T23:06:12Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47046,
-      "chg_pct": -6.54,
+      "last": 46945,
+      "chg_pct": -6.66,
       "history": [
-        47637,
         47487,
         47252,
         47416,
@@ -89,16 +88,16 @@
         47384,
         47379,
         47376,
-        47046
+        47046,
+        46945
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1450.38,
-      "chg_pct": -4.01,
+      "last": 1446.19,
+      "chg_pct": -4.05,
       "history": [
-        1460.63,
         1463.07,
         1458.07,
         1463.64,
@@ -137,16 +136,16 @@
         1461.59,
         1461.51,
         1461.59,
-        1450.38
+        1450.38,
+        1446.19
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.28,
-      "chg_pct": -6.44,
+      "last": 58.01,
+      "chg_pct": -6.6,
       "history": [
-        59.26,
         59.23,
         59.12,
         59.23,
@@ -185,7 +184,8 @@
         58.85,
         58.85,
         58.86,
-        58.28
+        58.28,
+        58.01
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         705.82,
         706.09,
         706.5,
-        706.26,
+        706.25,
         705.87,
         705.98,
         705.21,
@@ -226,7 +226,7 @@
         705.19,
         705.14,
         704.3,
-        704.65,
+        704.64,
         705.86,
         706.05,
         705.8,
@@ -363,7 +363,7 @@
         265.3,
         265.09,
         265.06,
-        265.13,
+        265.12,
         265.01,
         264.82,
         264.77,
@@ -375,7 +375,7 @@
         265.04,
         264.86,
         264.62,
-        264.38,
+        264.39,
         264.16,
         264.13
       ],
@@ -437,7 +437,7 @@
         344.04,
         344.04,
         343.98,
-        342.61,
+        342.64,
         343.36,
         342.63,
         343.0,
@@ -568,7 +568,7 @@
         126.69,
         126.55,
         125.93,
-        125.51,
+        125.43,
         125.57
       ],
       "status": "watching",
@@ -1010,10 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "ts": "2026-12-10T22:57:36Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
       "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
       "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-      "ts": "2026-12-10T22:47:37Z"
+      "ts": "2026-12-10T22:53:34Z"
     },
     {
       "tag": "MARKETS",
@@ -1028,13 +1035,6 @@
       "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm at her confirmation hearing on threats.",
       "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
       "ts": "2026-12-10T21:14:53Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner",
-      "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
-      "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-      "ts": "2026-12-10T21:12:47Z"
     },
     {
       "tag": "FED",
@@ -1097,10 +1097,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47013,
-    "high_24h": 50610,
-    "low_24h": 47206,
-    "chg_pct": -6.54
+    "last": 46909,
+    "high_24h": 50425,
+    "low_24h": 46790,
+    "chg_pct": -6.66
   },
   "macro": {
     "10Y": 4.93,
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T22:51:08Z",
+  "board_asof": "2026-12-10T23:06:12Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
