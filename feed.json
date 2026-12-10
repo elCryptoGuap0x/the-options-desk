@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:28:16Z",
+  "generated_at": "2026-12-10T06:43:17Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48721,
-      "chg_pct": 2.35,
+      "last": 48565,
+      "chg_pct": 2.22,
       "history": [
-        50143,
         50180,
         50171,
         50196,
@@ -89,16 +88,16 @@
         48594,
         48657,
         48716,
-        48721
+        48721,
+        48565
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1483.71,
-      "chg_pct": 4.52,
+      "last": 1481.67,
+      "chg_pct": 4.63,
       "history": [
-        1503.23,
         1509.38,
         1507.49,
         1510.04,
@@ -137,16 +136,16 @@
         1475.88,
         1476.96,
         1480.69,
-        1483.71
+        1483.71,
+        1481.67
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.87,
-      "chg_pct": 2.05,
+      "last": 60.68,
+      "chg_pct": 2.07,
       "history": [
-        61.93,
         61.98,
         61.9,
         62.18,
@@ -185,7 +184,8 @@
         60.77,
         60.73,
         60.86,
-        60.87
+        60.87,
+        60.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+      "summary": "Hedge funds fell for a third straight month in November as technology volatility and an unwinding AI trade hit several major strategy types.",
+      "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+      "ts": "2026-12-10T06:34:35Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "TSMC\u2019s November sales jump as AI chip demand stays strong",
       "summary": "TSMC's November sales jump as global demand for AI chips remains strong.",
       "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
@@ -1028,13 +1035,6 @@
       "summary": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
       "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
       "ts": "2026-12-10T05:41:52Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-      "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
-      "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-      "ts": "2026-12-10T05:27:47Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48739,
+    "last": 48576,
     "high_24h": 50990,
     "low_24h": 47602,
-    "chg_pct": 2.41
+    "chg_pct": 2.23
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.66,
-    "WTI": 82.1,
+    "DXY": 104.65,
+    "WTI": 82.11,
     "VIX": 20.73,
-    "asof": "2026-12-10T06:28:16Z"
+    "asof": "2026-12-10T06:43:17Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T06:28:16Z",
+  "board_asof": "2026-12-10T06:43:17Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
