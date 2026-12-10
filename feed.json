@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:51:05Z",
+  "generated_at": "2026-12-10T22:06:04Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47360,
-      "chg_pct": -5.14,
+      "last": 47384,
+      "chg_pct": -5.3,
       "history": [
-        47581,
         47838,
         47745,
         47375,
@@ -89,16 +88,16 @@
         47337,
         47291,
         47473,
-        47360
+        47360,
+        47384
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1459.66,
-      "chg_pct": -2.87,
+      "last": 1461.59,
+      "chg_pct": -2.82,
       "history": [
-        1455.87,
         1461.13,
         1458.83,
         1449.76,
@@ -137,16 +136,16 @@
         1463.9,
         1461.81,
         1462.49,
-        1459.66
+        1459.66,
+        1461.59
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.76,
-      "chg_pct": -5.29,
+      "last": 58.85,
+      "chg_pct": -4.93,
       "history": [
-        59.4,
         59.67,
         59.37,
         59.13,
@@ -185,7 +184,8 @@
         58.84,
         58.81,
         58.89,
-        58.76
+        58.76,
+        58.85
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         705.82,
         706.09,
         706.5,
-        706.25,
+        706.26,
         705.87,
         705.98,
         705.21,
@@ -226,7 +226,7 @@
         705.19,
         705.14,
         704.3,
-        704.64,
+        704.65,
         705.86,
         706.05,
         705.8,
@@ -363,7 +363,7 @@
         265.3,
         265.09,
         265.06,
-        265.12,
+        265.13,
         265.01,
         264.82,
         264.77,
@@ -375,7 +375,7 @@
         265.04,
         264.86,
         264.62,
-        264.39,
+        264.38,
         264.16,
         264.13
       ],
@@ -437,7 +437,7 @@
         344.04,
         344.04,
         343.98,
-        342.64,
+        342.61,
         343.36,
         342.63,
         343.0,
@@ -568,7 +568,7 @@
         126.69,
         126.55,
         125.93,
-        125.43,
+        125.51,
         125.57
       ],
       "status": "watching",
@@ -1010,17 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+      "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "ts": "2026-12-10T22:00:39Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
       "summary": "Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.",
       "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
       "ts": "2026-12-10T21:36:33Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-      "summary": "Lawmakers on the House Intelligence Committee are expected to grill Nvidia's Jensen Huang on his relationship with a suspected Chinese spy.",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-      "ts": "2026-12-10T21:15:52Z"
     },
     {
       "tag": "MARKETS",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47353,
+    "last": 47384,
     "high_24h": 50610,
     "low_24h": 47206,
-    "chg_pct": -5.17
+    "chg_pct": -5.31
   },
   "macro": {
     "10Y": 4.93,
-    "DXY": 105.7,
-    "WTI": 81.45,
+    "DXY": 105.68,
+    "WTI": 81.43,
     "VIX": 26.23,
-    "asof": "2026-12-10T21:51:05Z"
+    "asof": "2026-12-10T22:06:04Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T21:51:05Z",
+  "board_asof": "2026-12-10T22:06:04Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
