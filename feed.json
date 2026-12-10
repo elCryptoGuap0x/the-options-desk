@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:59:00Z",
+  "generated_at": "2026-12-10T12:14:06Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48225,
-      "chg_pct": -0.69,
+      "last": 48190,
+      "chg_pct": -0.9,
       "history": [
-        48914,
         48999,
         48901,
         48941,
@@ -89,16 +88,16 @@
         48179,
         48205,
         48201,
-        48225
+        48225,
+        48190
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1473.11,
-      "chg_pct": 2.14,
+      "last": 1471.35,
+      "chg_pct": 1.95,
       "history": [
-        1479.46,
         1482.71,
         1482.9,
         1479.88,
@@ -137,16 +136,16 @@
         1473.69,
         1472.62,
         1471.36,
-        1473.11
+        1473.11,
+        1471.35
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.98,
-      "chg_pct": -1.27,
+      "last": 59.82,
+      "chg_pct": -1.53,
       "history": [
-        60.9,
         61.06,
         61.11,
         60.96,
@@ -185,7 +184,8 @@
         60.01,
         59.98,
         59.91,
-        59.98
+        59.98,
+        59.82
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,31 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "'Assassin\u2019s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+      "summary": "\"Assassin's Creed\" maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
+      "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+      "ts": "2026-12-10T12:12:44Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "summary": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+      "ts": "2026-12-10T12:02:22Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "I\u2019m an overscheduled parent. Here's how I vibe coded the family app I never knew I needed",
+      "summary": "I created a family organizer with calendars, reminders, voice notes and security checks. It's been a game changer, unexpectedly.",
+      "url": "https://www.cnbc.com/make-it/2026/12/10/vibe-coding-family-scheduling-app.html",
+      "ts": "2026-12-10T12:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump wants the world\u2019s lowest interest rates. Here\u2019s how Switzerland is staying at zero",
       "summary": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
       "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
       "ts": "2026-12-10T11:48:45Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
-      "summary": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine\u2019s eastern Donbas region \u201cimminently.\u201d",
-      "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
-      "ts": "2026-12-10T11:15:20Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Assassin\u2019s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
-      "summary": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
-      "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
-      "ts": "2026-12-10T11:09:20Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-      "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
-      "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-      "ts": "2026-12-10T09:51:53Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48192,
+    "last": 48200,
     "high_24h": 50990,
     "low_24h": 47512,
-    "chg_pct": -0.8
+    "chg_pct": -0.84
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.81,
-    "WTI": 82.16,
-    "VIX": 21.39,
-    "asof": "2026-12-10T11:59:00Z"
+    "DXY": 104.85,
+    "WTI": 82.38,
+    "VIX": 21.35,
+    "asof": "2026-12-10T12:14:06Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T11:59:00Z",
+  "board_asof": "2026-12-10T12:14:06Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
