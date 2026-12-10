@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:14:21Z",
+  "generated_at": "2026-12-10T13:24:30Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48377,
-      "chg_pct": -2.48,
+      "last": 48470,
+      "chg_pct": -2.45,
       "history": [
-        49014,
         48887,
         48805,
         48880,
@@ -89,16 +88,16 @@
         48211,
         48388,
         48204,
-        48377
+        48377,
+        48470
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1477.31,
-      "chg_pct": 0.24,
+      "last": 1477.49,
+      "chg_pct": 0.21,
       "history": [
-        1483.36,
         1480.87,
         1479.19,
         1481.79,
@@ -137,16 +136,16 @@
         1472.5,
         1477.09,
         1472.6,
-        1477.31
+        1477.31,
+        1477.49
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.11,
-      "chg_pct": -2.87,
+      "last": 60.24,
+      "chg_pct": -3.17,
       "history": [
-        60.97,
         60.82,
         60.81,
         60.9,
@@ -185,7 +184,8 @@
         59.88,
         60.09,
         59.97,
-        60.11
+        60.11,
+        60.24
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Five takeaways from Putin\u2019s four-hour press conference. From Ukraine to Coca-Cola",
+      "summary": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine\u2019s eastern Donbas region \u201cimminently.\u201d",
+      "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
+      "ts": "2026-12-10T13:22:44Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
       "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
       "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
@@ -1028,13 +1035,6 @@
       "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
       "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
       "ts": "2026-12-10T12:52:50Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Five takeaways from Putin's year-end press conference, from the Ukraine war to Coca-Cola",
-      "summary": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine\u2019s eastern Donbas region \u201cimminently.\u201d",
-      "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
-      "ts": "2026-12-10T12:46:25Z"
     },
     {
       "tag": "FED",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48364,
+    "last": 48472,
     "high_24h": 50990,
     "low_24h": 47512,
-    "chg_pct": -2.48
+    "chg_pct": -2.39
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.88,
-    "WTI": 82.57,
-    "VIX": 21.22,
-    "asof": "2026-12-10T13:14:21Z"
+    "DXY": 104.9,
+    "WTI": 82.76,
+    "VIX": 21.24,
+    "asof": "2026-12-10T13:24:30Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,96 +1115,96 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T13:14:21Z",
+  "board_asof": "2026-12-10T13:24:30Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "premarket",
-    "asof": "7:10 AM CT (premarket)",
+    "asof": "7:20 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 720.64,
-        "chg_pct": -0.55,
+        "price": 721.67,
+        "chg_pct": -0.41,
         "ref": 724.63,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "QQQ",
-        "price": 648.61,
-        "chg_pct": -0.8,
+        "price": 650.18,
+        "chg_pct": -0.56,
         "ref": 653.81,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "NVDA",
-        "price": 132.59,
-        "chg_pct": -0.28,
+        "price": 133.26,
+        "chg_pct": 0.23,
         "ref": 132.96,
         "ref_name": "prior close",
-        "state": "below"
+        "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 349.5,
-        "chg_pct": -0.82,
+        "price": 349.64,
+        "chg_pct": -0.78,
         "ref": 352.4,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "MSFT",
-        "price": 455.6,
-        "chg_pct": -0.49,
+        "price": 456.1,
+        "chg_pct": -0.38,
         "ref": 457.85,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AMZN",
-        "price": 255.51,
-        "chg_pct": -0.84,
+        "price": 255.49,
+        "chg_pct": -0.85,
         "ref": 257.67,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "META",
-        "price": 659.23,
-        "chg_pct": 1.22,
+        "price": 661.0,
+        "chg_pct": 1.5,
         "ref": 651.26,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "GOOGL",
-        "price": 280.87,
-        "chg_pct": -0.63,
+        "price": 281.21,
+        "chg_pct": -0.51,
         "ref": 282.64,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AVGO",
-        "price": 324.1,
-        "chg_pct": 2.43,
+        "price": 325.22,
+        "chg_pct": 2.78,
         "ref": 316.41,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 351.6,
-        "chg_pct": 0.74,
+        "price": 352.2,
+        "chg_pct": 0.91,
         "ref": 349.02,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "SMH",
-        "price": 430.4,
-        "chg_pct": -1.23,
+        "price": 432.16,
+        "chg_pct": -0.82,
         "ref": 435.75,
         "ref_name": "prior close",
         "state": "below"
@@ -1216,31 +1216,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 727.64,
-          "dist": 7.0
+          "dist": 5.97
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 724.63,
-          "dist": 3.99
+          "dist": 2.96
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 722.25,
-          "dist": 1.61
+          "dist": 0.58
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 718.45,
-          "dist": -2.19
+          "dist": -3.22
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 714.55,
-          "dist": -6.09
+          "dist": -7.12
         }
       ],
       "QQQ": [
@@ -1248,31 +1248,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 655.39,
-          "dist": 6.78
+          "dist": 5.21
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 653.81,
-          "dist": 5.2
+          "dist": 3.63
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 651.07,
-          "dist": 2.46
+          "dist": 0.89
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 645.0,
-          "dist": -3.61
+          "dist": -5.18
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 641.4,
-          "dist": -7.21
+          "dist": -8.78
         }
       ]
     },
@@ -1282,15 +1282,15 @@
   "desk_notes": {
     "date": "2026-12-10",
     "phase": "premarket",
-    "asof": "7:10 AM CT",
+    "asof": "7:20 AM CT",
     "notes": [
       {
-        "t": "7:10 AM CT",
+        "t": "7:20 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "bad",
-        "text": "Premarket: SPY 720.64 (-0.55%), QQQ 648.61 (-0.80%) vs yesterday's close. Range so far: SPY 718.45-722.25, QQQ 645.00-651.07. Leaders: 3 of 9 green; up most AVGO +2.43%, META +1.22%; down most SMH -1.23%, AMZN -0.84%."
+        "text": "Premarket: SPY 721.67 (-0.41%), QQQ 650.18 (-0.56%) vs yesterday's close. Range so far: SPY 718.45-722.25, QQQ 645.00-651.07. Leaders: 4 of 9 green; up most AVGO +2.78%, META +1.50%; down most AMZN -0.85%, SMH -0.82%."
       }
     ]
   },
