@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:21:07Z",
+  "generated_at": "2026-12-10T22:36:10Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47379,
-      "chg_pct": -5.59,
+      "last": 47376,
+      "chg_pct": -5.75,
       "history": [
-        47745,
         47375,
         47637,
         47487,
@@ -89,16 +88,16 @@
         47473,
         47360,
         47384,
-        47379
+        47379,
+        47376
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1461.51,
-      "chg_pct": -2.99,
+      "last": 1461.59,
+      "chg_pct": -3.17,
       "history": [
-        1458.83,
         1449.76,
         1460.63,
         1463.07,
@@ -137,16 +136,16 @@
         1462.49,
         1459.66,
         1461.59,
-        1461.51
+        1461.51,
+        1461.59
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.85,
-      "chg_pct": -5.24,
+      "last": 58.86,
+      "chg_pct": -5.54,
       "history": [
-        59.37,
         59.13,
         59.26,
         59.23,
@@ -185,7 +184,8 @@
         58.89,
         58.76,
         58.85,
-        58.85
+        58.85,
+        58.86
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1013,7 +1013,7 @@
       "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
       "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
       "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-      "ts": "2026-12-10T22:00:39Z"
+      "ts": "2026-12-10T22:35:48Z"
     },
     {
       "tag": "MARKETS",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47363,
+    "last": 47381,
     "high_24h": 50610,
     "low_24h": 47206,
-    "chg_pct": -5.59
+    "chg_pct": -5.75
   },
   "macro": {
     "10Y": 4.93,
-    "DXY": 105.67,
+    "DXY": 105.66,
     "WTI": 81.37,
     "VIX": 26.23,
-    "asof": "2026-12-10T22:21:07Z"
+    "asof": "2026-12-10T22:36:10Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T22:21:07Z",
+  "board_asof": "2026-12-10T22:36:10Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
