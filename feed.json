@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:58:07Z",
+  "generated_at": "2026-12-10T05:09:44Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48901,
-      "chg_pct": 2.95,
+      "last": 48786,
+      "chg_pct": 2.74,
       "history": [
-        49907,
         49897,
         50216,
         49635,
@@ -89,16 +88,16 @@
         48805,
         48880,
         48973,
-        48901
+        48901,
+        48786
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1482.75,
+      "last": 1481.21,
       "chg_pct": 4.23,
       "history": [
-        1492.63,
         1492.69,
         1499.81,
         1483.45,
@@ -137,16 +136,16 @@
         1479.19,
         1481.79,
         1483.84,
-        1482.75
+        1482.75,
+        1481.21
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.98,
-      "chg_pct": 2.37,
+      "last": 60.92,
+      "chg_pct": 2.48,
       "history": [
-        61.62,
         61.6,
         61.78,
         61.25,
@@ -185,7 +184,8 @@
         60.81,
         60.9,
         61.07,
-        60.98
+        60.98,
+        60.92
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nipah virus kills five in India, puts nearly 700 in quarantine \u2014 what makes it so deadly?",
+      "summary": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
+      "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+      "ts": "2026-12-10T05:01:40Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Princess Diana\u2019s \u2018revenge dress\u2019 fetches $7.2 million, topping Marilyn Monroe's dress auction record",
       "summary": "Princess Diana\u2019s black \u201crevenge dress,\u201d worn the night Prince Charles admitted to infidelity on TV, sold for a record $7.2 million at Sotheby's.",
       "url": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
@@ -1028,13 +1035,6 @@
       "summary": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
       "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
       "ts": "2026-12-10T03:13:46Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Inside India newsletter: Modi is turning Trump\u2019s trade war into trade deals for India",
-      "summary": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
-      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-      "ts": "2026-12-10T00:25:35Z"
     },
     {
       "tag": "FED",
@@ -1102,10 +1102,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48921,
+    "last": 48795,
     "high_24h": 50990,
-    "low_24h": 47442,
-    "chg_pct": 2.92
+    "low_24h": 47443,
+    "chg_pct": 2.74
   },
   "macro": {
     "10Y": 4.94,
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T04:58:07Z",
+  "board_asof": "2026-12-10T05:09:44Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
