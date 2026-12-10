@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:44:07Z",
+  "generated_at": "2026-12-10T12:59:16Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48388,
-      "chg_pct": -2.13,
+      "last": 48204,
+      "chg_pct": -2.84,
       "history": [
-        48941,
         49128,
         49014,
         48887,
@@ -89,16 +88,16 @@
         48225,
         48190,
         48211,
-        48388
+        48388,
+        48204
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1477.09,
-      "chg_pct": 0.84,
+      "last": 1472.6,
+      "chg_pct": 0.01,
       "history": [
-        1479.88,
         1487.68,
         1483.36,
         1480.87,
@@ -137,16 +136,16 @@
         1473.11,
         1471.35,
         1472.5,
-        1477.09
+        1477.09,
+        1472.6
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.09,
-      "chg_pct": -2.79,
+      "last": 59.97,
+      "chg_pct": -3.03,
       "history": [
-        60.96,
         61.17,
         60.97,
         60.82,
@@ -185,7 +184,8 @@
         59.98,
         59.82,
         59.88,
-        60.09
+        60.09,
+        59.97
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         507.0,
         505.04,
         503.86,
-        503.06,
+        503.07,
         502.86,
         502.82,
         502.9,
@@ -519,7 +519,7 @@
         455.39,
         456.64,
         456.22,
-        457.1,
+        457.03,
         457.85,
         457.89
       ],
@@ -568,7 +568,7 @@
         130.38,
         130.01,
         130.65,
-        132.89,
+        132.96,
         132.82
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         350.8,
         350.46,
         350.23,
-        349.0,
+        349.02,
         349.02
       ],
       "status": "watching",
@@ -1013,7 +1013,21 @@
       "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
       "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
       "url": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html",
-      "ts": "2026-12-10T12:39:53Z"
+      "ts": "2026-12-10T12:55:37Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+      "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
+      "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+      "ts": "2026-12-10T12:52:50Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Five takeaways from Putin's year-end press conference, from the Ukraine war to Coca-Cola",
+      "summary": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine\u2019s eastern Donbas region \u201cimminently.\u201d",
+      "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
+      "ts": "2026-12-10T12:46:25Z"
     },
     {
       "tag": "MARKETS",
@@ -1021,20 +1035,6 @@
       "summary": "\"That machines have no say in these contexts is not a victory, it's a bare minimum of decency,\" Antonio Aloisi, assistant professor at IE University Law School said.",
       "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
       "ts": "2026-12-10T12:35:02Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Retail sales growth hits 18-month low, but shoppers are spending for the holidays, CNBC/NRF Retail Monitor shows",
-      "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
-      "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-      "ts": "2026-12-10T12:30:35Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump wants the world\u2019s lowest interest rates. Here\u2019s how Switzerland is staying at zero",
-      "summary": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
-      "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-      "ts": "2026-12-10T12:23:25Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48319,
+    "last": 48215,
     "high_24h": 50990,
     "low_24h": 47512,
-    "chg_pct": -2.13
+    "chg_pct": -2.84
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.81,
-    "WTI": 82.46,
-    "VIX": 21.34,
-    "asof": "2026-12-10T12:44:07Z"
+    "DXY": 104.83,
+    "WTI": 82.45,
+    "VIX": 21.3,
+    "asof": "2026-12-10T12:59:16Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T12:44:07Z",
+  "board_asof": "2026-12-10T12:59:16Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
