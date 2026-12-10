@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:36:00Z",
+  "generated_at": "2026-12-10T21:51:05Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47473,
-      "chg_pct": -5.23,
+      "last": 47360,
+      "chg_pct": -5.14,
       "history": [
-        48189,
         47581,
         47838,
         47745,
@@ -89,16 +88,16 @@
         47278,
         47337,
         47291,
-        47473
+        47473,
+        47360
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1462.49,
-      "chg_pct": -2.83,
+      "last": 1459.66,
+      "chg_pct": -2.87,
       "history": [
-        1472.94,
         1455.87,
         1461.13,
         1458.83,
@@ -137,16 +136,16 @@
         1462.86,
         1463.9,
         1461.81,
-        1462.49
+        1462.49,
+        1459.66
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.89,
-      "chg_pct": -5.01,
+      "last": 58.76,
+      "chg_pct": -5.29,
       "history": [
-        60.23,
         59.4,
         59.67,
         59.37,
@@ -185,7 +184,8 @@
         58.86,
         58.84,
         58.81,
-        58.89
+        58.89,
+        58.76
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+      "summary": "Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.",
+      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+      "ts": "2026-12-10T21:36:33Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
       "summary": "Lawmakers on the House Intelligence Committee are expected to grill Nvidia's Jensen Huang on his relationship with a suspected Chinese spy.",
       "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
@@ -1028,13 +1035,6 @@
       "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
       "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
       "ts": "2026-12-10T21:12:47Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Michigan auto industry under pressure from China, Southern states",
-      "summary": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
-      "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
-      "ts": "2026-12-10T21:00:01Z"
     },
     {
       "tag": "FED",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47412,
+    "last": 47353,
     "high_24h": 50610,
     "low_24h": 47206,
-    "chg_pct": -5.33
+    "chg_pct": -5.17
   },
   "macro": {
     "10Y": 4.93,
-    "DXY": 105.71,
-    "WTI": 81.48,
+    "DXY": 105.7,
+    "WTI": 81.45,
     "VIX": 26.23,
-    "asof": "2026-12-10T21:36:00Z"
+    "asof": "2026-12-10T21:51:05Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T21:36:00Z",
+  "board_asof": "2026-12-10T21:51:05Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
