@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:43:17Z",
+  "generated_at": "2026-12-10T06:58:18Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48565,
-      "chg_pct": 2.22,
+      "last": 48788,
+      "chg_pct": 2.46,
       "history": [
-        50180,
         50171,
         50196,
         49968,
@@ -89,16 +88,16 @@
         48657,
         48716,
         48721,
-        48565
+        48565,
+        48788
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1481.67,
-      "chg_pct": 4.63,
+      "last": 1486.3,
+      "chg_pct": 4.85,
       "history": [
-        1509.38,
         1507.49,
         1510.04,
         1502.41,
@@ -137,16 +136,16 @@
         1476.96,
         1480.69,
         1483.71,
-        1481.67
+        1481.67,
+        1486.3
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.68,
-      "chg_pct": 2.07,
+      "last": 60.89,
+      "chg_pct": 2.3,
       "history": [
-        61.98,
         61.9,
         62.18,
         61.99,
@@ -185,7 +184,8 @@
         60.73,
         60.86,
         60.87,
-        60.68
+        60.68,
+        60.89
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "summary": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
+      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "ts": "2026-12-10T06:46:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
       "summary": "Hedge funds fell for a third straight month in November as technology volatility and an unwinding AI trade hit several major strategy types.",
       "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
@@ -1028,13 +1035,6 @@
       "summary": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
       "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
       "ts": "2026-12-10T05:47:09Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Inside India newsletter: Modi is turning Trump\u2019s trade war into trade deals for India",
-      "summary": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
-      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-      "ts": "2026-12-10T05:41:52Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48576,
+    "last": 48778,
     "high_24h": 50990,
     "low_24h": 47602,
-    "chg_pct": 2.23
+    "chg_pct": 2.38
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.65,
+    "DXY": 104.61,
     "WTI": 82.11,
     "VIX": 20.73,
-    "asof": "2026-12-10T06:43:17Z"
+    "asof": "2026-12-10T06:58:18Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T06:43:17Z",
+  "board_asof": "2026-12-10T06:58:18Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
