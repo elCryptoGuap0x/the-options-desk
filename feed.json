@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:43:33Z",
+  "generated_at": "2026-12-10T07:58:35Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48490,
-      "chg_pct": 0.53,
+      "last": 48440,
+      "chg_pct": 0.36,
       "history": [
-        50134,
         50262,
         50251,
         50420,
@@ -89,16 +88,16 @@
         48788,
         48750,
         48552,
-        48490
+        48490,
+        48440
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1483.06,
-      "chg_pct": 3.17,
+      "last": 1481.61,
+      "chg_pct": 2.98,
       "history": [
-        1504.95,
         1508.16,
         1508.25,
         1511.62,
@@ -137,16 +136,16 @@
         1486.3,
         1487.78,
         1484.9,
-        1483.06
+        1483.06,
+        1481.61
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.68,
-      "chg_pct": 0.68,
+      "last": 60.62,
+      "chg_pct": 0.51,
       "history": [
-        61.98,
         62.14,
         62.2,
         62.33,
@@ -185,7 +184,8 @@
         60.89,
         60.91,
         60.68,
-        60.68
+        60.68,
+        60.62
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         507.0,
         505.04,
         503.86,
-        503.07,
+        503.06,
         502.86,
         502.82,
         502.9,
@@ -519,7 +519,7 @@
         455.39,
         456.64,
         456.22,
-        457.03,
+        457.1,
         457.85,
         457.89
       ],
@@ -568,7 +568,7 @@
         130.38,
         130.01,
         130.65,
-        132.96,
+        132.89,
         132.82
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         350.8,
         350.46,
         350.23,
-        349.02,
+        349.0,
         349.02
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nipah virus kills five in India, puts nearly 700 in quarantine \u2014 what makes it so deadly?",
+      "summary": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
+      "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+      "ts": "2026-12-10T07:55:47Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
       "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
       "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
@@ -1028,13 +1035,6 @@
       "summary": "Hedge funds fell for a third straight month in November as technology volatility and an unwinding AI trade hit several major strategy types.",
       "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
       "ts": "2026-12-10T06:34:35Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "TSMC\u2019s November sales jump as AI chip demand stays strong",
-      "summary": "TSMC's November sales jump as global demand for AI chips remains strong.",
-      "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-      "ts": "2026-12-10T05:56:26Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48483,
+    "last": 48430,
     "high_24h": 50990,
     "low_24h": 47984,
-    "chg_pct": 0.53
+    "chg_pct": 0.34
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.72,
-    "WTI": 81.82,
+    "DXY": 104.71,
+    "WTI": 82.09,
     "VIX": 20.73,
-    "asof": "2026-12-10T07:43:33Z"
+    "asof": "2026-12-10T07:58:35Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T07:43:33Z",
+  "board_asof": "2026-12-10T07:58:35Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
