@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:28:10Z",
+  "generated_at": "2026-12-10T05:43:12Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48810,
-      "chg_pct": 2.55,
+      "last": 48594,
+      "chg_pct": 2.1,
       "history": [
-        49635,
         49648,
         49742,
         49851,
@@ -89,16 +88,16 @@
         48901,
         48786,
         48778,
-        48810
+        48810,
+        48594
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1481.06,
-      "chg_pct": 4.21,
+      "last": 1475.88,
+      "chg_pct": 3.88,
       "history": [
-        1483.45,
         1483.9,
         1486.77,
         1493.03,
@@ -137,16 +136,16 @@
         1482.75,
         1481.21,
         1480.18,
-        1481.06
+        1481.06,
+        1475.88
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.88,
-      "chg_pct": 2.25,
+      "last": 60.77,
+      "chg_pct": 2.05,
       "history": [
-        61.25,
         61.08,
         61.19,
         61.55,
@@ -185,7 +184,8 @@
         60.98,
         60.92,
         60.93,
-        60.88
+        60.88,
+        60.77
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         507.0,
         505.04,
         503.86,
-        503.07,
+        503.06,
         502.86,
         502.82,
         502.9,
@@ -519,7 +519,7 @@
         455.39,
         456.64,
         456.22,
-        457.03,
+        457.1,
         457.85,
         457.89
       ],
@@ -568,7 +568,7 @@
         130.38,
         130.01,
         130.65,
-        132.96,
+        132.89,
         132.82
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         350.8,
         350.46,
         350.23,
-        349.02,
+        349.0,
         349.02
       ],
       "status": "watching",
@@ -1010,31 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Inside India newsletter: Modi is turning Trump\u2019s trade war into trade deals for India",
+      "summary": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
+      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+      "ts": "2026-12-10T05:41:52Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant\u2019s NYC network",
+      "summary": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
+      "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+      "ts": "2026-12-10T05:28:50Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+      "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
+      "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+      "ts": "2026-12-10T05:27:47Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Nipah virus kills five in India, puts nearly 700 in quarantine \u2014 what makes it so deadly?",
       "summary": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
       "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
       "ts": "2026-12-10T05:01:40Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Princess Diana\u2019s \u2018revenge dress\u2019 fetches $7.2 million, topping Marilyn Monroe's dress auction record",
-      "summary": "Princess Diana\u2019s black \u201crevenge dress,\u201d worn the night Prince Charles admitted to infidelity on TV, sold for a record $7.2 million at Sotheby's.",
-      "url": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
-      "ts": "2026-12-10T04:38:54Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
-      "summary": "Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"",
-      "url": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
-      "ts": "2026-12-10T03:25:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-      "summary": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-      "ts": "2026-12-10T03:13:46Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48796,
+    "last": 48607,
     "high_24h": 50990,
     "low_24h": 47443,
-    "chg_pct": 2.52
+    "chg_pct": 2.1
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.62,
-    "WTI": 82.14,
+    "DXY": 104.64,
+    "WTI": 81.88,
     "VIX": 20.73,
-    "asof": "2026-12-10T05:28:10Z"
+    "asof": "2026-12-10T05:43:12Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T05:28:10Z",
+  "board_asof": "2026-12-10T05:43:12Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
