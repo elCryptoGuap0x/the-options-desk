@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:12:27Z",
+  "generated_at": "2026-12-10T00:27:29Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50191,
-      "chg_pct": 5.91,
+      "last": 50089,
+      "chg_pct": 5.58,
       "history": [
-        50750,
         50715,
         50802,
         50888,
@@ -89,16 +88,16 @@
         50344,
         50559,
         50471,
-        50191
+        50191,
+        50089
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1506.89,
-      "chg_pct": 5.34,
+      "last": 1502.03,
+      "chg_pct": 4.81,
       "history": [
-        1512.99,
         1509.93,
         1509.75,
         1510.77,
@@ -137,16 +136,16 @@
         1508.58,
         1512.35,
         1510.34,
-        1506.89
+        1506.89,
+        1502.03
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.19,
-      "chg_pct": 3.97,
+      "last": 61.98,
+      "chg_pct": 3.43,
       "history": [
-        62.31,
         62.14,
         62.06,
         62.13,
@@ -185,7 +184,8 @@
         62.05,
         62.33,
         62.4,
-        62.19
+        62.19,
+        61.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         507.0,
         505.04,
         503.86,
-        503.06,
+        503.07,
         502.86,
         502.82,
         502.9,
@@ -519,7 +519,7 @@
         455.39,
         456.64,
         456.22,
-        457.1,
+        457.03,
         457.85,
         457.89
       ],
@@ -568,7 +568,7 @@
         130.38,
         130.01,
         130.65,
-        132.89,
+        132.96,
         132.82
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         350.8,
         350.46,
         350.23,
-        349.0,
+        349.02,
         349.02
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Inside India newsletter: Modi is turning Trump\u2019s trade war into trade deals for India",
+      "summary": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
+      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+      "ts": "2026-12-10T00:25:35Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Senate stumbles on funding proposal, as shutdown looms",
       "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
       "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
@@ -1028,13 +1035,6 @@
       "summary": "Baseball agent Scott Boras told CNBC Sport the economic realities of MLB should lead to a league where the best players gravitate to the big-market teams.",
       "url": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
       "ts": "2026-12-09T23:44:08Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "House advances bill to curb congressional stock trading, with few legislative days left",
-      "summary": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market.",
-      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-      "ts": "2026-12-09T23:24:29Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50194,
+    "last": 50078,
     "high_24h": 50990,
     "low_24h": 46850,
-    "chg_pct": 5.91
+    "chg_pct": 5.58
   },
   "macro": {
     "10Y": 4.94,
     "DXY": 104.58,
-    "WTI": 82.24,
+    "WTI": 82.23,
     "VIX": 20.73,
-    "asof": "2026-12-10T00:12:27Z"
+    "asof": "2026-12-10T00:27:29Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T00:12:27Z",
+  "board_asof": "2026-12-10T00:27:29Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
