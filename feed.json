@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T05:58:12Z",
+  "generated_at": "2026-12-10T06:13:14Z",
   "session": {
-    "day_label": "WED",
+    "day_label": "THU",
     "market_state": "CLOSED",
-    "next_open": "TOMORROW 8:30 CT",
+    "next_open": "TODAY 8:30 CT",
     "next_open_iso": "2026-12-10T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48657,
-      "chg_pct": 2.32,
+      "last": 48716,
+      "chg_pct": 2.44,
       "history": [
-        49742,
         49851,
         50143,
         50180,
@@ -89,16 +88,16 @@
         48778,
         48810,
         48594,
-        48657
+        48657,
+        48716
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1476.96,
-      "chg_pct": 4.04,
+      "last": 1480.69,
+      "chg_pct": 4.29,
       "history": [
-        1486.77,
         1493.03,
         1503.23,
         1509.38,
@@ -137,16 +136,16 @@
         1480.18,
         1481.06,
         1475.88,
-        1476.96
+        1476.96,
+        1480.69
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.73,
-      "chg_pct": 2.02,
+      "last": 60.86,
+      "chg_pct": 2.0,
       "history": [
-        61.19,
         61.55,
         61.93,
         61.98,
@@ -185,7 +184,8 @@
         60.93,
         60.88,
         60.77,
-        60.73
+        60.73,
+        60.86
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "TSMC\u2019s November sales jump as AI chip demand stays strong",
+      "summary": "TSMC's November sales jump as global demand for AI chips remains strong.",
+      "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+      "ts": "2026-12-10T05:56:26Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant\u2019s NYC network",
       "summary": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
       "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
@@ -1028,13 +1035,6 @@
       "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
       "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
       "ts": "2026-12-10T05:27:47Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nipah virus kills five in India, puts nearly 700 in quarantine \u2014 what makes it so deadly?",
-      "summary": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
-      "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
-      "ts": "2026-12-10T05:01:40Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48657,
+    "last": 48727,
     "high_24h": 50990,
-    "low_24h": 47443,
-    "chg_pct": 2.32
+    "low_24h": 47602,
+    "chg_pct": 2.54
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.65,
-    "WTI": 82.07,
+    "DXY": 104.64,
+    "WTI": 82.09,
     "VIX": 20.73,
-    "asof": "2026-12-10T05:58:12Z"
+    "asof": "2026-12-10T06:13:14Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T05:58:12Z",
+  "board_asof": "2026-12-10T06:13:14Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
