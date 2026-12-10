@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:13:55Z",
+  "generated_at": "2026-12-10T09:28:46Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47591,
-      "chg_pct": -1.71,
+      "last": 47692,
+      "chg_pct": -1.06,
       "history": [
-        50559,
         50471,
         50191,
         50089,
@@ -89,16 +88,16 @@
         48301,
         48007,
         47589,
-        47591
+        47591,
+        47692
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1456.21,
-      "chg_pct": 0.99,
+      "last": 1458.72,
+      "chg_pct": 1.53,
       "history": [
-        1512.35,
         1510.34,
         1506.89,
         1502.03,
@@ -137,16 +136,16 @@
         1475.81,
         1464.86,
         1453.76,
-        1456.21
+        1456.21,
+        1458.72
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.62,
-      "chg_pct": -1.36,
+      "last": 59.57,
+      "chg_pct": -0.94,
       "history": [
-        62.33,
         62.4,
         62.19,
         61.98,
@@ -185,7 +184,8 @@
         60.25,
         59.89,
         59.64,
-        59.62
+        59.62,
+        59.57
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Rubio says Zelenskyy \u2018ungrateful\u2019 to Trump, offers grim view of talks to end Russia-Ukraine war",
+      "summary": "U.S. Secretary of State Marco Rubio called Ukrainian President Volodymyr Zelenskyy \u201cungrateful\u201d for questioning the Trump administration\u2019s support for Kyiv.",
+      "url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
+      "ts": "2026-12-10T09:16:23Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Nipah virus kills five in India, puts nearly 700 in quarantine \u2014 what makes it so deadly?",
       "summary": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
       "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
@@ -1028,13 +1035,6 @@
       "summary": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
       "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
       "ts": "2026-12-10T07:18:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
-      "summary": "Hedge funds fell for a third straight month in November as technology volatility and an unwinding AI trade hit several major strategy types.",
-      "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
-      "ts": "2026-12-10T06:34:35Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47591,
+    "last": 47718,
     "high_24h": 50990,
     "low_24h": 47547,
-    "chg_pct": -1.71
+    "chg_pct": -1.05
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.91,
-    "WTI": 81.69,
-    "VIX": 21.8,
-    "asof": "2026-12-10T09:13:55Z"
+    "DXY": 104.82,
+    "WTI": 81.71,
+    "VIX": 21.66,
+    "asof": "2026-12-10T09:28:46Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T09:13:55Z",
+  "board_asof": "2026-12-10T09:28:46Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
