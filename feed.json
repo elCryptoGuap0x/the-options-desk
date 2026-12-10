@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:24:30Z",
+  "generated_at": "2026-12-10T13:34:23Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48470,
-      "chg_pct": -2.45,
+      "last": 48159,
+      "chg_pct": -2.99,
       "history": [
-        48887,
         48805,
         48880,
         48973,
@@ -89,16 +88,16 @@
         48388,
         48204,
         48377,
-        48470
+        48470,
+        48159
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1477.49,
-      "chg_pct": 0.21,
+      "last": 1469.08,
+      "chg_pct": -0.34,
       "history": [
-        1480.87,
         1479.19,
         1481.79,
         1483.84,
@@ -137,16 +136,16 @@
         1477.09,
         1472.6,
         1477.31,
-        1477.49
+        1477.49,
+        1469.08
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.24,
-      "chg_pct": -3.17,
+      "last": 59.98,
+      "chg_pct": -3.7,
       "history": [
-        60.82,
         60.81,
         60.9,
         61.07,
@@ -185,7 +184,8 @@
         60.09,
         59.97,
         60.11,
-        60.24
+        60.24,
+        59.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,31 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "summary": "The consumer price index was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "ts": "2026-12-10T13:33:54Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
+      "summary": "\"That machines have no say in these contexts is not a victory, it's a bare minimum of decency,\" Antonio Aloisi, associate professor at IE University Law School said.",
+      "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+      "ts": "2026-12-10T13:28:56Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant\u2019s NYC network",
+      "summary": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
+      "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+      "ts": "2026-12-10T13:26:08Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Five takeaways from Putin\u2019s four-hour press conference. From Ukraine to Coca-Cola",
       "summary": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine\u2019s eastern Donbas region \u201cimminently.\u201d",
       "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
-      "ts": "2026-12-10T13:22:44Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
-      "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
-      "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-      "ts": "2026-12-10T13:08:42Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
-      "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
-      "url": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html",
-      "ts": "2026-12-10T12:55:37Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-      "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
-      "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-      "ts": "2026-12-10T12:52:50Z"
+      "ts": "2026-12-10T13:25:18Z"
     },
     {
       "tag": "FED",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48472,
+    "last": 48095,
     "high_24h": 50990,
     "low_24h": 47512,
-    "chg_pct": -2.39
+    "chg_pct": -3.29
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.9,
-    "WTI": 82.76,
-    "VIX": 21.24,
-    "asof": "2026-12-10T13:24:30Z"
+    "DXY": 104.84,
+    "WTI": 82.89,
+    "VIX": 21.02,
+    "asof": "2026-12-10T13:34:23Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,96 +1115,96 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T13:24:30Z",
+  "board_asof": "2026-12-10T13:34:23Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "premarket",
-    "asof": "7:20 AM CT (premarket)",
+    "asof": "7:30 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 721.67,
-        "chg_pct": -0.41,
+        "price": 721.6,
+        "chg_pct": -0.42,
         "ref": 724.63,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "QQQ",
-        "price": 650.18,
-        "chg_pct": -0.56,
+        "price": 650.11,
+        "chg_pct": -0.57,
         "ref": 653.81,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "NVDA",
-        "price": 133.26,
-        "chg_pct": 0.23,
+        "price": 133.3,
+        "chg_pct": 0.26,
         "ref": 132.96,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 349.64,
-        "chg_pct": -0.78,
+        "price": 350.1,
+        "chg_pct": -0.65,
         "ref": 352.4,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "MSFT",
-        "price": 456.1,
-        "chg_pct": -0.38,
+        "price": 455.61,
+        "chg_pct": -0.49,
         "ref": 457.85,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AMZN",
-        "price": 255.49,
-        "chg_pct": -0.85,
+        "price": 255.39,
+        "chg_pct": -0.88,
         "ref": 257.67,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "META",
-        "price": 661.0,
-        "chg_pct": 1.5,
+        "price": 662.41,
+        "chg_pct": 1.71,
         "ref": 651.26,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "GOOGL",
-        "price": 281.21,
-        "chg_pct": -0.51,
+        "price": 281.75,
+        "chg_pct": -0.31,
         "ref": 282.64,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AVGO",
-        "price": 325.22,
-        "chg_pct": 2.78,
+        "price": 325.0,
+        "chg_pct": 2.71,
         "ref": 316.41,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 352.2,
-        "chg_pct": 0.91,
+        "price": 352.7,
+        "chg_pct": 1.05,
         "ref": 349.02,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "SMH",
-        "price": 432.16,
-        "chg_pct": -0.82,
+        "price": 432.25,
+        "chg_pct": -0.8,
         "ref": 435.75,
         "ref_name": "prior close",
         "state": "below"
@@ -1216,31 +1216,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 727.64,
-          "dist": 5.97
+          "dist": 6.04
+        },
+        {
+          "key": "PMH",
+          "name": "Premarket high",
+          "px": 724.75,
+          "dist": 3.15
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 724.63,
-          "dist": 2.96
-        },
-        {
-          "key": "PMH",
-          "name": "Premarket high",
-          "px": 722.25,
-          "dist": 0.58
+          "dist": 3.03
         },
         {
           "key": "PML",
           "name": "Premarket low",
-          "px": 718.45,
-          "dist": -3.22
+          "px": 718.0,
+          "dist": -3.6
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 714.55,
-          "dist": -7.12
+          "dist": -7.05
         }
       ],
       "QQQ": [
@@ -1248,49 +1248,112 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 655.39,
-          "dist": 5.21
+          "dist": 5.28
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 653.81,
-          "dist": 3.63
+          "dist": 3.7
         },
         {
           "key": "PMH",
           "name": "Premarket high",
-          "px": 651.07,
-          "dist": 0.89
+          "px": 652.37,
+          "dist": 2.26
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 645.0,
-          "dist": -5.18
+          "dist": -5.11
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 641.4,
-          "dist": -8.78
+          "dist": -8.71
         }
       ]
     },
-    "oi": {},
-    "oi_asof": null
+    "oi": {
+      "SPY": {
+        "rows": [
+          {
+            "strike": "730",
+            "call": 11784,
+            "put": 21425
+          },
+          {
+            "strike": "725",
+            "call": 4668,
+            "put": 8467
+          },
+          {
+            "strike": "720",
+            "call": 4102,
+            "put": 9281
+          },
+          {
+            "strike": "715",
+            "call": 1015,
+            "put": 16381
+          },
+          {
+            "strike": "710",
+            "call": 179,
+            "put": 12239
+          }
+        ],
+        "top_call": "730",
+        "top_put": "730"
+      },
+      "QQQ": {
+        "rows": [
+          {
+            "strike": "660",
+            "call": 8316,
+            "put": 792
+          },
+          {
+            "strike": "655",
+            "call": 4171,
+            "put": 1350
+          },
+          {
+            "strike": "650",
+            "call": 9760,
+            "put": 11666
+          },
+          {
+            "strike": "645",
+            "call": 1715,
+            "put": 3261
+          },
+          {
+            "strike": "640",
+            "call": 679,
+            "put": 5989
+          }
+        ],
+        "top_call": "650",
+        "top_put": "650"
+      }
+    },
+    "oi_asof": "12/09 close (OI for 12/10 expiry)"
   },
   "desk_notes": {
     "date": "2026-12-10",
     "phase": "premarket",
-    "asof": "7:20 AM CT",
+    "asof": "7:30 AM CT",
     "notes": [
       {
-        "t": "7:20 AM CT",
+        "t": "7:30 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "bad",
-        "text": "Premarket: SPY 721.67 (-0.41%), QQQ 650.18 (-0.56%) vs yesterday's close. Range so far: SPY 718.45-722.25, QQQ 645.00-651.07. Leaders: 4 of 9 green; up most AVGO +2.78%, META +1.50%; down most AMZN -0.85%, SMH -0.82%."
+        "text": "Premarket: SPY 721.60 (-0.42%), QQQ 650.11 (-0.57%) vs yesterday's close. Range so far: SPY 718.00-724.75, QQQ 645.00-652.37. Leaders: 4 of 9 green; up most AVGO +2.71%, META +1.71%; down most AMZN -0.88%, SMH -0.80%."
       }
     ]
   },
