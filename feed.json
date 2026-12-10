@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:43:57Z",
+  "generated_at": "2026-12-10T11:59:00Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48201,
-      "chg_pct": -0.78,
+      "last": 48225,
+      "chg_pct": -0.69,
       "history": [
-        48929,
         48914,
         48999,
         48901,
@@ -89,16 +88,16 @@
         47846,
         48179,
         48205,
-        48201
+        48201,
+        48225
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1471.36,
-      "chg_pct": 1.8,
+      "last": 1473.11,
+      "chg_pct": 2.14,
       "history": [
-        1477.57,
         1479.46,
         1482.71,
         1482.9,
@@ -137,16 +136,16 @@
         1466.32,
         1473.69,
         1472.62,
-        1471.36
+        1471.36,
+        1473.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.91,
-      "chg_pct": -1.51,
+      "last": 59.98,
+      "chg_pct": -1.27,
       "history": [
-        60.75,
         60.9,
         61.06,
         61.11,
@@ -185,7 +184,8 @@
         59.73,
         60.01,
         59.98,
-        59.91
+        59.91,
+        59.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump wants the world\u2019s lowest interest rates. Here\u2019s how Switzerland is staying at zero",
+      "summary": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
+      "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+      "ts": "2026-12-10T11:48:45Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
       "summary": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine\u2019s eastern Donbas region \u201cimminently.\u201d",
       "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
@@ -1028,13 +1035,6 @@
       "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
       "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
       "ts": "2026-12-10T09:51:53Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Rubio says Zelenskyy \u2018ungrateful\u2019 to Trump, offers grim view of talks to end Russia-Ukraine war",
-      "summary": "U.S. Secretary of State Marco Rubio called Ukrainian President Volodymyr Zelenskyy \u201cungrateful\u201d for questioning the Trump administration\u2019s support for Kyiv.",
-      "url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
-      "ts": "2026-12-10T09:16:23Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48201,
+    "last": 48192,
     "high_24h": 50990,
     "low_24h": 47512,
-    "chg_pct": -0.91
+    "chg_pct": -0.8
   },
   "macro": {
     "10Y": 4.94,
     "DXY": 104.81,
-    "WTI": 82.2,
-    "VIX": 21.14,
-    "asof": "2026-12-10T11:43:57Z"
+    "WTI": 82.16,
+    "VIX": 21.39,
+    "asof": "2026-12-10T11:59:00Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T11:43:57Z",
+  "board_asof": "2026-12-10T11:59:00Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
