@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:13:55Z",
+  "generated_at": "2026-12-10T11:28:57Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48179,
-      "chg_pct": -0.73,
+      "last": 48205,
+      "chg_pct": -0.78,
       "history": [
-        49281,
         48919,
         48929,
         48914,
@@ -89,16 +88,16 @@
         47841,
         47870,
         47846,
-        48179
+        48179,
+        48205
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1473.69,
-      "chg_pct": 1.82,
+      "last": 1472.62,
+      "chg_pct": 1.74,
       "history": [
-        1484.19,
         1473.46,
         1477.57,
         1479.46,
@@ -137,16 +136,16 @@
         1463.95,
         1465.14,
         1466.32,
-        1473.69
+        1473.69,
+        1472.62
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.01,
-      "chg_pct": -0.81,
+      "last": 59.98,
+      "chg_pct": -1.25,
       "history": [
-        60.84,
         60.43,
         60.75,
         60.9,
@@ -185,7 +184,8 @@
         59.74,
         59.71,
         59.73,
-        60.01
+        60.01,
+        59.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
+      "summary": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine\u2019s eastern Donbas region \u201cimminently.\u201d",
+      "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
+      "ts": "2026-12-10T11:15:20Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Assassin\u2019s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
       "summary": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
       "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
@@ -1028,13 +1035,6 @@
       "summary": "U.S. Secretary of State Marco Rubio called Ukrainian President Volodymyr Zelenskyy \u201cungrateful\u201d for questioning the Trump administration\u2019s support for Kyiv.",
       "url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
       "ts": "2026-12-10T09:16:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nipah virus kills five in India, puts nearly 700 in quarantine \u2014 what makes it so deadly?",
-      "summary": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
-      "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
-      "ts": "2026-12-10T07:55:47Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48162,
+    "last": 48200,
     "high_24h": 50990,
     "low_24h": 47512,
-    "chg_pct": -0.64
+    "chg_pct": -0.65
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.77,
-    "WTI": 82.19,
-    "VIX": 21.51,
-    "asof": "2026-12-10T11:13:55Z"
+    "DXY": 104.79,
+    "WTI": 82.25,
+    "VIX": 21.2,
+    "asof": "2026-12-10T11:28:57Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T11:13:55Z",
+  "board_asof": "2026-12-10T11:28:57Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
