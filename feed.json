@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:05:57Z",
+  "generated_at": "2026-12-10T21:20:57Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47337,
-      "chg_pct": -5.58,
+      "last": 47291,
+      "chg_pct": -5.84,
       "history": [
-        48489,
         48237,
         48189,
         47581,
@@ -89,16 +88,16 @@
         47396,
         47335,
         47278,
-        47337
+        47337,
+        47291
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1463.9,
-      "chg_pct": -2.79,
+      "last": 1461.81,
+      "chg_pct": -3.18,
       "history": [
-        1478.7,
         1473.12,
         1472.94,
         1455.87,
@@ -137,16 +136,16 @@
         1469.08,
         1466.01,
         1462.86,
-        1463.9
+        1463.9,
+        1461.81
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.84,
-      "chg_pct": -5.04,
+      "last": 58.81,
+      "chg_pct": -5.2,
       "history": [
-        60.53,
         60.39,
         60.23,
         59.4,
@@ -185,7 +184,8 @@
         59.03,
         58.88,
         58.86,
-        58.84
+        58.84,
+        58.81
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -231,8 +231,8 @@
         706.05,
         705.8,
         705.2,
-        704.07,
-        703.43,
+        704.08,
+        703.42,
         703.72
       ],
       "status": "watching",
@@ -327,7 +327,7 @@
         493.17,
         492.96,
         492.58,
-        491.9,
+        491.88,
         491.68,
         491.66
       ],
@@ -375,18 +375,17 @@
         265.04,
         264.86,
         264.62,
-        264.39,
-        264.19,
+        264.38,
+        264.16,
         264.18
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 21.98,
-      "chg_pct": 14.12,
+      "last": 22.01,
+      "chg_pct": 14.28,
       "history": [
-        21.4,
         21.56,
         21.58,
         21.73,
@@ -425,7 +424,8 @@
         21.83,
         21.92,
         22.04,
-        21.98
+        21.98,
+        22.01
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -1010,31 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Nasdaq, Cboe accelerate Wall Street\u2019s push into tokenized securities",
-      "summary": "Nasdaq and Cboe are advancing issuer-led tokenization plans for stocks and ETFs, with Nasdaq targeting a Q2 2027 venue launch.",
-      "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-      "ts": "2026-12-10T20:59:16Z"
+      "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
+      "summary": "Lawmakers on the House Intelligence Committee are expected to grill Nvidia's Jensen Huang on his relationship with a suspected Chinese spy.",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "ts": "2026-12-10T21:15:52Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Skydance strikes exclusive partnership with James Cameron\u2019s Lightstorm",
-      "summary": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
-      "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
-      "ts": "2026-12-10T20:48:22Z"
+      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+      "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm at her confirmation hearing on threats.",
+      "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+      "ts": "2026-12-10T21:14:53Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Defense act containing chip export controls fails to advance in House vote",
-      "summary": "Chip export controls are stuck in the mire as Congress struggles to complete its work.",
-      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-      "ts": "2026-12-10T20:42:26Z"
+      "title": "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner",
+      "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
+      "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+      "ts": "2026-12-10T21:12:47Z"
     },
     {
       "tag": "MARKETS",
-      "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-      "summary": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
-      "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-      "ts": "2026-12-10T20:37:02Z"
+      "title": "Michigan auto industry under pressure from China, Southern states",
+      "summary": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
+      "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+      "ts": "2026-12-10T21:00:01Z"
     },
     {
       "tag": "FED",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47337,
+    "last": 47291,
     "high_24h": 50610,
     "low_24h": 47206,
-    "chg_pct": -5.61
+    "chg_pct": -5.84
   },
   "macro": {
     "10Y": 4.93,
-    "DXY": 105.73,
-    "WTI": 81.41,
-    "VIX": 25.81,
-    "asof": "2026-12-10T21:05:57Z"
+    "DXY": 105.74,
+    "WTI": 81.38,
+    "VIX": 26.35,
+    "asof": "2026-12-10T21:20:57Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T21:05:57Z",
+  "board_asof": "2026-12-10T21:20:57Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
