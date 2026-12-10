@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:28:31Z",
+  "generated_at": "2026-12-10T07:43:33Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48552,
-      "chg_pct": 0.83,
+      "last": 48490,
+      "chg_pct": 0.53,
       "history": [
-        49968,
         50134,
         50262,
         50251,
@@ -89,16 +88,16 @@
         48565,
         48788,
         48750,
-        48552
+        48552,
+        48490
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1484.9,
-      "chg_pct": 3.42,
+      "last": 1483.06,
+      "chg_pct": 3.17,
       "history": [
-        1502.41,
         1504.95,
         1508.16,
         1508.25,
@@ -137,16 +136,16 @@
         1481.67,
         1486.3,
         1487.78,
-        1484.9
+        1484.9,
+        1483.06
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 60.68,
-      "chg_pct": 0.67,
+      "chg_pct": 0.68,
       "history": [
-        61.99,
         61.98,
         62.14,
         62.2,
@@ -185,6 +184,7 @@
         60.68,
         60.89,
         60.91,
+        60.68,
         60.68
       ],
       "status": "tracked",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+      "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+      "ts": "2026-12-10T07:24:51Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
       "summary": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
       "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
@@ -1028,13 +1035,6 @@
       "summary": "TSMC's November sales jump as global demand for AI chips remains strong.",
       "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
       "ts": "2026-12-10T05:56:26Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant\u2019s NYC network",
-      "summary": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
-      "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
-      "ts": "2026-12-10T05:47:09Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48593,
+    "last": 48483,
     "high_24h": 50990,
     "low_24h": 47984,
-    "chg_pct": 0.93
+    "chg_pct": 0.53
   },
   "macro": {
     "10Y": 4.94,
     "DXY": 104.72,
-    "WTI": 82.0,
+    "WTI": 81.82,
     "VIX": 20.73,
-    "asof": "2026-12-10T07:28:31Z"
+    "asof": "2026-12-10T07:43:33Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T07:28:31Z",
+  "board_asof": "2026-12-10T07:43:33Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
