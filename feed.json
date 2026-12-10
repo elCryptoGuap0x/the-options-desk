@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:13:20Z",
+  "generated_at": "2026-12-10T07:28:31Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48750,
-      "chg_pct": 1.15,
+      "last": 48552,
+      "chg_pct": 0.83,
       "history": [
-        50196,
         49968,
         50134,
         50262,
@@ -89,16 +88,16 @@
         48721,
         48565,
         48788,
-        48750
+        48750,
+        48552
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1487.78,
-      "chg_pct": 3.91,
+      "last": 1484.9,
+      "chg_pct": 3.42,
       "history": [
-        1510.04,
         1502.41,
         1504.95,
         1508.16,
@@ -137,16 +136,16 @@
         1483.71,
         1481.67,
         1486.3,
-        1487.78
+        1487.78,
+        1484.9
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.91,
-      "chg_pct": 1.03,
+      "last": 60.68,
+      "chg_pct": 0.67,
       "history": [
-        62.18,
         61.99,
         61.98,
         62.14,
@@ -185,7 +184,8 @@
         60.87,
         60.68,
         60.89,
-        60.91
+        60.91,
+        60.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1013,7 +1013,7 @@
       "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
       "summary": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
       "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
-      "ts": "2026-12-10T06:46:01Z"
+      "ts": "2026-12-10T07:18:01Z"
     },
     {
       "tag": "MARKETS",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48780,
+    "last": 48593,
     "high_24h": 50990,
     "low_24h": 47984,
-    "chg_pct": 1.15
+    "chg_pct": 0.93
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.67,
-    "WTI": 82.14,
+    "DXY": 104.72,
+    "WTI": 82.0,
     "VIX": 20.73,
-    "asof": "2026-12-10T07:13:20Z"
+    "asof": "2026-12-10T07:28:31Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T07:13:20Z",
+  "board_asof": "2026-12-10T07:28:31Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
