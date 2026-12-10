@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:12:58Z",
+  "generated_at": "2026-12-10T03:27:57Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48941,
-      "chg_pct": 4.12,
+      "last": 49128,
+      "chg_pct": 4.79,
       "history": [
-        50755,
         50886,
         49937,
         49728,
@@ -89,16 +88,16 @@
         48914,
         48999,
         48901,
-        48941
+        48941,
+        49128
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1479.88,
-      "chg_pct": 4.72,
+      "last": 1487.68,
+      "chg_pct": 5.74,
       "history": [
-        1506.56,
         1512.73,
         1487.36,
         1481.14,
@@ -137,16 +136,16 @@
         1479.46,
         1482.71,
         1482.9,
-        1479.88
+        1479.88,
+        1487.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.96,
-      "chg_pct": 3.09,
+      "last": 61.17,
+      "chg_pct": 3.78,
       "history": [
-        62.29,
         62.43,
         61.59,
         61.2,
@@ -185,7 +184,8 @@
         60.9,
         61.06,
         61.11,
-        60.96
+        60.96,
+        61.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         507.0,
         505.04,
         503.86,
-        503.06,
+        503.07,
         502.86,
         502.82,
         502.9,
@@ -519,7 +519,7 @@
         455.39,
         456.64,
         456.22,
-        457.1,
+        457.03,
         457.85,
         457.89
       ],
@@ -568,7 +568,7 @@
         130.38,
         130.01,
         130.65,
-        132.89,
+        132.96,
         132.82
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         350.8,
         350.46,
         350.23,
-        349.0,
+        349.02,
         349.02
       ],
       "status": "watching",
@@ -1010,10 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+      "summary": "Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"",
+      "url": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
+      "ts": "2026-12-10T03:25:23Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
       "summary": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
       "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-      "ts": "2026-12-10T03:04:40Z"
+      "ts": "2026-12-10T03:13:46Z"
     },
     {
       "tag": "MARKETS",
@@ -1028,13 +1035,6 @@
       "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
       "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
       "ts": "2026-12-10T00:08:43Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-      "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
-      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-      "ts": "2026-12-09T23:53:13Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48941,
+    "last": 49098,
     "high_24h": 50990,
     "low_24h": 47333,
-    "chg_pct": 4.12
+    "chg_pct": 4.72
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.67,
-    "WTI": 81.73,
+    "DXY": 104.66,
+    "WTI": 81.77,
     "VIX": 20.73,
-    "asof": "2026-12-10T03:12:58Z"
+    "asof": "2026-12-10T03:27:57Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T03:12:58Z",
+  "board_asof": "2026-12-10T03:27:57Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
