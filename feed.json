@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:29:03Z",
+  "generated_at": "2026-12-10T12:44:07Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48211,
-      "chg_pct": -1.16,
+      "last": 48388,
+      "chg_pct": -2.13,
       "history": [
-        48901,
         48941,
         49128,
         49014,
@@ -89,16 +88,16 @@
         48201,
         48225,
         48190,
-        48211
+        48211,
+        48388
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1472.5,
-      "chg_pct": 1.65,
+      "last": 1477.09,
+      "chg_pct": 0.84,
       "history": [
-        1482.9,
         1479.88,
         1487.68,
         1483.36,
@@ -137,16 +136,16 @@
         1471.36,
         1473.11,
         1471.35,
-        1472.5
+        1472.5,
+        1477.09
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.88,
-      "chg_pct": -1.96,
+      "last": 60.09,
+      "chg_pct": -2.79,
       "history": [
-        61.11,
         60.96,
         61.17,
         60.97,
@@ -185,7 +184,8 @@
         59.91,
         59.98,
         59.82,
-        59.88
+        59.88,
+        60.09
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         507.0,
         505.04,
         503.86,
-        503.07,
+        503.06,
         502.86,
         502.82,
         502.9,
@@ -519,7 +519,7 @@
         455.39,
         456.64,
         456.22,
-        457.03,
+        457.1,
         457.85,
         457.89
       ],
@@ -568,7 +568,7 @@
         130.38,
         130.01,
         130.65,
-        132.96,
+        132.89,
         132.82
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         350.8,
         350.46,
         350.23,
-        349.02,
+        349.0,
         349.02
       ],
       "status": "watching",
@@ -1010,31 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
+      "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
+      "url": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html",
+      "ts": "2026-12-10T12:39:53Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
+      "summary": "\"That machines have no say in these contexts is not a victory, it's a bare minimum of decency,\" Antonio Aloisi, assistant professor at IE University Law School said.",
+      "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+      "ts": "2026-12-10T12:35:02Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Retail sales growth hits 18-month low, but shoppers are spending for the holidays, CNBC/NRF Retail Monitor shows",
+      "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
+      "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+      "ts": "2026-12-10T12:30:35Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump wants the world\u2019s lowest interest rates. Here\u2019s how Switzerland is staying at zero",
       "summary": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
       "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
       "ts": "2026-12-10T12:23:25Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "'Assassin\u2019s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
-      "summary": "\"Assassin's Creed\" maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
-      "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
-      "ts": "2026-12-10T12:12:44Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-      "summary": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-      "ts": "2026-12-10T12:02:22Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-      "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
-      "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-      "ts": "2026-12-10T12:00:01Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48213,
+    "last": 48319,
     "high_24h": 50990,
     "low_24h": 47512,
-    "chg_pct": -1.16
+    "chg_pct": -2.13
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.78,
-    "WTI": 82.44,
-    "VIX": 21.56,
-    "asof": "2026-12-10T12:29:03Z"
+    "DXY": 104.81,
+    "WTI": 82.46,
+    "VIX": 21.34,
+    "asof": "2026-12-10T12:44:07Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T12:29:03Z",
+  "board_asof": "2026-12-10T12:44:07Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
