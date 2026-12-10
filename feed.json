@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:36:14Z",
+  "generated_at": "2026-12-10T23:51:16Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47036,
-      "chg_pct": -6.69,
+      "last": 46989,
+      "chg_pct": -7.04,
       "history": [
-        47416,
         47530,
         47581,
         47450,
@@ -89,16 +88,16 @@
         47046,
         46945,
         47125,
-        47036
+        47036,
+        46989
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1449.39,
-      "chg_pct": -3.96,
+      "last": 1448.67,
+      "chg_pct": -4.23,
       "history": [
-        1463.64,
         1467.5,
         1467.77,
         1463.82,
@@ -137,16 +136,16 @@
         1450.38,
         1446.19,
         1451.91,
-        1449.39
+        1449.39,
+        1448.67
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.02,
-      "chg_pct": -6.75,
+      "last": 57.88,
+      "chg_pct": -7.36,
       "history": [
-        59.23,
         59.33,
         59.23,
         59.1,
@@ -185,7 +184,8 @@
         58.28,
         58.01,
         58.05,
-        58.02
+        58.02,
+        57.88
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Jim Cramer explains what drove Thursday\u2019s sell-off \u2014 and why he sees a buying opportunity",
+      "summary": "CNBC's Jim Cramer identifies the forces driving the market lower and how investors should respond.",
+      "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
+      "ts": "2026-12-10T23:43:37Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
       "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
       "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
@@ -1028,13 +1035,6 @@
       "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
       "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
       "ts": "2026-12-10T22:57:36Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-      "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-      "ts": "2026-12-10T22:53:34Z"
     },
     {
       "tag": "FED",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47061,
+    "last": 46998,
     "high_24h": 50425,
     "low_24h": 46790,
-    "chg_pct": -6.65
+    "chg_pct": -7.04
   },
   "macro": {
     "10Y": 4.93,
     "DXY": 105.7,
-    "WTI": 81.22,
+    "WTI": 81.23,
     "VIX": 26.23,
-    "asof": "2026-12-10T23:36:14Z"
+    "asof": "2026-12-10T23:51:16Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T23:36:14Z",
+  "board_asof": "2026-12-10T23:51:16Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
