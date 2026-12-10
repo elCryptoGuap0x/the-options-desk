@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:13:52Z",
+  "generated_at": "2026-12-10T10:28:51Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47844,
-      "chg_pct": -1.12,
+      "last": 47841,
+      "chg_pct": -1.71,
       "history": [
-        50046,
         49832,
         49747,
         49641,
@@ -89,16 +88,16 @@
         47692,
         47860,
         47716,
-        47844
+        47844,
+        47841
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1463.25,
-      "chg_pct": 1.7,
+      "last": 1463.95,
+      "chg_pct": 1.02,
       "history": [
-        1500.32,
         1497.91,
         1495.14,
         1491.69,
@@ -137,16 +136,16 @@
         1458.72,
         1459.98,
         1459.91,
-        1463.25
+        1463.25,
+        1463.95
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.75,
-      "chg_pct": -0.84,
+      "last": 59.74,
+      "chg_pct": -1.54,
       "history": [
-        61.73,
         61.5,
         61.31,
         61.06,
@@ -185,7 +184,8 @@
         59.57,
         59.68,
         59.64,
-        59.75
+        59.75,
+        59.74
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         507.0,
         505.04,
         503.86,
-        503.06,
+        503.07,
         502.86,
         502.82,
         502.9,
@@ -519,7 +519,7 @@
         455.39,
         456.64,
         456.22,
-        457.1,
+        457.03,
         457.85,
         457.89
       ],
@@ -568,7 +568,7 @@
         130.38,
         130.01,
         130.65,
-        132.89,
+        132.96,
         132.82
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         350.8,
         350.46,
         350.23,
-        349.0,
+        349.02,
         349.02
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Assassin\u2019s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
+      "summary": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
+      "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+      "ts": "2026-12-10T10:25:30Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
       "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
       "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
@@ -1028,13 +1035,6 @@
       "summary": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
       "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
       "ts": "2026-12-10T07:55:47Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-      "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
-      "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-      "ts": "2026-12-10T07:24:51Z"
     },
     {
       "tag": "FED",
@@ -1102,17 +1102,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47889,
+    "last": 47861,
     "high_24h": 50990,
     "low_24h": 47512,
-    "chg_pct": -1.12
+    "chg_pct": -1.69
   },
   "macro": {
     "10Y": 4.94,
-    "DXY": 104.81,
-    "WTI": 82.58,
-    "VIX": 21.45,
-    "asof": "2026-12-10T10:13:52Z"
+    "DXY": 104.76,
+    "WTI": 82.59,
+    "VIX": 21.54,
+    "asof": "2026-12-10T10:28:51Z"
   },
   "pulse": null,
   "today_label": "Wed 12/9",
@@ -1120,7 +1120,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T10:13:52Z",
+  "board_asof": "2026-12-10T10:28:51Z",
   "desk_tracker": {
     "date": "2026-12-09",
     "phase": "session",
