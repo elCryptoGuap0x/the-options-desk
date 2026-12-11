@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:39:39Z",
+  "generated_at": "2026-12-11T21:54:41Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46727,
-      "chg_pct": -1.48,
+      "last": 46717,
+      "chg_pct": -1.22,
       "history": [
-        45757,
         45871,
         46142,
         46354,
@@ -89,16 +88,16 @@
         46494,
         46661,
         46702,
-        46727
+        46727,
+        46717
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1443.32,
-      "chg_pct": -1.24,
+      "last": 1443.36,
+      "chg_pct": -1.03,
       "history": [
-        1414.99,
         1418.35,
         1428.02,
         1431.7,
@@ -137,16 +136,16 @@
         1435.99,
         1439.34,
         1442.97,
-        1443.32
+        1443.32,
+        1443.36
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.71,
-      "chg_pct": -3.72,
+      "last": 56.84,
+      "chg_pct": -3.18,
       "history": [
-        56.05,
         56.13,
         56.34,
         56.38,
@@ -185,7 +184,8 @@
         56.13,
         56.28,
         56.56,
-        56.71
+        56.71,
+        56.84
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -227,10 +227,10 @@
         706.03,
         705.73,
         705.49,
-        706.41,
+        706.42,
         706.99,
         707.12,
-        706.57,
+        706.56,
         705.73,
         705.37,
         705.29
@@ -268,7 +268,7 @@
         642.01,
         641.69,
         641.23,
-        641.12,
+        641.13,
         640.48,
         640.43,
         639.23,
@@ -520,7 +520,7 @@
         441.16,
         440.56,
         439.99,
-        439.78,
+        439.75,
         439.91
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         127.93,
         128.07,
         127.79,
-        127.44,
+        127.42,
         127.53
       ],
       "status": "watching",
@@ -664,7 +664,7 @@
         683.03,
         683.76,
         683.53,
-        687.48,
+        687.5,
         687.34
       ],
       "status": "watching",
@@ -904,7 +904,7 @@
         26.33,
         26.33,
         26.31,
-        26.3,
+        26.29,
         26.28
       ],
       "status": "watching",
@@ -1010,10 +1010,24 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+      "summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
+      "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+      "ts": "2026-12-11T21:51:27Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
+      "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
+      "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+      "ts": "2026-12-11T21:42:31Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
       "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
       "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-      "ts": "2026-12-11T21:39:26Z"
+      "ts": "2026-12-11T21:41:41Z"
     },
     {
       "tag": "MARKETS",
@@ -1021,20 +1035,6 @@
       "summary": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and said he won't agree to move government funding without a vote on his measure.",
       "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
       "ts": "2026-12-11T21:10:38Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
-      "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
-      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-      "ts": "2026-12-11T20:37:45Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-      "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
-      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-      "ts": "2026-12-11T20:23:20Z"
     },
     {
       "tag": "OPTIONS",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46739,
+    "last": 46732,
     "high_24h": 47434,
     "low_24h": 45677,
-    "chg_pct": -1.48
+    "chg_pct": -1.17
   },
   "macro": {
     "10Y": 4.88,
-    "DXY": 105.48,
+    "DXY": 105.5,
     "WTI": 76.94,
     "VIX": 23.25,
-    "asof": "2026-12-11T21:39:39Z"
+    "asof": "2026-12-11T21:54:41Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T21:39:39Z",
+  "board_asof": "2026-12-11T21:54:41Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
