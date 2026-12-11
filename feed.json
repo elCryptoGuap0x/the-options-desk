@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:24:39Z",
+  "generated_at": "2026-12-11T21:39:39Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46702,
-      "chg_pct": -1.15,
+      "last": 46727,
+      "chg_pct": -1.48,
       "history": [
-        45812,
         45757,
         45871,
         46142,
@@ -89,16 +88,16 @@
         46563,
         46494,
         46661,
-        46702
+        46702,
+        46727
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1442.97,
-      "chg_pct": -1.15,
+      "last": 1443.32,
+      "chg_pct": -1.24,
       "history": [
-        1418.4,
         1414.99,
         1418.35,
         1428.02,
@@ -137,16 +136,16 @@
         1438.03,
         1435.99,
         1439.34,
-        1442.97
+        1442.97,
+        1443.32
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.56,
-      "chg_pct": -3.71,
+      "last": 56.71,
+      "chg_pct": -3.72,
       "history": [
-        56.22,
         56.05,
         56.13,
         56.34,
@@ -185,14 +184,15 @@
         56.0,
         56.13,
         56.28,
-        56.56
+        56.56,
+        56.71
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 705.36,
-      "chg_pct": 0.26,
+      "last": 705.29,
+      "chg_pct": 0.25,
       "history": [
         709.17,
         709.75,
@@ -227,13 +227,13 @@
         706.03,
         705.73,
         705.49,
-        706.42,
+        706.41,
         706.99,
         707.12,
-        706.56,
+        706.57,
         705.73,
         705.37,
-        705.36
+        705.29
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -268,7 +268,7 @@
         642.01,
         641.69,
         641.23,
-        641.13,
+        641.12,
         640.48,
         640.43,
         639.23,
@@ -335,8 +335,8 @@
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "IWM": {
-      "last": 263.3,
-      "chg_pct": -0.31,
+      "last": 263.25,
+      "chg_pct": -0.33,
       "history": [
         265.53,
         265.56,
@@ -377,7 +377,7 @@
         263.68,
         263.47,
         263.2,
-        263.3
+        263.25
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -520,7 +520,7 @@
         441.16,
         440.56,
         439.99,
-        439.75,
+        439.78,
         439.91
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         127.93,
         128.07,
         127.79,
-        127.42,
+        127.44,
         127.53
       ],
       "status": "watching",
@@ -664,7 +664,7 @@
         683.03,
         683.76,
         683.53,
-        687.5,
+        687.48,
         687.34
       ],
       "status": "watching",
@@ -904,7 +904,7 @@
         26.33,
         26.33,
         26.31,
-        26.29,
+        26.3,
         26.28
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+      "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+      "ts": "2026-12-11T21:39:26Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Daylight saving push jeopardizes government funding deal",
       "summary": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and said he won't agree to move government funding without a vote on his measure.",
       "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
@@ -1028,13 +1035,6 @@
       "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
       "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
       "ts": "2026-12-11T20:23:20Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
-      "summary": "A options trader placed a low probability bet that the VIX will make a record high in February",
-      "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
-      "ts": "2026-12-11T20:15:33Z"
     },
     {
       "tag": "OPTIONS",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46697,
+    "last": 46739,
     "high_24h": 47434,
     "low_24h": 45677,
-    "chg_pct": -1.1
+    "chg_pct": -1.48
   },
   "macro": {
     "10Y": 4.88,
-    "DXY": 105.49,
-    "WTI": 77.03,
-    "VIX": 23.38,
-    "asof": "2026-12-11T21:24:39Z"
+    "DXY": 105.48,
+    "WTI": 76.94,
+    "VIX": 23.25,
+    "asof": "2026-12-11T21:39:39Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T21:24:39Z",
+  "board_asof": "2026-12-11T21:39:39Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
