@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:52:46Z",
+  "generated_at": "2026-12-11T10:07:41Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46692,
-      "chg_pct": -2.51,
+      "last": 46887,
+      "chg_pct": -1.99,
       "history": [
-        46902,
         46918,
         46873,
         47157,
@@ -89,16 +88,16 @@
         46417,
         46605,
         46548,
-        46692
+        46692,
+        46887
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1449.76,
-      "chg_pct": -0.77,
+      "last": 1456.97,
+      "chg_pct": -0.37,
       "history": [
-        1448.52,
         1450.04,
         1448.41,
         1457.47,
@@ -137,16 +136,16 @@
         1436.74,
         1445.12,
         1443.17,
-        1449.76
+        1449.76,
+        1456.97
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.22,
-      "chg_pct": -4.24,
+      "last": 57.41,
+      "chg_pct": -3.76,
       "history": [
-        57.97,
         57.97,
         57.93,
         58.25,
@@ -185,7 +184,8 @@
         56.73,
         57.03,
         57.01,
-        57.22
+        57.22,
+        57.41
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,17 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+      "summary": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan\u2019s Canton, Mississippi, assembly plant.",
+      "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+      "ts": "2026-12-11T09:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
       "summary": "Oil prices around 5% on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
       "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
       "ts": "2026-12-11T08:52:24Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-      "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
-      "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
-      "ts": "2026-12-11T07:26:54Z"
     },
     {
       "tag": "MARKETS",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46728,
+    "last": 46922,
     "high_24h": 48590,
     "low_24h": 46215,
-    "chg_pct": -2.1
+    "chg_pct": -1.99
   },
   "macro": {
     "10Y": 4.93,
-    "DXY": 105.14,
-    "WTI": 77.97,
-    "VIX": 27.2,
-    "asof": "2026-12-11T09:52:46Z"
+    "DXY": 105.1,
+    "WTI": 78.06,
+    "VIX": 26.74,
+    "asof": "2026-12-11T10:07:41Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T09:52:46Z",
+  "board_asof": "2026-12-11T10:07:41Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
