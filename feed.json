@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:51:45Z",
+  "generated_at": "2026-12-11T01:06:44Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47157,
-      "chg_pct": -5.48,
+      "last": 47322,
+      "chg_pct": -4.88,
       "history": [
-        47652,
         47608,
         47581,
         47561,
@@ -89,16 +88,16 @@
         46902,
         46918,
         46873,
-        47157
+        47157,
+        47322
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1457.47,
-      "chg_pct": -2.71,
+      "last": 1462.47,
+      "chg_pct": -2.24,
       "history": [
-        1473.46,
         1473.65,
         1471.04,
         1471.59,
@@ -137,16 +136,16 @@
         1448.52,
         1450.04,
         1448.41,
-        1457.47
+        1457.47,
+        1462.47
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.25,
-      "chg_pct": -5.37,
+      "last": 58.68,
+      "chg_pct": -4.39,
       "history": [
-        59.24,
         59.24,
         59.16,
         59.19,
@@ -185,7 +184,8 @@
         57.97,
         57.97,
         57.93,
-        58.25
+        58.25,
+        58.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+      "summary": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic.",
+      "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+      "ts": "2026-12-11T00:56:16Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
       "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
       "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
@@ -1028,13 +1035,6 @@
       "summary": "CNBC's Jim Cramer identifies the forces driving the market lower and how investors should respond.",
       "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
       "ts": "2026-12-10T23:43:37Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-      "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm on threats at her confirmation hearing.",
-      "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
-      "ts": "2026-12-10T23:09:59Z"
     },
     {
       "tag": "FED",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47157,
-    "high_24h": 49814,
-    "low_24h": 46790,
-    "chg_pct": -5.48
+    "last": 47322,
+    "high_24h": 49181,
+    "low_24h": 46759,
+    "chg_pct": -4.8
   },
   "macro": {
     "10Y": 4.93,
-    "DXY": 105.7,
-    "WTI": 80.95,
+    "DXY": 105.61,
+    "WTI": 81.1,
     "VIX": 26.23,
-    "asof": "2026-12-11T00:51:45Z"
+    "asof": "2026-12-11T01:06:44Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T00:51:45Z",
+  "board_asof": "2026-12-11T01:06:44Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
