@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:24:48Z",
+  "generated_at": "2026-12-11T22:39:59Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46637,
-      "chg_pct": -1.6,
+      "last": 46741,
+      "chg_pct": -1.17,
       "history": [
-        46354,
         46367,
         46869,
         46628,
@@ -89,16 +88,16 @@
         46727,
         46717,
         46607,
-        46637
+        46637,
+        46741
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1439.99,
-      "chg_pct": -1.47,
+      "last": 1444.34,
+      "chg_pct": -0.91,
       "history": [
-        1431.7,
         1431.47,
         1444.35,
         1438.58,
@@ -137,16 +136,16 @@
         1443.32,
         1443.36,
         1440.76,
-        1439.99
+        1439.99,
+        1444.34
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.97,
-      "chg_pct": -3.24,
+      "last": 57.06,
+      "chg_pct": -2.83,
       "history": [
-        56.38,
         56.36,
         56.78,
         56.87,
@@ -185,7 +184,8 @@
         56.71,
         56.84,
         56.87,
-        56.97
+        56.97,
+        57.06
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "summary": "Nvidia\u2019s delayed quarterly filing has renewed scrutiny of President Donald Trump\u2019s role in Jensen Huang\u2019s return as CEO.",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "ts": "2026-12-11T22:29:18Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
       "summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
       "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-      "ts": "2026-12-11T22:09:05Z"
+      "ts": "2026-12-11T22:25:40Z"
     },
     {
       "tag": "MARKETS",
@@ -1028,13 +1035,6 @@
       "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
       "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
       "ts": "2026-12-11T21:42:31Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-      "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
-      "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-      "ts": "2026-12-11T21:41:41Z"
     },
     {
       "tag": "OPTIONS",
@@ -1097,10 +1097,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46630,
+    "last": 46745,
     "high_24h": 47391,
     "low_24h": 45677,
-    "chg_pct": -1.6
+    "chg_pct": -1.14
   },
   "macro": {
     "10Y": 4.88,
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T22:24:48Z",
+  "board_asof": "2026-12-11T22:39:59Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
