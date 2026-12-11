@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:37:05Z",
+  "generated_at": "2026-12-11T04:51:54Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46927,
-      "chg_pct": -4.16,
+      "last": 46695,
+      "chg_pct": -4.61,
       "history": [
-        47402,
         47551,
         47538,
         47496,
@@ -89,16 +88,16 @@
         46550,
         46637,
         46917,
-        46927
+        46927,
+        46695
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1458.22,
-      "chg_pct": -1.67,
+      "last": 1452.01,
+      "chg_pct": -2.15,
       "history": [
-        1470.23,
         1475.35,
         1473.94,
         1473.16,
@@ -137,16 +136,16 @@
         1445.55,
         1448.69,
         1456.81,
-        1458.22
+        1458.22,
+        1452.01
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.21,
-      "chg_pct": -4.74,
+      "last": 57.86,
+      "chg_pct": -5.26,
       "history": [
-        59.27,
         59.44,
         59.4,
         59.33,
@@ -185,7 +184,8 @@
         57.8,
         57.93,
         58.24,
-        58.21
+        58.21,
+        57.86
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+      "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
+      "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+      "ts": "2026-12-11T04:27:19Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "summary": "Oil prices declined as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "ts": "2026-12-11T04:27:10Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
       "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
       "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
@@ -1021,20 +1035,6 @@
       "summary": "It certainly looks like Costco has gotten back to its winning ways.",
       "url": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
       "ts": "2026-12-11T01:16:12Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-      "summary": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic.",
-      "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
-      "ts": "2026-12-11T00:56:16Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-      "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
-      "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-      "ts": "2026-12-11T00:22:24Z"
     },
     {
       "tag": "OPTIONS",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46928,
+    "last": 46683,
     "high_24h": 48849,
     "low_24h": 46418,
-    "chg_pct": -4.16
+    "chg_pct": -4.63
   },
   "macro": {
     "10Y": 4.93,
-    "DXY": 105.68,
-    "WTI": 79.89,
+    "DXY": 105.67,
+    "WTI": 79.81,
     "VIX": 26.23,
-    "asof": "2026-12-11T04:37:05Z"
+    "asof": "2026-12-11T04:51:54Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T04:37:05Z",
+  "board_asof": "2026-12-11T04:51:54Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
