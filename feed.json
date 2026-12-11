@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:58:16Z",
+  "generated_at": "2026-12-11T14:08:20Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46571,
-      "chg_pct": -3.12,
+      "last": 46473,
+      "chg_pct": -3.57,
       "history": [
-        46695,
         46737,
         46709,
         46674,
@@ -89,16 +88,16 @@
         46764,
         46701,
         46677,
-        46571
+        46571,
+        46473
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1444.67,
-      "chg_pct": -1.68,
+      "last": 1439.47,
+      "chg_pct": -2.07,
       "history": [
-        1452.01,
         1452.24,
         1449.99,
         1447.7,
@@ -137,16 +136,16 @@
         1450.58,
         1448.1,
         1447.64,
-        1444.67
+        1444.67,
+        1439.47
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.08,
-      "chg_pct": -5.04,
+      "last": 56.9,
+      "chg_pct": -5.54,
       "history": [
-        57.86,
         57.95,
         57.82,
         57.7,
@@ -185,7 +184,8 @@
         57.33,
         57.27,
         57.18,
-        57.08
+        57.08,
+        56.9
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         705.82,
         706.09,
         706.5,
-        706.26,
+        706.25,
         705.87,
         705.98,
         705.21,
@@ -226,7 +226,7 @@
         705.19,
         705.14,
         704.3,
-        704.65,
+        704.64,
         705.86,
         706.05,
         705.8,
@@ -363,7 +363,7 @@
         265.3,
         265.09,
         265.06,
-        265.13,
+        265.12,
         265.01,
         264.82,
         264.77,
@@ -375,7 +375,7 @@
         265.04,
         264.86,
         264.62,
-        264.38,
+        264.39,
         264.16,
         264.13
       ],
@@ -437,7 +437,7 @@
         344.04,
         344.04,
         343.98,
-        342.61,
+        342.64,
         343.36,
         342.63,
         343.0,
@@ -568,7 +568,7 @@
         126.69,
         126.55,
         125.93,
-        125.51,
+        125.43,
         125.57
       ],
       "status": "watching",
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "\u2018Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+      "summary": "Football lovers are using the third quarter of the year to plug back into TV \u2014 and overturn historical cord-cutting trends.",
+      "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+      "ts": "2026-12-11T14:04:41Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
+      "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+      "ts": "2026-12-11T14:01:23Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
       "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
       "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
@@ -1021,20 +1035,6 @@
       "summary": "We want to lighten up on stocks that could struggle with higher rates in 2027.",
       "url": "https://www.cnbc.com/investingclub/2026/12/11/were-trimming-our-position-in-a-stock-that-is-in-the-federal-reserves-crosshairs.html",
       "ts": "2026-12-11T13:47:45Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
-      "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
-      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-      "ts": "2026-12-11T13:41:55Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
-      "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
-      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-      "ts": "2026-12-11T13:32:37Z"
     },
     {
       "tag": "OPTIONS",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46571,
-    "high_24h": 48536,
+    "last": 46393,
+    "high_24h": 47948,
     "low_24h": 46215,
-    "chg_pct": -3.24
+    "chg_pct": -3.63
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 105.25,
-    "WTI": 77.72,
-    "VIX": 26.07,
-    "asof": "2026-12-11T13:58:16Z"
+    "DXY": 105.3,
+    "WTI": 77.84,
+    "VIX": 26.1,
+    "asof": "2026-12-11T14:08:20Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1115,19 +1115,19 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T13:58:16Z",
+  "board_asof": "2026-12-11T14:08:20Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "premarket",
-    "asof": "7:55 AM CT (premarket)",
+    "asof": "8:05 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 703.38,
-        "chg_pct": -0.01,
+        "price": 703.02,
+        "chg_pct": -0.06,
         "ref": 703.42,
         "ref_name": "prior close",
-        "state": "at"
+        "state": "below"
       },
       {
         "sym": "QQQ",
@@ -1139,23 +1139,23 @@
       },
       {
         "sym": "NVDA",
-        "price": 125.94,
-        "chg_pct": 0.34,
-        "ref": 125.51,
+        "price": 126.01,
+        "chg_pct": 0.46,
+        "ref": 125.43,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 341.22,
-        "chg_pct": -0.05,
+        "price": 341.24,
+        "chg_pct": -0.04,
         "ref": 341.39,
         "ref_name": "prior close",
         "state": "at"
       },
       {
         "sym": "MSFT",
-        "price": 438.41,
+        "price": 438.4,
         "chg_pct": -0.65,
         "ref": 441.28,
         "ref_name": "prior close",
@@ -1163,48 +1163,48 @@
       },
       {
         "sym": "AMZN",
-        "price": 250.62,
-        "chg_pct": 0.29,
+        "price": 250.55,
+        "chg_pct": 0.26,
         "ref": 249.9,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "META",
-        "price": 658.2,
-        "chg_pct": 1.39,
+        "price": 658.91,
+        "chg_pct": 1.5,
         "ref": 649.2,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "GOOGL",
-        "price": 266.11,
-        "chg_pct": -2.1,
+        "price": 265.73,
+        "chg_pct": -2.24,
         "ref": 271.81,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AVGO",
-        "price": 326.4,
-        "chg_pct": 1.29,
-        "ref": 322.25,
+        "price": 327.49,
+        "chg_pct": 1.64,
+        "ref": 322.22,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 346.5,
-        "chg_pct": -0.37,
+        "price": 345.57,
+        "chg_pct": -0.64,
         "ref": 347.78,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 416.35,
-        "chg_pct": 0.7,
+        "price": 416.61,
+        "chg_pct": 0.76,
         "ref": 413.45,
         "ref_name": "prior close",
         "state": "above"
@@ -1216,31 +1216,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 725.58,
-          "dist": 22.2
+          "dist": 22.56
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 706.84,
-          "dist": 3.46
+          "dist": 3.82
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 703.42,
-          "dist": 0.04
+          "dist": 0.4
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 702.75,
-          "dist": -0.63
+          "dist": -0.27
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 697.95,
-          "dist": -5.43
+          "dist": -5.07
         }
       ],
       "QQQ": [
@@ -1345,15 +1345,15 @@
   "desk_notes": {
     "date": "2026-12-11",
     "phase": "premarket",
-    "asof": "7:55 AM CT",
+    "asof": "8:05 AM CT",
     "notes": [
       {
-        "t": "7:55 AM CT",
+        "t": "8:05 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "neutral",
-        "text": "Premarket: SPY 703.38 (-0.01%), QQQ 633.75 (+0.21%) vs yesterday's close. Range so far: SPY 697.95-706.84, QQQ 624.72-637.37. Leaders: 5 of 9 green; up most META +1.39%, AVGO +1.29%; down most GOOGL -2.10%, MSFT -0.65%."
+        "text": "Premarket: SPY 703.02 (-0.06%), QQQ 633.75 (+0.21%) vs yesterday's close. Range so far: SPY 697.95-706.84, QQQ 624.72-637.37. Leaders: 5 of 9 green; up most AVGO +1.64%, META +1.50%; down most GOOGL -2.24%, MSFT -0.65%."
       }
     ]
   },
