@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:21:31Z",
+  "generated_at": "2026-12-11T00:36:32Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46918,
-      "chg_pct": -6.42,
+      "last": 46873,
+      "chg_pct": -6.35,
       "history": [
-        47450,
         47614,
         47652,
         47608,
@@ -89,16 +88,16 @@
         47036,
         46989,
         46902,
-        46918
+        46918,
+        46873
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1450.04,
-      "chg_pct": -3.58,
+      "last": 1448.41,
+      "chg_pct": -3.43,
       "history": [
-        1463.82,
         1469.14,
         1473.46,
         1473.65,
@@ -137,16 +136,16 @@
         1449.39,
         1448.67,
         1448.52,
-        1450.04
+        1450.04,
+        1448.41
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.97,
-      "chg_pct": -6.63,
+      "last": 57.93,
+      "chg_pct": -6.23,
       "history": [
-        59.1,
         59.22,
         59.24,
         59.24,
@@ -185,7 +184,8 @@
         58.02,
         57.88,
         57.97,
-        57.97
+        57.97,
+        57.93
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+      "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
+      "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+      "ts": "2026-12-11T00:22:24Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Cramer's lightning round: Buy Nextpower",
       "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
       "url": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
@@ -1021,13 +1028,6 @@
       "summary": "CNBC's Jim Cramer identifies the forces driving the market lower and how investors should respond.",
       "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
       "ts": "2026-12-10T23:43:37Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-      "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
-      "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-      "ts": "2026-12-10T23:14:15Z"
     },
     {
       "tag": "MARKETS",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46895,
+    "last": 46841,
     "high_24h": 49814,
     "low_24h": 46790,
-    "chg_pct": -6.51
+    "chg_pct": -6.32
   },
   "macro": {
     "10Y": 4.93,
     "DXY": 105.7,
-    "WTI": 81.01,
+    "WTI": 80.89,
     "VIX": 26.23,
-    "asof": "2026-12-11T00:21:31Z"
+    "asof": "2026-12-11T00:36:32Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T00:21:31Z",
+  "board_asof": "2026-12-11T00:36:32Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
