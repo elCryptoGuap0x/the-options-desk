@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:48:17Z",
+  "generated_at": "2026-12-11T13:58:16Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46677,
-      "chg_pct": -2.97,
+      "last": 46571,
+      "chg_pct": -3.12,
       "history": [
-        46927,
         46695,
         46737,
         46709,
@@ -89,16 +88,16 @@
         46741,
         46764,
         46701,
-        46677
+        46677,
+        46571
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1447.64,
-      "chg_pct": -1.57,
+      "last": 1444.67,
+      "chg_pct": -1.68,
       "history": [
-        1458.22,
         1452.01,
         1452.24,
         1449.99,
@@ -137,16 +136,16 @@
         1450.14,
         1450.58,
         1448.1,
-        1447.64
+        1447.64,
+        1444.67
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.18,
-      "chg_pct": -4.94,
+      "last": 57.08,
+      "chg_pct": -5.04,
       "history": [
-        58.21,
         57.86,
         57.95,
         57.82,
@@ -185,7 +184,8 @@
         57.32,
         57.33,
         57.27,
-        57.18
+        57.18,
+        57.08
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "ts": "2026-12-11T13:57:11Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "We're trimming our position in a stock that is in the Federal Reserve's crosshairs",
+      "summary": "We want to lighten up on stocks that could struggle with higher rates in 2027.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/11/were-trimming-our-position-in-a-stock-that-is-in-the-federal-reserves-crosshairs.html",
+      "ts": "2026-12-11T13:47:45Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
       "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
       "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
@@ -1021,20 +1035,6 @@
       "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
       "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
       "ts": "2026-12-11T13:32:37Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-      "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
-      "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
-      "ts": "2026-12-11T13:20:05Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it\u2019s scrambling for financing",
-      "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
-      "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-      "ts": "2026-12-11T12:42:27Z"
     },
     {
       "tag": "OPTIONS",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46677,
+    "last": 46571,
     "high_24h": 48536,
     "low_24h": 46215,
-    "chg_pct": -3.09
+    "chg_pct": -3.24
   },
   "macro": {
-    "10Y": 4.9,
+    "10Y": 4.89,
     "DXY": 105.25,
-    "WTI": 77.62,
-    "VIX": 25.84,
-    "asof": "2026-12-11T13:48:17Z"
+    "WTI": 77.72,
+    "VIX": 26.07,
+    "asof": "2026-12-11T13:58:16Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1115,96 +1115,96 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T13:48:17Z",
+  "board_asof": "2026-12-11T13:58:16Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "premarket",
-    "asof": "7:45 AM CT (premarket)",
+    "asof": "7:55 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 703.25,
-        "chg_pct": -0.02,
+        "price": 703.38,
+        "chg_pct": -0.01,
         "ref": 703.42,
         "ref_name": "prior close",
         "state": "at"
       },
       {
         "sym": "QQQ",
-        "price": 633.68,
-        "chg_pct": 0.2,
+        "price": 633.75,
+        "chg_pct": 0.21,
         "ref": 632.42,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "NVDA",
-        "price": 125.95,
-        "chg_pct": 0.35,
+        "price": 125.94,
+        "chg_pct": 0.34,
         "ref": 125.51,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 340.96,
-        "chg_pct": -0.13,
+        "price": 341.22,
+        "chg_pct": -0.05,
         "ref": 341.39,
         "ref_name": "prior close",
-        "state": "below"
+        "state": "at"
       },
       {
         "sym": "MSFT",
-        "price": 438.75,
-        "chg_pct": -0.57,
+        "price": 438.41,
+        "chg_pct": -0.65,
         "ref": 441.28,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AMZN",
-        "price": 250.3,
-        "chg_pct": 0.16,
+        "price": 250.62,
+        "chg_pct": 0.29,
         "ref": 249.9,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "META",
-        "price": 659.29,
-        "chg_pct": 1.55,
+        "price": 658.2,
+        "chg_pct": 1.39,
         "ref": 649.2,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "GOOGL",
-        "price": 265.87,
-        "chg_pct": -2.19,
+        "price": 266.11,
+        "chg_pct": -2.1,
         "ref": 271.81,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AVGO",
-        "price": 325.7,
-        "chg_pct": 1.07,
+        "price": 326.4,
+        "chg_pct": 1.29,
         "ref": 322.25,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 346.66,
-        "chg_pct": -0.32,
+        "price": 346.5,
+        "chg_pct": -0.37,
         "ref": 347.78,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 416.63,
-        "chg_pct": 0.77,
+        "price": 416.35,
+        "chg_pct": 0.7,
         "ref": 413.45,
         "ref_name": "prior close",
         "state": "above"
@@ -1216,31 +1216,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 725.58,
-          "dist": 22.33
+          "dist": 22.2
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 706.84,
-          "dist": 3.59
+          "dist": 3.46
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 703.42,
-          "dist": 0.17
+          "dist": 0.04
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 702.75,
-          "dist": -0.5
+          "dist": -0.63
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 697.95,
-          "dist": -5.3
+          "dist": -5.43
         }
       ],
       "QQQ": [
@@ -1248,31 +1248,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 657.43,
-          "dist": 23.75
+          "dist": 23.68
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 637.37,
-          "dist": 3.69
+          "dist": 3.62
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 632.42,
-          "dist": -1.26
+          "dist": -1.33
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 631.67,
-          "dist": -2.01
+          "dist": -2.08
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 624.72,
-          "dist": -8.96
+          "dist": -9.03
         }
       ]
     },
@@ -1345,15 +1345,15 @@
   "desk_notes": {
     "date": "2026-12-11",
     "phase": "premarket",
-    "asof": "7:45 AM CT",
+    "asof": "7:55 AM CT",
     "notes": [
       {
-        "t": "7:45 AM CT",
+        "t": "7:55 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "neutral",
-        "text": "Premarket: SPY 703.25 (-0.02%), QQQ 633.68 (+0.20%) vs yesterday's close. Range so far: SPY 697.95-706.84, QQQ 624.72-637.37. Leaders: 5 of 9 green; up most META +1.55%, AVGO +1.07%; down most GOOGL -2.19%, MSFT -0.57%."
+        "text": "Premarket: SPY 703.38 (-0.01%), QQQ 633.75 (+0.21%) vs yesterday's close. Range so far: SPY 697.95-706.84, QQQ 624.72-637.37. Leaders: 5 of 9 green; up most META +1.39%, AVGO +1.29%; down most GOOGL -2.10%, MSFT -0.65%."
       }
     ]
   },
