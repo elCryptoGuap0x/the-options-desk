@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:09:42Z",
+  "generated_at": "2026-12-11T22:24:48Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46607,
-      "chg_pct": -1.63,
+      "last": 46637,
+      "chg_pct": -1.6,
       "history": [
-        46142,
         46354,
         46367,
         46869,
@@ -89,16 +88,16 @@
         46702,
         46727,
         46717,
-        46607
+        46607,
+        46637
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1440.76,
-      "chg_pct": -1.41,
+      "last": 1439.99,
+      "chg_pct": -1.47,
       "history": [
-        1428.02,
         1431.7,
         1431.47,
         1444.35,
@@ -137,16 +136,16 @@
         1442.97,
         1443.32,
         1443.36,
-        1440.76
+        1440.76,
+        1439.99
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.87,
-      "chg_pct": -3.41,
+      "last": 56.97,
+      "chg_pct": -3.24,
       "history": [
-        56.34,
         56.38,
         56.36,
         56.78,
@@ -185,7 +184,8 @@
         56.56,
         56.71,
         56.84,
-        56.87
+        56.87,
+        56.97
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1017,6 +1017,13 @@
     },
     {
       "tag": "MARKETS",
+      "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "summary": "The agency first cleared Foundayo for weight management in April.",
+      "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+      "ts": "2026-12-11T21:43:24Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
       "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
       "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
@@ -1028,13 +1035,6 @@
       "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
       "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
       "ts": "2026-12-11T21:41:41Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Daylight saving push jeopardizes government funding deal",
-      "summary": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and said he won't agree to move government funding without a vote on his measure.",
-      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-      "ts": "2026-12-11T21:10:38Z"
     },
     {
       "tag": "OPTIONS",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46659,
+    "last": 46630,
     "high_24h": 47391,
     "low_24h": 45677,
-    "chg_pct": -1.54
+    "chg_pct": -1.6
   },
   "macro": {
     "10Y": 4.88,
-    "DXY": 105.5,
-    "WTI": 76.96,
+    "DXY": 105.49,
+    "WTI": 76.95,
     "VIX": 23.25,
-    "asof": "2026-12-11T22:09:42Z"
+    "asof": "2026-12-11T22:24:48Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T22:09:42Z",
+  "board_asof": "2026-12-11T22:24:48Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
