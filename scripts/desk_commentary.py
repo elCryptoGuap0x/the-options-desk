@@ -32,6 +32,22 @@ CT = ZoneInfo("America/Chicago")
 MAX_LINES = 40      # newest kept per day
 MAX_CHARS = 600     # per line
 T_RE = re.compile(r"^(\d{1,2}):(\d{2}) CT$")
+# 12/11: 12/9 and 12/10 kept 0 of 47 lines. Times like "10:05 AM CT",
+# "10:05 am", "10:05" or "2026-12-10T10:05" are normalised to "HH:MM CT"
+# (24-hour) before the check; the content rules below are unchanged.
+T_ANY = re.compile(r"(?:\d{4}-\d{2}-\d{2}[T ])?(\d{1,2}):(\d{2})(?::\d{2})?\s*([AaPp]\.?[Mm]\.?)?\s*(?:CT|CST|CDT)?$")
+
+
+def norm_time(t):
+    m = T_ANY.fullmatch(t.strip())
+    if not m:
+        return None
+    h, mi, ap = int(m.group(1)), int(m.group(2)), (m.group(3) or "").lower().replace(".", "")
+    if ap == "pm" and h < 12:
+        h += 12
+    if ap == "am" and h == 12:
+        h = 0
+    return f"{h}:{mi:02d} CT" if h < 24 and mi < 60 else None
 
 BLOCK = [re.compile(p, re.I) for p in [
     r"\bbias(ed)?\b", r"\bbull(ish)?[- ]case\b", r"\bbear(ish)?[- ]case\b", r"\bset-?ups?\b",
@@ -71,15 +87,23 @@ def load(state, today):
     return None, None
 
 
-def clean(raw):
+def clean(raw, why=None):
+    """Kept lines and the drop count. `why` (a dict) gets counts per reason,
+    never text: Actions logs are public."""
+    why = {} if why is None else why
     kept, dropped = [], 0
-    for ln in (raw or {}).get("lines") or []:
+    lines = (raw or {}).get("lines") if isinstance(raw, dict) else raw
+    for ln in lines or []:
         if not isinstance(ln, dict):
+            reason = "not an object"
+        else:
+            t = norm_time(str(ln.get("t", ln.get("time", ""))))
+            text = " ".join(str(ln.get("text", "")).split())
+            reason = ("bad time" if not t else "empty" if not text else "too long" if len(text) > MAX_CHARS
+                      else "rule" if blocked(text) else None)
+        if reason:
             dropped += 1
-            continue
-        t, text = str(ln.get("t", "")).strip(), " ".join(str(ln.get("text", "")).split())
-        if not T_RE.match(t) or not text or len(text) > MAX_CHARS or blocked(text):
-            dropped += 1
+            why[reason] = why.get(reason, 0) + 1
             continue
         kept.append({"t": t, "text": text})
     kept.sort(key=lambda x: tuple(int(v) for v in T_RE.match(x["t"]).groups()))
@@ -97,10 +121,12 @@ def main():
     day, raw = load(Path(a.state), now.date().isoformat())
     out = None
     if day:
-        lines, dropped = clean(raw)
+        why = {}
+        lines, dropped = clean(raw, why)
         if lines:
             out = {"date": day, "asof": asof_label(lines[-1]["t"]), "lines": lines}
-        print(f"[desk_commentary] {day}: {len(lines)} lines kept, {dropped} dropped")
+        print(f"[desk_commentary] {day}: {len(lines)} lines kept, {dropped} dropped"
+              + (f" ({', '.join(f'{k}: {v}' for k, v in sorted(why.items()))})" if why else ""))
     else:
         print("[desk_commentary] no commentary file yet")
     feed_path = Path(a.feed)

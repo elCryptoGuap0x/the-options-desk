@@ -46,7 +46,16 @@ jobs:
       - name: Dispatch refreshes until the 6-hour limit, then hand off
         run: |
           ct() { TZ=America/Chicago date +"$1"; }
-          run() { gh workflow run "$1" --ref main || echo "dispatch of $1 failed -- will retry next tick"; }
+          # 12/11: GitHub's API answered 500 twice on 12/10 and two desk-tape
+          # updates were skipped; retry within the tick (after 20s, then 60s).
+          run() {
+            for wait in 0 20 60; do
+              sleep "$wait"
+              if gh workflow run "$1" --ref main; then return 0; fi
+              echo "dispatch of $1 failed -- retrying"
+            done
+            echo "dispatch of $1 failed 3 times -- will retry next tick"
+          }
           start=$(date +%s)
           was_market=0
           while :; do
