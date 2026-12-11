@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:07:41Z",
+  "generated_at": "2026-12-11T10:22:41Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46887,
-      "chg_pct": -1.99,
+      "last": 46849,
+      "chg_pct": -2.03,
       "history": [
-        46918,
         46873,
         47157,
         47322,
@@ -89,16 +88,16 @@
         46605,
         46548,
         46692,
-        46887
+        46887,
+        46849
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1456.97,
-      "chg_pct": -0.37,
+      "last": 1457.39,
+      "chg_pct": -0.38,
       "history": [
-        1450.04,
         1448.41,
         1457.47,
         1462.47,
@@ -137,16 +136,16 @@
         1445.12,
         1443.17,
         1449.76,
-        1456.97
+        1456.97,
+        1457.39
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.41,
-      "chg_pct": -3.76,
+      "last": 57.44,
+      "chg_pct": -3.68,
       "history": [
-        57.97,
         57.93,
         58.25,
         58.68,
@@ -185,7 +184,8 @@
         57.03,
         57.01,
         57.22,
-        57.41
+        57.41,
+        57.44
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         705.82,
         706.09,
         706.5,
-        706.25,
+        706.26,
         705.87,
         705.98,
         705.21,
@@ -226,7 +226,7 @@
         705.19,
         705.14,
         704.3,
-        704.64,
+        704.65,
         705.86,
         706.05,
         705.8,
@@ -363,7 +363,7 @@
         265.3,
         265.09,
         265.06,
-        265.12,
+        265.13,
         265.01,
         264.82,
         264.77,
@@ -375,7 +375,7 @@
         265.04,
         264.86,
         264.62,
-        264.39,
+        264.38,
         264.16,
         264.13
       ],
@@ -437,7 +437,7 @@
         344.04,
         344.04,
         343.98,
-        342.64,
+        342.61,
         343.36,
         342.63,
         343.0,
@@ -568,7 +568,7 @@
         126.69,
         126.55,
         125.93,
-        125.43,
+        125.51,
         125.57
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+      "summary": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
+      "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+      "ts": "2026-12-11T09:32:44Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
       "summary": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan\u2019s Canton, Mississippi, assembly plant.",
       "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
@@ -1028,13 +1035,6 @@
       "summary": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
       "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
       "ts": "2026-12-11T07:02:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Quantumania: How quantum computers work and why they could threaten digital security",
-      "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
-      "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
-      "ts": "2026-12-11T06:02:14Z"
     },
     {
       "tag": "OPTIONS",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46922,
+    "last": 46849,
     "high_24h": 48590,
     "low_24h": 46215,
-    "chg_pct": -1.99
+    "chg_pct": -2.01
   },
   "macro": {
     "10Y": 4.93,
-    "DXY": 105.1,
-    "WTI": 78.06,
-    "VIX": 26.74,
-    "asof": "2026-12-11T10:07:41Z"
+    "DXY": 105.02,
+    "WTI": 78.05,
+    "VIX": 26.89,
+    "asof": "2026-12-11T10:22:41Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T10:07:41Z",
+  "board_asof": "2026-12-11T10:22:41Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
