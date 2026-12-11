@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:38:06Z",
+  "generated_at": "2026-12-11T12:53:14Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46777,
-      "chg_pct": -3.0,
+      "last": 46684,
+      "chg_pct": -3.09,
       "history": [
-        46827,
         46444,
         46531,
         46742,
@@ -89,16 +88,16 @@
         46860,
         46819,
         46838,
-        46777
+        46777,
+        46684
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1450.4,
-      "chg_pct": -1.52,
+      "last": 1449.69,
+      "chg_pct": -1.53,
       "history": [
-        1449.86,
         1440.48,
         1445.59,
         1453.85,
@@ -137,16 +136,16 @@
         1458.21,
         1456.56,
         1455.36,
-        1450.4
+        1450.4,
+        1449.69
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.18,
-      "chg_pct": -4.61,
+      "last": 57.23,
+      "chg_pct": -4.5,
       "history": [
-        57.99,
         57.63,
         57.76,
         58.02,
@@ -185,7 +184,8 @@
         57.39,
         57.43,
         57.45,
-        57.18
+        57.18,
+        57.23
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,17 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it\u2019s scrambling for financing",
+      "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
+      "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+      "ts": "2026-12-11T12:42:27Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
       "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
       "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
       "ts": "2026-12-11T12:35:55Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it\u2019s scrambling for financing",
-      "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
-      "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-      "ts": "2026-12-11T12:05:24Z"
     },
     {
       "tag": "MARKETS",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46788,
+    "last": 46681,
     "high_24h": 48590,
     "low_24h": 46215,
-    "chg_pct": -2.97
+    "chg_pct": -3.09
   },
   "macro": {
     "10Y": 4.93,
-    "DXY": 105.14,
-    "WTI": 77.31,
-    "VIX": 25.21,
-    "asof": "2026-12-11T12:38:06Z"
+    "DXY": 105.17,
+    "WTI": 77.82,
+    "VIX": 25.46,
+    "asof": "2026-12-11T12:53:14Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T12:38:06Z",
+  "board_asof": "2026-12-11T12:53:14Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
