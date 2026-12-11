@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:51:16Z",
+  "generated_at": "2026-12-11T00:06:16Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46989,
-      "chg_pct": -7.04,
+      "last": 46902,
+      "chg_pct": -6.62,
       "history": [
-        47530,
         47581,
         47450,
         47614,
@@ -89,16 +88,16 @@
         46945,
         47125,
         47036,
-        46989
+        46989,
+        46902
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1448.67,
-      "chg_pct": -4.23,
+      "last": 1448.52,
+      "chg_pct": -3.82,
       "history": [
-        1467.5,
         1467.77,
         1463.82,
         1469.14,
@@ -137,16 +136,16 @@
         1446.19,
         1451.91,
         1449.39,
-        1448.67
+        1448.67,
+        1448.52
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.88,
-      "chg_pct": -7.36,
+      "last": 57.97,
+      "chg_pct": -6.83,
       "history": [
-        59.33,
         59.23,
         59.1,
         59.22,
@@ -185,7 +184,8 @@
         58.01,
         58.05,
         58.02,
-        57.88
+        57.88,
+        57.97
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Cramer's lightning round: Buy Nextpower",
+      "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+      "url": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
+      "ts": "2026-12-10T23:50:58Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Jim Cramer explains what drove Thursday\u2019s sell-off \u2014 and why he sees a buying opportunity",
       "summary": "CNBC's Jim Cramer identifies the forces driving the market lower and how investors should respond.",
       "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
@@ -1028,13 +1035,6 @@
       "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm on threats at her confirmation hearing.",
       "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
       "ts": "2026-12-10T23:09:59Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-      "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "ts": "2026-12-10T22:57:36Z"
     },
     {
       "tag": "FED",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46998,
-    "high_24h": 50425,
+    "last": 46901,
+    "high_24h": 49814,
     "low_24h": 46790,
-    "chg_pct": -7.04
+    "chg_pct": -6.65
   },
   "macro": {
     "10Y": 4.93,
     "DXY": 105.7,
-    "WTI": 81.23,
+    "WTI": 81.08,
     "VIX": 26.23,
-    "asof": "2026-12-10T23:51:16Z"
+    "asof": "2026-12-11T00:06:16Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-10T23:51:16Z",
+  "board_asof": "2026-12-11T00:06:16Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
