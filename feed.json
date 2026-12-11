@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:06:38Z",
+  "generated_at": "2026-12-11T02:21:41Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47161,
-      "chg_pct": -3.61,
+      "last": 47068,
+      "chg_pct": -4.25,
       "history": [
-        47555,
         47666,
         47666,
         47496,
@@ -89,16 +88,16 @@
         47386,
         47215,
         47097,
-        47161
+        47161,
+        47068
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1456.42,
-      "chg_pct": -1.46,
+      "last": 1454.87,
+      "chg_pct": -1.83,
       "history": [
-        1468.64,
         1472.33,
         1472.33,
         1463.01,
@@ -137,16 +136,16 @@
         1462.24,
         1456.65,
         1452.53,
-        1456.42
+        1456.42,
+        1454.87
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.31,
-      "chg_pct": -3.85,
+      "last": 58.16,
+      "chg_pct": -4.74,
       "history": [
-        59.29,
         59.42,
         59.42,
         59.08,
@@ -185,7 +184,8 @@
         58.6,
         58.39,
         58.32,
-        58.31
+        58.31,
+        58.16
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1037,6 +1037,13 @@
       "ts": "2026-12-11T00:22:24Z"
     },
     {
+      "tag": "OPTIONS",
+      "title": "AI\u2019s Financing Woes Rattle Wall Street",
+      "summary": "What a day! The mounting problems of Nvidia-backed Nscale \u2014 a London-based company many investors have probably never heard of \u2014blew the lid off the artificial intelligence (AI) trade today. And it all comes back to two questions we\u2019ve been",
+      "url": "https://www.cboe.com/insights/posts/a-is-financing-woes-rattle-wall-street/",
+      "ts": "2026-12-10T05:00:00Z"
+    },
+    {
       "tag": "FED",
       "title": "Federal Reserve issues FOMC statement",
       "summary": "Federal Reserve issues FOMC statement",
@@ -1056,13 +1063,6 @@
       "summary": "There were no surprises on the Federal Reserve\u2019s decision to raise interest rates by a quarter point today, but policymakers threw a bit of a curveball on where they might be headed in 2027. The Fed\u2019s outlook was more hawkish than anticipat",
       "url": "https://www.cboe.com/insights/posts/no-surprise-on-rate-hike-plenty-on-whats-ahead/",
       "ts": "2026-12-09T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Stocks Rise Ahead of Fed Decision",
-      "summary": "The market is typically in wait-and-see mode ahead of a Federal Reserve rate decision. This time, with tomorrow\u2019s quarter-point hike already considered a done deal, according to the CME FedWatch tool, traders found some reasons to buy today",
-      "url": "https://www.cboe.com/insights/posts/stocks-rise-ahead-of-fed-decision/",
-      "ts": "2026-12-08T05:00:00Z"
     }
   ],
   "calendar": [
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47178,
+    "last": 47068,
     "high_24h": 49153,
     "low_24h": 46759,
-    "chg_pct": -3.61
+    "chg_pct": -4.12
   },
   "macro": {
     "10Y": 4.93,
-    "DXY": 105.56,
-    "WTI": 80.76,
+    "DXY": 105.6,
+    "WTI": 80.48,
     "VIX": 26.23,
-    "asof": "2026-12-11T02:06:38Z"
+    "asof": "2026-12-11T02:21:41Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T02:06:38Z",
+  "board_asof": "2026-12-11T02:21:41Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
