@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:18:10Z",
+  "generated_at": "2026-12-11T13:26:12Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46721,
-      "chg_pct": -3.48,
+      "last": 46741,
+      "chg_pct": -3.58,
       "history": [
-        46742,
         46550,
         46637,
         46917,
@@ -89,16 +88,16 @@
         46777,
         46684,
         46634,
-        46721
+        46721,
+        46741
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1451.4,
-      "chg_pct": -1.74,
+      "last": 1450.14,
+      "chg_pct": -1.9,
       "history": [
-        1453.85,
         1445.55,
         1448.69,
         1456.81,
@@ -137,16 +136,16 @@
         1450.4,
         1449.69,
         1449.49,
-        1451.4
+        1451.4,
+        1450.14
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.27,
-      "chg_pct": -4.86,
+      "last": 57.32,
+      "chg_pct": -4.89,
       "history": [
-        58.02,
         57.8,
         57.93,
         58.24,
@@ -185,7 +184,8 @@
         57.18,
         57.23,
         57.22,
-        57.27
+        57.27,
+        57.32
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         705.82,
         706.09,
         706.5,
-        706.26,
+        706.25,
         705.87,
         705.98,
         705.21,
@@ -226,7 +226,7 @@
         705.19,
         705.14,
         704.3,
-        704.65,
+        704.64,
         705.86,
         706.05,
         705.8,
@@ -363,7 +363,7 @@
         265.3,
         265.09,
         265.06,
-        265.13,
+        265.12,
         265.01,
         264.82,
         264.77,
@@ -375,7 +375,7 @@
         265.04,
         264.86,
         264.62,
-        264.38,
+        264.39,
         264.16,
         264.13
       ],
@@ -437,7 +437,7 @@
         344.04,
         344.04,
         343.98,
-        342.61,
+        342.64,
         343.36,
         342.63,
         343.0,
@@ -568,7 +568,7 @@
         126.69,
         126.55,
         125.93,
-        125.51,
+        125.43,
         125.57
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+      "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
+      "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+      "ts": "2026-12-11T13:20:05Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
       "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
       "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
@@ -1028,13 +1035,6 @@
       "summary": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
       "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
       "ts": "2026-12-11T12:03:29Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
-      "summary": "The number of last-mile delivery companies has grown as more players have entered the market in a race to get packages to doorsteps as fast as possible.",
-      "url": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
-      "ts": "2026-12-11T12:00:01Z"
     },
     {
       "tag": "OPTIONS",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46721,
+    "last": 46741,
     "high_24h": 48536,
     "low_24h": 46215,
-    "chg_pct": -3.48
+    "chg_pct": -3.58
   },
   "macro": {
     "10Y": 4.93,
-    "DXY": 105.17,
-    "WTI": 78.17,
-    "VIX": 26.18,
-    "asof": "2026-12-11T13:18:10Z"
+    "DXY": 105.22,
+    "WTI": 78.0,
+    "VIX": 26.1,
+    "asof": "2026-12-11T13:26:12Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1115,96 +1115,96 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T13:18:10Z",
+  "board_asof": "2026-12-11T13:26:12Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "premarket",
-    "asof": "7:15 AM CT (premarket)",
+    "asof": "7:25 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 704.02,
-        "chg_pct": 0.09,
+        "price": 704.42,
+        "chg_pct": 0.14,
         "ref": 703.42,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "QQQ",
-        "price": 634.6,
-        "chg_pct": 0.34,
+        "price": 634.93,
+        "chg_pct": 0.4,
         "ref": 632.42,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "NVDA",
-        "price": 126.06,
-        "chg_pct": 0.44,
-        "ref": 125.51,
+        "price": 126.18,
+        "chg_pct": 0.6,
+        "ref": 125.43,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 340.92,
-        "chg_pct": -0.14,
+        "price": 341.19,
+        "chg_pct": -0.06,
         "ref": 341.39,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "MSFT",
-        "price": 439.18,
-        "chg_pct": -0.48,
+        "price": 439.78,
+        "chg_pct": -0.34,
         "ref": 441.28,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AMZN",
-        "price": 250.85,
-        "chg_pct": 0.38,
+        "price": 251.24,
+        "chg_pct": 0.54,
         "ref": 249.9,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "META",
-        "price": 660.6,
-        "chg_pct": 1.76,
+        "price": 662.0,
+        "chg_pct": 1.97,
         "ref": 649.2,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "GOOGL",
-        "price": 267.17,
-        "chg_pct": -1.71,
+        "price": 267.43,
+        "chg_pct": -1.61,
         "ref": 271.81,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AVGO",
-        "price": 327.17,
-        "chg_pct": 1.53,
-        "ref": 322.25,
+        "price": 327.3,
+        "chg_pct": 1.58,
+        "ref": 322.22,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 346.88,
-        "chg_pct": -0.26,
+        "price": 347.24,
+        "chg_pct": -0.16,
         "ref": 347.78,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 417.25,
-        "chg_pct": 0.92,
+        "price": 417.54,
+        "chg_pct": 0.99,
         "ref": 413.45,
         "ref_name": "prior close",
         "state": "above"
@@ -1216,31 +1216,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 725.58,
-          "dist": 21.56
+          "dist": 21.16
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 706.84,
-          "dist": 2.82
+          "dist": 2.42
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 703.42,
-          "dist": -0.6
+          "dist": -1.0
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 702.75,
-          "dist": -1.27
+          "dist": -1.67
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 697.95,
-          "dist": -6.07
+          "dist": -6.47
         }
       ],
       "QQQ": [
@@ -1248,51 +1248,279 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 657.43,
-          "dist": 22.83
+          "dist": 22.5
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 637.37,
-          "dist": 2.77
+          "dist": 2.44
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 632.42,
-          "dist": -2.18
+          "dist": -2.51
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 631.67,
-          "dist": -2.93
+          "dist": -3.26
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 624.72,
-          "dist": -9.88
+          "dist": -10.21
         }
       ]
     },
-    "oi": {},
-    "oi_asof": null
+    "oi": {
+      "SPY": {
+        "rows": [
+          {
+            "strike": "715",
+            "call": 12934,
+            "put": 12361
+          },
+          {
+            "strike": "710",
+            "call": 14887,
+            "put": 15475
+          },
+          {
+            "strike": "705",
+            "call": 8872,
+            "put": 17727
+          },
+          {
+            "strike": "700",
+            "call": 1567,
+            "put": 20417
+          },
+          {
+            "strike": "695",
+            "call": 478,
+            "put": 6425
+          }
+        ],
+        "top_call": "710",
+        "top_put": "700"
+      },
+      "QQQ": {
+        "rows": [
+          {
+            "strike": "645",
+            "call": 6278,
+            "put": 12193
+          },
+          {
+            "strike": "640",
+            "call": 6608,
+            "put": 37718
+          },
+          {
+            "strike": "635",
+            "call": 3291,
+            "put": 12300
+          },
+          {
+            "strike": "630",
+            "call": 2345,
+            "put": 11879
+          },
+          {
+            "strike": "625",
+            "call": 1463,
+            "put": 5404
+          }
+        ],
+        "top_call": "640",
+        "top_put": "640"
+      }
+    },
+    "oi_asof": "12/10 close (OI for 12/11 expiry)"
   },
   "desk_notes": {
     "date": "2026-12-11",
     "phase": "premarket",
-    "asof": "7:15 AM CT",
+    "asof": "7:25 AM CT",
     "notes": [
       {
-        "t": "7:15 AM CT",
+        "t": "7:25 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "good",
-        "text": "Premarket: SPY 704.02 (+0.09%), QQQ 634.60 (+0.34%) vs yesterday's close. Range so far: SPY 697.95-706.84, QQQ 624.72-637.37. Leaders: 5 of 9 green; up most META +1.76%, AVGO +1.53%; down most GOOGL -1.71%, MSFT -0.48%."
+        "text": "Premarket: SPY 704.42 (+0.14%), QQQ 634.93 (+0.40%) vs yesterday's close. Range so far: SPY 697.95-706.84, QQQ 624.72-637.37. Leaders: 5 of 9 green; up most META +1.97%, AVGO +1.58%; down most GOOGL -1.61%, MSFT -0.34%."
       }
     ]
   },
-  "desk_commentary": null
+  "desk_commentary": {
+    "date": "2026-12-10",
+    "asof": "3:00 PM CT",
+    "lines": [
+      {
+        "t": "11:45 CT",
+        "text": "QQQ prints another low for the day at 638.68 while SPY holds its 708.88 low, and both close the bar a little lower. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "11:50 CT",
+        "text": "Both indexes drop to new lows for the day, SPY to 707.91 and QQQ to 637.89, and close the bar near the lows at 708.13 and 638.20. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "11:55 CT",
+        "text": "SPY and QQQ hold just above their lows of the day in a quiet bar, closing at 708.34 and 638.49. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "12:00 CT",
+        "text": "Both indexes slide to new lows for the day, SPY to 707.25 and QQQ to 637.11, and close the bar near the lows at 707.34 and 637.30. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "12:05 CT",
+        "text": "Both indexes sell off again, SPY to 706.38 and QQQ to 635.98 for new lows of the day, with heavier volume in SPY than the last several bars. Apple trades 761,013 shares in the bar, 8.2 times its recent average per the tracker."
+      },
+      {
+        "t": "12:10 CT",
+        "text": "Both indexes make new lows for the day, SPY at 705.86 and QQQ at 635.47, then rally back to close the bar higher at 707.87 and 637.53. All nine leaders stay below their VWAP."
+      },
+      {
+        "t": "12:15 CT",
+        "text": "Both indexes give back the previous bar's rally, with SPY closing at 706.37 and QQQ at 635.74, near the day's lows of 705.86 and 635.47. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "12:20 CT",
+        "text": "SPY and QQQ bounce off the lows of the day, closing the bar at 707.17 and 636.62. Both are still below their VWAP, as are all nine leaders."
+      },
+      {
+        "t": "12:25 CT",
+        "text": "A quiet bar with both indexes drifting slightly lower, SPY to 706.78 and QQQ to 636.34, inside the range set earlier in the hour. All nine leaders remain below their VWAP."
+      },
+      {
+        "t": "12:30 CT",
+        "text": "Both indexes slide to new lows for the day, SPY to 705.48 and QQQ to 634.52, and close the bar near the lows. Tesla is now down on the day as well, at 347.92."
+      },
+      {
+        "t": "12:35 CT",
+        "text": "SPY and QQQ edge to fresh lows for the day, SPY at 705.22 and QQQ at 634.08, and close the bar just above those lows. All nine leaders remain below their VWAP."
+      },
+      {
+        "t": "12:40 CT",
+        "text": "A flat bar for both indexes, SPY closing at 705.46 and QQQ at 634.48, a few tenths off their lows of the day. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "12:45 CT",
+        "text": "Both indexes dip to new lows for the day, SPY to 704.87 and QQQ to 633.74, then recover to close the bar slightly higher at 705.82 and 634.94. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "12:50 CT",
+        "text": "A narrow bar for both indexes, SPY closing at 706.09 and QQQ at 635.08, a little above the lows they set in the prior bar. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "12:55 CT",
+        "text": "Both indexes close the bar higher, SPY at 706.50 and QQQ at 635.81, still below their VWAP. All nine leaders are below their VWAP as well, and NVDA closes at 126.94."
+      },
+      {
+        "t": "13:00 CT",
+        "text": "Both indexes give back part of the prior bar's gain, SPY closing at 706.25 and QQQ at 635.14. Both remain below their VWAP, as do all nine leaders."
+      },
+      {
+        "t": "13:05 CT",
+        "text": "Both indexes edge lower, SPY to 705.85 and QQQ to 634.72, with both staying above the lows they set earlier in the hour. Oil ETF USO is up slightly on the day at 137.34."
+      },
+      {
+        "t": "13:10 CT",
+        "text": "A quiet, slightly higher bar for both indexes, SPY closing at 705.98 and QQQ at 635.03, with all nine leaders still below their VWAP."
+      },
+      {
+        "t": "13:15 CT",
+        "text": "SPY slips to 705.18 and QQQ to 634.18, both closing the bar lower and near their lows of the hour. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "13:20 CT",
+        "text": "A flat bar, with SPY closing at 705.36 and QQQ at 634.32, both a little above where they opened. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "13:25 CT",
+        "text": "Both indexes rise through the bar and close near the highs, SPY at 706.60 and QQQ at 635.60. Both remain below their VWAP, as do all nine leaders."
+      },
+      {
+        "t": "13:30 CT",
+        "text": "A narrow-closing bar after a wider range, with SPY at 706.68 and QQQ at 635.58, both slightly above their opens. All nine leaders are below their VWAP, and Google's volume in the bar is 3.3 times its recent average per the tracker."
+      },
+      {
+        "t": "13:35 CT",
+        "text": "Both indexes close the bar higher, SPY at 707.47 and QQQ at 636.55, with SPY now 4.95 below its VWAP. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "13:40 CT",
+        "text": "Both indexes slip back a little after the prior bar's gain, SPY closing at 707.01 and QQQ at 636.20. All nine leaders remain below their VWAP."
+      },
+      {
+        "t": "13:45 CT",
+        "text": "Both indexes fall about a tenth of a percent in the bar, SPY closing at 706.00 and QQQ at 635.13. Tesla is down 0.91% on the day. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "13:50 CT",
+        "text": "A small gain for both indexes, SPY closing at 706.12 and QQQ at 635.54, with SPY's high of 706.65 reaching above the 706 area before it faded. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "13:55 CT",
+        "text": "A flat bar for both indexes, SPY at 706.02 and QQQ at 635.56, each within a few tenths of its open. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "14:00 CT",
+        "text": "Both indexes slip in the bar, SPY to 705.38 and QQQ to 634.58. Google falls to 270.82, down 4.15% on the day, on volume the tracker puts at 1.7 times its recent average."
+      },
+      {
+        "t": "14:05 CT",
+        "text": "A flat bar for both indexes, SPY at 705.28 and QQQ at 634.50, each within a few tenths of its open and close to the lows of the day. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "14:10 CT",
+        "text": "Another quiet bar, with SPY at 705.31 and QQQ at 634.78, both a little above their opens and still near the lows of the day. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "14:15 CT",
+        "text": "SPY makes a new low for the day at 704.74 and closes the bar at 705.19, while QQQ holds above its day low and closes at 634.58. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "14:20 CT",
+        "text": "A flat bar for both indexes, SPY at 705.13 and QQQ at 634.50, each unchanged from its open to within a few cents. All nine leaders are below their VWAP."
+      },
+      {
+        "t": "14:25 CT",
+        "text": "SPY and QQQ slip to fresh lows for the day, SPY at 704.30 and QQQ at 633.76. All nine big names close the bar under their session averages."
+      },
+      {
+        "t": "14:30 CT",
+        "text": "SPY bounces to 704.65 and QQQ to 634.40 after printing new lows early in the bar. Every big name still closes below its session average."
+      },
+      {
+        "t": "14:35 CT",
+        "text": "A strong bar for both indexes: SPY closes at 705.86 and QQQ at 635.83, with volume well above the recent bars. All nine big names rise on the bar, AVGO the most."
+      },
+      {
+        "t": "14:40 CT",
+        "text": "SPY and QQQ hold the prior bar's gains, closing at 706.05 and 635.99. AVGO and SMH slip on the bar while the other seven leaders edge higher."
+      },
+      {
+        "t": "14:45 CT",
+        "text": "SPY dips to 705.78 and QQQ to 635.49 after pushing slightly higher early in the bar. Six leaders close the bar higher, led by MSFT."
+      },
+      {
+        "t": "14:50 CT",
+        "text": "Both indexes give back the last bar's gains, SPY closing at 705.20 and QQQ at 635.06. TSLA is the only one of the nine leaders to close the bar higher."
+      },
+      {
+        "t": "14:55 CT",
+        "text": "SPY and QQQ drop to new lows for the day, closing at 704.07 and 633.36, on much heavier volume than the prior bar. AVGO falls 0.79% on the bar and NVDA 0.49%."
+      },
+      {
+        "t": "15:00 CT",
+        "text": "SPY and QQQ finish the session at new lows for the day, 703.43 and 632.42, on volume well above the prior bar. META is the only one of the nine leaders to rise on the final bar."
+      }
+    ]
+  }
 }
