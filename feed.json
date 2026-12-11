@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:39:59Z",
+  "generated_at": "2026-12-11T22:54:56Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46741,
-      "chg_pct": -1.17,
+      "last": 46827,
+      "chg_pct": -0.29,
       "history": [
-        46367,
         46869,
         46628,
         46686,
@@ -89,16 +88,16 @@
         46717,
         46607,
         46637,
-        46741
+        46741,
+        46827
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1444.34,
-      "chg_pct": -0.91,
+      "last": 1446.37,
+      "chg_pct": -0.23,
       "history": [
-        1431.47,
         1444.35,
         1438.58,
         1440.01,
@@ -137,16 +136,16 @@
         1443.36,
         1440.76,
         1439.99,
-        1444.34
+        1444.34,
+        1446.37
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.06,
-      "chg_pct": -2.83,
+      "last": 57.17,
+      "chg_pct": -1.8,
       "history": [
-        56.36,
         56.78,
         56.87,
         57.1,
@@ -185,7 +184,8 @@
         56.84,
         56.87,
         56.97,
-        57.06
+        57.06,
+        57.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
+      "summary": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and had threatened not to stall government funding without a vote on his measure.",
+      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+      "ts": "2026-12-11T22:52:25Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
       "summary": "Nvidia\u2019s delayed quarterly filing has renewed scrutiny of President Donald Trump\u2019s role in Jensen Huang\u2019s return as CEO.",
       "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
@@ -1030,11 +1037,11 @@
       "ts": "2026-12-11T21:43:24Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
-      "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
-      "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-      "ts": "2026-12-11T21:42:31Z"
+      "tag": "OPTIONS",
+      "title": "Chip Stocks Bounce but Week\u2019s Damage Is Done",
+      "summary": "If you felt a bit of whiplash in the market this week, you\u2019re probably not alone. Traders had plenty thrown at them, from the Fed\u2019s more hawkish outlook amid stubborn inflation to the growing concerns about who\u2019s going to foot the artificia",
+      "url": "https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done/",
+      "ts": "2026-12-11T05:00:00Z"
     },
     {
       "tag": "OPTIONS",
@@ -1056,13 +1063,6 @@
       "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "ts": "2026-12-09T19:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "No Surprise on Rate Hike, Plenty on What\u2019s Ahead",
-      "summary": "There were no surprises on the Federal Reserve\u2019s decision to raise interest rates by a quarter point today, but policymakers threw a bit of a curveball on where they might be headed in 2027. The Fed\u2019s outlook was more hawkish than anticipat",
-      "url": "https://www.cboe.com/insights/posts/no-surprise-on-rate-hike-plenty-on-whats-ahead/",
-      "ts": "2026-12-09T05:00:00Z"
     }
   ],
   "calendar": [
@@ -1097,10 +1097,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46745,
+    "last": 46840,
     "high_24h": 47391,
     "low_24h": 45677,
-    "chg_pct": -1.14
+    "chg_pct": -0.3
   },
   "macro": {
     "10Y": 4.88,
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T22:39:59Z",
+  "board_asof": "2026-12-11T22:54:56Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
