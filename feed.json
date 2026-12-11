@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:22:58Z",
+  "generated_at": "2026-12-11T11:37:57Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46996,
-      "chg_pct": -2.54,
+      "last": 46886,
+      "chg_pct": -2.72,
       "history": [
-        47215,
         47097,
         47161,
         47068,
@@ -89,16 +88,16 @@
         46761,
         46821,
         46801,
-        46996
+        46996,
+        46886
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1463.58,
-      "chg_pct": -0.61,
+      "last": 1458.5,
+      "chg_pct": -0.88,
       "history": [
-        1456.65,
         1452.53,
         1456.42,
         1454.87,
@@ -137,16 +136,16 @@
         1455.55,
         1459.61,
         1460.81,
-        1463.58
+        1463.58,
+        1458.5
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 57.35,
-      "chg_pct": -4.42,
+      "chg_pct": -4.26,
       "history": [
-        58.39,
         58.32,
         58.31,
         58.16,
@@ -185,6 +184,7 @@
         57.24,
         57.33,
         57.3,
+        57.35,
         57.35
       ],
       "status": "tracked",
@@ -208,7 +208,7 @@
         705.82,
         706.09,
         706.5,
-        706.25,
+        706.26,
         705.87,
         705.98,
         705.21,
@@ -226,7 +226,7 @@
         705.19,
         705.14,
         704.3,
-        704.64,
+        704.65,
         705.86,
         706.05,
         705.8,
@@ -363,7 +363,7 @@
         265.3,
         265.09,
         265.06,
-        265.12,
+        265.13,
         265.01,
         264.82,
         264.77,
@@ -375,7 +375,7 @@
         265.04,
         264.86,
         264.62,
-        264.39,
+        264.38,
         264.16,
         264.13
       ],
@@ -437,7 +437,7 @@
         344.04,
         344.04,
         343.98,
-        342.64,
+        342.61,
         343.36,
         342.63,
         343.0,
@@ -568,7 +568,7 @@
         126.69,
         126.55,
         125.93,
-        125.43,
+        125.51,
         125.57
       ],
       "status": "watching",
@@ -1010,10 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
+      "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "ts": "2026-12-11T11:34:51Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "\u2018Tis the season for cord adding. Why are some TV viewers plugging back in now?",
       "summary": "Football lovers are using the third quarter of the year to plug back into TV \u2014 and overturn historical cord-cutting trends.",
       "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
-      "ts": "2026-12-11T11:16:20Z"
+      "ts": "2026-12-11T11:34:34Z"
     },
     {
       "tag": "MARKETS",
@@ -1028,13 +1035,6 @@
       "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
       "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
       "ts": "2026-12-11T10:43:59Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
-      "summary": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
-      "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-      "ts": "2026-12-11T10:32:28Z"
     },
     {
       "tag": "OPTIONS",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47002,
+    "last": 46883,
     "high_24h": 48590,
     "low_24h": 46215,
-    "chg_pct": -2.52
+    "chg_pct": -2.73
   },
   "macro": {
     "10Y": 4.93,
-    "DXY": 105.14,
-    "WTI": 77.3,
-    "VIX": 25.77,
-    "asof": "2026-12-11T11:22:58Z"
+    "DXY": 105.15,
+    "WTI": 77.64,
+    "VIX": 25.62,
+    "asof": "2026-12-11T11:37:57Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T11:22:58Z",
+  "board_asof": "2026-12-11T11:37:57Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
