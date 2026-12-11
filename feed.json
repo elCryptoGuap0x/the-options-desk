@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:37:42Z",
+  "generated_at": "2026-12-11T08:52:34Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46788,
-      "chg_pct": -2.8,
+      "last": 46660,
+      "chg_pct": -2.19,
       "history": [
-        47046,
         46945,
         47125,
         47036,
@@ -89,16 +88,16 @@
         46320,
         46296,
         46289,
-        46788
+        46788,
+        46660
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1447.87,
-      "chg_pct": -1.55,
+      "last": 1444.44,
+      "chg_pct": -0.9,
       "history": [
-        1450.38,
         1446.19,
         1451.91,
         1449.39,
@@ -137,16 +136,16 @@
         1431.83,
         1432.79,
         1434.36,
-        1447.87
+        1447.87,
+        1444.44
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.3,
-      "chg_pct": -4.55,
+      "last": 56.94,
+      "chg_pct": -4.58,
       "history": [
-        58.28,
         58.01,
         58.05,
         58.02,
@@ -185,7 +184,8 @@
         56.72,
         56.66,
         56.83,
-        57.3
+        57.3,
+        56.94
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "summary": "Oil prices around 5% on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "ts": "2026-12-11T08:44:12Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
       "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
       "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
@@ -1028,13 +1035,6 @@
       "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
       "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
       "ts": "2026-12-11T06:02:14Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Forward-deployed engineers: The six-figure AI job companies can\u2019t fill",
-      "summary": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above \u00a3100,000, or $130,500.",
-      "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-      "ts": "2026-12-11T06:00:01Z"
     },
     {
       "tag": "OPTIONS",
@@ -1097,17 +1097,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46701,
+    "last": 46631,
     "high_24h": 48590,
     "low_24h": 46215,
-    "chg_pct": -3.11
+    "chg_pct": -2.33
   },
   "macro": {
     "10Y": 4.93,
-    "DXY": 105.12,
-    "WTI": 77.57,
-    "VIX": 27.67,
-    "asof": "2026-12-11T08:37:42Z"
+    "DXY": 105.11,
+    "WTI": 77.74,
+    "VIX": 27.0,
+    "asof": "2026-12-11T08:52:34Z"
   },
   "pulse": null,
   "today_label": "Thu 12/10",
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-11T08:37:42Z",
+  "board_asof": "2026-12-11T08:52:34Z",
   "desk_tracker": {
     "date": "2026-12-10",
     "phase": "session",
