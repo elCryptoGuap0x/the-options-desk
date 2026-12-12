@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:27:03Z",
+  "generated_at": "2026-12-12T16:42:03Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48192,
-      "chg_pct": 3.0,
+      "last": 48148,
+      "chg_pct": 3.3,
       "history": [
-        47535,
         47592,
         47551,
         47627,
@@ -89,16 +88,16 @@
         48126,
         48114,
         48169,
-        48192
+        48192,
+        48148
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1471.54,
-      "chg_pct": 1.83,
+      "last": 1469.75,
+      "chg_pct": 2.08,
       "history": [
-        1460.68,
         1462.23,
         1460.92,
         1463.32,
@@ -137,16 +136,16 @@
         1472.6,
         1473.23,
         1473.18,
-        1471.54
+        1471.54,
+        1469.75
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.0,
-      "chg_pct": 1.47,
+      "last": 57.89,
+      "chg_pct": 2.17,
       "history": [
-        57.85,
         57.93,
         57.88,
         58.01,
@@ -185,7 +184,8 @@
         57.93,
         58.06,
         58.12,
-        58.0
+        58.0,
+        57.89
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "From sports combos to election contracts, here\u2019s where Kalshi\u2019s big block trades happen",
+      "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+      "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "ts": "2026-12-12T16:28:45Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
       "summary": "We trimmed a number of trim positions and selectively bought the dip in other names.",
       "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
@@ -1028,13 +1035,6 @@
       "summary": "President Donald Trump's One Big Beautiful Bill Act added new work requirements for Medicaid.",
       "url": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
       "ts": "2026-12-12T14:30:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
-      "summary": "The board of directors \"raised concerns internally that his death could make the company vulnerable to an attack by an activist investor,\" reports the WSJ.",
-      "url": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
-      "ts": "2026-12-12T14:07:16Z"
     },
     {
       "tag": "OPTIONS",
@@ -1097,10 +1097,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48192,
+    "last": 48148,
     "high_24h": 48205,
     "low_24h": 46432,
-    "chg_pct": 3.0
+    "chg_pct": 3.3
   },
   "macro": {
     "10Y": 4.88,
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-12T16:27:03Z",
+  "board_asof": "2026-12-12T16:42:03Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
