@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:41:57Z",
+  "generated_at": "2026-12-12T15:56:59Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48126,
-      "chg_pct": 3.69,
+      "last": 48114,
+      "chg_pct": 2.63,
       "history": [
-        47516,
         47443,
         47577,
         47535,
@@ -89,16 +88,16 @@
         48043,
         48118,
         48164,
-        48126
+        48126,
+        48114
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1472.6,
-      "chg_pct": 2.77,
+      "last": 1473.23,
+      "chg_pct": 1.99,
       "history": [
-        1458.46,
         1457.83,
         1460.49,
         1460.68,
@@ -137,16 +136,16 @@
         1472.49,
         1474.15,
         1473.8,
-        1472.6
+        1472.6,
+        1473.23
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.93,
-      "chg_pct": 2.64,
+      "last": 58.06,
+      "chg_pct": 2.2,
       "history": [
-        57.8,
         57.85,
         57.98,
         57.85,
@@ -185,7 +184,8 @@
         58.13,
         58.11,
         57.99,
-        57.93
+        57.93,
+        58.06
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,9 +1010,23 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+      "summary": "We trimmed a number of trim positions and selectively bought the dip in other names.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+      "ts": "2026-12-12T15:33:14Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Principal customer: I haven\u2019t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
       "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
       "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+      "ts": "2026-12-12T14:30:01Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
+      "summary": "President Donald Trump's One Big Beautiful Bill Act added new work requirements for Medicaid.",
+      "url": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
       "ts": "2026-12-12T14:30:01Z"
     },
     {
@@ -1021,20 +1035,6 @@
       "summary": "The board of directors \"raised concerns internally that his death could make the company vulnerable to an attack by an activist investor,\" reports the WSJ.",
       "url": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
       "ts": "2026-12-12T14:07:16Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-      "summary": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.",
-      "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
-      "ts": "2026-12-12T13:01:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go",
-      "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
-      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-      "ts": "2026-12-12T13:00:01Z"
     },
     {
       "tag": "OPTIONS",
@@ -1097,10 +1097,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48126,
+    "last": 48114,
     "high_24h": 48195,
     "low_24h": 46432,
-    "chg_pct": 3.69
+    "chg_pct": 2.63
   },
   "macro": {
     "10Y": 4.88,
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-12T15:41:57Z",
+  "board_asof": "2026-12-12T15:56:59Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
