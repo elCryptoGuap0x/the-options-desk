@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:42:21Z",
+  "generated_at": "2026-12-12T18:57:28Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47672,
+      "last": 47677,
       "chg_pct": 1.96,
       "history": [
-        47522,
         47627,
         47565,
         47648,
@@ -89,16 +88,16 @@
         47902,
         47838,
         47724,
-        47672
+        47672,
+        47677
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1458.46,
-      "chg_pct": 0.94,
+      "last": 1458.56,
+      "chg_pct": 0.89,
       "history": [
-        1461.0,
         1465.33,
         1462.09,
         1462.53,
@@ -137,16 +136,16 @@
         1463.95,
         1463.02,
         1459.45,
-        1458.46
+        1458.46,
+        1458.56
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.43,
-      "chg_pct": 1.26,
+      "last": 57.45,
+      "chg_pct": 1.29,
       "history": [
-        57.76,
         57.86,
         57.66,
         57.67,
@@ -185,7 +184,8 @@
         57.77,
         57.7,
         57.36,
-        57.43
+        57.43,
+        57.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -227,10 +227,10 @@
         706.03,
         705.73,
         705.49,
-        706.42,
+        706.41,
         706.99,
         707.12,
-        706.56,
+        706.57,
         705.73,
         705.37,
         705.29
@@ -268,7 +268,7 @@
         642.01,
         641.69,
         641.23,
-        641.13,
+        641.12,
         640.48,
         640.43,
         639.23,
@@ -520,7 +520,7 @@
         441.16,
         440.56,
         439.99,
-        439.75,
+        439.78,
         439.91
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         127.93,
         128.07,
         127.79,
-        127.42,
+        127.44,
         127.53
       ],
       "status": "watching",
@@ -664,7 +664,7 @@
         683.03,
         683.76,
         683.53,
-        687.5,
+        687.48,
         687.34
       ],
       "status": "watching",
@@ -904,7 +904,7 @@
         26.33,
         26.33,
         26.31,
-        26.29,
+        26.3,
         26.28
       ],
       "status": "watching",
@@ -1037,6 +1037,20 @@
       "ts": "2026-12-12T15:33:14Z"
     },
     {
+      "tag": "OPTIONS",
+      "title": "Chip Stocks Bounce but Week\u2019s Damage Is Done",
+      "summary": "If you felt a bit of whiplash in the market this week, you\u2019re probably not alone. Traders had plenty thrown at them, from the Fed\u2019s more hawkish outlook amid stubborn inflation to the growing concerns about who\u2019s going to foot the artificia",
+      "url": "https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done/",
+      "ts": "2026-12-11T05:00:00Z"
+    },
+    {
+      "tag": "OPTIONS",
+      "title": "AI\u2019s Financing Woes Rattle Wall Street",
+      "summary": "What a day! The mounting problems of Nvidia-backed Nscale \u2014 a London-based company many investors have probably never heard of \u2014blew the lid off the artificial intelligence (AI) trade today. And it all comes back to two questions we\u2019ve been",
+      "url": "https://www.cboe.com/insights/posts/a-is-financing-woes-rattle-wall-street/",
+      "ts": "2026-12-10T05:00:00Z"
+    },
+    {
       "tag": "FED",
       "title": "Federal Reserve issues FOMC statement",
       "summary": "Federal Reserve issues FOMC statement",
@@ -1083,10 +1097,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47690,
+    "last": 47677,
     "high_24h": 48218,
     "low_24h": 46432,
-    "chg_pct": 2.0
+    "chg_pct": 1.97
   },
   "macro": {
     "10Y": 4.88,
@@ -1101,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-12T18:42:21Z",
+  "board_asof": "2026-12-12T18:57:28Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
