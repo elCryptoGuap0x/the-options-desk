@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:12:13Z",
+  "generated_at": "2026-12-12T18:27:15Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47838,
-      "chg_pct": 1.98,
+      "last": 47724,
+      "chg_pct": 1.81,
       "history": [
-        47495,
         47425,
         47522,
         47627,
@@ -89,16 +88,16 @@
         47845,
         47880,
         47902,
-        47838
+        47838,
+        47724
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1463.02,
-      "chg_pct": 1.27,
+      "last": 1459.45,
+      "chg_pct": 1.06,
       "history": [
-        1461.18,
         1458.6,
         1461.0,
         1465.33,
@@ -137,16 +136,16 @@
         1463.87,
         1463.23,
         1463.95,
-        1463.02
+        1463.02,
+        1459.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.7,
-      "chg_pct": 1.36,
+      "last": 57.36,
+      "chg_pct": 0.97,
       "history": [
-        57.88,
         57.66,
         57.76,
         57.86,
@@ -185,7 +184,8 @@
         57.77,
         57.72,
         57.77,
-        57.7
+        57.7,
+        57.36
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Principal customer: I haven\u2019t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+      "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
+      "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+      "ts": "2026-12-12T18:20:23Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "From sports combos to election contracts, here\u2019s where Kalshi\u2019s big block trades happen",
       "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
       "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
@@ -1017,24 +1024,17 @@
     },
     {
       "tag": "MARKETS",
+      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+      "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+      "ts": "2026-12-12T16:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
       "summary": "We trimmed a number of trim positions and selectively bought the dip in other names.",
       "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
       "ts": "2026-12-12T15:33:14Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Principal customer: I haven\u2019t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
-      "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
-      "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
-      "ts": "2026-12-12T14:30:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
-      "summary": "President Donald Trump's One Big Beautiful Bill Act added new work requirements for Medicaid.",
-      "url": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
-      "ts": "2026-12-12T14:30:01Z"
     },
     {
       "tag": "OPTIONS",
@@ -1097,10 +1097,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47862,
+    "last": 47703,
     "high_24h": 48218,
     "low_24h": 46432,
-    "chg_pct": 2.03
+    "chg_pct": 1.81
   },
   "macro": {
     "10Y": 4.88,
@@ -1115,7 +1115,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-12T18:12:13Z",
+  "board_asof": "2026-12-12T18:27:15Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
