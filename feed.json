@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:12:19Z",
+  "generated_at": "2026-12-12T19:27:20Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47714,
-      "chg_pct": 1.92,
+      "last": 47719,
+      "chg_pct": 2.41,
       "history": [
-        47565,
         47648,
         47608,
         47650,
@@ -89,16 +88,16 @@
         47724,
         47672,
         47677,
-        47714
+        47714,
+        47719
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1459.75,
-      "chg_pct": 0.9,
+      "last": 1462.28,
+      "chg_pct": 1.59,
       "history": [
-        1462.09,
         1462.53,
         1461.9,
         1462.01,
@@ -137,16 +136,16 @@
         1459.45,
         1458.46,
         1458.56,
-        1459.75
+        1459.75,
+        1462.28
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.46,
-      "chg_pct": 1.57,
+      "last": 57.51,
+      "chg_pct": 2.47,
       "history": [
-        57.66,
         57.67,
         57.75,
         57.88,
@@ -185,7 +184,8 @@
         57.36,
         57.43,
         57.45,
-        57.46
+        57.46,
+        57.51
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1017,6 +1017,13 @@
     },
     {
       "tag": "MARKETS",
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "ts": "2026-12-12T18:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "From sports combos to election contracts, here\u2019s where Kalshi\u2019s big block trades happen",
       "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
       "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
@@ -1028,13 +1035,6 @@
       "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
       "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
       "ts": "2026-12-12T16:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-      "summary": "We trimmed a number of trim positions and selectively bought the dip in other names.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-      "ts": "2026-12-12T15:33:14Z"
     },
     {
       "tag": "OPTIONS",
@@ -1083,10 +1083,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47712,
+    "last": 47723,
     "high_24h": 48218,
     "low_24h": 46432,
-    "chg_pct": 1.92
+    "chg_pct": 2.42
   },
   "macro": {
     "10Y": 4.88,
@@ -1101,7 +1101,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-12T19:12:19Z",
+  "board_asof": "2026-12-12T19:27:20Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
