@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:27:15Z",
+  "generated_at": "2026-12-12T18:42:21Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47724,
-      "chg_pct": 1.81,
+      "last": 47672,
+      "chg_pct": 1.96,
       "history": [
-        47425,
         47522,
         47627,
         47565,
@@ -89,16 +88,16 @@
         47880,
         47902,
         47838,
-        47724
+        47724,
+        47672
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1459.45,
-      "chg_pct": 1.06,
+      "last": 1458.46,
+      "chg_pct": 0.94,
       "history": [
-        1458.6,
         1461.0,
         1465.33,
         1462.09,
@@ -137,16 +136,16 @@
         1463.23,
         1463.95,
         1463.02,
-        1459.45
+        1459.45,
+        1458.46
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.36,
-      "chg_pct": 0.97,
+      "last": 57.43,
+      "chg_pct": 1.26,
       "history": [
-        57.66,
         57.76,
         57.86,
         57.66,
@@ -185,7 +184,8 @@
         57.72,
         57.77,
         57.7,
-        57.36
+        57.36,
+        57.43
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1037,20 +1037,6 @@
       "ts": "2026-12-12T15:33:14Z"
     },
     {
-      "tag": "OPTIONS",
-      "title": "Chip Stocks Bounce but Week\u2019s Damage Is Done",
-      "summary": "If you felt a bit of whiplash in the market this week, you\u2019re probably not alone. Traders had plenty thrown at them, from the Fed\u2019s more hawkish outlook amid stubborn inflation to the growing concerns about who\u2019s going to foot the artificia",
-      "url": "https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done/",
-      "ts": "2026-12-11T05:00:00Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "AI\u2019s Financing Woes Rattle Wall Street",
-      "summary": "What a day! The mounting problems of Nvidia-backed Nscale \u2014 a London-based company many investors have probably never heard of \u2014blew the lid off the artificial intelligence (AI) trade today. And it all comes back to two questions we\u2019ve been",
-      "url": "https://www.cboe.com/insights/posts/a-is-financing-woes-rattle-wall-street/",
-      "ts": "2026-12-10T05:00:00Z"
-    },
-    {
       "tag": "FED",
       "title": "Federal Reserve issues FOMC statement",
       "summary": "Federal Reserve issues FOMC statement",
@@ -1097,10 +1083,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47703,
+    "last": 47690,
     "high_24h": 48218,
     "low_24h": 46432,
-    "chg_pct": 1.81
+    "chg_pct": 2.0
   },
   "macro": {
     "10Y": 4.88,
@@ -1115,7 +1101,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-12T18:27:15Z",
+  "board_asof": "2026-12-12T18:42:21Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
